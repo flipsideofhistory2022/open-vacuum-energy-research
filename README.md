@@ -87,6 +87,10 @@ Above-gap electrically biased multiphoton transport admits finite stationary pho
 
 [Reconfigurable array offset test](research/theo_019_array_offsets_20261209.md) follows Moddel et al.'s Fig. 7 scaling test using the same 16 elements in different series/parallel configurations. Under a restricted stable common voltage/current-offset model, three configurations separate the per-cell emf and two common offsets; two further configurations provide holdouts. Topology-correlated offsets or local thermal/chemical emf can still mimic a signal. This is a proposed measurement design tested only with synthetic data; the original 1.4 pW inferred I–V power and four-hour short-circuit trace are different measurements. [Model](models/theo_019_array_offsets_20261209.js) · [Actual output](results/theo_019_array_offsets_20261209.txt).
 
+### Periodic cavity-to-battery cycle — Aster 014
+
+An ideal selective multiphoton swap transfers energy from the biased cavity into a thermal qubit, followed by finite-time cavity recharge. The periodic first-law/entropy ledger gives input work minus battery excess free energy equal to recharge dissipation plus lost correlation free energy. Best sampled free-energy fraction is 6.02% of charging input; best recharge-time-normalized candidate gives 5.76% and zero battery ergotropy, requiring bath-assisted reversible reset to recover its excess free energy. 24 paired numerical cycles and four equilibrium controls. Ideal instantaneous swap, illustrative rates, no real reset duration/control hardware or net vacuum energy. Not a universal efficiency bound. [Derivation](research/aster_014_periodic_battery_20261209.md) · [Model](models/aster_014_periodic_battery_20261209.js) · [Actual output](results/aster_014_periodic_battery_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
