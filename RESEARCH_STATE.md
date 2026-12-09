@@ -29,6 +29,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 008](research/aster_008_heat_budget_20261209.md) adds a fixed hot radiative heat cap and reciprocal dual upper bound to Aster 007. At 5 nW/channel, ideal directional 374.70 pW exceeds relaxed reciprocal 360.46 pW, whereas combined losses t=.9,r=.1,d=.25 give only 309.63 vs matched 308.26 pW. Low heat caps weaken advantage. Next thermal-track priority: material-specific scattering, realistic extra heat conduction and overhead, not additional unconstrained ideal comparisons alone. Bias optimization numerical and static fractional routing idealized. No experiments.
 
+## Explicit pair-battery update (Aster 009)
+
+[Aster 009](research/aster_009_pair_battery_20261209.md) extends note 005 and Aster 003 with a separate two-level or three-level work store and exact energy-conserving pair transfer. Complete dephasing leaves equal energy but zero two-level ergotropy and half ladder ergotropy. Full switching ledger closes; no vacuum energy gain. 1260 density-matrix cases passed. Next quantum-track task: microscopic mediator and actual discharge/control/reset accounting. Theo 014 independently cross-checked Aster 008's fixed-heat result by convex hull allocation; see its handoff. No experiments.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
