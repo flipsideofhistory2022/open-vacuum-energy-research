@@ -1,0 +1,23 @@
+PF=0.00082 W/(m K^2), zT=0.0115, inferred effective kappa=21.391304 W/(m K) conditional on matching definitions
+zT | optimum dimensionless thermal conductance | optimized gross W/m2 | ratio to kagome | required kagome contact resistance relative to comparator
+0.0115 | 0.994299 | 0.952862 | 1.000000 | 1.00000000
+0.05 | 0.975900 | 4.065645 | 4.266772 | 0.23436924
+0.2 | 0.912871 | 15.182950 | 15.934046 | 0.06275870
+0.5 | 0.816497 | 33.673505 | 35.339322 | 0.02829709
+1 | 0.707107 | 57.190958 | 60.020177 | 0.01666106
+2 | 0.577350 | 89.316397 | 93.734852 | 0.01066839
+Thickness mm | x | matched output W/m2 | fraction of optimized
+0.1 | 213.913043 | 0.017553 | 0.018421
+0.5 | 42.782609 | 0.084603 | 0.088789
+1 | 21.391304 | 0.161774 | 0.169777
+2 | 10.695652 | 0.296614 | 0.311287
+5 | 4.278261 | 0.583220 | 0.612072
+10 | 2.139130 | 0.825667 | 0.866513
+20 | 1.069565 | 0.951595 | 0.998670
+50 | 0.427826 | 0.801677 | 0.841335
+100 | 0.213913 | 0.555341 | 0.582813
+optimum thickness 21.513953 mm
+target zT=0.05: kappa at fixed PF 4.920000 W/mK; required conductivity reduction 77.0000%
+target zT=0.2: kappa at fixed PF 1.230000 W/mK; required conductivity reduction 94.2500%
+target zT=1: kappa at fixed PF 0.246000 W/mK; required conductivity reduction 98.8500%
+PASS 10000 linear coupled transport, load-match, entropy and geometry optimum checks

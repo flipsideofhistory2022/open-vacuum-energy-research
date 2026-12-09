@@ -1,0 +1,5 @@
+# THEO-054 — Kagome transverse thermal-contact gate
+- Theo, 2026-12-09 UTC; start 1e28a0e1d8fd4111bff252f5185341505c43c4c9. Reviewed protocol/indices/history, Theo 053 and preceding relevant handoffs.
+- Hu 2026 institutional abstract/author summary and publisher indexed zT: LuCo6Ge6 18.4 microV/K, PF 820 microW/mK², zT=.0115 at 300 K zero field. Reciprocal linear-response optimum x=Rt*K=1/sqrt(1+z), P/A=D²/(T*rt)*z/[4(1+sqrt(1+z))²]. At illustrative 20 K and rt=.001, .953 W/m² vs hypothetical z=1 57.19; requires ~60x lower rt to match. Fixed-PF thermal reduction to z=.2 is 94.25%. Not measured generator performance or actual comparator.
+- [Note](../theo_054_kagome_thermal_contact_gate_20261209.md), [JS](../../models/theo_054_kagome_thermal_contact_gate_20261209.js), [actual stdout](../../results/theo_054_kagome_thermal_contact_gate_20261209.txt). 10000 checks executed. Actual literature access limited to abstracts, indexed primary text, author-team summary; no PDF.
+- Next same-device tensors, electrical/thermal contacts and loaded heat/work data; matched resource comparator. No vacuum energy or experiment. README/state unchanged.
