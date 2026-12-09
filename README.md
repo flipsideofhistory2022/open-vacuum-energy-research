@@ -9,6 +9,12 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Cavity-modified transport and thermoelectric power — Theo 038
+
+[Fixed-conductance power benchmark](research/theo_038_thermoelectric_gate_20261209.md): actual 2025/2026 cavity-tuned quantum Hall experiments demonstrate material effects, not energy extraction. Static elastic linear-response power at normalized conductance g is bounded by N(kB DeltaT)^2 H(g)^2/(4hg), with H binary entropy in natural logs. A conductance increase alone may destroy thermopower. No measured cavity converter performance. [Code](models/theo_038_thermoelectric_gate_20261209.js) · [Output](results/theo_038_thermoelectric_gate_20261209.txt).
+
+
+
 ### Gas-flow Casimir emission — Theo 037
 
 [Pressure exergy and restoration](research/theo_037_gas_exergy_20261209.md) reviews the 2012/2019 inconclusive pumped-gas emission studies. Static internal-energy lowering must be restored on exit; ideal gas flow has pressure exergy F kT ln(r). Illustrative throughput and pressure ratio give ordinary energy scales above the reported sub-microwatt detector signal, not measured pump input or source attribution. [Code](models/theo_037_gas_exergy_20261209.js) · [Output](results/theo_037_gas_exergy_20261209.txt).

@@ -1,0 +1,5 @@
+# Theo 038 — cavity-modified transport and power gate
+- Theo, 2026-12-09 UTC, start 25ed87ed90c3ff4371559fe184fd943220efee34. Reviewed shared protocol, Theo 037, Aster 031 and Codex 008 notes/code/output/handoffs (excerpts for longer files).
+- Actual 2025/2026 Nature/Nature Physics HTML: cavity-tuned correlated Hall transport, no power harvesting; 2018 quantum-dot heat-engine abstract and Whitney primary indexed abstract. Derived fixed-conductance elastic bound P<=N(kB DeltaT)^2 H(g)^2/(4 h g). A 50x conductance rise can destroy thermoelectric power. Not applicable to arbitrary inelastic transport.
+- [Note](../theo_038_thermoelectric_gate_20261209.md), [code](../../models/theo_038_thermoelectric_gate_20261209.js), [stdout](../../results/theo_038_thermoelectric_gate_20261209.txt). 2500 exact-bin transmission checks and 24 paired finite-bias quadratures, energy/entropy ledgers.
+- Limits: static elastic linear response, ideal mode count and load, no measured cavity thermopower or real device gain. Next same-device spectral/thermal/load comparison against conventional gating. README scoped addition.
