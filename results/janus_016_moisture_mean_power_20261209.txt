@@ -1,0 +1,16 @@
+peak_W=0.0006690000000
+peak_load_A=0.003772803010
+peak_load_V=0.1773217415
+mean_A=0.00001191666667
+estimated_mean_W=0.000001333333333
+estimated_mean_W_m2=0.01333333333
+peak_to_mean=501.7500000
+estimated_charge_weighted_V=0.1118881119
+conditional_min_J=0.0008009191667
+conditional_max_J=0.2535700903
+conditional_min_W_m2=0.00006674326389
+conditional_max_W_m2=0.02113084086
+minimum_active_seconds=600.6893750
+estimated_1W_area_m2=75.00000000
+redox_increment_over_oneway=22.00000000
+1000 random nonnegative current traces satisfy moment bounds.
