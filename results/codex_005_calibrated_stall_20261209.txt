@@ -1,0 +1,7 @@
+uncertainties included | ceiling
+nominal 23.123961831
+voltage 23.446274213
+gap+voltage 28.793795811
+all 34.245012361
+corner witness r=28.68448710; positive electron flux 0.000935936761/s
+PASS: 750 sign tests, 375 stall roots, energy/entropy and equilibrium
