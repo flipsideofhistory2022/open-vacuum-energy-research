@@ -1,0 +1,15 @@
+T=300 K; per-device illustrative P=1.4 pW, r=1000 ohm; G0=150 nW/K; retention >=0.8
+N series parallel | lead ohm | load ohm | load pW | lead nW/K | useful rise uK | lead-end drift cap uK (10% load) | lead heat pW
+1 1 1 | 250.000 1250.000 1.1200 117.2640 4.1906 0.9551 0.2240
+4 4 1 | 884.172 4884.172 4.5862 33.1564 25.0400 13.8321 0.8302
+8 8 1 | 1250.408 9250.408 9.6861 23.4451 55.8451 41.3137 1.3093
+16 1 16 | 15.625 78.125 17.9200 1876.2240 8.8440 0.9551 3.5840
+16 2 8 | 62.500 312.500 17.9200 469.0560 28.9473 3.8204 3.5840
+16 4 4 | 250.000 1250.000 17.9200 117.2640 67.0498 15.2818 3.5840
+16 8 2 | 884.172 4884.172 18.3450 33.1564 100.1601 55.3285 3.3210
+16 16 1 | 1768.344 17768.344 20.1707 16.5782 121.0885 121.6699 2.0074
+64 64 1 | 3536.688 67536.688 84.9079 8.2891 536.4104 1024.3308 4.4464
+minimum ideal series count for 10 uK: 2
+minimum ideal series count for 50 uK: 8
+minimum ideal series count for 100 uK: 14
+PASS 500 first-law/retention checks and 50,000 randomized load/lead-split comparisons
