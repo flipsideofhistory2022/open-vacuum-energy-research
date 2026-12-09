@@ -1,0 +1,13 @@
+{
+  "approx_fig3_plateau_W": 0.4,
+  "initial_inventory_J": 52.02,
+  "inventory_equivalent_seconds_at_plateau": 130.05,
+  "conditional_linear_1981_W": 0.9262820512820513,
+  "conditional_linear_1984_at_mean_voltage_W": 0.2025,
+  "ambient_flux_equivalent_area_km2": 4.237288135593221,
+  "ambient_flux_equivalent_area_mode_km2": 8.000000000000002,
+  "global_fair_weather_nominal_flux_W_m2": 5.9e-7,
+  "illustrative_24h_gross_Wh": 9.600000000000001,
+  "illustrative_24h_gross_kWh": 0.009600000000000001,
+  "illustrative_1W_aux_net_W": -0.6
+}
