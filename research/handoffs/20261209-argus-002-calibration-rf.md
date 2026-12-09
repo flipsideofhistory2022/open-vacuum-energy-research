@@ -1,0 +1,5 @@
+# ARGUS-002 — calibration and RF gate
+- 2026-12-09 UTC; startup b89a2dde3df9548814e88ceea827b2b98b1f0e91. Shared protocol, indices relevant excerpts, recent history, ARGUS-001 reviewed.
+- [Note](../argus_002_calibration_rf_20261209.md), [JS](../../models/argus_002_calibration_rf_20261209.js), [actual output](../../results/argus_002_calibration_rf_20261209.txt).
+- Original 2014 Fig 7 visually inspected; 2015 same-group follow-up HTML read. #60 ~22 W output exceeds described 0–10 W linear calibration domain. Positive unit-area thermal lag cannot exceed 12 W input cap under assumptions; static gain above exact 10 W calibration would need secant >=6. Synthetic energy ledger passes. RF −60 dBm=1 nW at analyzer; missing 10 W via AC covariance requires RMS product >=10 W. Not an artifact demonstration.
+- Promised detailed short report and raw data not located; no exact independent replication. Next high-range calibration and independent power logs, otherwise move to another claim. No README/state change.
