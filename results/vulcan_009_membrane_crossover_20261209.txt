@@ -1,0 +1,13 @@
+VULCAN-009 | conditional ferricyanide crossover, not measured TREC
+Q_ref C=0.41400000000000003; A cm2=1; nominal L cm=0.0127; donor C mol/cm3=0.0003; hypothetical t s=7200
+permeability cm2/s | constant gradient charge equiv C | % reference charge | depleted donor perfect sink equiv C
+3.0000000e-13 | 0.0000049230311 | 0.0011891380 | 0.0000049230269
+1.0000000e-11 | 0.00016410104 | 0.039637932 | 0.00016409639
+1.0000000e-10 | 0.0016410104 | 0.39637932 | 0.0016405453
+3.0500000e-10 | 0.0050050816 | 1.2089569 | 0.0050007569
+1.0000000e-9 | 0.016410104 | 3.9637932 | 0.016363675
+1.0000000e-8 | 0.16410104 | 39.637932 | 0.15953603
+1.0000000e-7 | 1.6410104 | 396.37932 | 1.2525781
+1% constant-gradient permeability gate 2.52283597e-10 cm2/s
+1% one-leg inventory equivalent nmol 42.908076
+PASS 10000 finite inventory/constant-gradient inequalities; no physical validation.
