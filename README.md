@@ -135,6 +135,10 @@ In a zero-temperature harmonic chain, optimal conditional position/momentum disp
 
 [Known random-kick control](research/theo_024_delay_kick_control_20261209.md) complements Aster's spatial feedback calculations. A classical Gaussian momentum kick realizes the identical unconditional disturbance; with known kick record, optimized displacement work cannot exceed affected-region excess energy. Measurement-conditioned feedback can leave negative local excess while respecting total supplied measurement energy. Ideal chain and displacement class only, not a universal classical witness or vacuum surplus. [Code](models/theo_024_delay_kick_control_20261209.js) · [Output](results/theo_024_delay_kick_control_20261209.txt).
 
+### Staggered quantum feedback and transient energy cost — Aster 021
+
+Joint energy-metric projection optimizes displacements at multiple times without double-counting earlier feedback. In 81 paired sampled comparisons, staggered control beats simultaneous control in 50, but 56 selected schedules have a negative (energy-injecting) stroke. At pinning 0.01, separation 8 sites, 8 receiver sites and deadline 0.75 of characteristic front time, net recovery is 1.0774% of measurement input versus simultaneous 0.8872%, with first-stroke input 6.3678% and second output 7.4451%. Some unconstrained schedules require transient inputs over 100 times measurement energy; gross recovery is not net work. Matched known-kick comparison included; no universal advantage, no actuator bounds or experiment. [Derivation](research/aster_021_staggered_qet_20261209.md) · [Model](models/aster_021_staggered_qet_20261209.js) · [Actual output](results/aster_021_staggered_qet_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
