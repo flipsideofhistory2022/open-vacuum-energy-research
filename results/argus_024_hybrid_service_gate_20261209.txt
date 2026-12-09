@@ -1,0 +1,44 @@
+{
+  "baseline_increment_Wh": 0.035,
+  "hybrid_increment_Wh": 0.025999999999999995,
+  "baseline_corrected_difference_Wh": 0.009000000000000008,
+  "endpoint_difference_Wh": 0.01100000000000001,
+  "baseline_corrected_fraction": 0.25714285714285734,
+  "endpoint_relative_A": 0.05789473684210531,
+  "endpoint_relative_B": 0.06145251396648051,
+  "required_average_uW": 750.0000000000007,
+  "reported_MFC_peak_nW": 6.657,
+  "hypothetical_12h_at_peak_Wh": 7.9884e-8,
+  "hypothetical_12h_at_peak_J": 0.0002875824,
+  "ratio_required_to_peak": 112663.36187471844,
+  "rounding_only_min_difference_Wh": 0.007000000000000008,
+  "rounding_only_min_ratio": 87627.05923589214,
+  "ideal_Thevenin_match_nW": 1.4821264822134386,
+  "nominal_battery_voltage_to_MFC_Voc": 427.2517321016167,
+  "nominal_node_12h_energy_Wh": [
+    3.168,
+    6.336
+  ],
+  "light_heat": [
+    {
+      "condition": "natural",
+      "light_uW": 272.66,
+      "heat_uW": 106.53,
+      "hybrid_uW": 369.44,
+      "increment_over_light_uW": 96.77999999999997,
+      "relative_increment_over_light": 0.35494755372991993,
+      "fraction_of_separate_sum": 0.9742872966059231,
+      "difference_from_sum_uW": -9.750000000000028
+    },
+    {
+      "condition": "fluorescent",
+      "light_uW": 110.39,
+      "heat_uW": 82.84,
+      "hybrid_uW": 192.48,
+      "increment_over_light_uW": 82.08999999999999,
+      "relative_increment_over_light": 0.7436361989310625,
+      "fraction_of_separate_sum": 0.9961186151218754,
+      "difference_from_sum_uW": -0.7500000000000142
+    }
+  ]
+}
