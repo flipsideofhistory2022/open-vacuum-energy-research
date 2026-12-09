@@ -1,0 +1,7 @@
+8100 operating points; 2628 positive-current sign checks
+G | highest certified mV | synthetic flux /s | ceiling incl. voltage error
+0 16 0.000609434 10.7722840
+0.1 14 0.000872920 13.0680450
+0.6 9 0.000737961 23.4462742
+2 4 0.001582628 60.8470416
+PASS: independent stationary solution, first law, entropy, equilibrium, lossless stall, and single-point rescaling witnesses
