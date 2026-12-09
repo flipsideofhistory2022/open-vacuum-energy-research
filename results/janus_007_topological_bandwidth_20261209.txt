@@ -1,0 +1,7 @@
+T=0.1 K, one-channel quantum=9.464311516e-14 W/K
+cells=4 projected_t/h_Hz=47058823.5 peak_T=1 max_G_W/K=2.041146709e-15 max_G/GQ=2.156677435e-2 fixed_100MHz_area_bound_W/K=2.037401485e-15
+cells=8 projected_t/h_Hz=2929732.20 peak_T=1 max_G_W/K=1.270752815e-16 max_G/GQ=1.342678559e-3 fixed_100MHz_area_bound_W/K=1.484090801e-17
+cells=12 projected_t/h_Hz=183105.480 peak_T=1 max_G_W/K=7.942084376e-18 max_G/GQ=8.391613445e-5 fixed_100MHz_area_bound_W/K=5.816878667e-20
+cells=16 projected_t/h_Hz=11444.0918 peak_T=1 max_G_W/K=4.963802441e-19 max_G/GQ=5.244758091e-6 fixed_100MHz_area_bound_W/K=2.272248313e-22
+cells=20 projected_t/h_Hz=715.255737 peak_T=1 max_G_W/K=3.102376525e-20 max_G/GQ=3.277973806e-7 fixed_100MHz_area_bound_W/K=8.875970432e-25
+36 independent numerical integrals and 10000 random bandwidth, passivity and thermal-kernel checks passed.
