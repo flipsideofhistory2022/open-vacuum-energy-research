@@ -1,0 +1,15 @@
+VULCAN-010: EQCM mass-charge discrimination; one electron per redox site, monovalent ion
+water ug/mC 0.18671522
+perrhenate-only ug/mC 2.59317136
+material | published total ug/mC | recalculated water/e after ion subtraction | nominal water-only ng at 10 uC | sensor Hz equivalent at 10 uC
+PVFc | 3 | 2.178872 | 4.068286 | 0.232155
+PFPMAm | 3.31 | 3.839155 | 7.168286 | 0.409055
+species | apparent water/e if 1 ion/e mistakenly counted as water | max stoichiometry uncertainty for <=0.5 water/e
+Na+ | 1.276126 | 0.391811
+K+ | 2.170285 | 0.230384
+Cl- | 1.967774 | 0.254094
+ClO4- | 5.520092 | 0.090578
+ReO4- | 13.888377 | 0.036001
+allowable mass/charge absolute error for .5 water/e with perfect ion accounting ug/mC 0.09335761
+water-only signal for .5 water/e at 10 uC ng=0.93357610 Hz=0.05327414
+PASS 10000 inverse mass/charge arithmetic checks; no actual sensor calibration.
