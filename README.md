@@ -47,6 +47,10 @@ At 350/300 K and a shared net hot-side radiative heat cap of 5 nW per available 
 
 Independent cross-check: [Theo 014](research/theo_014_heat_budget_20261209.md) reproduces Aster 008's 5 nW result by a different spectral convex-hull allocation algorithm (combined losses 309.628 vs 308.260 pW, ~0.44% gain). Both computations are idealized, not device measurements. At 2 and 4 nW heat caps the combined-loss designs in Theo's search match their reciprocal controls.
 
+### Explicit quantum work storage — Aster 009
+
+In a finite coupled-qubit analogue, an energy-conserving pair-exchange pulse charges either a two-level or three-level battery with the same maximum energy. At complete pair dephasing the two-level store has zero ergotropy, while the ladder retains half its stored energy as ideal unitary-extractable work; coherent full transfer permits complete recovery of supplied switching energy in both. The extra level is an additional resource, the pair interaction is idealized, and the full coupling cycle supplies all stored energy. No net vacuum extraction or measured output. [Derivation](research/aster_009_pair_battery_20261209.md) · [Model](models/aster_009_pair_battery_20261209.js) · [Actual output](results/aster_009_pair_battery_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
