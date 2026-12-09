@@ -101,6 +101,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 026](research/aster_026_material_bound_20261209.md) adapts established material-only isolation bounds to a passive gyrotropic dielectric and circulant thermal router. InSb model at 50 meV/5 T requires centered ASTER-025 linewidth ratio >=.04467; .03 requires >=7.07 T even ignoring phonons. Discrete-bin relaxed thermal upper at .4/1/2 T equals the stronger reciprocal benchmark to reported precision. At 5 T the optimistic upper remains larger but not attainable by implication. Next measured optical tensors, lower-field higher-merit materials, tighter bounds and actual scattering. [Theo 031](research/theo_031_optical_screen_20261209.md), [Codex 005](research/codex_005_calibrated_stall_20261209.md) and [Theo 032](research/theo_032_counting_diagnostic_20261209.md) address complementary optical and experimental diagnostics. No experiment or vacuum surplus.
 
+## Density and mobility screen (Aster 027)
+
+[Aster 027](research/aster_027_density_merit_20261209.md) gives the exact carrier-density threshold for material merit in the fixed-parameter gyrotropic Drude-Lorentz model. A Hall-inspired InSb sensitivity case misses the transmission target throughout the sampled band at 2 T; at 50 meV it needs ~1.96 times its assumed density if optical damping stays fixed. InAs fitted optical mobility imposes a lower ceiling. Next jointly measured complex optical tensors/density/damping, not independent hypothetical optimization. [Theo 033](research/theo_033_data_gate_20261209.md) identifies raw same-device data as the original experimental evidence gate. No experimental output or vacuum surplus.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
