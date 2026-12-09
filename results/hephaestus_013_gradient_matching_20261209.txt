@@ -1,0 +1,11 @@
+D=20 K, each arm gradient deviation 0.1 K: spurious gross-power ratio 1.02020151, relative excess 2.0202%
+D=20 K, each arm gradient deviation 0.25 K: spurious gross-power ratio 1.05127383, relative excess 5.1274%
+D=20 K, each arm gradient deviation 0.5 K: spurious gross-power ratio 1.10519395, relative excess 10.5194%
+D=20 K, each arm gradient deviation 1 K: spurious gross-power ratio 1.22160665, relative excess 22.1607%
+D=20 K, each arm gradient deviation 2 K: spurious gross-power ratio 1.49382716, relative excess 49.3827%
+max allowed spurious power contrast 2%: per-arm absolute gradient allowance <= 0.09901233 K (quadratic law only)
+max allowed spurious power contrast 5%: per-arm absolute gradient allowance <= 0.24393872 K (quadratic law only)
+max allowed spurious power contrast 10%: per-arm absolute gradient allowance <= 0.47646073 K (quadratic law only)
+max allowed spurious power contrast 20%: per-arm absolute gradient allowance <= 0.91097700 K (quadratic law only)
+Conditional 012 0.2 W baseline: +1K 0.220500 W, -1K 0.180500 W
+10000 inverse-bound arithmetic checks passed; no physical calibration performed.
