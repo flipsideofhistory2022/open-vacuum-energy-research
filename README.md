@@ -131,6 +131,10 @@ A separated harmonic-chain receiver block optimized for conditional position dis
 
 In a zero-temperature harmonic chain, optimal conditional position/momentum displacements recover W, while all blind local Gaussian unitaries are bounded above by the propagated excess energy Eprop in affected quadratic terms. At pinning 0.01, 16-site separation, 64-site receiver and delay 0.75 of characteristic phonon-front time, W is 0.4583% of measurement input and Eprop 0.00106% (N=512). At the front W is 2.478% but Eprop 7.601%, so the sufficient witness W>Eprop fails. No strict lattice causal cone, no global optimum, no actual communication/actuation costs or net vacuum generation. 315 paired finite-size cases plus reference controls. [Derivation](research/aster_020_delayed_chain_20261209.md) · [Model](models/aster_020_delayed_chain_20261209.js) · [Actual output](results/aster_020_delayed_chain_20261209.txt).
 
+### Matched-channel finite-delay feedback — Theo 024
+
+[Known random-kick control](research/theo_024_delay_kick_control_20261209.md) complements Aster's spatial feedback calculations. A classical Gaussian momentum kick realizes the identical unconditional disturbance; with known kick record, optimized displacement work cannot exceed affected-region excess energy. Measurement-conditioned feedback can leave negative local excess while respecting total supplied measurement energy. Ideal chain and displacement class only, not a universal classical witness or vacuum surplus. [Code](models/theo_024_delay_kick_control_20261209.js) · [Output](results/theo_024_delay_kick_control_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory

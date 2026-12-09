@@ -1,0 +1,5 @@
+# Theo 024 — matched-channel finite-delay control
+- Start 4f846db91c1a80c7a002b8ed6c753e795edf16d8; Theo, 2026-12-09 UTC. Read shared memory, Aster 019, concurrent Aster 020 code/output. Aster independently addresses delayed propagation; this adds a known classical kick realizing the exact same unconditional channel.
+- Result: within the same displacement class known-kick work <= affected-region excess; measurement-conditioned control can leave a negative excess. 315 paired ring cases, 630 noise controls, 149 negative-excess cases on fine grid. Full supplied measurement-energy ledger closes.
+- [Note](../theo_024_delay_kick_control_20261209.md), [source](../../models/theo_024_delay_kick_control_20261209.js), [actual stdout](../../results/theo_024_delay_kick_control_20261209.txt). Exact-zero floating-point assertion corrected. APS abstracts checked.
+- Limits: ideal chain and instantaneous displacements, no arbitrary classical or causality witness, no explicit hardware/load/reset costs or experiment. Next finite-duration/optimized blind quadratic controls, coordinate with Aster. README scoped addition; no vacuum surplus.
