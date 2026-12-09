@@ -1,0 +1,15 @@
+PF_W_mK2 5.05982400e-13 zT_at_300K 8.11736471e-11
+contact_m2K_W 0 topt_mm 2.49333333 flux_W_m2 15000.0000 power_W_m2 2.02934118e-8 1cm2_W 2.02934118e-12 voltage_V 0.00000118716578 eta 1.35289412e-12 aligned_3xS_W_m2 1.82640706e-7 required_S_for_1W_m2_V_K 0.000103892496
+contact_m2K_W 0.0001 topt_mm 2.30633333 flux_W_m2 15000.0000 power_W_m2 1.87714059e-8 1cm2_W 1.87714059e-12 voltage_V 0.00000118716578 eta 1.25142706e-12 aligned_3xS_W_m2 1.68942653e-7 required_S_for_1W_m2_V_K 0.000108022274
+contact_m2K_W 0.0005 topt_mm 1.55833333 flux_W_m2 15000.0000 power_W_m2 1.26833824e-8 1cm2_W 1.26833824e-12 voltage_V 0.00000118716578 eta 8.45558824e-13 aligned_3xS_W_m2 1.14150441e-7 required_S_for_1W_m2_V_K 0.000131414768
+contact_m2K_W 0.001 topt_mm 1.87000000 flux_W_m2 10000.0000 power_W_m2 6.76447059e-9 1cm2_W 6.76447059e-13 voltage_V 7.91443850e-7 eta 6.76447059e-13 aligned_3xS_W_m2 6.08802353e-8 required_S_for_1W_m2_V_K 0.000179947082
+contact_m2K_W 0.002 topt_mm 3.74000000 flux_W_m2 5000.00000 power_W_m2 3.38223529e-9 1cm2_W 3.38223529e-13 voltage_V 3.95721925e-7 eta 6.76447059e-13 aligned_3xS_W_m2 3.04401176e-8 required_S_for_1W_m2_V_K 0.000254483604
+contact_m2K_W 0.005 topt_mm 9.35000000 flux_W_m2 2000.00000 power_W_m2 1.35289412e-9 1cm2_W 1.35289412e-13 voltage_V 1.58288770e-7 eta 6.76447059e-13 aligned_3xS_W_m2 1.21760471e-8 required_S_for_1W_m2_V_K 0.000402373908
+thick_mm 0.100000000 fixed_flux_P_W_m2 8.13906889e-10 required_deltaT_K 8.30213904 limited_P_W_m2 8.13906889e-10 limited_flux_W_m2 15000.0000
+thick_mm 1.00000000 fixed_flux_P_W_m2 8.13906889e-9 required_deltaT_K 15.5213904 limited_P_W_m2 8.13906889e-9 limited_flux_W_m2 15000.0000
+thick_mm 2.00000000 fixed_flux_P_W_m2 1.62781378e-8 required_deltaT_K 23.5427807 limited_P_W_m2 1.17476012e-8 limited_flux_W_m2 12742.7598
+thick_mm 5.00000000 fixed_flux_P_W_m2 4.06953444e-8 required_deltaT_K 47.6069519 limited_P_W_m2 7.18230706e-9 limited_flux_W_m2 6301.60067
+thick_mm 10.0000000 fixed_flux_P_W_m2 8.13906889e-8 required_deltaT_K 87.7139037 limited_P_W_m2 4.23153401e-9 limited_flux_W_m2 3420.21033
+thick_mm 20.0000000 fixed_flux_P_W_m2 1.62781378e-7 required_deltaT_K 167.927807 limited_P_W_m2 2.30897630e-9 limited_flux_W_m2 1786.48197
+thick_mm 50.0000000 fixed_flux_P_W_m2 4.06953444e-7 required_deltaT_K 408.569519 limited_P_W_m2 9.75153074e-10 limited_flux_W_m2 734.269167
+random_optimum_grid_checks 101000 min_entropy_W_m2_K 0.0225553275 orientation_MC_mean_nx2 0.334784505 max 0.999959385
