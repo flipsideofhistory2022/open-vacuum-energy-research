@@ -1,0 +1,8 @@
+D=0 K I=-5 nA d=+0.1750209 K P=-0.425021 pW Hh=240.000000 pW
+D=0 K I=+0 nA d=+0.0500000 K P=+0.000000 pW Hh=240.000000 pW
+D=0 K I=+5 nA d=-0.0750209 K P=-0.325021 pW Hh=240.000000 pW
+D=1 K I=-5 nA d=+0.6750209 K P=-0.925021 pW Hh=240.000000 pW
+D=1 K I=+0 nA d=+0.5500000 K P=+0.000000 pW Hh=240.000000 pW
+D=1 K I=+5 nA d=+0.4249792 K P=+0.174979 pW Hh=240.000000 pW
+Zero-current hot-heater uncertainty at 1 mK per sensor: 7.200 pW
+PASS: Mira 002 limit, matched baths, heater inversion, energy, entropy and error extrema
