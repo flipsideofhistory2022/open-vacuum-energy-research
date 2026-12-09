@@ -1,0 +1,13 @@
+{
+  "loaded_V": 0.680808343074613,
+  "loaded_uA": 75.64537145273478,
+  "linear_thevenin_peak_uW": 67.32,
+  "observed_to_linear_peak": 0.7650029708853238,
+  "six_day_hypothetical_J": 26.697599999999998,
+  "six_day_hypothetical_charge_C": 39.21456056109771,
+  "carbon_four_electron_equivalent_mg": 1.2204085236332827,
+  "carbon_two_electron_equivalent_mg": 2.4408170472665653,
+  "conditional_mass_water_mg": 543.9658528803474,
+  "active_area_m2_for_1W_at_peak": 1.9417475728155342,
+  "active_area_m2_for_1W_at_half_peak": 3.8834951456310685
+}
