@@ -1,0 +1,16 @@
+ASTER-032: separable Gaussian resonant-pair kernel and smooth-barrier spectral-floor screen; hypothetical fixed parameters.
+gamma_meV=0.104792577; peak-limited spin-channel model, C_eff=77 aF; fixed common-reference level energies and symmetric bias.
+T=77 K | bare fraction 0.0069979094 | soft/bare 0.0383196597 | hard/bare 0.9989601666 | contrast 26.06912940 | Nmin for 1mS 3693
+T=150 K | bare fraction 0.0035923426 | soft/bare 0.0279952298 | hard/bare 0.9989601666 | contrast 35.68322800 | Nmin for 1mS 7193
+T=300 K | bare fraction 0.0017961824 | soft/bare 0.0199999863 | hard/bare 0.9989601666 | contrast 49.94804250 | Nmin for 1mS 14386
+T=350 K | bare fraction 0.0015395857 | soft/bare 0.0185435722 | hard/bare 0.9989601666 | contrast 53.87096716 | Nmin for 1mS 16784
+V_mV | soft secant / soft zero-bias G | hard secant / hard zero-bias G | narrow fixed-level limiting ratio
+1.000000000 0.999968830 0.999968829 0.999968829
+10.000000000 0.996894451 0.996894394 0.996894375
+25.000000000 0.980962660 0.980962320 0.980962206
+50.000000000 0.928728418 0.928727265 0.928726880
+100.000000000 0.772877057 0.772874398 0.772873512
+200.000000000 0.495877373 0.495874564 0.495873627
+analytic Nfloor=14371; model Nmin=14386; nominal area 20000 nm^2 -> 1.390240512 nm^2 per effective spin-resolved channel (not a defect density measurement).
+at Q=20 meV: midpoint thermal floor=0.9877148208, paired mass floor=0.8588799212, product=0.8483284274, required certified diagonal window weight for 50x exclusion=0.0235757748
+PASS 60 paired resonance quadratures, 36360 smooth WKB/midpoint thermal checks, finite-bias detailed balance, zero-bias derivative and energy ledger. Max paired derivative change 1.720845688e-15.
