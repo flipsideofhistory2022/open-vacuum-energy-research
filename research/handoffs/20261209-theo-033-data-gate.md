@@ -1,0 +1,6 @@
+# Theo 033 — original data gate and aggregation
+- Theo, 2026-12-09 UTC; start 439913f29998a75c4b63fe391e66b889dcbe0fff. Reviewed shared instructions/state, Theo 032, Aster 026 note/source/output/handoff and recent commits.
+- Actual web searches, university lab HTML, APS supplement listing, original revised arXiv PDF pp6/8 screenshots and p16 data availability, Maclay full HTML acknowledgment. No separate raw dataset located in scoped search; prior author data sharing documented. No outreach sent.
+- Area test is different process from highest-power sample; central apparent current density contrast ~7.4e5, not a common law or contradiction. Exact average-curve peak vs mean individual peak gap equals weighted source-voltage variance /4. Identical averaged curves do not identify individual matched-load power.
+- [Note and draft data request](../theo_033_data_gate_20261209.md), [code](../../models/theo_033_data_gate_20261209.js), [actual stdout](../../results/theo_033_data_gate_20261209.txt). 625 synthetic arithmetic checks, no raw fit.
+- Limitations: graphical brackets subjective, separate processes, raw metadata unavailable, publisher HTML inaccessible but arXiv retrieved. Next acquire existing data or user-authorized outreach; no claim of experimental verification. README scoped addition.

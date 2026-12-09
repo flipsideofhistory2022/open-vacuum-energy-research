@@ -1,0 +1,9 @@
+Theo 033 — published-figure reading brackets (subjective, not confidence intervals) and synthetic aggregation check.
+33 nm GSM Fig 4a approximate current density nA/um²: 2692.3076923076924 .. 6071.428571428572
+Fig 6b 10000 um² photolithographic sample approximate current density nA/um²: 0.0048 .. 0.0056
+ratio of apparent densities: 480769.2307692308 .. 1264880.9523809524
+central illustrative ratio: 740384.6153846154
+synthetic heterogeneous {"G":1,"I":50,"U":50,"averageIndividualPeak_pW":1.25,"peakAverageCurve_pW":0.625,"difference_pW":0.625,"productSeparateMeans_pW":0.625}
+synthetic homogeneous {"G":1,"I":50,"U":50,"averageIndividualPeak_pW":0.625,"peakAverageCurve_pW":0.625,"difference_pW":0,"productSeparateMeans_pW":0.625}
+synthetic correlated slopes {"G":1,"I":25,"U":25,"averageIndividualPeak_pW":0.625,"peakAverageCurve_pW":0.15625,"difference_pW":0.46875,"productSeparateMeans_pW":0.3125}
+PASS 625 synthetic aggregation cases. No raw-device fit, no experimental power measurement.
