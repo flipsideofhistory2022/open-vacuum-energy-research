@@ -1,0 +1,22 @@
+Illustrative uniform 100 THz spectrum, flat converter acceptance, one polarization/spatial mode, weak sequential absorption.
+tau_s=1e-15 unfiltered_enhancement=1.942822052
+  fraction=0.5 enhancement=1.984167694 absolute_rate_vs_unfiltered=0.2553203073
+  fraction=0.1 enhancement=1.999343063 absolute_rate_vs_unfiltered=0.01029092222
+  fraction=0.01 enhancement=1.999993420 absolute_rate_vs_unfiltered=0.0001029426971
+tau_s=1e-14 unfiltered_enhancement=1.356019200
+  fraction=0.5 enhancement=1.562064140 absolute_rate_vs_unfiltered=0.2879870987
+  fraction=0.1 enhancement=1.942822052 absolute_rate_vs_unfiltered=0.01432739340
+  fraction=0.01 enhancement=1.999343063 absolute_rate_vs_unfiltered=0.0001474420911
+tau_s=1e-12 unfiltered_enhancement=1.004962293
+  fraction=0.5 enhancement=1.009863218 absolute_rate_vs_unfiltered=0.2512191814
+  fraction=0.1 enhancement=1.047395790 absolute_rate_vs_unfiltered=0.01042223969
+  fraction=0.01 enhancement=1.356019200 absolute_rate_vs_unfiltered=0.0001349323461
+tau_s=1e-9 unfiltered_enhancement=1.000005000
+  fraction=0.5 enhancement=1.000010000 absolute_rate_vs_unfiltered=0.2500012499
+  fraction=0.1 enhancement=1.000049994 absolute_rate_vs_unfiltered=0.01000044994
+  fraction=0.01 enhancement=1.000499506 absolute_rate_vs_unfiltered=0.0001000494504
+tau_s=0.000001 unfiltered_enhancement=1.000000005
+  fraction=0.5 enhancement=1.000000010 absolute_rate_vs_unfiltered=0.2500000012
+  fraction=0.1 enhancement=1.000000050 absolute_rate_vs_unfiltered=0.01000000045
+  fraction=0.01 enhancement=1.000000500 absolute_rate_vs_unfiltered=0.0001000000495
+10000 bandwidth comparisons, 7 independent quadratures, 1000 arbitrary nonnegative spectral masks passed.
