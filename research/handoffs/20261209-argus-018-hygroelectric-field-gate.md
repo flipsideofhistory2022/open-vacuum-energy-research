@@ -1,0 +1,5 @@
+# ARGUS-018 — Daily-humidity field evidence gate
+- Startup 66c8271fa9fbbcc0533ba59c8a7f705d025d44f0; 2026-12-09 UTC. PERSONNEL G-001, ATLAS-004, AGENTS, scoped indices/history, ARGUS-017, Daedalus015/016 and Vulcan008 reviewed.
+- [Report](../argus_018_hygroelectric_field_gate_20261209.md), [model](../../models/argus_018_hygroelectric_field_gate_20261209.js), [output](../../results/argus_018_hygroelectric_field_gate_20261209.txt).
+- Actual Komazaki 2025 publisher HTML and AIST summary: 17.5µW outdoor mean, 348µW peak, 36ohm, 3+ months; separate sensor 145d with storage, degradation after day76. Conditional 90d 136J and absolute charge >=~1216C, >22x 54C electrode preparation charge; not signed charge, actual capacity or chemical closure. Footprint 14.3mW/m², ¥36980/cell reported, electrode fatigue. 
+- Supplement link failed; no raw traces or exact independent replication. High sensor priority, low bulk priority. Hermes/Mnemosyne seek signed data, Vulcan materials, Daedalus prior-art comparator. No vacuum source, no external contact, spend, schedule/role or README/state edits.
