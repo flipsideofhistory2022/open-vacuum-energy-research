@@ -1,0 +1,24 @@
+Theo 037: hypothetical 1 mW predicted radiation at 1 eV/atom, not a measured throughput. T=300 K, ideal gas.
+atom_flux_per_s=6241509074460763
+pressure_ratio | free_energy_eV_per_atom | pressure_exergy_uW | pump_reversible_return_uW
+1.000000000e+0 0.000000000e+0 0.000000000e+0 0.000000000e+0
+1.010000000e+0 2.572359511e-4 2.572359511e-1 2.572359511e-1
+1.100000000e+0 2.463958748e-3 2.463958748e+0 2.463958748e+0
+2.000000000e+0 1.791924076e-2 1.791924076e+1 1.791924076e+1
+1.000000000e+1 5.952642933e-2 5.952642933e+1 5.952642933e+1
+1.000000000e+2 1.190528587e-1 1.190528587e+2 1.190528587e+2
+1.000000000e+3 1.785792880e-1 1.785792880e+2 1.785792880e+2
+1.000000000e+6 3.571585760e-1 3.571585760e+2 3.571585760e+2
+hypothetical detector upper 1 uW, assumed capture .2, emitted upper 5 uW; ratio to 1 mW expectation=.005 (not inferred capture calibration).
+emission_W=0.000001 ideal pressure ratio for equal flow exergy=1.0394396055112756
+emission_W=0.000005 ideal pressure ratio for equal flow exergy=1.2133785215941897
+emission_W=0.001 ideal pressure ratio for equal flow exergy=62988405950449510
+Assumed internal free-energy lowering eV | equilibrium dilute density enrichment | reversible exit work eV/atom
+1.000000000e-3 1.039439606e+0 1.000000000e-3
+1.000000000e-2 1.472287437e+0 1.000000000e-2
+2.500000000e-2 2.630156044e+0 2.500000000e-2
+5.000000000e-2 6.917720816e+0 5.000000000e-2
+1.000000000e-1 4.785486129e+1 1.000000000e-1
+5.000000000e-1 2.509749110e+8 5.000000000e-1
+1.000000000e+0 6.298840595e+16 1.000000000e+0
+PASS 75 isothermal transfer controls, 25 stationary ring controls; no gas device simulation or measured input energy.

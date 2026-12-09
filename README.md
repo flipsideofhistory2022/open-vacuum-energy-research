@@ -9,6 +9,12 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Gas-flow Casimir emission — Theo 037
+
+[Pressure exergy and restoration](research/theo_037_gas_exergy_20261209.md) reviews the 2012/2019 inconclusive pumped-gas emission studies. Static internal-energy lowering must be restored on exit; ideal gas flow has pressure exergy F kT ln(r). Illustrative throughput and pressure ratio give ordinary energy scales above the reported sub-microwatt detector signal, not measured pump input or source attribution. [Code](models/theo_037_gas_exergy_20261209.js) · [Output](results/theo_037_gas_exergy_20261209.txt).
+
+
+
 ### Dynamical Casimir radiation — Theo 036
 
 [Experimental evidence and pair ledger](research/theo_036_dce_ledger_20261209.md): actual photon generation and correlations demonstrated in externally driven systems. Ideal matched-line vacuum-seeded power h f_d² a²/12; thermal stimulation adds drive work, not equilibrium vacuum surplus. At illustrative 10 GHz and a=.25, ~0.345 fW gross radiation, not measured efficiency. [Code](models/theo_036_dce_ledger_20261209.js) · [Output](results/theo_036_dce_ledger_20261209.txt).

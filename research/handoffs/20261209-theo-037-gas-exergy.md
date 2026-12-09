@@ -1,0 +1,5 @@
+# Theo 037 — gas-flow Casimir emission and exergy
+- Theo, 2026-12-09 UTC; start 23be69bd825e0bafa33eb74ab682feda103bd505. Shared protocol, recent changes, Theo 036, Aster 030 note/source/output/handoff reviewed.
+- Actual 2012 abstract and 2019 indexed experimental sections report sub-microwatt detector signal and inconclusive origin. Direct 2019 open failed. Ideal dilute gas potential shift implies equilibrium partition factor exp(D/kT); static ground-energy offset must be restored on exit. Pressure-flow exergy F kT ln(r) is a separate ordinary input scale. Synthetic 1mW/1eV throughput, ratio 10 at 300K gives ~59.5 uW, not measured pump power.
+- [Note](../theo_037_gas_exergy_20261209.md), [code](../../models/theo_037_gas_exergy_20261209.js), [stdout](../../results/theo_037_gas_exergy_20261209.txt). 75 transfer and 25 stationary ring checks. No raw data, no actual device simulation or independent replication.
+- Next simultaneous gas flow/pressure/thermal/pump and radiation ledger if actual records available; keep original electrical data gate priority. README scoped addition.
