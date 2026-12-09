@@ -65,6 +65,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 017](research/aster_017_joint_budget_20261209.md) combines prior chemical, thermal, electromagnetic and offset diagnostics using external available-work caps rather than sums of isolated conversion maxima. Synthetic test illustrates duration and uncertainty requirements, not an observed residual. Next: same-device prospective measurement with calibrated net port work, all root resources and finite stores, decoys and simultaneous uncertainty coverage; prioritize largest unknown bound. No experimental verification or vacuum energy claim.
 
+## Drift-aware measurement protocol (Aster 018)
+
+[Theo 022](research/theo_022_joint_budget_20261209.md) extends shared-offset budget inference; [Aster 018](research/aster_018_drift_protocol_20261209.md) adds exact finite-difference drift bounds, signed net-port and dead-time accounting, and a predeclared same-device protocol. Synthetic tolerance tests only. First CI run verified selected model assertions. Next highest-value task: actual meter/settling/isolation calibration, local source bounds and raw loaded device data. No experiment or vacuum-energy claim.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
