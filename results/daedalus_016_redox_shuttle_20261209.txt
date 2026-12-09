@@ -1,0 +1,34 @@
+redox_energy_shift_eV 0.15120020 beta_per_nm 8.5 distance_for_1pct_nm 0.54178473 water_barrier_for_1pct_eV 0.11831870
+distance_nm 0.2 water_gate_ratio 0.001 electron_gate_ratio 0.18268352 best_voltage_V 0.034003245 power_kBT_k0 0.20989637 eff_pct 6.1003011
+distance_nm 0.2 water_gate_ratio 0.01 electron_gate_ratio 0.18268352 best_voltage_V 0.033331244 power_kBT_k0 0.19358808 eff_pct 4.9145259
+distance_nm 0.2 water_gate_ratio 0.1 electron_gate_ratio 0.18268352 best_voltage_V 0.027283236 power_kBT_k0 0.095239956 eff_pct 1.3366906
+distance_nm 0.4 water_gate_ratio 0.001 electron_gate_ratio 0.033373270 best_voltage_V 0.071769695 power_kBT_k0 0.64829921 eff_pct 23.117463
+distance_nm 0.4 water_gate_ratio 0.01 electron_gate_ratio 0.033373270 best_voltage_V 0.069350491 power_kBT_k0 0.58414487 eff_pct 16.954746
+distance_nm 0.4 water_gate_ratio 0.1 electron_gate_ratio 0.033373270 best_voltage_V 0.050668867 power_kBT_k0 0.24361455 eff_pct 3.3804928
+distance_nm 0.6 water_gate_ratio 0.001 electron_gate_ratio 0.0060967466 best_voltage_V 0.091123320 power_kBT_k0 0.90127310 eff_pct 38.510390
+distance_nm 0.6 water_gate_ratio 0.01 electron_gate_ratio 0.0060967466 best_voltage_V 0.086822514 power_kBT_k0 0.79862798 eff_pct 25.663358
+distance_nm 0.6 water_gate_ratio 0.1 electron_gate_ratio 0.0060967466 best_voltage_V 0.059136078 power_kBT_k0 0.30336816 eff_pct 4.1889834
+distance_nm 0.8 water_gate_ratio 0.001 electron_gate_ratio 0.0011137751 best_voltage_V 0.096499327 power_kBT_k0 0.97041298 eff_pct 44.274061
+distance_nm 0.8 water_gate_ratio 0.01 electron_gate_ratio 0.0011137751 best_voltage_V 0.091526521 power_kBT_k0 0.85550588 eff_pct 28.419838
+distance_nm 0.8 water_gate_ratio 0.1 electron_gate_ratio 0.0011137751 best_voltage_V 0.061017680 power_kBT_k0 0.31686470 eff_pct 4.3702544
+distance_nm 1 water_gate_ratio 0.001 electron_gate_ratio 0.00020346837 best_voltage_V 0.097574529 power_kBT_k0 0.98430021 eff_pct 45.548480
+distance_nm 1 water_gate_ratio 0.01 electron_gate_ratio 0.00020346837 best_voltage_V 0.092467322 power_kBT_k0 0.86683024 eff_pct 28.998038
+distance_nm 1 water_gate_ratio 0.1 electron_gate_ratio 0.00020346837 best_voltage_V 0.061286481 power_kBT_k0 0.31943994 eff_pct 4.4049310
+candidate_no_bypass {"v":0.08682251434123965,"W":0.798627984620462,"eff":0.2566335838378633,"water":0.3965953686026937,"electrons":0.2363305513421231,"gcritical":0.06993510191633832,"shunt_half_power":0.03496755095816916}
+g 0 h 0 optimized_voltage_V 0.086822514 load_power_kBT_k0 0.79862798 eff_pct 25.663358
+g 0 h 0.01 optimized_voltage_V 0.086822514 load_power_kBT_k0 0.79862798 eff_pct 21.424520
+g 0 h 0.03 optimized_voltage_V 0.086822514 load_power_kBT_k0 0.79862798 eff_pct 16.104524
+g 0.01 h 0 optimized_voltage_V 0.079161704 load_power_kBT_k0 0.69428129 eff_pct 21.619518
+g 0.01 h 0.01 optimized_voltage_V 0.079161704 load_power_kBT_k0 0.69428129 eff_pct 18.141375
+g 0.01 h 0.03 optimized_voltage_V 0.079161704 load_power_kBT_k0 0.69428129 eff_pct 13.725169
+g 0.03 h 0 optimized_voltage_V 0.065856087 load_power_kBT_k0 0.53554896 eff_pct 15.941052
+g 0.03 h 0.01 optimized_voltage_V 0.065856087 load_power_kBT_k0 0.53554896 eff_pct 13.472065
+g 0.03 h 0.03 optimized_voltage_V 0.065856087 load_power_kBT_k0 0.53554896 eff_pct 10.285867
+g 0.06 h 0 optimized_voltage_V 0.050400066 load_power_kBT_k0 0.38356715 eff_pct 10.973762
+g 0.06 h 0.01 optimized_voltage_V 0.050400066 load_power_kBT_k0 0.38356715 eff_pct 9.3302456
+g 0.06 h 0.03 optimized_voltage_V 0.050400066 load_power_kBT_k0 0.38356715 eff_pct 7.1796768
+g 0.1 h 0 optimized_voltage_V 0.036825648 load_power_kBT_k0 0.27024398 eff_pct 7.5341664
+g 0.1 h 0.01 optimized_voltage_V 0.036825648 load_power_kBT_k0 0.27024398 eff_pct 6.4303853
+g 0.1 h 0.03 optimized_voltage_V 0.036825648 load_power_kBT_k0 0.27024398 eff_pct 4.9732028
+015_crosscheck_power 0.75919752 eff_pct 23.883481
+random_thermo_checks 10000 max_residual 5.6843419e-14 equilibrium_current -2.1684043e-18
