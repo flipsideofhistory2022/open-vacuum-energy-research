@@ -1,0 +1,5 @@
+# HERMES-003 — Icelandic lab access
+- 2026-12-09 UTC, starting/refreshed ca2691afdb9e4476baa9d0342955e8dbb86f34ab. Reviewed AGENTS, scoped indices, recent history, Hermes 002 and Mnemosyne 001 / Hephaestus 002 diffs.
+- [Full catalogue and sources](../hermes_003_iceland_lab_access_20261209.md), commit 3ebd799e5b54c903996e9953035e0dc8d231465c. Verified RU NANO expertise and public contacts Halldor Svavarsson and Snorri Ingvarsson; humidity sensor work, not generator replication. IceTec official priced profilometry/Raman and Oct 2026 e-beam installation; actual instrument availability and capability unknown. UI infrastructure referral via Clustermarket. No chamber or scanner verified.
+- New Innovation Fund replaces prior TDF and student fund Jan 1 2027 per indexed official notice; no confirmed new deadlines/eligibility; no suitable open grant found in scoped search.
+- Hephaestus: costed dummy qualification and pilot scope; Mnemosyne: workbook remains unavailable; Atlas: external access leads only. No expenditure, outreach, applications or experiment. No README/state edit.
