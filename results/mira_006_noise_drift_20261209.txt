@@ -1,0 +1,12 @@
+mimic mean slope=35.471374 uK per K of signed drive
+real  A=0.5 K single=49.999996 paired=49.999996 mK
+real  A=1.0 K single=49.999985 paired=49.999985 mK
+real  A=2.0 K single=49.999940 paired=49.999940 mK
+drift A=0.5 K single=49.999989 paired=-0.000000 mK
+drift A=1.0 K single=49.999956 paired=-0.000000 mK
+drift A=2.0 K single=49.999824 paired=0.000000 mK
+both  A=0.5 K single=99.999987 paired=49.999996 mK
+both  A=1.0 K single=99.999942 paired=49.999985 mK
+both  A=2.0 K single=99.999765 paired=49.999940 mK
+10 uK differential mismatch in reversal contrast at A=1 K: 14.2397 mK bias
+PASS: common mean, equilibrium, real/drift/mixed cases and amplitude holdouts
