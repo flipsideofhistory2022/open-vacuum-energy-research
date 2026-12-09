@@ -1,0 +1,16 @@
+VULCAN-006 oxygen inventory (4 electron O2 reduction upper stoichiometric charge, NOT reaction rate)
+PB 5 mg, 23 mAh/g per leg; charge C 0.414000
+fraction of one leg | oxygen nmol | pure oxygen uL at 20 C 1 atm | equivalent air uL
+0.001000 | 1.072702 | 0.025804 | 0.123169
+0.010000 | 10.727019 | 0.258040 | 1.231693
+0.050000 | 53.635095 | 1.290198 | 6.158465
+0.100000 | 107.270191 | 2.580397 | 12.316931
+1.000000 | 1072.701909 | 25.803970 | 123.169307
+headspace mL | initial air oxygen equivalent charge C | leg charge multiple
+0.010000 | 0.033612 | 0.081189
+0.100000 | 0.336123 | 0.811891
+1.000000 | 3.361227 | 8.118906
+10.000000 | 33.612270 | 81.189058
+1 mL headspace, 1% charge budget if no dissolved O2: oxygen ppmv 258.0397
+100 uL liquid, hypothetical dissolved O2 0.25 mM: fraction of leg charge 0.02330564
+PASS 10000 inverse arithmetic checks; no kinetic fit or experimental validation.
