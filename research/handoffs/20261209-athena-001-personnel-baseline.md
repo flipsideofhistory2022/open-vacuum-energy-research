@@ -1,0 +1,6 @@
+# ATHENA-001 — Personnel baseline
+- 2026-12-09 UTC; initial main c450bd596802a200ce83d0fc29d30465b1c8537e, refreshed ca2691afdb9e4476baa9d0342955e8dbb86f34ab. Read shared instructions, scoped indices, recent history/tree, Atlas 001–003 and selected latest handoffs.
+- [Personnel register and succession skeleton](../personnel/20261209-athena-001-register.md), verified on main after commit b21c88174b0db42e784b86f7dcbadca7a33d77a4. Fifteen named entries including Athena and predecessor Aster; active conversation count not known.
+- Proposed empirical coordination: Guo evidence acquisition and fixed-load engineering; unified cavity metrology protocol; distinct evidence, invention and adversarial comparison responsibilities. No new permanent roles recommended. All assignments are proposals pending founder approval.
+- Limits: latest public identifiers do not establish active chat status; no complete historic contribution or source audit. Guo workbook and same-device loaded cavity data still absent from reviewed records. No science re-score, experiment, schedule changes, outreach or shared instruction edits.
+- Next: verify founder's succession status and develop role-specific continuity cards or assess actual duplication. Keep all register versions append-only. README/state unchanged because organizational rather than new scientific result.
