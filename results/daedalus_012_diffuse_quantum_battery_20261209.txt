@@ -1,0 +1,28 @@
+background 0.2 normal_tuned_max_a 4.77528754 diffuse_optimized_max_a 9.55057508
+background 0.2 a 1 normal_tuned_mean_gain 2.39911486 midpoint_tuned_mean_gain 2.79642661
+background 0.2 a 3 normal_tuned_mean_gain 1.36577605 midpoint_tuned_mean_gain 2.03454828
+background 0.2 a 5 normal_tuned_mean_gain 0.969104429 midpoint_tuned_mean_gain 1.53312474
+background 0.2 a 10 normal_tuned_mean_gain 0.611915749 midpoint_tuned_mean_gain 0.969104429
+background 0.2 a 20 normal_tuned_mean_gain 0.412917310 midpoint_tuned_mean_gain 0.611915749
+background 0.2 a 50 normal_tuned_mean_gain 0.286844744 midpoint_tuned_mean_gain 0.371451576
+background 0.5 normal_tuned_max_a 7.16016118 diffuse_optimized_max_a 14.3203224
+background 0.5 a 1 normal_tuned_mean_gain 2.46349541 midpoint_tuned_mean_gain 2.81823805
+background 0.5 a 3 normal_tuned_mean_gain 1.54087148 midpoint_tuned_mean_gain 2.13798954
+background 0.5 a 5 normal_tuned_mean_gain 1.18670038 midpoint_tuned_mean_gain 1.69028995
+background 0.5 a 10 normal_tuned_mean_gain 0.867781919 midpoint_tuned_mean_gain 1.18670038
+background 0.5 a 20 normal_tuned_mean_gain 0.690104741 midpoint_tuned_mean_gain 0.867781919
+background 0.5 a 50 normal_tuned_mean_gain 0.577539950 midpoint_tuned_mean_gain 0.653081764
+background 0.8 normal_tuned_max_a 16.6176085 diffuse_optimized_max_a 33.2352169
+background 0.8 a 1 normal_tuned_mean_gain 2.52787596 midpoint_tuned_mean_gain 2.84004948
+background 0.8 a 3 normal_tuned_mean_gain 1.71596690 midpoint_tuned_mean_gain 2.24143079
+background 0.8 a 5 normal_tuned_mean_gain 1.40429634 midpoint_tuned_mean_gain 1.84745516
+background 0.8 a 10 normal_tuned_mean_gain 1.12364809 midpoint_tuned_mean_gain 1.40429634
+background 0.8 a 20 normal_tuned_mean_gain 0.967292172 midpoint_tuned_mean_gain 1.12364809
+background 0.8 a 50 normal_tuned_mean_gain 0.868235156 midpoint_tuned_mean_gain 0.934711952
+illustrative_lambda_nm 625 effective_index 1.7 first_order_full_hemisphere_shift_nm 108.131488
+HWHM_nm 5 a 21.6262976 normal_mean_gain_b0.5 0.676242516 midpoint_mean_gain_b0.5 0.841847379
+HWHM_nm 10 a 10.8131488 normal_mean_gain_b0.5 0.841847379 midpoint_mean_gain_b0.5 1.14176646
+HWHM_nm 20 a 5.40657439 normal_mean_gain_b0.5 1.14176646 midpoint_mean_gain_b0.5 1.62500697
+HWHM_nm 40 a 2.70328720 normal_mean_gain_b0.5 1.62500697 midpoint_mean_gain_b0.5 2.22721084
+required_HWHM_nm_for_b0.5_normal 15.1018232 required_HWHM_nm_midpoint 7.55091158
+random_quadrature_tests 1000 max_abs_integration_error 4.41045251e-8 midpoint_optimum_checks_passed
