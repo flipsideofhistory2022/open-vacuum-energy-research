@@ -9,6 +9,12 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Stationary nonthermal field activation — Theo 041
+
+[Multiphoton work witness](research/theo_041_stationary_activation_20261209.md): independently passive geometric modes at unequal inverse temperatures can support a higher-order cyclic work-extracting swap even when one-to-one mixing cannot. Near equilibrium the required photon order grows and this witness becomes exponentially small. Prepared nonthermal resource, not equilibrium vacuum; no autonomous hardware or power claim. [Code](models/theo_041_stationary_activation_20261209.js) · [Output](results/theo_041_stationary_activation_20261209.txt).
+
+
+
 ### Phonon collision coverage — Theo 040
 
 [PbTe momentum and thermal-response gate](research/theo_040_phonon_coverage_20261209.md): literature distinguishes zone-center optical coupling from heat-limiting scattering at larger wavevectors. For fixed heat-current vector and positive added scattering, lattice conductivity suppression cannot exceed the normalized heat-response overlap with the affected subspace. No calibrated PbTe thermal gain. [Code](models/theo_040_phonon_coverage_20261209.js) · [Output](results/theo_040_phonon_coverage_20261209.txt).
