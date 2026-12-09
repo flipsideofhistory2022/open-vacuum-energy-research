@@ -1,0 +1,8 @@
+ASTER-024: hypothetical DFT three-port architecture with InSb circular propagation and ideal phase-reference channel. One hot mode; 20-100 meV; 350/300 K.
+ideal reciprocal 340.01414403 pW; ideal directional 406.41202940 pW; relaxed reciprocal 360.46443131 pW
+B_T | best router-only pW | L_um | orientation | best bypass-enabled pW | L_um | orientation | fraction bins router | hot heat pW | loss heat pW
+4.00000000e-1 2.06007145e+2 1.00000000e+0 -1.00000000e+0 3.40013987e+2 1.00000000e+0 -1.00000000e+0 0.00000000e+0 5.05087144e+3 0.00000000e+0
+1.00000000e+0 2.04245718e+2 1.00000000e+0 -1.00000000e+0 3.40013987e+2 1.00000000e+0 -1.00000000e+0 0.00000000e+0 5.05087144e+3 0.00000000e+0
+2.00000000e+0 1.96603424e+2 1.00000000e+0 -1.00000000e+0 3.40013987e+2 1.00000000e+0 -1.00000000e+0 0.00000000e+0 5.05087144e+3 0.00000000e+0
+5.00000000e+0 1.69032494e+2 1.00000000e+0 -1.00000000e+0 3.40013987e+2 1.00000000e+0 -1.00000000e+0 0.00000000e+0 5.05087144e+3 0.00000000e+0
+PASS 392 thickness/orientation libraries; 6400 spectral field reversal/reciprocity checks plus equilibrium, flux, first-law and entropy tests; max coarse/fine optimum difference 2.81471869e-2 pW.
