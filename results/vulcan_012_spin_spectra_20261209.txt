@@ -1,0 +1,14 @@
+VULCAN-012 PTM measured cryogenic energies extrapolated CONDITIONALLY; not room-T data
+T K | neutral triplet probability | reduced ground doublet | reduced excited doublet | reduced excited quartet
+0.070000000 | 0.0000000 | 1.0000000 | 0.0000000 | 0.0000000
+4.0000000 | 0.0000041531471 | 1.0000000 | 6.3257070e-26 | 6.3447766e-32
+77.000000 | 0.59816377 | 0.91299414 | 0.044816166 | 0.042189693
+300.00000 | 0.71478576 | 0.45009677 | 0.20764462 | 0.34225861
+350.00000 | 0.71999524 | 0.41870661 | 0.21573593 | 0.36555746
+hot gap meV | ideal single-cycle stall mV (300/350K) | gap separation from 4.65 meV | Lorentzian HWHM for 1% spectral leakage meV
+20.000000 | 2.8571429 | 15.350000 | 1.5427330
+25.000000 | 3.5714286 | 20.350000 | 2.0452520
+100.00000 | 14.285714 | 95.350000 | 9.5830356
+5 meV branch spacing: 1% leakage HWHM 0.50251891 meV
+300 K ideal thermal broadening of Fermi derivative FWHM meV 91.14107913
+PASS 10000 linewidth arithmetic checks; no material validation.
