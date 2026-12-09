@@ -1,0 +1,62 @@
+[
+  {
+    "mean_A": 5,
+    "input_W": 10.6,
+    "apparent_excess_W": 7.2,
+    "max_recomb_W": 7.4,
+    "required_fraction": 0.9729729729729729,
+    "heat_W": 10.399999999999999,
+    "remaining_gas_W": 0.20000000000000018,
+    "water_consumed_g_day": 1.0900131753958402,
+    "water_if_no_recomb_g_day": 40.330487489646,
+    "water_resolution_g_day_for_10pct_excess": 3.9240474314250164
+  },
+  {
+    "mean_A": 10,
+    "input_W": 25.5,
+    "apparent_excess_W": 8.57,
+    "max_recomb_W": 14.8,
+    "required_fraction": 0.5790540540540541,
+    "heat_W": 19.27,
+    "remaining_gas_W": 6.23,
+    "water_consumed_g_day": 33.95391041358035,
+    "water_if_no_recomb_g_day": 80.660974979292,
+    "water_resolution_g_day_for_10pct_excess": 4.670706456571166
+  },
+  {
+    "mean_A": 20,
+    "input_W": 59.5,
+    "apparent_excess_W": 11.4,
+    "max_recomb_W": 29.6,
+    "required_fraction": 0.38513513513513514,
+    "heat_W": 41.3,
+    "remaining_gas_W": 18.200000000000003,
+    "water_consumed_g_day": 99.19119896102126,
+    "water_if_no_recomb_g_day": 161.321949958584,
+    "water_resolution_g_day_for_10pct_excess": 6.213075099756277
+  },
+  {
+    "mean_A": 40,
+    "input_W": 134.5,
+    "apparent_excess_W": 8.41,
+    "max_recomb_W": 59.2,
+    "required_fraction": 0.14206081081081082,
+    "heat_W": 83.71,
+    "remaining_gas_W": 50.790000000000006,
+    "water_consumed_g_day": 276.80884589177305,
+    "water_if_no_recomb_g_day": 322.643899917168,
+    "water_resolution_g_day_for_10pct_excess": 4.583505402539499
+  },
+  {
+    "mean_A": 3.1,
+    "input_W": 8.58,
+    "apparent_excess_W": 2.66,
+    "max_recomb_W": 4.588,
+    "required_fraction": 0.5797733217088056,
+    "heat_W": 6.652,
+    "remaining_gas_W": 1.928,
+    "water_consumed_g_day": 10.507727010815879,
+    "water_if_no_recomb_g_day": 25.004902243580524,
+    "water_resolution_g_day_for_10pct_excess": 1.4497175232764645
+  }
+]
