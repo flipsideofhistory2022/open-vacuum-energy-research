@@ -1,0 +1,20 @@
+P=0.00122 W Q inferred from rounded efficiency=4.066667 W; active-area power=43.5714 W/m2
+conduction fraction 0.000: only conduction removed eta% 0.03000; only subgap removed 0.27273; both removed 0.27273; above-gap heat 0.447333 W
+  target 1%: required power multiplier at fixed above-gap transfer 3.6667
+  target 5%: required power multiplier at fixed above-gap transfer 18.3333
+  target 10%: required power multiplier at fixed above-gap transfer 36.6667
+conduction fraction 0.135: only conduction removed eta% 0.03468; only subgap removed 0.13035; both removed 0.31529; above-gap heat 0.386943 W
+  target 1%: required power multiplier at fixed above-gap transfer 3.1717
+  target 5%: required power multiplier at fixed above-gap transfer 15.8583
+  target 10%: required power multiplier at fixed above-gap transfer 31.7167
+conduction fraction 0.270: only conduction removed eta% 0.04110; only subgap removed 0.08564; both removed 0.37360; above-gap heat 0.326553 W
+  target 1%: required power multiplier at fixed above-gap transfer 2.6767
+  target 5%: required power multiplier at fixed above-gap transfer 13.3833
+  target 10%: required power multiplier at fixed above-gap transfer 26.7667
+ideal COP 8.771667; max cold fraction of rejected heat 0.263229%; full-reject min cooling 0.4634748242447273 W
+cold rejection fraction 0.001: best net mW 0.756525
+cold rejection fraction 0.003: best net mW -0.170424
+cold rejection fraction 0.01: best net mW -3.414748
+cold rejection fraction 0.1: best net mW -45.127482
+cold rejection fraction 1: best net mW -462.254824
+PASS 10000 partition, energy and reversible cooling entropy checks
