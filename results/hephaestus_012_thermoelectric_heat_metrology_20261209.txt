@@ -1,0 +1,17 @@
+Okawa et al. preprint: 3.2 W measured report at 80 K; 20 K quadratic extrapolation/interpolation conditional only.
+Module face area 0.0027168 m2; 80 K reported gross face density 1177.856302 W/m2
+dT=20 K; Tc=303 K; conditional quadratic P=0.200000 W; face density 73.616019 W/m2
+  efficiency equivalent ZT=0.81: constant-property fit eta=0.936510%
+  efficiency equivalent ZT=0.91: constant-property fit eta=1.019563%
+  efficiency equivalent ZT=0.96: constant-property fit eta=1.059322%
+dT=64 K; Tc=303 K; conditional quadratic P=2.048000 W; face density 753.828033 W/m2
+  efficiency equivalent ZT=0.81: constant-property fit eta=2.774176%
+  efficiency equivalent ZT=0.91: constant-property fit eta=3.017728%
+  efficiency equivalent ZT=0.96: constant-property fit eta=3.134182%
+dT=80 K; Tc=303 K; conditional quadratic P=3.200000 W; face density 1177.856302 W/m2
+  efficiency equivalent ZT=0.81: constant-property fit eta=3.376497%
+  efficiency equivalent ZT=0.91: constant-property fit eta=3.671944%
+  efficiency equivalent ZT=0.96: constant-property fit eta=3.813155%
+Independent worst-case multiplicative interval allowance +/-1%: observed ratio for strictly positive lower contrast >1.020202; for >=10% guaranteed improvement >=1.122222
+Independent worst-case multiplicative interval allowance +/-12%: observed ratio for strictly positive lower contrast >1.272727; for >=10% guaranteed improvement >=1.400000
+10201 analytic efficiency limiting-case and Carnot checks passed
