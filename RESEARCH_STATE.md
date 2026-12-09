@@ -117,6 +117,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 030](research/aster_030_equilibrium_conductance_20261209.md) derives normalized conductance bounds from equilibrium P(E), KMS and first moment; 50-fold same-bare-G contrast requires effective capacitance <=0.549 aF at 300 K under the standard sum rule. Illustrative geometry gives much larger capacitance, not an actual effective-C calibration. Moddel Fig. 3 is a different-device comparison; no attribution or zero-bias generation. Next measure same-device impedance, temperature and bare G; assess energy-dependent barriers. [Mira 006](research/mira_006_noise_drift_20261209.md), [Mira 007](research/mira_007_swapped_noise_20261209.md), [Codex 007](research/codex_007_net_tail_heat_20261209.md), [Theo 036](research/theo_036_dce_ledger_20261209.md) complementary noise, tail heat and driven photon-pair ledgers.
 
+## Energy-selective tunneling (Aster 031)
+
+[Aster 031](research/aster_031_selective_tunneling_20261209.md) gives a fixed-kernel equal-mean equilibrium counterexample to extending Aster 030 beyond flat electronic response. A tuned sub-meV energy-transfer filter gives ~50-fold contrast with zero equilibrium current and nearly linear I-V. Independently calibrated inelastic kernel floors and upper mean-energy bounds can exclude the contrast within model scope. No evidence actual devices possess this filter. Next: calibrated inelastic spectroscopy, same-device impedance and bare conductance; ordinary DC sweep alone insufficient. [Theo 037](research/theo_037_gas_exergy_20261209.md) adds complementary gas-flow restoration and pressure accounting.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
