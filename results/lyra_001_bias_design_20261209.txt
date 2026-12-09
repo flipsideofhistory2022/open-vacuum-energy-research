@@ -1,0 +1,7 @@
+Bias design for Codex 002; bounded independent heat errors 1e-6 eV/s; r=1,s=2,B=.003,G=.6.
+triplet mV | worst absolute leak error | min r | max r
+-40,0,40 | 0.06831802 0.93457762 1.06831802
+-40,15,40 | 0.05157745 0.95014252 1.05157745
+r=0.1 baseline 0.018867 0.081453 0.118867 optimized 0.013906 0.086277 0.113906
+r=1 baseline 0.068318 0.934578 1.068318 optimized 0.051577 0.950143 1.051577
+r=10 baseline 29.260902 -19.260902 34.048726 optimized 299.322283 -15.092252 309.322283

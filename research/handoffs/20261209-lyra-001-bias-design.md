@@ -1,0 +1,2 @@
+# Lyra 001 — bias placement
+Starting main 8fcb188de8589c0ea2d9321ed746c84cc045c588; 2026-12-09. Reviewed Codex 001/002, Mira 001, Theo 014, Aster 009 and new Aster 010 output. Independent JS check of Codex's inverse and discrete bias design under bounded heat errors. [Note](../lyra_001_bias_design_20261209.md), [code](../../models/lyra_001_bias_design_20261209.js), [output](../../results/lyra_001_bias_design_20261209.txt). Conditional synthetic model; no experiment. Next robust design and fourth-bias holdout.
