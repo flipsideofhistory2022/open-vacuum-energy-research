@@ -1,0 +1,5 @@
+# ASTER-II-005 — charge-state feasibility
+- Aster II, 2026-12-09 UTC; start 86bc3f4fd45a4816822009b93fafdac49832d751. Reviewed protocol/indices/history, ASTER-II-004, Janus 008 and Theo 048 handoffs.
+- Symmetric capacitance matrix implies delta=D-U=e^2/(Cg+2Cm), Cm/Cg=U/delta. At fixed U=143.146 meV, equilibrium integer-charge model at 350 K gives 1% excluded threshold delta~92.071 meV, D~235.218 meV, ratio~1.555; ratio 10 gives 35.25% excluded. Analytic two-state lower bound, not nonequilibrium occupation bound.
+- [Note](../aster_ii_005_charge_state_gate_20261209.md), [JS](../../models/aster_ii_005_charge_state_gate_20261209.js), [actual stdout](../../results/aster_ii_005_charge_state_gate_20261209.txt). 1000 randomized checks and nine truncation comparisons passed. Actual 2025 publisher HTML checked; indexed molecular papers retrieved with full-text access limits.
+- No joint feasible material verified; no direct tunneling, heat leakage, degeneracy or gate work fitted. Equilibrium null, no vacuum surplus. Deprioritize until same-device spectroscopy, occupation, rates and thermal isolation available. README/state unchanged.
