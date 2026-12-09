@@ -1,0 +1,25 @@
+ASTER-035: two-impedance calibration and synthetic known-source challenge. Not lab measurements.
+R_low=2.5 kOhm R_high=10 kOhm; readout error 0.2 uV, gain ±0.01, source-reference error 0.1 uV; assumed independently verified Lipschitz 0.002 nA/uV.
+spacing_uV=150 points=3 uniform_cap_nA=0.472132426 actual_sampled_max_nA=0.271232272
+spacing_uV=75 points=5 uniform_cap_nA=0.415920571 actual_sampled_max_nA=0.271232272
+spacing_uV=50 points=7 uniform_cap_nA=0.407358263 actual_sampled_max_nA=0.271232272
+spacing_uV=25 points=13 uniform_cap_nA=0.396636666 actual_sampled_max_nA=0.271232272
+spacing_uV=10 points=31 uniform_cap_nA=0.359367957 actual_sampled_max_nA=0.271232272
+50 uV calibration points: nominal voltage, local cap nA
+-150 0.115351998
+-100 0.142166579
+-50 0.187011246
+0 0.225155073
+50 0.317979330
+100 0.316771392
+150 0.397945134
+ASTER-034 nominal 1.4 pW readout, uniform cap 0.407358263 nA -> illustrative residual 0.707291070 nJ
+known source nominal pW | polarity | actual voltage uV | load pW | meter pW | net load-minus-meter pW | source supply pW | series heat pW | conservative net lower pW
+0.000000000 1.000000000 0.757575351 0.000057392 0.000114784 -0.000057392 0.000000000 0.000057392 -0.000419000
+0.350000000 -1.000000000 -58.843715048 0.346258280 -0.003731666 0.349989946 0.703751774 0.353761828 0.281664582
+0.350000000 1.000000000 60.348199762 0.364190521 0.014331514 0.349859008 0.685950471 0.336091463 0.300945812
+1.400000000 -1.000000000 -118.054940931 1.393696908 -0.006295982 1.399992890 2.806310203 1.406317313 1.248102147
+1.400000000 1.000000000 119.557320970 1.429395300 0.029548001 1.399847298 2.770757402 1.370910104 1.288267350
+2.000000000 -1.000000000 -141.227495447 1.994520547 -0.005475695 1.999996242 4.005483211 2.005486969 1.813468754
+2.000000000 1.000000000 142.735187078 2.037333363 0.037505978 1.999827385 3.962839252 1.963011867 1.861959476
+PASS 40000 random envelope checks, 7 source/null ledgers, five dense grid comparisons, exact single-impedance and hidden-spike witnesses. Synthetic challenge not blinded physical experiment.
