@@ -1,0 +1,49 @@
+donor_meV 10 series_W 0.00435378678 ideal_pair_W 0.00765054422
+pool_rate_ratio 0.1 acceptor_loss_ratio 0 W_meV_k0 0.000827360755 relative_series 0.190032447 V_mV 1.42380952 eta_pct 3.25614280
+pool_rate_ratio 0.1 acceptor_loss_ratio 0.01 W_meV_k0 0.000525971545 relative_series 0.120807833 V_mV 0.928571429 eta_pct 1.77543896
+pool_rate_ratio 0.1 acceptor_loss_ratio 0.1 W_meV_k0 0.000103827374 relative_series 0.0238476018 V_mV 0.223809524 eta_pct 0.291173758
+pool_rate_ratio 1 acceptor_loss_ratio 0 W_meV_k0 0.00518101864 relative_series 1.19000284 V_mV 1.42380952 eta_pct 6.02143828
+pool_rate_ratio 1 acceptor_loss_ratio 0.01 W_meV_k0 0.00478517175 relative_series 1.09908270 V_mV 1.33809524 eta_pct 5.15674722
+pool_rate_ratio 1 acceptor_loss_ratio 0.1 W_meV_k0 0.00268008102 relative_series 0.615574706 V_mV 0.876190476 eta_pct 2.05170681
+pool_rate_ratio 10 acceptor_loss_ratio 0 W_meV_k0 0.0109352718 relative_series 2.51166911 V_mV 1.42380952 eta_pct 6.58027107
+pool_rate_ratio 10 acceptor_loss_ratio 0.01 W_meV_k0 0.0106633431 relative_series 2.44921113 V_mV 1.40000000 eta_pct 6.08034705
+pool_rate_ratio 10 acceptor_loss_ratio 0.1 W_meV_k0 0.00862396226 relative_series 1.98079573 V_mV 1.23333333 eta_pct 3.50451687
+pool_rate_ratio 100 acceptor_loss_ratio 0 W_meV_k0 0.0123015305 relative_series 2.82547840 V_mV 1.42380952 eta_pct 6.64191280
+pool_rate_ratio 100 acceptor_loss_ratio 0.01 W_meV_k0 0.0120773475 relative_series 2.77398691 V_mV 1.40952381 eta_pct 6.19982093
+pool_rate_ratio 100 acceptor_loss_ratio 0.1 W_meV_k0 0.0103171710 relative_series 2.36970056 V_mV 1.28571429 eta_pct 3.75860408
+pool_rate_ratio 10000 acceptor_loss_ratio 0 W_meV_k0 0.0124729520 relative_series 2.86485137 V_mV 1.42380952 eta_pct 6.64876397
+pool_rate_ratio 10000 acceptor_loss_ratio 0.01 W_meV_k0 0.0122552343 relative_series 2.81484485 V_mV 1.40952381 eta_pct 6.20920631
+pool_rate_ratio 10000 acceptor_loss_ratio 0.1 W_meV_k0 0.0105366650 relative_series 2.42011507 V_mV 1.29047619 eta_pct 3.78670819
+donor_meV 25 series_W 0.0211770491 ideal_pair_W 0.0268857802
+pool_rate_ratio 0.1 acceptor_loss_ratio 0 W_meV_k0 0.00326262243 relative_series 0.154064073 V_mV 3.63095238 eta_pct 4.29878946
+pool_rate_ratio 0.1 acceptor_loss_ratio 0.01 W_meV_k0 0.00262043305 relative_series 0.123739291 V_mV 2.96428571 eta_pct 3.10044616
+pool_rate_ratio 0.1 acceptor_loss_ratio 0.1 W_meV_k0 0.000879791381 relative_series 0.0415445691 V_mV 1.11904762 eta_pct 0.816629516
+pool_rate_ratio 1 acceptor_loss_ratio 0 W_meV_k0 0.0179808959 relative_series 0.849074664 V_mV 3.61904762 eta_pct 6.47664736
+pool_rate_ratio 1 acceptor_loss_ratio 0.01 W_meV_k0 0.0172742777 relative_series 0.815707496 V_mV 3.51190476 eta_pct 5.97963871
+pool_rate_ratio 1 acceptor_loss_ratio 0.1 W_meV_k0 0.0125341345 relative_series 0.591873514 V_mV 2.77380952 eta_pct 3.41506266
+pool_rate_ratio 10 acceptor_loss_ratio 0 W_meV_k0 0.0327591301 relative_series 1.54691666 V_mV 3.61904762 eta_pct 6.82436927
+pool_rate_ratio 10 acceptor_loss_ratio 0.01 W_meV_k0 0.0321936726 relative_series 1.52021523 V_mV 3.58333333 eta_pct 6.52592450
+pool_rate_ratio 10 acceptor_loss_ratio 0.1 W_meV_k0 0.0277354598 relative_series 1.30969426 V_mV 3.26190476 eta_pct 4.57695576
+pool_rate_ratio 100 acceptor_loss_ratio 0 W_meV_k0 0.0356926571 relative_series 1.68544054 V_mV 3.61904762 eta_pct 6.86120610
+pool_rate_ratio 100 acceptor_loss_ratio 0.01 W_meV_k0 0.0351681870 relative_series 1.66067457 V_mV 3.59523810 eta_pct 6.59295611
+pool_rate_ratio 100 acceptor_loss_ratio 0.1 W_meV_k0 0.0309575447 relative_series 1.46184412 V_mV 3.32142857 eta_pct 4.73512816
+pool_rate_ratio 10000 acceptor_loss_ratio 0 W_meV_k0 0.0360477390 relative_series 1.70220784 V_mV 3.61904762 eta_pct 6.86528244
+pool_rate_ratio 10000 acceptor_loss_ratio 0.01 W_meV_k0 0.0355285346 relative_series 1.67769052 V_mV 3.59523810 eta_pct 6.59823473
+pool_rate_ratio 10000 acceptor_loss_ratio 0.1 W_meV_k0 0.0313514597 relative_series 1.48044515 V_mV 3.32142857 eta_pct 4.74698592
+donor_meV 50 series_W 0.0465172097 ideal_pair_W 0.0290592642
+pool_rate_ratio 0.1 acceptor_loss_ratio 0 W_meV_k0 0.00375233126 relative_series 0.0806654415 V_mV 7.52380952 eta_pct 3.98395973
+pool_rate_ratio 0.1 acceptor_loss_ratio 0.01 W_meV_k0 0.00328518630 relative_series 0.0706230301 V_mV 6.69047619 eta_pct 3.28477587
+pool_rate_ratio 0.1 acceptor_loss_ratio 0.1 W_meV_k0 0.00148382296 relative_series 0.0318983656 V_mV 3.38095238 eta_pct 1.21971856
+pool_rate_ratio 1 acceptor_loss_ratio 0 W_meV_k0 0.0185425932 relative_series 0.398617916 V_mV 7.52380952 eta_pct 6.41627052
+pool_rate_ratio 1 acceptor_loss_ratio 0.01 W_meV_k0 0.0180665231 relative_series 0.388383638 V_mV 7.38095238 eta_pct 6.09002803
+pool_rate_ratio 1 acceptor_loss_ratio 0.1 W_meV_k0 0.0145473442 relative_series 0.312730370 V_mV 6.35714286 eta_pct 4.12565275
+pool_rate_ratio 10 acceptor_loss_ratio 0 W_meV_k0 0.0306065178 relative_series 0.657961171 V_mV 7.52380952 eta_pct 6.83347170
+pool_rate_ratio 10 acceptor_loss_ratio 0.01 W_meV_k0 0.0302205024 relative_series 0.649662836 V_mV 7.45238095 eta_pct 6.60287418
+pool_rate_ratio 10 acceptor_loss_ratio 0.1 W_meV_k0 0.0270746828 relative_series 0.582035830 V_mV 6.97619048 eta_pct 5.07740494
+pool_rate_ratio 100 acceptor_loss_ratio 0 W_meV_k0 0.0327363658 relative_series 0.703747408 V_mV 7.52380952 eta_pct 6.87819536
+pool_rate_ratio 100 acceptor_loss_ratio 0.01 W_meV_k0 0.0323723875 relative_series 0.695922815 V_mV 7.47619048 eta_pct 6.67141532
+pool_rate_ratio 100 acceptor_loss_ratio 0.1 W_meV_k0 0.0293750323 relative_series 0.631487410 V_mV 7.04761905 eta_pct 5.19549820
+pool_rate_ratio 10000 acceptor_loss_ratio 0 W_meV_k0 0.0329888853 relative_series 0.709175927 V_mV 7.52380952 eta_pct 6.88315073
+pool_rate_ratio 10000 acceptor_loss_ratio 0.01 W_meV_k0 0.0326276528 relative_series 0.701410359 V_mV 7.47619048 eta_pct 6.67697703
+pool_rate_ratio 10000 acceptor_loss_ratio 0.1 W_meV_k0 0.0296493010 relative_series 0.637383481 V_mV 7.07142857 eta_pct 5.21673222
+random_ledger_checks 10000 max_residual 1.49269486e-13 equilibrium_I -1.11022302e-16 equilibrium_Qh 3.33066907e-15
