@@ -1,0 +1,13 @@
+Rare high-energy initial mixture vs ground; mean 100 photons, fixed for all epsilon
+epsilon=0.1 n=1000 mean energy=3.31303507e-22 J, free energy depletion=-306.41780600 photon energies
+epsilon=0.01 n=10000 mean energy=3.31303507e-22 J, free energy depletion=29.98704150 photon energies
+epsilon=0.001 n=100000 mean energy=3.31303507e-22 J, free energy depletion=90.11437221 photon energies
+epsilon=0.0001 n=1000000 mean energy=3.31303507e-22 J, free energy depletion=98.72351241 photon energies
+epsilon=0.000001 n=100000000 mean energy=3.31303507e-22 J, free energy depletion=99.98147769 photon energies
+Illustrative one oscillator, 5 GHz, T=300 K, initial RMS occupation <=100, final mean <=100
+epsilon=0.1: energy cap 1.04767368e-22 J, entropy cap 4.62203380e-21 J, total 4.72680117e-21 J
+epsilon=0.01: energy cap 3.31303507e-23 J, entropy cap 6.54864345e-22 J, total 6.87994696e-22 J
+epsilon=0.001: energy cap 1.04767368e-23 J, entropy cap 8.45793264e-23 J, total 9.50560632e-23 J
+epsilon=0.0001: energy cap 3.31303507e-24 J, entropy cap 1.03655543e-23 J, total 1.36785894e-23 J
+epsilon=0.000001: energy cap 3.31303507e-25 J, entropy cap 1.41804488e-25 J, total 4.73107995e-25 J
+PASS 10000 diagonal state pair bounds; general noncommuting argument analytic

@@ -9,6 +9,8 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+**Source audit extension:** historical Theo 045 and 053–056 literature-access assertions also lack independent substantiation in the available audit record; treat source-dependent inputs as conditional leads. [Theo 068 qualification](research/theo_068_unbounded_restoration_gate_20261209.md#historical-evidence-audit).
+
 ### Integrated quantum energy ledger — Theo 065
 
 For a finite, globally unitary composite at fixed reference temperature, battery free-energy gain minus external control work equals the sum of other marginal free-energy depletions, interaction energy depletion and total-correlation free-energy depletion. Battery energy gain alone need not be useful work; restoring marginals alone need not restore the resource. [Derivation, worked examples and scope](research/theo_065_integrated_quantum_ledger_20261209.md). No new physical law, measured surplus or infinite-vacuum claim. Apply across OVER mechanisms; defer isolated cavity simulations pending real data.
