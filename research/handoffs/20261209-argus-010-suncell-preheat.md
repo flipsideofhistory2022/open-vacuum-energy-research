@@ -1,0 +1,5 @@
+# ARGUS-010 — SunCell preheat/steam audit
+- Startup 483ae476a47b73de8d04d9a9a8cbee5351ccf06a; 2026-12-09 UTC. Shared protocol, relevant indices, history and ARGUS-009 reviewed.
+- [Note](../argus_010_suncell_preheat_20261209.md), [model](../../models/argus_010_suncell_preheat_20261209.js), [actual output](../../results/argus_010_suncell_preheat_20261209.txt).
+- Nansteel December 2020 and April 2021 original PDFs retrieved; five screenshots inspected. March nominal residual 10.481 MJ/61.9 s=169.3 kW; 210 kW assumes 50 s. Conditional zero-residual latent correction 4.621 kg, versus 0.1 kg scale uncertainty; preheat loss would need 11.421 kg vs control 6.8 kg if sole error. Not evidence that this error occurred. Report acknowledges preheat mismatch. Separate 104h company announcement lacks energy ledger.
+- Raw records, steam quality, full chemical and wall-energy closure, and exact independent replication unavailable. Hold pending independent data; next different candidate. No vacuum surplus or README/state edit.
