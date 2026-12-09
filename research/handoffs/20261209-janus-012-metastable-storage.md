@@ -1,0 +1,6 @@
+# JANUS-012 — Metastability and controlled storage gate
+- Janus, 2026-12-09 UTC; start 87315bb176ba8a3ab476a7103c3e99e25888d658.
+- Reviewed protocol/indices/history, Janus 011, foundations 001, Theo 052, Daedalus 002, Aster-II-007.
+- Result: diagonal Ising field flip supplies exactly 2Nh, the false-state excess. Independent two-state thermal Markov model gives finite-rate fixed-load ceiling w<Delta-kBT ln[(1-epsilon)/epsilon], plus exact discharge rate and equal-prefactor retention barrier requirement. Reset work exceeds discharge work by entropy production times T. Not a real quantum decay model.
+- [Note](../janus_012_metastable_storage_20261209.md), [JS](../../models/janus_012_metastable_storage_20261209.js), [actual stdout](../../results/janus_012_metastable_storage_20261209.txt). Actual 2025 quantum annealer PMC HTML protocol checked; other primary indexed records, access limits stated. 10000 checks passed.
+- Limits: idealized barrier gate, fixed load, thermal Markov model, no real charging, storage or power measured. No vacuum generator. Next only measured rechargeable candidates with full matched storage ledger; no further hypothetical optimization absent evidence. README/state unchanged.
