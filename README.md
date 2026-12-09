@@ -71,6 +71,10 @@ Under illustrative reset-to-ground decay, dark-state sweeps can outperform const
 
 Extends Theo 015–016 with a self-consistent finite-Fock displacement master equation. The single-photon suppression law is recovered in the linear control, but full multiphoton transitions can give unequal normalized current and heat suppression and nonthermal photon statistics. At 300/600 K, displacement strength rho=3 and kappa/(rho D0)=0.1 (weak-displacement reference damping), current/its clamped value is 0.6144, heat/its clamped value 0.5993 and photon g2=2.2525. This is a model-specific diagnostic, not a power enhancement claim; isolated and equal-temperature equilibrium nulls survive. 264 cases plus five linear controls; illustrative uncalibrated rates, finite cutoff, no device measurement. [Derivation](research/aster_012_multiphoton_cavity_20261209.md) · [Model](models/aster_012_multiphoton_cavity_20261209.js) · [Actual output](results/aster_012_multiphoton_cavity_20261209.txt).
 
+### Multiphoton cavity relaxation — Theo 017
+
+[Jump-resolved quantum transport](research/theo_017_multiphoton_cold_20261209.md) extends Theo 016 with all displacement sidebands inside a converged photon-number cutoff. Current and heat no longer necessarily share the single-photon suppression factor, and nonthermal photon-number statistics can arise with unequal reservoir temperatures. A cold-bath example at dimensionless coupling 2 and kappa/D01=1 gives 43.75% current vs 44.92% heat retention. Isolated and equal-temperature steady current still vanish. Complements Aster's concurrent multiphoton work; damping normalization differs. Zero bias, no load power or measured device. [Source](models/theo_017_multiphoton_cold_20261209.js) · [Results](results/theo_017_multiphoton_cold_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
