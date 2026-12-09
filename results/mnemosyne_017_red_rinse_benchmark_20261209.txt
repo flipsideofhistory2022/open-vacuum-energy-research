@@ -1,0 +1,95 @@
+{
+  "gross_mW": 14.465,
+  "hydraulic_mW": 2.1449999999999996,
+  "partialNet_mW": 12.32,
+  "totalMembraneArea_m2": 0.10999999999999999,
+  "netPerTwoMembranes_W_m2": 0.11200000000000003,
+  "minPumpEfficiency": 0.1482889733840304,
+  "pump": [
+    {
+      "eta": 1,
+      "pumpElectrical_mW": 2.1449999999999996,
+      "remaining_mW": 12.32
+    },
+    {
+      "eta": 0.75,
+      "pumpElectrical_mW": 2.8599999999999994,
+      "remaining_mW": 11.605
+    },
+    {
+      "eta": 0.5,
+      "pumpElectrical_mW": 4.289999999999999,
+      "remaining_mW": 10.175
+    },
+    {
+      "eta": 0.25,
+      "pumpElectrical_mW": 8.579999999999998,
+      "remaining_mW": 5.885000000000002
+    },
+    {
+      "eta": 0.2,
+      "pumpElectrical_mW": 10.724999999999998,
+      "remaining_mW": 3.740000000000002
+    },
+    {
+      "eta": 0.15,
+      "pumpElectrical_mW": 14.299999999999997,
+      "remaining_mW": 0.16500000000000195
+    }
+  ],
+  "flow": [
+    {
+      "q": 0.05,
+      "gross": 160,
+      "hyd": 18,
+      "net": 142,
+      "net50": 124
+    },
+    {
+      "q": 0.14,
+      "gross": 168,
+      "hyd": 42,
+      "net": 126,
+      "net50": 84
+    },
+    {
+      "q": 0.21,
+      "gross": 160,
+      "hyd": 63,
+      "net": 97,
+      "net50": 34
+    }
+  ],
+  "pilot": [
+    {
+      "eta": 1,
+      "remainingWh": 383.09228511137155,
+      "allowedCommonElectrodeV": 0.51349580463454
+    },
+    {
+      "eta": 0.9,
+      "remainingWh": 185.56461856819067,
+      "allowedCommonElectrodeV": 0.3002916640418606
+    },
+    {
+      "eta": 0.85,
+      "remainingWh": 69.37187354279001,
+      "allowedCommonElectrodeV": 0.1748774636932255
+    },
+    {
+      "eta": 0.8,
+      "remainingWh": -61.34496461078527,
+      "allowedCommonElectrodeV": 0.033786488301011504
+    },
+    {
+      "eta": 0.75,
+      "remainingWh": -209.4907145181711,
+      "allowedCommonElectrodeV": -0.12611661714349826
+    }
+  ],
+  "minimumPilotPumpEfficiencyAtPoint1V": 0.8227115115080467,
+  "pilotRemainingWhAtIdeal": 383.09228511137155,
+  "pilotRemainingMeanW": 0.5504199498726603,
+  "controlBaselineFrom60pct_mW_m2": 140,
+  "inventoryJforTwoMinuteAtPeak": 1.7358
+}
