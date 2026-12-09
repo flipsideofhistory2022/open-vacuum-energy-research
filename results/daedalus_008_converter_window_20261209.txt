@@ -1,0 +1,25 @@
+wet_MPP_V 0.680808343 wet_MPP_A 0.0000756453715 dry_max_W 6.15000000e-7 dry_min_cells_necessary_at_nominal_start 5
+max_series_size 5 groups 2 previous_10cell_mixed_Voc 8.33000000 previous_mixed_MPP_V 5.97727509
+series_gross_uW 452.153194 parallel_diode_gross_uW 361.378749 individual_or_ideal_isolated_parallel_gross_uW 463.500000
+equal_eta 0.8 series_vs_individual_overhead_crossover_uW 1.29677780 series_vs_parallel_diode_overhead_crossover_uW 72.6195566 max_ideal_parallel_extra_overhead_vs_series_uW_at_q_1 10.0774446
+q_uW 0 series_net_uW 361.722555 parallel_diode_net_uW 289.102999 individual_net_uW 370.800000 ideal_isolated_parallel_net_uW 370.800000
+q_uW 0.5 series_net_uW 360.722555 parallel_diode_net_uW 288.602999 individual_net_uW 366.300000 ideal_isolated_parallel_net_uW 370.300000
+q_uW 1 series_net_uW 359.722555 parallel_diode_net_uW 288.102999 individual_net_uW 361.800000 ideal_isolated_parallel_net_uW 369.800000
+q_uW 1.5 series_net_uW 358.722555 parallel_diode_net_uW 287.602999 individual_net_uW 357.300000 ideal_isolated_parallel_net_uW 369.300000
+q_uW 2 series_net_uW 357.722555 parallel_diode_net_uW 287.102999 individual_net_uW 352.800000 ideal_isolated_parallel_net_uW 368.800000
+q_uW 5 series_net_uW 351.722555 parallel_diode_net_uW 284.102999 individual_net_uW 325.800000 ideal_isolated_parallel_net_uW 365.800000
+q_uW 20 series_net_uW 321.722555 parallel_diode_net_uW 269.102999 individual_net_uW 190.800000 ideal_isolated_parallel_net_uW 350.800000
+q_uW 75 series_net_uW 211.722555 parallel_diode_net_uW 214.102999 individual_net_uW -304.200000 ideal_isolated_parallel_net_uW 295.800000
+dry_series_count 1 parallel_strings_min_necessary 5 total_cells 5 Voc_V 0.410000000 voltage_possible true
+dry_series_count 2 parallel_strings_min_necessary 3 total_cells 6 Voc_V 0.820000000 voltage_possible true
+dry_series_count 3 parallel_strings_min_necessary 2 total_cells 6 Voc_V 1.23000000 voltage_possible true
+dry_series_count 4 parallel_strings_min_necessary 2 total_cells 8 Voc_V 1.64000000 voltage_possible true
+dry_series_count 5 parallel_strings_min_necessary 1 total_cells 5 Voc_V 2.05000000 voltage_possible true
+dry_series_count 6 parallel_strings_min_necessary 1 total_cells 6 Voc_V 2.46000000 voltage_possible true
+dry_series_count 7 parallel_strings_min_necessary 1 total_cells 7 Voc_V 2.87000000 voltage_possible true
+dry_series_count 8 parallel_strings_min_necessary 1 total_cells 8 Voc_V 3.28000000 voltage_possible true
+dry_series_count 9 parallel_strings_min_necessary 1 total_cells 9 Voc_V 3.69000000 voltage_possible true
+dry_series_count 10 parallel_strings_min_necessary 1 total_cells 10 Voc_V 4.10000000 voltage_possible true
+dry_series_count 11 parallel_strings_min_necessary 1 total_cells 11 Voc_V 4.51000000 voltage_possible true
+dry_series_count 12 parallel_strings_min_necessary 1 total_cells 12 Voc_V 4.92000000 voltage_possible true
+random_comparator_checks 10000 passed
