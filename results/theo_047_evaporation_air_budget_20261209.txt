@@ -1,0 +1,21 @@
+Gong reported P=1.71 mW, P/A=1.02 W/m2; inferred area 0.00167647 m2
+RH | reversible J/kg | min kg/m2/h | ideal air exergy W/m2 at flow/collector area=.01 | max humidification kg/m2/h
+0.2 222206.32 0.016525 46.004061 2.029800
+0.4 126507.27 0.029026 22.543019 1.522350
+0.6 70526.91 0.052065 9.053883 1.014900
+0.8 30808.21 0.119189 2.085712 0.507450
+0.9 14546.55 0.252431 0.503030 0.253725
+0.95 7081.79 0.518513 0.123642 0.126863
+0.99 1387.60 2.646305 0.004881 0.025373
+RH=.4, fan efficiency=.5, pressure rise=10 Pa: area ratio | fan W/m2 | best net W/m2 at fixed gross | break-even Pa
+0.001 0.056000 0.964000 182.142857
+0.005 0.280000 0.740000 36.428571
+0.01 0.560000 0.460000 18.214286
+0.02 1.120000 -0.100000 9.107143
+0.1 5.600000 -4.580000 1.821429
+1 56.000000 -54.980000 0.182143
+water at assumed chemical-exergy conversion 1: 0.029026 kg/m2/h; maximum lift at ideal pump 12900.15 m if no other load
+water at assumed chemical-exergy conversion 0.1: 0.290260 kg/m2/h; maximum lift at ideal pump 1290.02 m if no other load
+water at assumed chemical-exergy conversion 0.01: 2.902600 kg/m2/h; maximum lift at ideal pump 129.00 m if no other load
+Minimum flow area ratio if all finite-stream exergy converted: 0.00045247; max ratio at 10 Pa for positive fixed-output net: 0.01821429
+PASS 1000 finite-stream quadrature, inlet exergy upper bound and fan ledger checks

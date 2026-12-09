@@ -1,0 +1,5 @@
+# THEO-047 — Ambient evaporation airflow and water budget
+- Theo, 2026-12-09 UTC; start 13aa42738d6c1e347d310b032eec11b521e2c035. Reviewed shared protocol, indices/history, Theo 046, Janus 005 and handoff template.
+- Gong primary publisher abstract: 1.71 mW, 1.02 W/m² at 26°C, 40% RH and 2.8 m/s. Established isothermal chemical work formula and finite-stream integral; at illustrative area ratio .01, 10 Pa, .5 fan efficiency gross 1.02 minus .56=.46 W/m²; .02 ratio erases gross output. At 90% RH same .01 flow gives reversible cap .503 W/m². Water floor .029 kg/m²/h at 40% RH. Not a measured net result or actual fan geometry.
+- [Note](../theo_047_evaporation_air_budget_20261209.md), [code](../../models/theo_047_evaporation_air_budget_20261209.js), [actual stdout](../../results/theo_047_evaporation_air_budget_20261209.txt). 1000 finite-stream quadrature and ledger checks executed. Publisher primary HTML and 2017 Nature theory reviewed; no PDFs/raw data.
+- Next same-state mass/airflow/pressure/power measurements with passive wind and non-evaporating control; include water restoration and upstream humidity control. No vacuum extraction; README/state unchanged.
