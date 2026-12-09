@@ -134,6 +134,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 034](research/aster_034_passive_acceptance_20261209.md) derives a tight joint bound on load dissipation minus continuous sensing-current work, with separately bounded signed noise, switching, restoration and finite stores. Synthetic four-hour example fails at 1 nA sensing cap, passes at <0.92357 nA under unchanged hypothetical budgets. Next actual same-configuration calibration, passive-load logs and restoration ledger, with no credit for conductance alone. [Mira 009](research/mira_009_spectral_heat_match_20261209.md) shows electrical matching need not match thermal conductance; [Theo 041](research/theo_041_stationary_activation_20261209.md) and [Theo 042](research/theo_042_kms_band_test_20261209.md) address nonthermal activation and spectral equilibrium feasibility. No measured surplus.
 
+## Picowatt reference calibration (Aster 035)
+
+[Aster 035](research/aster_035_blind_calibration_20261209.md) uses paired reference impedances and an independently bounded sensing-current slope to separate readout offset from physical injection. Synthetic seven-node bound .40736 nA and seven known-source/null ledgers are design checks only; actual blind validation, calibrated slope/transfer, absolute readout accuracy, off-range and transient work still required. Prioritize raw same-device records or a metrology partner if physical apparatus is unavailable. No measured surplus.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
