@@ -175,6 +175,10 @@ A hypothetical DFT three-port network uses the published InSb circular propagati
 
 [Conductance-normalized offset test](research/theo_030_evidence_audit_20261209.md) reviews the actual Fig 4a screenshot, APS supplement and Maclay critique. Approximate graphical open-circuit voltage brackets for 33 and 79 nm samples differ, so conductance-only variation with a single fixed emf cannot match both without additional allowance. Two-point mixed offsets can fit by construction; raw uncertainty and same-device holdout required. No independent sustained vacuum-power replication located in scoped search. [Code](models/theo_030_conductance_normalized_20261209.js) · [Output](results/theo_030_conductance_normalized_20261209.txt).
 
+### Split-resonance thermal routing — Aster 025
+
+A passive two-resonance three-port model includes cold loss-port emission and an equal 5 nW net radiative heat cap. With ideal spectral bypasses, the best sampled lossless design gives 366.19 pW/channel versus 339.97 pW feasible reciprocal and 360.46 pW relaxed reciprocal upper bound. At internal/external linewidth ratio .03 output falls to 348.18 pW, below the relaxed bound; at .1 or greater sampled designs select bypass only. Best lossless point is very broad (external HWHM/center energy=.4), so narrow-resonance material feasibility is not established. Illustrative linewidths, no measured material scattering or device power. [Derivation](research/aster_025_resonant_router_20261209.md) · [Model](models/aster_025_resonant_router_20261209.js) · [Output](results/aster_025_resonant_router_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
