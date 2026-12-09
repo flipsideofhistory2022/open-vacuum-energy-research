@@ -1,0 +1,17 @@
+pi [0.21194156 0.57611688 0.21194156] relaxation rates [-1.36787944e+00 -1.26894142e-08  0.00000000e+00]
+           0 s mean_q=0.000000000 energy_kT=0.000000000 excess_F_kT=0.551444714
+           1 s mean_q=0.200456458 energy_kT=0.200456465 excess_F_kT=0.250866550
+          10 s mean_q=0.268941079 energy_kT=0.268941134 excess_F_kT=0.238182554
+         100 s mean_q=0.268941080 energy_kT=0.268941619 excess_F_kT=0.238179032
+       14400 s mean_q=0.268892282 energy_kT=0.268969732 excess_F_kT=0.237801752
+       1e+07 s mean_q=0.236890841 energy_kT=0.287406303 excess_F_kT=0.153503333
+       1e+08 s mean_q=0.075607249 energy_kT=0.380324503 excess_F_kT=0.011491132
+       1e+09 s mean_q=0.000000829 energy_kT=0.423882637 excess_F_kT=0.000000000
+       1e+10 s mean_q=0.000000000 energy_kT=0.423883115 excess_F_kT=0.000000000
+1000 monotonic free-energy and entropy-balance checks passed
+relative mean charge decline 100s to 14500s 0.00018271087088039817
+illustrative 4 h 1.4 pW work J 2.016e-08 in kT 4867276186778.826
+independent three-state preparations needed (ideal lower bound) 8826408275951
+Gaussian variance ratio 0.01 F/kT 1.8075850929940454 min independent modes 2692695467364
+Gaussian variance ratio 1e-06 F/kT 6.407755778982136 min independent modes 759591400588
+Gaussian variance ratio 1e-12 F/kT 13.315510557964773 min independent modes 365534326724
