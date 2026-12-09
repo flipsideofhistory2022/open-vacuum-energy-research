@@ -1,0 +1,14 @@
+ASTER-015: conditional one-pass Faradaic inventory, Fig 6a nominal 20 nA x 4 h, not load power.
+charge C=2.880000000e-4; electrons=1.797554613e+15
+material | local_capacity_C | duration_s | required_mass_ng | required_area_um2 | area/overlap | square_width_um | thickness_loss_nm_if_1mm2
+Ni 2.223850676e-11 1.111925338e-3 8.759724835e+1 2.590101962e+5 1.295050981e+7 5.089304434e+2 9.842387455e+0
+Pd 3.612080090e-12 1.806040045e-4 1.588270431e+2 1.594649027e+6 7.973245134e+7 1.262794135e+3 1.323558692e+1
+Al 8.689621500e-11 4.344810750e-3 2.684581831e+1 6.628597114e+4 3.314298557e+6 2.574606206e+2 9.942895672e+0
+Generous sum of three local projected capacities C=1.127468019e-10; time_s=5.637340093e-3; required/sum=2.554396180e+6
+Hypothetical separate 1.4pW x4h energy J=2.016000000e-8
+hypothetical load V=0.0001 required charge C=2.016000000e-4
+hypothetical load V=0.001 required charge C=2.016000000e-5
+hypothetical load V=0.1 required charge C=2.016000000e-7
+hypothetical load V=1 required charge C=2.016000000e-8
+If regenerated, required aggregate local capacity turnovers=2.554396180e+6 (not evidence of regeneration).
+PASS 243 stoichiometric sensitivity cases; dimensional, charge and scaling checks.
