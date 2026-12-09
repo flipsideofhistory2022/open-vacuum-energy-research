@@ -1,0 +1,14 @@
+Carnot 0.12006604 thermal_exergy_pressure_Pa 2.8215519e+8
+common P_W 8.1423611 heat_W 3826.9097 heat_eff_pct 0.21276596 common_p_Pa 5000000
+separate_ideal P_W 12.610208 heat_W 11903.403 heat_eff_pct 0.10593784 common_p_Pa NA
+transformer_eta_0.8 P_W 11.716639 heat_W 11903.403 heat_eff_pct 0.098431004 common_p_Pa NA
+all_high_ideal P_W 16.284722 heat_W 7653.8194 heat_eff_pct 0.21276596 common_p_Pa NA
+eta_0.8_gain_W 3.5742778 gain_pct 43.897313 max_incremental_aux_W 3.5742778
+heat_cap_W 1000.0000 common_W 2.1276596 split_W 2.1276596 gain_W 0.0000000 common_heat_used_W 1000.0000 split_heat_used_W 1000.0000
+heat_cap_W 3000.0000 common_W 6.3829787 split_W 6.3829787 gain_W 0.0000000 common_heat_used_W 3000.0000 split_heat_used_W 3000.0000
+heat_cap_W 3826.9097 common_W 8.1423611 split_W 8.1423611 gain_W 0.0000000 common_heat_used_W 3826.9097 split_heat_used_W 3826.9097
+heat_cap_W 5000.0000 common_W 8.1423611 split_W 8.6615160 gain_W 0.51915485 common_heat_used_W 3826.9097 split_heat_used_W 5000.0000
+heat_cap_W 8000.0000 common_W 8.1423611 split_W 9.9891755 gain_W 1.8468144 common_heat_used_W 3826.9097 split_heat_used_W 8000.0000
+heat_cap_W 12000.000 common_W 8.1423611 split_W 11.716639 gain_W 3.5742778 common_heat_used_W 3826.9097 split_heat_used_W 11903.403
+heat_cap_W 20000.000 common_W 8.1423611 split_W 11.716639 gain_W 3.5742778 common_heat_used_W 3826.9097 split_heat_used_W 11903.403
+random_common_grid_checks 1000 largest_grid_shortfall_relative 0.00074606376 all_checks_passed
