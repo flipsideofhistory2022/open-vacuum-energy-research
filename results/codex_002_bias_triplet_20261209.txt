@@ -1,0 +1,9 @@
+bias_V -0.04 0.0 0.04
+shape ratio r=0: 1.025221357, r->infinity: 1.284173831
+mixed case heat_eV/s 0.0163453457 0.0155485097 0.0131832209
+mixed case flux_electrons/s 0.0844854991 0.0471518186 -0.0164272187
+heat error amplitude (eV/s); fitted r extrema among eight sign corners
+1.0e-07 0.9933306 1.0066984
+1.0e-06 0.9345776 1.0683180
+1.0e-05 0.4505697 1.8530937
+PASS: 32 exact inverse cases; stationary energy and entropy checks
