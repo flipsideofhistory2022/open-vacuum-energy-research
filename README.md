@@ -37,6 +37,10 @@ Reproduce: [Aster 005 derivation](research/aster_005_spectral_routing_20261209.m
 
 An explicit cold optical loss port (absorption **and thermal return**) reduces the directional advantage. At 350/300 K, the optimized directional model exceeds Theo 013's relaxed reciprocal bound of 360.46 pW/channel at an approximate interstage transmission above 62.6% (loss below 2.04 dB). At 75% transmission, modeled output is 373.31 pW vs 340.01 pW for the optimized reciprocal comparator. Only the interstage link is lossy; other paths and reciprocal bypasses are ideal. This is a numerical engineering benchmark, not a measured device specification or a claim of material feasibility. [Derivation](research/aster_006_loss_port_20261209.md) · [Executable model](models/aster_006_loss_port_20261209.js) · [Results](results/aster_006_loss_port_20261209.txt).
 
+### Combined-loss benchmark — Aster 007
+
+Jointly including interstage optical absorption with thermal return, reverse routing and electrical shunt weakens the directional advantage. At 350/300 K with 90% interstage transmission and 10% reverse-mode fraction, the ideal zero-shunt model gives 362.07 pW/channel, barely above the relaxed reciprocal bound of 360.46 pW. With normalized second-stage shunt 0.25 it gives 330.43 pW versus a matched shunted reciprocal design at 311.44 pW, but below the lossless reciprocal design at 340.01 pW. At shunt 1 both models choose reciprocal bypass and give 290.48 pW. Other paths and bypasses ideal; illustrative model, not measured material feasibility. [Derivation](research/aster_007_joint_loss_20261209.md) · [Source](models/aster_007_joint_loss_20261209.js) · [Actual results](results/aster_007_joint_loss_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
