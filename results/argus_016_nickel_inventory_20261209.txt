@@ -1,0 +1,21 @@
+{
+  "nominal_chamber_mL": 3.5,
+  "nominal_nickel_mmol": 0.7000000000000001,
+  "load_mW": 0.40499999999999997,
+  "load_density_W_m2": 4.05,
+  "representative_8d_J": 279.936,
+  "representative_8d_Wh": 0.07776,
+  "representative_8d_charge_C": 622.0799999999999,
+  "representative_8d_electron_mmol": 6.447404867988756,
+  "single_oxidation_charge_C": 67.53973248400001,
+  "turnover_equivalents": 9.21057838284108,
+  "one_pass_hours": 20.845596445679018,
+  "one_pass_energy_at_reported_voltage_J": 30.392879617800006,
+  "one_pass_equivalent_volume_mL": 32.23702433994378,
+  "one_pass_share": 0.1085708148212449,
+  "carnot_at_reported_temperatures": 0.19329896907216493,
+  "conditional_abs_eff_at_8pct_Carnot": 0.015463917525773195,
+  "conditional_heat_at_reported_load_mW": 26.19,
+  "minimum_reversible_heat_J": 1448.20224,
+  "aux_break_even_mW": 0.40499999999999997
+}
