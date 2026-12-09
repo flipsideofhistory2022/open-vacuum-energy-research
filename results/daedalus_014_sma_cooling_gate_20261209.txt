@@ -1,0 +1,12 @@
+shaft_W 3.9 J_per_rev 14.9044586 DSC_proxy_heat_W 668.035000 proxy_eta_pct 0.583801747 actuator_mass_kg 0.361440000 proxy_Carnot_pct_using_air_exit 10.9887045
+fan_area_m2 0.0190066356 uniform_open_jet_m3_s 0.119741804 jet_kinetic_W 2.85153132 illustrative_fan_input_W 5.70306264 generator_W 3.12000000
+effective_jet_area_fraction 0.1 fan_W 0.570306264 net_W_before_other 2.54969374 max_other_aux_W 2.54969374
+effective_jet_area_fraction 0.25 fan_W 1.42576566 net_W_before_other 1.69423434 max_other_aux_W 1.69423434
+effective_jet_area_fraction 0.5 fan_W 2.85153132 net_W_before_other 0.268468680 max_other_aux_W 0.268468680
+effective_jet_area_fraction 0.75 fan_W 4.27729698 net_W_before_other -1.15729698 max_other_aux_W 0.00000000
+effective_jet_area_fraction 1 fan_W 5.70306264 net_W_before_other -2.58306264 max_other_aux_W 0.00000000
+break_even_total_fan_current_A_at_12V 0.260000000 break_even_each_fan_current_A 0.130000000 uniform_jet_area_fraction_ceiling 0.547074475 uniform_jet_v_ceiling_m_s 5.15255576
+cycles 100000 hours 106.157113 gross_shaft_kWh 0.414012739 max_gen_kWh 0.331210191 max_gen_kWh_per_kg_actuator 0.916362857
+cycles 1000000 hours 1061.57113 gross_shaft_kWh 4.14012739 max_gen_kWh 3.31210191 max_gen_kWh_per_kg_actuator 9.16362857
+cycles 10000000 hours 10615.7113 gross_shaft_kWh 41.4012739 max_gen_kWh 33.1210191 max_gen_kWh_per_kg_actuator 91.6362857
+random_break_even_checks 10000
