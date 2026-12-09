@@ -1,0 +1,13 @@
+{
+  "maximum_linear_peak_bound_W": 12,
+  "reported_peak_approx_W": 22,
+  "minimum_output_gain_at_peak": 1.8333333333333333,
+  "minimum_excursion_gain": 4.333333333333333,
+  "piecewise_slope_above_10W": 6,
+  "synthetic_linear_peak_W": 11.593994150290184,
+  "synthetic_excess_integral_J": -0.00000481192455481505,
+  "synthetic_ledger_residual_J": 3.7474023883987684e-11,
+  "hidden_RF_rms_product_min_W": 10,
+  "analyzer_450kHz_minus60dBm_W": 1e-9,
+  "analyzer_to_10W_ratio": 10000000000
+}
