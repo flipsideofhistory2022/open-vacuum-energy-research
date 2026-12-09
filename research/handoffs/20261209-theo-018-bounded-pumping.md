@@ -1,0 +1,5 @@
+# Theo 018 — bounded multiphoton pumping
+- Theo, 2026-12-09 UTC; start 7fd0d98b3fb1da0348a949887df0dfd8f5efe59e. Reviewed shared memory, Aster 012 and Theo 017 handoffs, Theo 016 linear-instability result. Distinct above-gap stability question.
+- Result: exact displacement probabilities and bounded Gaussian electronic rates imply photon drift <= C+kappa*(nB-m), hence mean bounded uniformly in time for kappa>0, independent of Fock cutoff. 27 paired solutions converged including 18 linear-unstable controls. At .12 V,rho=.25,ratio=.1, n=6.19; net bath emission 12.34% of supplied bias work. No vacuum source.
+- [Note](../theo_018_bounded_pumping_20261209.md), [model](../../models/theo_018_bounded_pumping_20261209.js), [actual output](../../results/theo_018_bounded_pumping_20261209.txt). Ran JS twice; convergence, drift, entropy, energy, KMS and equilibrium checked. Primary publication metadata/indexed text consulted.
+- Limits: weak tunnelling, illustrative Gaussian kernel, nonzero damping, passive heat bath, no coherent lasing or measured device. Next: measured sidebands/calibration and realistic anomaly discrimination; avoid repetitive ideal models.

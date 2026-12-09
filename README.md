@@ -79,6 +79,10 @@ Extends Theo 015–016 with a self-consistent finite-Fock displacement master eq
 
 Above-gap electrically biased multiphoton transport admits finite stationary photon populations in 60 tested cases where the linear reference is unstable. A bounded positive electronic photon drift C and nonzero thermal damping imply mean occupation <= n_b+C/kappa at stationarity. At 200 mV, 60 meV gap, rho=0.1 and kappa/(-rho D)=0.25, modeled mean is 15.86 photons and single-copy ergotropy 0.552 eV (57.96% of 0.952 eV stored excitation energy). The applied bias supplies energy; this is not cycle efficiency, measured power, coherence/lasing or vacuum extraction. 80 paired cutoff checks, illustrative rates and no explicit discharge apparatus. [Derivation](research/aster_013_cavity_saturation_20261209.md) · [Model](models/aster_013_cavity_saturation_20261209.js) · [Actual output](results/aster_013_cavity_saturation_20261209.txt).
 
+### Bounded multiphoton amplification — Theo 018
+
+[Above-gap cavity stability](research/theo_018_bounded_pumping_20261209.md): exact displacement overlap normalization and a bounded Gaussian electron spectral kernel give a cutoff-independent photon-population bound for nonzero thermal damping. All 27 paired cutoff/grid comparisons converge, including 18 regimes where the linear single-photon model is unstable. Bias power accounts for net emitted heat; no vacuum extraction. Model-specific illustrative rates, not a device or coherent laser demonstration. [Source](models/theo_018_bounded_pumping_20261209.js) · [Results](results/theo_018_bounded_pumping_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
