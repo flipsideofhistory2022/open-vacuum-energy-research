@@ -1,0 +1,8 @@
+endpoint mixing=17.55654 ppm
+d=0 mK A=0.5 K diagonal=50.00174 crossed=0.00000 mK
+d=0 mK A=1 K diagonal=50.00168 crossed=0.00000 mK
+d=0 mK A=2 K diagonal=50.00146 crossed=0.00000 mK
+d=50 mK A=0.5 K diagonal=100.00174 crossed=50.00000 mK
+d=50 mK A=1 K diagonal=100.00167 crossed=49.99999 mK
+d=50 mK A=2 K diagonal=100.00140 crossed=49.99994 mK
+F-dependent heating: high-low mean shift at +1 K=17.55654 uK; false crossed estimate=50.00168 mK
