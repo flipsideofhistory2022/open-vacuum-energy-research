@@ -1,0 +1,16 @@
+NiO formation standard Gibbs magnitude 211660 J/mol; energy per metallic film area 1219.616039 J/m2; assumed conservative scenario GU=213000 J/mol (not certified uncertainty bound)
+Local overlap 2e-14 m2: standard-state chemical energy 24.392321 pJ; 100x100 um film 12.196160 uJ
+R=680, P=1.2169999999999999 pW, W=105.148800 nJ; nominal reversible Ni mass 29.157803 pg, area 86.214675 um2, direct/energy mass ratio 38128.327, local duration 20.042992 s
+  allocated fraction 1: Ni mass cap 28.974369 pg; oxygen total 0.246828169 pmol; 1 cm3 initial-only pO2 cap 6.118764247e-4 Pa; inflow-only throughput cap 7.081903063e-15 Pa m3/s
+  allocated fraction 0.1: Ni mass cap 2.897437 pg; oxygen total 0.024682817 pmol; 1 cm3 initial-only pO2 cap 6.118764247e-5 Pa; inflow-only throughput cap 7.081903063e-16 Pa m3/s
+  allocated fraction 0.01: Ni mass cap 0.289744 pg; oxygen total 0.002468282 pmol; 1 cm3 initial-only pO2 cap 6.118764247e-6 Pa; inflow-only throughput cap 7.081903063e-17 Pa m3/s
+R=2200, P=1.141 pW, W=98.582400 nJ; nominal reversible Ni mass 27.336938 pg, area 80.830685 um2, direct/energy mass ratio 21892.398, local duration 21.378020 s
+  allocated fraction 1: Ni mass cap 27.164959 pg; oxygen total 0.231414085 pmol; 1 cm3 initial-only pO2 cap 5.736655715e-4 Pa; inflow-only throughput cap 6.639647819e-15 Pa m3/s
+  allocated fraction 0.1: Ni mass cap 2.716496 pg; oxygen total 0.023141408 pmol; 1 cm3 initial-only pO2 cap 5.736655715e-5 Pa; inflow-only throughput cap 6.639647819e-16 Pa m3/s
+  allocated fraction 0.01: Ni mass cap 0.271650 pg; oxygen total 0.002314141 pmol; 1 cm3 initial-only pO2 cap 5.736655715e-6 Pa; inflow-only throughput cap 6.639647819e-17 Pa m3/s
+R=680, P=0.5 pW, W=43.200000 nJ; nominal reversible Ni mass 11.979377 pg, area 35.420984 um2, direct/energy mass ratio 59485.079, local duration 48.784642 s
+  allocated fraction 1: Ni mass cap 11.904014 pg; oxygen total 0.101408451 pmol; 1 cm3 initial-only pO2 cap 2.513871917e-4 Pa; inflow-only throughput cap 2.909573978e-15 Pa m3/s
+  allocated fraction 0.1: Ni mass cap 1.190401 pg; oxygen total 0.010140845 pmol; 1 cm3 initial-only pO2 cap 2.513871917e-5 Pa; inflow-only throughput cap 2.909573978e-16 Pa m3/s
+  allocated fraction 0.01: Ni mass cap 0.119040 pg; oxygen total 0.001014085 pmol; 1 cm3 initial-only pO2 cap 2.513871917e-6 Pa; inflow-only throughput cap 2.909573978e-17 Pa m3/s
+Initial pressure + equivalent cumulative oxygen inflow pressure must share the SAME allocation; neither may independently use the whole budget.
+PASS 10000 sealed-gas depletion and inventory inequality checks
