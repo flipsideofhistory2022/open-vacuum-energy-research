@@ -1,0 +1,14 @@
+cross_fraction 0 load_over_k 0.0346153888 power_W 1.07522620e-20 hot_W 1.45155520e-19 eff_pct 7.40740826 eff_retention 1.00000000 direct_leak_W 0.00000000
+cross_fraction 1e-7 load_over_k 0.0346153818 power_W 1.07522577e-20 hot_W 1.46536111e-19 eff_pct 7.33761639 eff_retention 0.990578098 direct_leak_W 1.38064886e-21
+cross_fraction 0.000001 load_over_k 0.0346153195 power_W 1.07522190e-20 hot_W 1.58961416e-19 eff_pct 6.76404330 eff_retention 0.913145740 direct_leak_W 1.38064762e-20
+cross_fraction 0.00001 load_over_k 0.0346146965 power_W 1.07518319e-20 hot_W 2.83213233e-19 eff_pct 3.79637342 eff_retention 0.512510352 direct_leak_W 1.38063519e-19
+cross_fraction 0.0001 load_over_k 0.0346084657 power_W 1.07479615e-20 hot_W 1.52560840e-18 eff_pct 0.704503300 eff_retention 0.0951079345 direct_leak_W 1.38051094e-18
+cross_fraction 0.001 load_over_k 0.0345461580 power_W 1.07092959e-20 hot_W 1.39372590e-17 eff_pct 0.0768393265 eff_retention 0.0103733079 direct_leak_W 1.37926835e-17
+cross_fraction 0.01 load_over_k 0.0339230808 power_W 1.03264724e-20 hot_W 1.36823658e-16 eff_pct 0.00754728567 eff_retention 0.00101888345 direct_leak_W 1.36684251e-16
+cross_fraction 0.1 load_over_k 0.0276923098 power_W 6.88144738e-21 hot_W 1.24267700e-15 eff_pct 0.000553759938 eff_retention 0.0000747575829 direct_leak_W 1.24258410e-15
+cross_fraction 0.5 load_over_k 0.00000000 power_W 0.00000000 hot_W 3.45162250e-15 eff_pct 0.00000000 eff_retention 0.00000000 direct_leak_W 3.45162250e-15
+retention 0.9 cross_fraction_limit 0.00000116817052 ppm 1.16817052
+retention 0.5 cross_fraction_limit 0.0000105132399 ppm 10.5132399
+retention 0.1 cross_fraction_limit 0.0000945952921 ppm 94.5952921
+independent_16x16_covariance_solves 1000 load_grid_checks 101000 max_scaled_covariance_error 7.81111398e-10 first_law_relative_residual 1.92997864e-16
+equal_temperature_forced_load_power_normalized -1.48798452 equal_temperature_unloaded_power 0
