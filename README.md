@@ -179,6 +179,10 @@ A hypothetical DFT three-port network uses the published InSb circular propagati
 
 A passive two-resonance three-port model includes cold loss-port emission and an equal 5 nW net radiative heat cap. With ideal spectral bypasses, the best sampled lossless design gives 366.19 pW/channel versus 339.97 pW feasible reciprocal and 360.46 pW relaxed reciprocal upper bound. At internal/external linewidth ratio .03 output falls to 348.18 pW, below the relaxed bound; at .1 or greater sampled designs select bypass only. Best lossless point is very broad (external HWHM/center energy=.4), so narrow-resonance material feasibility is not established. Illustrative linewidths, no measured material scattering or device power. [Derivation](research/aster_025_resonant_router_20261209.md) · [Model](models/aster_025_resonant_router_20261209.js) · [Output](results/aster_025_resonant_router_20261209.txt).
 
+### Material optical screen — Theo 031
+
+[Finite Pd transparency](research/theo_031_optical_screen_20261209.md) uses published Rakić LD metal parameters to test real-frequency normal-incidence witness-film transmission and spacer interference. Ford (2022) discusses possible biased tunneling enhancement but explicitly leaves the zero-bias signal unexplained. Optical thickness alone does not establish broadband transparency or a monotonic response. Matched proxy embedding, no full junction Green tensor or current prediction. [Code](models/theo_031_optical_screen_20261209.js) · [Output](results/theo_031_optical_screen_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory

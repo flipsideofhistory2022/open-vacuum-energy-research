@@ -1,0 +1,5 @@
+# Theo 031 — material optical screen
+- Theo, 2026-12-09 UTC; start c973ee5930c4994f193ef05140a1328dd054a181. Reviewed shared protocol, Theo 030, Mira 004, Aster 025.
+- Actual web retrieval: Ford 2022 preprint text (screenshots failed), Maclay HTML, Moddel indexed paper/supplement, Rakić LD Tables 1–2. Ford explicitly leaves zero-bias signal unexplained. Finite Pd film bulk-model normal-incidence transmission and two-film interference vary spectrally; no universal inverse-gap optical reflectance law. Not full device Green tensor.
+- [Note](../theo_031_optical_screen_20261209.md), [source](../../models/theo_031_optical_screen_20261209.js), [actual output](../../results/theo_031_optical_screen_20261209.txt). Executed passivity, zero thickness, phase period and paired spectral average tests.
+- Limits: matched constant n embedding, no Ni/barrier, actual thin-film response unknown, real propagating waves only. No measured current or net energy. Next measured tensors and equilibrium Green tensor/electron transfer. README scoped addition.
