@@ -1,0 +1,18 @@
+VULCAN-011 | closed ideal twin cation pools, not calibrated material
+T=298.15 K; Q=10 uC; 1 monovalent ion transferred/electron; equal fixed volumes
+potential budget mV | maximum fractional redistribution | required initial inventory each nmol | minimum each nL at .5 M | at .05 M
+1.0000000 | 0.019458416 | 5.3263687 | 10.652737 | 106.52737
+2.0000000 | 0.038902102 | 2.6641927 | 5.3283854 | 53.283854
+5.0000000 | 0.096998423 | 1.0684988 | 2.1369976 | 21.369976
+10.000000 | 0.19218860 | 0.53927598 | 1.0785520 | 10.785520
+25.000000 | 0.45145148 | 0.22957660 | 0.45915321 | 4.5915321
+50.000000 | 0.75003873 | 0.13818313 | 0.27636625 | 2.7636625
+each pool nL at .5 M | redistribution fraction | ion chemical potential difference mV | reversible storage nJ
+0.1 | depleted; infeasible
+0.25000000 | 0.82914157 | 60.911112 | 248.71006
+0.50000000 | 0.41457079 | 22.666922 | 109.79641
+1.0000000 | 0.20728539 | 10.808004 | 53.645058
+2.0000000 | 0.10364270 | 5.3448894 | 26.676361
+5.0000000 | 0.041457079 | 2.1315002 | 10.654446
+10.000000 | 0.020728539 | 1.0652919 | 5.3260778
+PASS 10000 inverse and convex storage checks; not experimental validation.
