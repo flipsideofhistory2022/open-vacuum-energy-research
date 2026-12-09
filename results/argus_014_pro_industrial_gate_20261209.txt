@@ -1,0 +1,41 @@
+{
+  "planned_kWh_per_t_combined": 0.13894736842105262,
+  "planned_kWh_per_t_brine": 0.264,
+  "planned_capacity_factor": 0.91324200913242,
+  "planned_full_load_hours": 8000,
+  "denmark_reported_gross_kWh": 4900,
+  "rows": [
+    {
+      "feed_salt_mass_fraction": 0,
+      "ideal_mixing_kWh_day": 12618.345485553622,
+      "design_fraction": 0.20921918828601258
+    },
+    {
+      "feed_salt_mass_fraction": 0.001,
+      "ideal_mixing_kWh_day": 11599.216532868635,
+      "design_fraction": 0.22760157916864873
+    },
+    {
+      "feed_salt_mass_fraction": 0.005,
+      "ideal_mixing_kWh_day": 9207.605699401991,
+      "design_fraction": 0.28671948888639537
+    },
+    {
+      "feed_salt_mass_fraction": 0.01,
+      "ideal_mixing_kWh_day": 7214.211826108432,
+      "design_fraction": 0.3659443420341176
+    },
+    {
+      "feed_salt_mass_fraction": 0.035,
+      "ideal_mixing_kWh_day": 2172.165120977546,
+      "design_fraction": 1.215377217184996
+    },
+    {
+      "feed_salt_mass_fraction": 0.08,
+      "ideal_mixing_kWh_day": -3.3908420138888887e-11,
+      "design_fraction": null
+    }
+  ],
+  "ordinary_seawater_case_ideal_kWh_day": 4552.456568054403,
+  "hypothetical_additional_parasitic_break_even_kWh_per_t": 0.13894736842105262
+}
