@@ -1,0 +1,12 @@
+ASTER-II-001 signed calibration envelope; synthetic, not laboratory measurements.
+mean lower uV 114.179797685; old cap nA 0.407358263
+-150 -0.051499192 0.115351998
+-100 -0.026081157 0.142166579
+-50 0.015701160 0.187011246
+0 0.051240223 0.225155073
+50 0.137725702 0.317979330
+100 0.136600251 0.316771392
+150 0.212230804 0.397945134
+old power lower pW 1.244282589; new 1.251387687; support slope pW/uV 0.022036370; pieces 35
+old residual nJ 0.707291070; new 0.792552243
+PASS 9000 signed interval and affine support checks; 101 meter-only energy identities.
