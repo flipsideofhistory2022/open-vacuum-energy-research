@@ -1,0 +1,15 @@
+Assumed nonnegative fixed spectral current kernel confined to 7–8.5 um; diode held at 300 K, hot calibration 723.15 K.
+source K | absolute I/Ihot enclosure | fixed-G matched-power density enclosure uW/m2 | maximum G/Ghot for 1 uW/m2 (optimistic)
+250 | 0.01298427 0.02340781 | 0.01348731 0.04383404 | 0.04383404
+270 | 0.009278187 0.01612893 | 0.006886780 0.02081138 | 0.02081138
+290 | 0.003664650 0.006128822 | 0.001074373 0.003004997 | 0.003004997
+300 | 0.000000 0.000000 | 0.000000 0.000000 | 0.000000
+310 | 0.004309696 0.006929157 | 0.001485878 0.003841057 | 0.003841057
+330 | 0.01506854 0.02330173 | 0.01816488 0.04343764 | 0.04343764
+350 | 0.02898810 0.04316727 | 0.06722479 0.1490730 | 0.1490730
+400 | 0.07954979 0.1086654 | 0.5062535 0.9446538 | 0.9446538
+500 | 0.2564409 0.3059998 | 5.260957 7.490869 | 7.490869
+723.15 | 0.9995785 1.000422 | 79.93258 80.06748 | 80.06748
+Measured peak output for 9 mm2: 0.7200000000000001 nW
+Unit-view blackbody net incident flux at calibration (not measured absorbed heat): 15047.61083 W/m2
+PASS 1000 positive spectral-weight enclosure tests; equal-temperature null exact
