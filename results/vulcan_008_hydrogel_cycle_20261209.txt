@@ -1,0 +1,13 @@
+VULCAN-008 | Li et al. corrected published summary values; not raw traces
+hot/cold 2h leg average W/m2: 0.23611111 | 0.21944444
+conditional paired energy J/m2: 3280
+conditional 4h mean W/m2: 0.22777778
+conditional one pair/day Wh/m2: 0.91111111
+conditional one pair/day W/m2: 0.03796296
+Carnot percent at 10/60 C: 15.00825454
+recuperation | relative Carnot % | absolute calculated efficiency %
+0.00000000 | 3.93000000 | 0.58982440
+0.50000000 | 6.33000000 | 0.95002251
+0.70000000 | 8.36000000 | 1.25469008
+1% oxygen charge-equivalent comparison for initial conditioning Q=6.76 C: 175.156157 nmol (NOT a cycling budget)
+PASS 10000 elapsed-time arithmetic checks. No raw-data acquisition or experiment.
