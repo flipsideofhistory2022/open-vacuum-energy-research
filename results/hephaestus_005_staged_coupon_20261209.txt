@@ -1,0 +1,38 @@
+site_id,chip,x_um,y_um,group
+C1J1,C1,600,600,UNASSIGNED
+C1J2,C1,1500,600,UNASSIGNED
+C1J3,C1,2400,600,UNASSIGNED
+C1J4,C1,600,1500,UNASSIGNED
+C1J5,C1,1500,1500,UNASSIGNED
+C1J6,C1,2400,1500,UNASSIGNED
+C2J1,C2,600,600,UNASSIGNED
+C2J2,C2,1500,600,UNASSIGNED
+C2J3,C2,2400,600,UNASSIGNED
+C2J4,C2,600,1500,UNASSIGNED
+C2J5,C2,1500,1500,UNASSIGNED
+C2J6,C2,2400,1500,UNASSIGNED
+C3J1,C3,600,600,UNASSIGNED
+C3J2,C3,1500,600,UNASSIGNED
+C3J3,C3,2400,600,UNASSIGNED
+C3J4,C3,600,1500,UNASSIGNED
+C3J5,C3,1500,1500,UNASSIGNED
+C3J6,C3,2400,1500,UNASSIGNED
+C4J1,C4,600,600,UNASSIGNED
+C4J2,C4,1500,600,UNASSIGNED
+C4J3,C4,2400,600,UNASSIGNED
+C4J4,C4,600,1500,UNASSIGNED
+C4J5,C4,1500,1500,UNASSIGNED
+C4J6,C4,2400,1500,UNASSIGNED
+# 60 within-chip pair pitch checks passed (not process DRC).
+# q=0.3: all four groups >=2 viable of 6 0.113028; >=1 0.606130; original 4 sites/group >=2 0.014717
+# q=0.5: all four groups >=2 viable of 6 0.629187; >=1 0.938950; original 4 sites/group >=2 0.223404
+# q=0.7: all four groups >=2 viable of 6 0.956972; >=1 0.997087; original 4 sites/group >=2 0.704938
+# q=0.9: all four groups >=2 viable of 6 0.999780; >=1 0.999996; original 4 sites/group >=2 0.985282
+# cost scenario fixed=1500, batch=1000: initial=2500, full=4500, upfront saved=2000
+# P(continue)=0.25: expected staged spend=3000
+# P(continue)=0.5: expected staged spend=3500
+# P(continue)=0.75: expected staged spend=4000
+# cost scenario fixed=6000, batch=3500: initial=9500, full=16500, upfront saved=7000
+# P(continue)=0.25: expected staged spend=11250
+# P(continue)=0.5: expected staged spend=13000
+# P(continue)=0.75: expected staged spend=14750
