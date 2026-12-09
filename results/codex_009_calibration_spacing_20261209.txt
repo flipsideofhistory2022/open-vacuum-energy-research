@@ -1,0 +1,13 @@
+hot=0.00014080084 cold=0.000135277521 work=5.52331869e-06 eV/s
+signal_upper=0.000113640672 eV/s; photon flux=0.000879625041/s; electrons=0.000613702076/s
+spacing_meV mean_abs_line_offset_meV min_D_response_eV upper_electrons/s
+80 0 0 inf
+40 0 0.045 0.00252534826
+20 0 0.0756 0.00150318349
+10 0 0.0891 0.00127542841
+80 2 0 inf
+40 2 0.0378 0.00300636698
+20 2 0.06888 0.00164983554
+10 2 0.08262 0.00137546202
+blind-line scale=1 added electrons/s=0.0192880106 added signal=0
+blind-line scale=100 added electrons/s=1.92880106 added signal=0
