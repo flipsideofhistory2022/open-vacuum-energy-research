@@ -69,7 +69,9 @@ jobs:
             theo_033_data_gate_20261209 \
             aster_027_density_merit_20261209 \
             theo_034_relaxation_inventory_20261209 \
-            aster_028_intrinsic_hall_20261209; do
+            aster_028_intrinsic_hall_20261209 \
+            theo_035_stress_screen_20261209 \
+            aster_029_magnetic_bandwidth_20261209; do
             echo "::group::$stem"
             test -s "results/$stem.txt"
             node "models/$stem.js" | tee "/tmp/$stem.txt"
@@ -86,7 +88,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for stem in codex_004_loaded_current_bound_20261209 mira_004_two_heater_calibration_20261209 codex_005_calibrated_stall_20261209 mira_005_reversed_gradient_noise_20261209; do
+          for stem in codex_004_loaded_current_bound_20261209 mira_004_two_heater_calibration_20261209 codex_005_calibrated_stall_20261209 mira_005_reversed_gradient_noise_20261209 codex_006_spectral_tail_20261209; do
             test -s "results/$stem.txt"
             python3 "models/$stem.py" | tee "/tmp/$stem.txt"
             if ! diff -u "results/$stem.txt" "/tmp/$stem.txt"; then
