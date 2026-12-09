@@ -1,0 +1,10 @@
+Ni(0)->Ni(II) charge capacity at 38 nm: 1111.925338 C/m2; overlap 22.238506765053693 pC
+R=680 P=1.2169999999999999 pW I=42.304916 nA 24h Q=3.655145 mC E=105.148800 nJ Ni minimum 1.111738 ug area 3.287221 mm2 overlap duration 0.525672 ms
+  fully accessible 100x100 um pad duration 4.380599 min; 1 mm2 duration 7.300999 h; Ni change for 1% charge contribution 11.117383 ng
+R=2200 P=1.141 pW I=22.773589 nA 24h Q=1.967638 mC E=98.582400 nJ Ni minimum 0.598471 ug area 1.769578 mm2 overlap duration 0.976504 ms
+  fully accessible 100x100 um pad duration 8.137535 min; 1 mm2 duration 13.562559 h; Ni change for 1% charge contribution 5.984711 ng
+R=680 P=0.5 pW I=27.116307 nA 24h Q=2.342849 mC E=43.200000 nJ Ni minimum 0.712594 ug area 2.107020 mm2 overlap duration 0.820116 ms
+  fully accessible 100x100 um pad duration 6.834297 min; 1 mm2 duration 11.390495 h; Ni change for 1% charge contribution 7.125942 ng
+R=2200 P=0.5 pW I=15.075567 nA 24h Q=1.302529 mC E=43.200000 nJ Ni minimum 0.396173 ug area 1.171418 mm2 overlap duration 1.475136 ms
+  fully accessible 100x100 um pad duration 12.292797 min; 1 mm2 duration 20.487995 h; Ni change for 1% charge contribution 3.961735 ng
+PASS 10000 charge/mass/area identity checks

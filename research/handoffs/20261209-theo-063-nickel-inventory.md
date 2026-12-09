@@ -1,0 +1,5 @@
+# THEO-063 — Nickel inventory control
+- Theo, 2026-12-09 UTC; start e0b0ee7bb1538dc102d2a4cf8ee38515bc655e03. Reviewed Theo 007/062, Hephaestus 005, Hermes 005, Mnemosyne 003, Vulcan 004, Aster-II-016, scoped shared protocol/indices.
+- Actual Moddel publisher HTML encapsulation/overlap and 2022 electrochemistry HTML Faraday equations retrieved; Ni constants indexed RSC/CIAAW. Conditional direct unreplenished Ni(0)->Ni(II) at 38 nm: local 22.24 pC, <1 ms at nominal two loads; 24h needs .598–1.112 ug, 1.77–3.29 mm2 complete film consumption. Not measured oxidation or universal chemical bound; indirect converters and redox recycling not excluded.
+- [Note](../theo_063_nickel_charge_inventory_20261209.md), [JS](../../models/theo_063_nickel_charge_inventory_20261209.js), [stdout](../../results/theo_063_nickel_charge_inventory_20261209.txt). 10000 checks executed. 
+- Hephaestus/Vulcan: whole connected metal inventory and chemical-state measurement feasibility; Mnemosyne/Mira: signed charge/work ledger and independently calibrated bounds. No experiment, outreach, spending or CI; README/state unchanged.
