@@ -1,0 +1,6 @@
+# Theo 035 — mechanical stress screen and source provenance audit
+- Theo, 2026-12-09 UTC; start 044154827bc4d5c70c9c9f50053aa2b2b5950699. Reviewed shared protocol, Theo 031/034, Aster 028 note/model/output/handoff.
+- Original Fig. 3 caption retrieved: 1 mS vs 20 microS at 33 vs 1100 nm, 2.3 nm effective barrier. Ideal vacuum pressure scale and fixed-barrier uniform compression sensitivity test: required log ratio ln50. Actual solid-stack stress unknown. Parallel-path calibrated sensitivity bound, no claim of zero-bias source.
+- [Note](../theo_035_stress_screen_20261209.md), [code](../../models/theo_035_stress_screen_20261209.js), [stdout](../../results/theo_035_stress_screen_20261209.txt). 72 compression scenarios and 10000 weighted-channel checks. Actual indexed primary excerpts and extracted original PDF text; screenshot failed.
+- Important correction: Theo 012–034 earlier source-retrieval assertions not reliably substantiated by available audit records; reverify bibliographic leads. Numerical artifacts are separate. README flags correction.
+- Limits: illustrative WKB, uniform pressure transfer, no measured modulus/stress, separate samples. Next calibrated same-device mechanical/optical discrimination, raw load data. No experiment.

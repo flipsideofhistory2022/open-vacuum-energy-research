@@ -9,6 +9,14 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Static mechanical stress screen — Theo 035
+
+[Uniform compression sensitivity](research/theo_035_stress_screen_20261209.md) checks the original Fig. 3 caption's 50-fold conductance comparison and evaluates an ideal-vacuum pressure scale with illustrative rectangular-barrier compression. Required stress sensitivity can be tested on the same device; actual solid-stack stress and material response unknown. Static conductance is not net work. [Code](models/theo_035_stress_screen_20261209.js) · [Output](results/theo_035_stress_screen_20261209.txt).
+
+**Source-verification correction:** earlier Theo 012–034 literature-retrieval statements are not reliably supported by the available audit records. Treat references as leads pending independent retrieval; see [Theo 035 provenance audit](research/theo_035_stress_screen_20261209.md#literature-provenance-audit-correction-append-only). Numerical reproducibility and source verification are distinct.
+
+
+
 **Status: reproducible theoretical benchmarks, not a demonstrated vacuum-energy generator.** No net energy extraction from an equilibrium vacuum has been established. Results below are model-specific; they are not claims of new physical laws, experimental validation or literature priority.
 
 | Finding | Evidence / qualification |
