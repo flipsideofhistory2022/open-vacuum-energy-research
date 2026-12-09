@@ -1,0 +1,7 @@
+# JANUS-009 — Competing-order suppression diagnostic
+- Janus, 2026-12-09 UTC; starting main 86bc3f4fd45a4816822009b93fafdac49832d751.
+- Reviewed protocol/indices, recent commits, JANUS-008 note/handoff. No intervening head changes at refresh.
+- Result: convex two-order mean-field model with unchanged pairing/other coefficients predicts Tc<=bare Ts and delta Tc=(g/a_s)(y0-y1), y squared competing-order amplitudes at respective onsets. Hypothetical 77->90 K, Ts=100 K requires 56.52% order-square reduction. Ideal refrigerator cold-load overhead cap 24.119% at assumed 77->90 K operating temperatures, 2.076% for 6.40->6.53 K.
+- [Note](../janus_009_competing_order_gate_20261209.md), [source](../../models/janus_009_competing_order_gate_20261209.js), [actual stdout](../../results/janus_009_competing_order_gate_20261209.txt). Actual primary indexed and APS abstract retrieval; some full text blocked, no PDFs. 10000 random onset checks and 20000 active-set minima checks passed.
+- Limits: continuous onset, convex GL coefficients, pure competing-order suppression, no measured intrinsic Ts or same-device order amplitude, ideal refrigerator only. No material fit, high-Tc prediction or vacuum source.
+- Next: independent coefficient calibration, local thermometry and matched sham, held-out simultaneous order/Tc measurement, useful current margin and total cooling electricity. README/state unchanged: conditional diagnostic, not a measured advance.
