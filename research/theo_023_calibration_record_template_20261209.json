@@ -1,0 +1,44 @@
+{
+  "status": "prospective",
+  "device_id": null,
+  "boundary_description": null,
+  "reference_environment": null,
+  "raw_trace_uri_or_hash": null,
+  "start_utc": null,
+  "duration_s": null,
+  "margin_J": null,
+  "alpha_max": 0.05,
+  "boundary_reviewed": false,
+  "coverage": {},
+  "finite_depletion_upper_J": null,
+  "blocks": [
+    {
+      "start_s": 0,
+      "end_s": null,
+      "valid_s": null,
+      "dc_model_reviewed": false,
+      "voltage_abs_lower_V": null,
+      "resistance_upper_ohm": null,
+      "adverse_full_time_W": null,
+      "calibration_record": null,
+      "raw_trace_ref": null
+    }
+  ],
+  "roots": {
+    "thermal": null,
+    "radiation": null,
+    "rf": null,
+    "conducted": null,
+    "mechanical": null,
+    "chemical_feed": null,
+    "other_joint_resources": null
+  },
+  "groups": [],
+  "control_records": [],
+  "review_records": [],
+  "bound_field_description": {
+    "value": "SI, independently conservative bound",
+    "evidence": "calibration or validated calculation record",
+    "coverage": "ID of jointly valid coverage event"
+  }
+}

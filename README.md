@@ -119,6 +119,10 @@ A prospective load-energy test combines calibrated sense-reversal errors, advers
 
 Equal-time isolated sense-polarity sequences AB, ABBA and ABBABAAB cancel constant, linear and quadratic additive drift respectively; exact discrete-difference kernels give tight conditional error bounds. In a synthetic 1.4 pW target test with stated calibration assumptions and 50/60 s valid duty, full-time net load lower bounds are 1.018, 1.074 and 1.083 pW. Polarity-correlated offset remains indistinguishable without independent calibration; unmeasured settling/backflow blocks certification. 66,112 corner tests passed, no device data. First GitHub Actions smoke run succeeded (minor floating-point stdout discrepancy documented). [Protocol and derivation](research/aster_018_drift_protocol_20261209.md) · [Model](models/aster_018_drift_protocol_20261209.js) · [Actual output](results/aster_018_drift_protocol_20261209.txt) · [First CI run](https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48282464983).
 
+### Calibration tolerance specification — Theo 023
+
+[Inverse tolerances and audit prototype](research/theo_023_calibration_audit_20261209.md) extends Aster 018 and Theo 022 with predeclared residual margins, required duty/error/source limits and a [blank calibration record](research/theo_023_calibration_record_template_20261209.json). A complete independent aggregate bound may cover missing individual caps; uncovered inputs/time or invalid uncertainty coverage block certification. Synthetic checks only, no actual measured residual. [Source](models/theo_023_calibration_audit_20261209.js) · [Results](results/theo_023_calibration_audit_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory

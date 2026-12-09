@@ -1,0 +1,32 @@
+Theo 023 — synthetic calibration requirements; NOT measured data.
+Aster 018 benchmark: 10 kohm load, 118.321596 uV, 1% gain, 10100 ohm upper, .03 pW adverse full-time allowance.
+hours margin_nJ max_total_error_uV min_valid_seconds_per_60 max_input_pW max_finite_nJ (other inputs fixed)
+1.000000000 0.000000000 -19.813028962 69.313716526 0.249962426 1.451864733
+1.000000000 1.000000000 -31.730099386 81.789187463 -0.027815352 0.451864733
+1.000000000 2.000000000 -42.767969032 94.264658400 -0.305593130 -0.548135267
+2.000000000 0.000000000 0.297574717 50.600510121 0.666629093 2.903729467
+2.000000000 1.000000000 -6.765725252 56.838245589 0.527740204 1.903729467
+2.000000000 2.000000000 -13.450959093 63.075981058 0.388851315 0.903729467
+4.000000000 0.000000000 11.766834999 41.243906918 0.874962426 5.807458933
+4.000000000 1.000000000 7.811409766 44.362774652 0.805517981 4.807458933
+4.000000000 2.000000000 3.992748238 47.481642386 0.736073537 3.807458933
+8.000000000 0.000000000 17.991935192 36.565605316 0.979129093 11.614917867
+8.000000000 1.000000000 15.874863877 38.125039184 0.944406870 10.614917867
+8.000000000 2.000000000 13.800665047 39.684473051 0.909684648 9.614917867
+24.000000000 0.000000000 22.366102837 33.446737582 1.048573537 34.844753600
+24.000000000 1.000000000 21.623333193 33.966548871 1.036999463 33.844753600
+24.000000000 2.000000000 20.886225670 34.486360160 1.025425389 32.844753600
+Synthetic reference {"status":"SYNTHETIC_ONLY","L_J":1.5599458933274077e-8,"U_J":1.2792e-8,"residual_J":2.807458933274077e-9,"meets_margin":true,"joint_alpha_upper":0,"continuous_upper_W":6.799999999999999e-13}
+missing ungrouped source {"status":"INCOMPLETE","blockers":["root chemical_feed"]}
+missing grouped leaf but complete aggregate {"status":"SYNTHETIC_ONLY","L_J":1.5599458933274077e-8,"U_J":1.2792e-8,"residual_J":2.807458933274077e-9,"meets_margin":true,"joint_alpha_upper":0,"continuous_upper_W":6.799999999999999e-13}
+missing aggregate {"status":"INCOMPLETE","blockers":["aggregate rf,conducted"]}
+overlapping aggregate {"status":"INCOMPLETE","blockers":["overlapping/invalid resource group"]}
+missing final interval {"status":"INCOMPLETE","blockers":["uncovered time"]}
+missing backflow correction {"status":"INCOMPLETE","blockers":["net-port correction 0"]}
+unknown boundary {"status":"INCOMPLETE","blockers":["boundary completeness"]}
+coverage exceeded {"status":"INCOMPLETE","blockers":["joint coverage"]}
+negative port lower retained {"status":"SYNTHETIC_ONLY","L_J":-4.3199999999999996e-10,"U_J":1.2792e-8,"residual_J":-1.3224e-8,"meets_margin":false,"joint_alpha_upper":0,"continuous_upper_W":6.799999999999999e-13}
+duty 40s/60s {"status":"SYNTHETIC_ONLY","L_J":1.2393167146619262e-8,"U_J":1.2792e-8,"residual_J":-3.9883285338073807e-10,"meets_margin":false,"joint_alpha_upper":0,"continuous_upper_W":6.799999999999999e-13}
+no shared cap {"status":"SYNTHETIC_ONLY","L_J":1.5599458933274077e-8,"U_J":1.38e-8,"residual_J":1.7994589332740771e-9,"meets_margin":true,"joint_alpha_upper":0,"continuous_upper_W":7.499999999999999e-13}
+unknown source id {"status":"INCOMPLETE","blockers":["unrecognized root mystery"]}
+PASS 15 inverse design rows, 12 audit controls, 216 monotonicity cases; Aster 018 numerical benchmark reproduced.
