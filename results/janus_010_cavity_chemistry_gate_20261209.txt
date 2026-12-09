@@ -1,0 +1,17 @@
+Synthetic example: 350 K, 298 K feed, 60 kJ/mol, 60 s, 1 L/min, 5 um gap, .1 m length, 1 mPa s, .5 pump efficiency. Area=200 m2; pump=160000 J/m3
+M=1 recovery=0 T_K=350.000000 save_kJ/L=0.000000 net_kJ/L=-0.160000 Lmax_m=0.000000
+M=1 recovery=0.95 T_K=350.000000 save_kJ/L=0.000000 net_kJ/L=-0.160000 Lmax_m=0.000000
+M=1 recovery=0.99 T_K=350.000000 save_kJ/L=0.000000 net_kJ/L=-0.160000 Lmax_m=0.000000
+M=2 recovery=0 T_K=338.616278 save_kJ/L=47.583957 net_kJ/L=47.423957 Lmax_m=1.724528
+M=2 recovery=0.95 T_K=338.616278 save_kJ/L=2.379198 net_kJ/L=2.219198 Lmax_m=0.385616
+M=2 recovery=0.99 T_K=338.616278 save_kJ/L=0.475840 net_kJ/L=0.315840 Lmax_m=0.172453
+M=5 recovery=0 T_K=324.657436 save_kJ/L=105.931920 net_kJ/L=105.771920 Lmax_m=2.573081
+M=5 recovery=0.95 T_K=324.657436 save_kJ/L=5.296596 net_kJ/L=5.136596 Lmax_m=0.575358
+M=5 recovery=0.99 T_K=324.657436 save_kJ/L=1.059319 net_kJ/L=0.899319 Lmax_m=0.257308
+M=10 recovery=0 T_K=314.839439 save_kJ/L=146.971146 net_kJ/L=146.811146 Lmax_m=3.030791
+M=10 recovery=0.95 T_K=314.839439 save_kJ/L=7.348557 net_kJ/L=7.188557 Lmax_m=0.677706
+M=10 recovery=0.99 T_K=314.839439 save_kJ/L=1.469711 net_kJ/L=1.309711 Lmax_m=0.303079
+At 298 K, thermal equivalent M=2: delta_K=8.781190
+At 298 K, thermal equivalent M=5: delta_K=21.215716
+At 298 K, thermal equivalent M=10: delta_K=31.312927
+10000 seeded rate, hydraulic, geometry and break-even identities passed.
