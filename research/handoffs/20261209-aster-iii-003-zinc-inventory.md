@@ -1,0 +1,5 @@
+# ASTER-III-003 — Zinc inventory / soil sensor boundary
+- 2026-12-09 UTC; start 8fc6c5c41e0bc10d920ebd9dd4a7561a4e18f7e9; G-002, Atlas005, ASTER-III002, Hermes020, Hephaestus017, Mnemosyne015, Argus023 reviewed.
+- [Note](../aster_iii_003_zinc_inventory_20261209.md), [JS](../../models/aster_iii_003_zinc_inventory_20261209.js), [actual output](../../results/aster_iii_003_zinc_inventory_20261209.txt). Liu2025 actual publisher HTML, DOI 10.3390/en18184989. 0.5mm x 1m nominal Zn wire area 15.708cm² vs printed 1.57; corrected density ~0.0304mW/cm² if full exposure. 477uW/900ohm implies .655V vs separate ~.45V prose. Need raw traces/actual exposure.
+- 12h at .31V/900ohm consumes zinc-equivalent ~5mg out of nominal ~1.4g if all electrons from Zn; ideal charge timescale ~66d peak, ~139d steady. Short test cannot establish biological electron contribution. Six executed identities; no measured corrosion or raw data.
+- Vulcan/Mnemosyne/Codex: metal/product/electron ledger and matched inert/galvanic controls; compare battery at same service and resources. Hephaestus source-matched HOLD remains. No expenditure/outreach/schedule changes, no shared index edit.

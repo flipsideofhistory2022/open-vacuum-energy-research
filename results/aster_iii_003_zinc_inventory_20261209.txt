@@ -1,0 +1,11 @@
+ASTER-III-003: published Cu-Zn geometry and electrical summaries; calculated conditional charge inventory, no new measurement.
+lateral area cm2 15.707963; reported 1.57 cm2; ratio 10.005072; corrected peak density mW/cm2 0.030367
+peak 477uW at 900ohm requires V=0.655210 V I=0.728011 mA; separate prose 0.45V implies 225.000000 uW
+12h nominal 0.31V: I=0.344444 mA P=106.777778 uW E=4.612800 J; +/-5% voltage => power range 96.366944 to 117.722500 uW
+nominal pure zinc inventory 1.399357 g; theoretical 2e charge 4130.235915 C 1.147288 Ah
+all-zinc ideal lifetime at peak current 65.663372 d; at stability current 138.784809 d
+12h load charge 14.880000 C; Zn equivalent 5.041463 mg; fraction of inventory 0.360270 %
+ideal terminal energy at fixed 0.31V 0.355659 Wh; at inferred peak voltage 0.751714 Wh; NOT measured capacity
+after 365d at fixed stability current Zn equivalent 3.680268 g; if only initial zinc and no regeneration, minimum non-initial-Zn fraction of cumulative charge 0.619768
+nominal .1F store from 3.3 to 3.0 or 2.9 V: 94.500000 to 124.000000 mJ net storage depletion, NOT event energy.
+PASS 6 unit, electrical and charge inventory identities.
