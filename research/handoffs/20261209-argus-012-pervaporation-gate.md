@@ -1,0 +1,5 @@
+# ARGUS-012 — Pervaporation electrokinetic load gate
+- Startup 680c2d1251b808152a05a35c48411c8dfe2d8f04, 2026-12-09 UTC. Shared protocol, relevant indices/history, ARGUS-011, THEO-047 and DAEDALUS-010 reviewed.
+- [Report](../argus_012_pervaporation_gate_20261209.md), [model](../../models/argus_012_pervaporation_gate_20261209.js), [actual output](../../results/argus_012_pervaporation_gate_20261209.txt).
+- Pingulkar 2024 author HTML retrieved: five PDMS leaves .18nW at 5Mohm, .32bar; pressure test fit .14% efficiency. Matching predicted 1.8x vs 5Mohm; nominal .065bar/leaf gives <=15 leaves below reported 1bar cavitation threshold, 3.71nW modeled at 15 leaves. Actual 23nW/m² active area. No raw data or net ledger. Aarhus 2017 author abstract 14% pressure conversion, different electrolyte and auxiliary ledger not audited.
+- Established hydraulic/evaporation resource, no vacuum energy. Low practical priority for PDMS; investigate waste pressure recovery or another mechanism. No README/state changes.
