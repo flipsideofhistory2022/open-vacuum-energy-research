@@ -1,0 +1,18 @@
+Theo 042 — equilibrium KMS feasibility with arbitrary common log gain and matched band responses; synthetic ratios, not measured noise.
+h*1THz/kB=47.992430733662204
+f_THz=0.001 ratio=0.9998400380261688 asymmetry=0.00007998738438551772
+f_THz=0.01 ratio=0.9984015312231446 asymmetry=0.0007998736749751398
+f_THz=0.1 ratio=0.9841298030990162 asymmetry=0.00799856787403532
+f_THz=1 ratio=0.8521652895817726 asymmetry=0.07981723405021218
+f_THz=3 ratio=0.6188302309417878 asymmetry=0.23546000177946938
+f_THz=6 ratio=0.3829508547274665 asymmetry=0.4461829884722356
+f_THz=10 ratio=0.20194746470545133 asymmetry=0.6639662370685386
+f_THz=30 ratio=0.008235978721912764 asymmetry=0.9836625970591665
+f_THz=100 ratio=1.1281946945547757e-7 asymmetry=0.9999997743610866
+equilibrium {"blo":0.1567210011033803,"bhi":0.16328101725020897,"Tmin":293.92535361363804,"Tmax":306.2284594647543,"g":0.030091840226055572}
+middle warmer null
+wider bands {"blo":0.15104523230052042,"bhi":0.1760595316437036,"Tmin":272.59206181909974,"Tmax":317.7354889174933,"g":0.058969966962383116}
+larger errors {"blo":0.1524847992834768,"bhi":0.1715918651730955,"Tmin":279.68942866405246,"Tmax":314.73583569757596,"g":0.05594186747473136}
+minimum common per-band log error allowance to admit null=0.01861524585973377
+middle-band differential log gain that mimics synthetic alternative=0.04362948248514748; multiplicative gain=1.0445952423436635
+PASS 4000 random equilibrium mixtures, 121002 grid witness comparisons, synthetic rejection and differential gain counterexample.

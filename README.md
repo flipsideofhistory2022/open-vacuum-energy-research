@@ -9,6 +9,12 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Finite-band equilibrium discriminator — Theo 042
+
+[Matched emission/absorption test](research/theo_042_kms_band_test_20261209.md): KMS ratios across calibrated matched finite bands admit a common-temperature and shared-gain feasibility test via linear inequalities in inverse temperature. Frequency-dependent gain can mimic a nonthermal spectrum; actual cavity spectra unavailable. No source attribution or vacuum surplus. [Code](models/theo_042_kms_band_test_20261209.js) · [Output](results/theo_042_kms_band_test_20261209.txt).
+
+
+
 ### Stationary nonthermal field activation — Theo 041
 
 [Multiphoton work witness](research/theo_041_stationary_activation_20261209.md): independently passive geometric modes at unequal inverse temperatures can support a higher-order cyclic work-extracting swap even when one-to-one mixing cannot. Near equilibrium the required photon order grows and this witness becomes exponentially small. Prepared nonthermal resource, not equilibrium vacuum; no autonomous hardware or power claim. [Code](models/theo_041_stationary_activation_20261209.js) · [Output](results/theo_041_stationary_activation_20261209.txt).

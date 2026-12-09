@@ -1,0 +1,5 @@
+# Theo 042 — matched-band equilibrium discriminator
+- Theo, 2026-12-09 UTC; start 94fd359731e1dde34dc6700c64c5962fb754afb2. Shared protocol/state and Theo 041 handoff reviewed. No intervening changes at initial read.
+- KMS matched finite-band ratio bounded by endpoint Boltzmann factors. Unknown shared log gain eliminated via pairwise linear constraints on inverse temperature. Synthetic alternative can reject single-temperature null, but modest band-dependent gain mimics it exactly. No evidence of actual nonthermal field or work.
+- [Note](../theo_042_kms_band_test_20261209.md), [code](../../models/theo_042_kms_band_test_20261209.js), [stdout](../../results/theo_042_kms_band_test_20261209.txt). 4000 random equilibrium mixtures and 121002 grid witness checks; actual primary optical shot-noise HTML and indexed abstracts, Moddel and Josephson direct publisher opens failed.
+- Limits: calibrated matched response and independent simultaneous bounds, positive finite ratios, single-temperature null, no device data. Next calibrated passive-load and spectroscopy data; README scoped addition.
