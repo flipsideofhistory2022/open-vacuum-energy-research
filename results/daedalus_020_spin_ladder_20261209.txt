@@ -1,0 +1,34 @@
+ideal_stall_mV 14.2857143 hypothetical_neutral_split_meV 50 cold_gap_meV 30
+direct_full_strength_width_meV 0 power_meV_k0 0.0300711394 eta_pct 5.86936635
+sequential_width_meV 0 intermediate_lead_prefactor 0 best_mV 6.75714286 power_meV_k0 0.0282775444 eta_pct 6.08506441 Qh_meV_k0 0.464704110 ratio_to_full_direct 0.940354938
+sequential_width_meV 0 intermediate_lead_prefactor 0.001 best_mV 6.71428571 power_meV_k0 0.0281518900 eta_pct 6.01927540 Qh_meV_k0 0.467695664 ratio_to_full_direct 0.936176368
+sequential_width_meV 0 intermediate_lead_prefactor 0.01 best_mV 6.40000000 power_meV_k0 0.0270838072 eta_pct 5.52162788 Qh_meV_k0 0.490504029 ratio_to_full_direct 0.900657833
+sequential_width_meV 0 intermediate_lead_prefactor 0.1 best_mV 4.47142857 power_meV_k0 0.0201389699 eta_pct 3.12840837 Qh_meV_k0 0.643744918 ratio_to_full_direct 0.669710904
+direct_full_strength_width_meV 2 power_meV_k0 0.0300281986 eta_pct 5.84955651
+sequential_width_meV 2 intermediate_lead_prefactor 0 best_mV 6.67142857 power_meV_k0 0.0277323042 eta_pct 5.68407592 Qh_meV_k0 0.487894683 ratio_to_full_direct 0.923542051
+sequential_width_meV 2 intermediate_lead_prefactor 0.001 best_mV 6.64285714 power_meV_k0 0.0276097883 eta_pct 5.63413463 Qh_meV_k0 0.490044880 ratio_to_full_direct 0.919462024
+sequential_width_meV 2 intermediate_lead_prefactor 0.01 best_mV 6.32857143 power_meV_k0 0.0265683063 eta_pct 5.18249673 Qh_meV_k0 0.512654570 ratio_to_full_direct 0.884778558
+sequential_width_meV 2 intermediate_lead_prefactor 0.1 best_mV 4.42857143 power_meV_k0 0.0197854297 eta_pct 2.98475577 Qh_meV_k0 0.662882702 ratio_to_full_direct 0.658894991
+direct_full_strength_width_meV 5 power_meV_k0 0.0298051054 eta_pct 5.72777180
+sequential_width_meV 5 intermediate_lead_prefactor 0 best_mV 6.31428571 power_meV_k0 0.0252233854 eta_pct 4.24034010 Qh_meV_k0 0.594843450 ratio_to_full_direct 0.846277343
+sequential_width_meV 5 intermediate_lead_prefactor 0.001 best_mV 6.28571429 power_meV_k0 0.0251150913 eta_pct 4.20757390 Qh_meV_k0 0.596901966 ratio_to_full_direct 0.842643937
+sequential_width_meV 5 intermediate_lead_prefactor 0.01 best_mV 6.00000000 power_meV_k0 0.0241934866 eta_pct 3.92114268 Qh_meV_k0 0.617000924 ratio_to_full_direct 0.811722900
+sequential_width_meV 5 intermediate_lead_prefactor 0.1 best_mV 4.21428571 power_meV_k0 0.0181455258 eta_pct 2.40476691 Qh_meV_k0 0.754564851 ratio_to_full_direct 0.608805962
+direct_full_strength_width_meV 10 power_meV_k0 0.0290400493 eta_pct 5.33174864
+sequential_width_meV 10 intermediate_lead_prefactor 0 best_mV 5.42857143 power_meV_k0 0.0194025623 eta_pct 2.24459346 Qh_meV_k0 0.864413203 ratio_to_full_direct 0.668131174
+sequential_width_meV 10 intermediate_lead_prefactor 0.001 best_mV 5.40000000 power_meV_k0 0.0193252640 eta_pct 2.23091092 Qh_meV_k0 0.866249915 ratio_to_full_direct 0.665469391
+sequential_width_meV 10 intermediate_lead_prefactor 0.01 best_mV 5.17142857 power_meV_k0 0.0186655056 eta_pct 2.11786811 Qh_meV_k0 0.881334654 ratio_to_full_direct 0.642750479
+sequential_width_meV 10 intermediate_lead_prefactor 0.1 best_mV 3.70000000 power_meV_k0 0.0142533830 eta_pct 1.44247497 Qh_meV_k0 0.988119951 ratio_to_full_direct 0.490818140
+direct_full_strength_width_meV 20 power_meV_k0 0.0264047785 eta_pct 4.18826820
+sequential_width_meV 20 intermediate_lead_prefactor 0 best_mV 4.05714286 power_meV_k0 0.0115747908 eta_pct 0.891497752 Qh_meV_k0 1.29835334 ratio_to_full_direct 0.438359702
+sequential_width_meV 20 intermediate_lead_prefactor 0.001 best_mV 4.04285714 power_meV_k0 0.0115343617 eta_pct 0.887768053 Qh_meV_k0 1.29925397 ratio_to_full_direct 0.436828573
+sequential_width_meV 20 intermediate_lead_prefactor 0.01 best_mV 3.88571429 power_meV_k0 0.0111878754 eta_pct 0.854974840 Qh_meV_k0 1.30856195 ratio_to_full_direct 0.423706469
+sequential_width_meV 20 intermediate_lead_prefactor 0.1 best_mV 2.84285714 power_meV_k0 0.00880042039 eta_pct 0.638767266 Qh_meV_k0 1.37771937 ratio_to_full_direct 0.333288931
+direct_5meV_width_alpha 0.001 W 0.00000136288029 eta_pct 0.0208881416
+direct_5meV_width_alpha 0.01 W 0.000113564011 eta_pct 0.500225063
+direct_5meV_width_alpha 0.03 W 0.000740520746 eta_pct 1.42394250
+direct_5meV_width_alpha 0.1 W 0.00402026457 eta_pct 3.16860701
+direct_5meV_width_alpha 0.3 W 0.0128097316 eta_pct 4.74295343
+direct_5meV_width_alpha 1 W 0.0298051054 eta_pct 5.72777180
+candidate_5meV_width_li_0.001_max_extra_heat_for_2pct_meV_k0 0.658852600 max_extra_heat_for_1pct_meV_k0 1.91460717
+random_ledger_checks 10000 max_numeric_residual 2.39808173e-14 equilibrium_I -2.86771475e-17 equilibrium_Qh 3.46944695e-16 ideal_stall_I 8.32667268e-17
