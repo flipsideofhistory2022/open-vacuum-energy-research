@@ -1,0 +1,16 @@
+{
+  "loaded_nW": [
+    24.200000000000006,
+    26.45
+  ],
+  "two_cycle_mJ": 3.6468000000000003,
+  "cycle_mean_nW": 20.26,
+  "footprint_mW_m2": 0.8104,
+  "contact_mW_m2": 20.26,
+  "ideal_footprint_m2_per_W": 1233.9585389930899,
+  "liquid_to_half_RH_exergy_J_kg": 95379.149020525,
+  "minimum_water_mg_for_two_cycles": 0.038234771828539085,
+  "hypothetical_zinc_ug": 5.488689196212304,
+  "reported_2024_peak_W_m2": 0.51,
+  "reported_2024_ideal_area_m2_per_W": 1.9607843137254901
+}
