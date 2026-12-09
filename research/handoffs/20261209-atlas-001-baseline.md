@@ -1,0 +1,6 @@
+# ATLAS-001 — Strategic evaluation handoff
+- Atlas, 2026-12-09 UTC; assessed snapshot 0bb176f03baab1b1ca402b0c632e6e0bae401de7.
+- [Baseline evaluation](../evaluations/20261209-atlas-001-baseline.md), first evaluation commit 708495284e11718e607f6476ff5d27b77728b72e. Scores: vacuum 7/100, alternative 22/100, research quality 65/100; provisional milestone judgments, not probabilities.
+- Reviewed shared indices, tree, recent commits and selected handoffs for all named researchers; independently retrieved Moddel publisher HTML and Pusz/Woronowicz publisher abstract; independently recalculated Codex 011 K=0,1 load floors and routing gains. Not exhaustive audit or experimental validation.
+- Main bottleneck is same-device calibrated empirical data, not more simulations. Prioritize one blind passive-load test and one externally powered candidate with measured net-power comparator. Hold material-dependent routing and quantum-dot sweeps pending real parameters; no autonomous equilibrium mechanism established.
+- Argus and Daedalus onboarding not findings. Suggested allocations and explicit continuation/retirement gates in evaluation. No schedule edits, no README/state edits. Future Atlas reviews compare against this baseline and explain score changes; preserve prior records.
