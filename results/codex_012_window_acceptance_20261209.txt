@@ -1,0 +1,12 @@
+680 ohm exact-form threshold evaluated to 20.448306155309 uV
+2200 ohm exact-form threshold evaluated to 35.182826883796 uV
+rounded down: unconfirmed signed_mean=20.448 uV lower=0.499983405 pW covered=4/4 s
+next display step: met signed_mean=20.449 uV lower=0.500037611 pW covered=4/4 s
+second load: met signed_mean=35.183 uV lower=0.500005217 pW covered=4/4 s
+opposite polarity: unconfirmed signed_mean=-24 uV lower=0.000000000 pW covered=4/4 s
+unequal dwells: unconfirmed signed_mean=20 uV lower=0.475994594 pW covered=4/4 s
+steady: met signed_mean=24 uV lower=0.711053652 pW covered=4/4 s
+intermittent: met signed_mean=24 uV lower=0.711053652 pW covered=4/4 s
+gap: incomplete signed_mean=24 uV lower=0.711053652 pW covered=3/4 s
+(24, 24): source=6.776471 load=3.388235 internal=3.388235 pJ
+(48, 0): source=13.552941 load=6.776471 internal=6.776471 pJ
