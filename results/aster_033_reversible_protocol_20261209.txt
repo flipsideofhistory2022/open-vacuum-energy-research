@@ -1,0 +1,16 @@
+ASTER-033: 16-slot cavity/bias factorial, matched optical sham; all data synthetic.
+cavity: ++++--------++++
+bias:   +--++--++--++--+
+product:+--+-++--++-+--+
+additive current drift kernel (fourth difference): 0.125 0.375 0.625 0.875 1 1 1 1 0.875 0.625 0.375 0.125 L1=8
+conductance drift kernel (second difference): 0.125 0.375 0.75 1.25 1.625 1.875 2 2 1.875 1.625 1.25 0.75 0.375 0.125 L1=16
+V_mV=1 eps_nA=0.1 D4_nA=0.02 D2_uS=0.02 additional conductance calibration bound_uS=0.15
+per-block error_uS=0.830000000; two-block nuisance bound_uS=1.300000000; nonlinear/interaction remainder_uS=0.500000000; total_uS=3.460000000
+synthetic reported active-sham contrast 10 uS -> interval [6.540000000, 13.460000000] uS; 0.1 mV bias with same error budgets -> radius 9.940000000 uS.
+probe G=20 uS, |V|=0.1 mV: dissipated 0.200000 pW (both bias signs)
+probe G=20 uS, |V|=1 mV: dissipated 20.000000 pW (both bias signs)
+probe G=20 uS, |V|=10 mV: dissipated 2000.000000 pW (both bias signs)
+probe G=1000 uS, |V|=0.1 mV: dissipated 10.000000 pW (both bias signs)
+probe G=1000 uS, |V|=1 mV: dissipated 1000.000000 pW (both bias signs)
+probe G=1000 uS, |V|=10 mV: dissipated 100000.000000 pW (both bias signs)
+PASS 27076 deterministic/random checks; worst randomized double difference error 1.755335728 uS; exact bias-cavity correlated artifact witness; no physical data.
