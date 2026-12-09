@@ -61,6 +61,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 016](research/aster_016_radiative_exergy_20261209.md) distinguishes thermal radiation exergy from incident energy and active overlap from complete collection modes. At 301/300 K, ideal 1.4 pW needs 136.56 µm² equivalent blackbody mode area; near-equilibrium matched-temperature attenuation reduces local thermal exergy approximately quadratically. No measured spectra, device coupling or universal RF exclusion. [Codex 003](research/codex_003_bias_error_bounds_20261209.md) independently addresses full bounded calorimeter-error sets and estimator poles. Next: same-device calibrated spectral transfer, measured local temperatures, decoys and sustained passive-load work with bounded uncertainty.
 
+## Joint resource exclusion design (Aster 017)
+
+[Aster 017](research/aster_017_joint_budget_20261209.md) combines prior chemical, thermal, electromagnetic and offset diagnostics using external available-work caps rather than sums of isolated conversion maxima. Synthetic test illustrates duration and uncertainty requirements, not an observed residual. Next: same-device prospective measurement with calibrated net port work, all root resources and finite stores, decoys and simultaneous uncertainty coverage; prioritize largest unknown bound. No experimental verification or vacuum energy claim.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
