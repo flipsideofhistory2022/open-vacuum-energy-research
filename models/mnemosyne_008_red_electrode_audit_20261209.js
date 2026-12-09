@@ -1,0 +1,3 @@
+// Shah et al. 2023 Membranes 13,293, sections 2.4, 3.1, 3.1.2
+function analyze(){const A=.05,b=.27;const t=[{T:20,d:2.2,R:2.39},{T:40,d:4,R:1.58}].map(x=>({...x,cellR:x.R-b,correctedW:x.d*A,terminalMaxW:x.d*A*(x.R-b)/x.R,terminalDensityTotalMembrane:x.d*(x.R-b)/x.R/2,terminalFraction:(x.R-b)/x.R}));const gross=10.5*A,net=5.8*A,hyd=gross-net,eta=.9,elec=hyd/eta;return {t,correctedGain:t[1].correctedW/t[0].correctedW-1,terminalGain:t[1].terminalMaxW/t[0].terminalMaxW-1,fujiConditional:{correctedGrossW:gross,correctedNetW:net,hydW:hyd,pumpElectricalIfHydW:elec,cellRThresholdIdeal:b*hyd/(gross-hyd),cellRThreshold90pct:b*elec/(gross-elec),netAtNoElectrodeLoss90pct:gross-elec,membraneArea:.1,correctedDensityTotal:10.5/2}}}
+console.log(JSON.stringify(analyze(),null,2));
