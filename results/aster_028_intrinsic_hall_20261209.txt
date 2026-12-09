@@ -1,0 +1,9 @@
+ASTER-028: intrinsic Hall optical merit and refrigerator ledger. No measured thermal power.
+Co2MnGa illustrative graphical envelope (not confidence interval): |Hall|<=700, Re longitudinal>=7000 S/cm, in-plane isotropic loss.
+nominal real-Hall merit 0.080000000; phase-independent envelope 0.100503782; F upper at R/F<=1/9 0.021647131
+Synthetic router F=.90 R=.01 loss=.09, fixed biases 7/3 mV; same S at every temperature by assumption. 20-100 meV, one spectral channel. Tm K | gross pW | hot heat pW | cold-router heat pW | min refrigeration pW | net pW
+300.00000000 -330.18680326 5498.92859784 2136.35901684 0.00000000 -330.18680326
+175.00000000 -707.25777875 7065.92715746 6837.35469571 4883.82478265 -5591.08256140
+150.00000000 -761.13385213 7264.03871779 7431.68937670 7431.68937670 -8192.82322883
+100.00000000 -837.74152410 7520.66646622 8201.57262198 16403.14524397 -17240.88676807
+PASS 7200 Hall-phase envelope checks, 45375 heat-dual dominance cases and 36300 paired cooling comparisons; photon, work, heat and entropy ledgers.
