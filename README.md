@@ -123,6 +123,10 @@ Equal-time isolated sense-polarity sequences AB, ABBA and ABBABAAB cancel consta
 
 [Inverse tolerances and audit prototype](research/theo_023_calibration_audit_20261209.md) extends Aster 018 and Theo 022 with predeclared residual margins, required duty/error/source limits and a [blank calibration record](research/theo_023_calibration_record_template_20261209.json). A complete independent aggregate bound may cover missing individual caps; uncovered inputs/time or invalid uncertainty coverage block certification. Synthetic checks only, no actual measured residual. [Source](models/theo_023_calibration_audit_20261209.js) · [Results](results/theo_023_calibration_audit_20261209.txt).
 
+### Spatial Gaussian quantum energy recovery — Aster 019
+
+A separated harmonic-chain receiver block optimized for conditional position displacements can recover more than a single site after a local Gaussian position measurement. At pinning 0.01, zero temperature and measurement variance equal to ground position variance, a 64-site receiver starting two sites away recovers 3.186% of measurement energy versus 0.180% for one site; starting 16 sites away recovery is only 0.0437% even with 64 sites. Ground-state bound W/EA <= sigma²/(X00+sigma²+nu) includes noisy classical message variance nu. 2,160 strength/noise cases and 240 finite-size comparisons; zero-delay idealization, extra receiver resources, no load or net vacuum extraction. Established harmonic-chain QET literature, no novelty claim. [Derivation](research/aster_019_chain_qet_20261209.md) · [Model](models/aster_019_chain_qet_20261209.js) · [Actual output](results/aster_019_chain_qet_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
