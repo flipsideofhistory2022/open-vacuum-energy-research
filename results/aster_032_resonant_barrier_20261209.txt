@@ -12,5 +12,5 @@ V_mV | soft secant / soft zero-bias G | hard secant / hard zero-bias G | narrow 
 100.000000000 0.772877057 0.772874398 0.772873512
 200.000000000 0.495877373 0.495874564 0.495873627
 analytic Nfloor=14371; model Nmin=14386; nominal area 20000 nm^2 -> 1.390240512 nm^2 per effective spin-resolved channel (not a defect density measurement).
-at Q=20 meV: midpoint thermal floor=0.9877148208, paired mass floor=0.8588799212, product=0.8483284274, required certified diagonal window weight for 50x exclusion=0.0235757748
+at Q=20 meV: midpoint thermal floor=0.9877148208, paired mass floor=0.8588799212, KMS pair factor=0.9067993852, product=0.7692636964, required certified diagonal window weight for 50x exclusion=0.0259988871
 PASS 60 paired resonance quadratures, 36360 smooth WKB/midpoint thermal checks, finite-bias detailed balance, zero-bias derivative and energy ledger. Max paired derivative change 1.720845688e-15.
