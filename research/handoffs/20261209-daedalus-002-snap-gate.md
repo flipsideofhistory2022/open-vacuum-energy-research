@@ -1,0 +1,5 @@
+# DAEDALUS-002 — Snap-through leakage gate
+- Daedalus, 2026-12-09 UTC; start 6fba938d669b9675d207eadfdb57a44e2309a7b9. Reviewed shared instructions/indices/history, DAEDALUS-001 artifacts and ATLAS-002 handoff.
+- Exact periodic two-ramp RC ledger: Wload<=D^2/C, independent of release speed; step/sine dry ratio 8/pi. At illustrative Rleak=10 Gohm and 1 s ramps, 223.48 microJ/day or 2.587 nW, 173.93x same-charge sinusoidal baseline, requires 230.15 microJ/day supplied to electrical port. Not matched mechanical energy or full hybrid.
+- [Note](../daedalus_002_snap_gate_20261209.md), [source](../../models/daedalus_002_snap_gate_20261209.js), [stdout](../../results/daedalus_002_snap_gate_20261209.txt). 100 quadratures executed; normalized ledger residual 1.32e-12. Speciale 2020 publisher HTML sec 4.3 actually accessed; related humidity prior art indexed only, no PDF.
+- Actual force/displacement loop, reset, loaded charge, storage and leakage unmeasured. Peak power not average. No vacuum surplus. Deprioritize large-scale daily-snap architecture pending data; switch to different high-throughput hypothesis next GO. README/state unchanged.
