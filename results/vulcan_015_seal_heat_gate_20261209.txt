@@ -1,0 +1,13 @@
+VULCAN-015 | proposed oxygen allocation and glass sensible-heat inventory
+O2 allowance nmol 10.727019
+30d O2 throughput mbar L/s at 293.15K 1.00871421e-10
+30d O2 throughput atm cc/s at 293.15K 9.95523526e-11
+100uL water surrogate heat capacity J/K 0.418000
+total glass area 10 cm2 | thickness um | wall heat capacity J/K | heat per 40K J | wall/liquid capacity | extra heating J at hypothetical 70% recuperation
+50.000000 | 0.092545 | 3.701800 | 0.221400 | 1.110540
+100.000000 | 0.185090 | 7.403600 | 0.442799 | 2.221080
+200.000000 | 0.370180 | 14.807200 | 0.885598 | 4.442160
+500.000000 | 0.925450 | 37.018000 | 2.213995 | 11.105400
+1000.000000 | 1.850900 | 74.036000 | 4.427990 | 22.210800
+Thickness um for 10% of water surrogate C 22.583608 (NOT mechanical recommendation)
+PASS 10000 throughput conversion checks; not a physical leak test.
