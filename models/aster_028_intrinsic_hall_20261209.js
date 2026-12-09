@@ -14,8 +14,10 @@ let controls=0;for(let E of [.02,.035,.05,.08,.1])for(let a of [0,.001,.003,.008
  for(let l of [0,c/4,c/2,3*c/4,c]){let U=(a-l*E)*(H-A),V=(b-l*E)*(H-D);ck(z.p-l*z.q<=Math.max(0,U,V)+1e-12,"reciprocal dual dominance");controls++;}
  for(let Tm of [100,150,175,250]){let v=ledger(E,a,b,F,R,L,Tm),d=C-n(E,Tm);ck(Math.abs(v.p-z.p+L*(a+b)*d)<1e-12&&Math.abs(v.q-z.q-L*E*d)<1e-12&&v.w>=-1e-12&&v.net<=z.p+1e-12,"cooling comparison");}
 }
-lines.push("Synthetic router F=.90 R=.01 loss=.09, fixed biases 7/3 mV; same S at every temperature by assumption. 20-100 meV, one spectral channel. Tm K | gross pW | hot heat pW | cold-router heat pW | min refrigeration pW | net pW");
-for(let T of [300,175,150,100]){let sums=[0,0,0,0,0];for(let i=0;i<3200;i++){let z=ledger(.02+(i+.5)*.08/3200,.007,.003,.9,.01,.09,T);[z.p,z.q,z.qm,z.w,z.net].forEach((v,j)=>sums[j]+=v*.08/3200*scale);}lines.push([T,...sums].map(x=>x.toFixed(8)).join(" "));}
+for(let [a,b] of [[.007,.003],[.003,.0015]]){
+lines.push("Synthetic router F=.90 R=.01 loss=.09, fixed biases "+(a*1000)+"/"+(b*1000)+" mV; same S at every temperature by assumption. 20-100 meV, one spectral channel. Tm K | gross pW | hot heat pW | cold-router heat pW | min refrigeration pW | net pW");
+for(let T of [300,175,150,100]){let sums=[0,0,0,0,0];for(let i=0;i<3200;i++){let z=ledger(.02+(i+.5)*.08/3200,a,b,.9,.01,.09,T);[z.p,z.q,z.qm,z.w,z.net].forEach((v,j)=>sums[j]+=v*.08/3200*scale);}lines.push([T,...sums].map(x=>x.toFixed(8)).join(" "));}
+}
 lines.push("PASS "+tests+" Hall-phase envelope checks, "+controls+" heat-dual dominance cases and "+(controls/5*4)+" paired cooling comparisons; photon, work, heat and entropy ledgers.");
 return lines.join("\n")+"\n";
 }
