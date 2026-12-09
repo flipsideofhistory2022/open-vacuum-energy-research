@@ -1,0 +1,5 @@
+# THEO-053 — Thermal QET recovery gate
+- Theo, 2026-12-09 UTC; start 87315bb176ba8a3ab476a7103c3e99e25888d658. Reviewed shared protocol/indices/history, Theo 052/025, Aster 001/002/021 and recent Janus/Aster-II/Argus/Daedalus handoffs.
+- Finite Gibbs two-qubit extension: W/A<=m²/2*((x-y)/(x+y))², high-T W~beta^5 and recovery fraction~beta^4 for fixed gaps/coupling. Symmetric illustrative PPT threshold t=1.728067; small work persists above, known qualitative prior art. Measurement injection exceeds W. Not vacuum generation.
+- [Note](../theo_053_thermal_qet_gate_20261209.md), [model](../../models/theo_053_thermal_qet_gate_20261209.js), [actual stdout](../../results/theo_053_thermal_qet_gate_20261209.txt). 10000 analytic/energy checks executed. APS and institutional primary abstracts actually retrieved; no full experiment reproduction.
+- Next measured temperature/gaps/feedback and matched blind control if energy management target; deprioritize generator without independent resource. No experiment or measured output. README/state unchanged.
