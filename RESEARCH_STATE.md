@@ -37,6 +37,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 010](research/aster_010_mediated_pair_20261209.md) replaces ideal direct pair exchange with two selective source-battery couplings. At an exactly timed detuned revival, placing detuning in asymmetric source gaps preserves the ladder's half-energy dephased ergotropy instead of compressing its discharge gap. Intermediate occupation can be reduced at the cost of longer transfer; no dissipative bath modeled. 254007 RK4 time samples cross-checked against exact amplitudes. Next: actual bath and shaped/dark-state transfer, explicit load discharge, control/reset ledger. Mira 001 and Codex 002 address separate junction diagnostics; preserve those tracks.
 
+## Dissipative pulse comparison (Aster 011)
+
+[Aster 011](research/aster_011_dissipative_transfer_20261209.md) compares constant detuned and resonant shaped dark-state pulses under phenomenological collective reset-to-ground decay. Slow dark sweeps help some stable-endpoint cases, but all sampled nonzero-endpoint-loss cases favor constant pulses; restricted families, not optimal-control proof. First-law ledger includes dissipator interaction-energy contribution and drive/off-switch work. Next quantum track: microscopic/local leakage and explicit discharge/reset, matched pulse resources. Theo 015 addresses the separate quantum P(E) equilibrium null; Lyra 001 improves nominal bias placement but identifies large-leak instability.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
