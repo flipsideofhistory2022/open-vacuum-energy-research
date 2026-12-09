@@ -1,0 +1,17 @@
+planned P_W=110000 brine_kg_s=115.74074074074075 wastewater_kg_s=104.16666666666667 total_kg_s=219.90740740740742
+full_day_kWh=2640 kWh_per_total_t=0.13894736842105262 kWh_per_brine_t=0.264 kWh_per_wastewater_t=0.29333333333333333
+target_capacity_factor=0.91324200913242 target_average_kW=100.45662100456622
+both additional_head_break_even_m=35.705094851050326
+brine additional_head_break_even_m=67.8396802169956
+wastewater additional_head_break_even_m=75.37742246332846
+both_head_m=0 incremental_pump_kW=0 remaining_kW=110 remaining_fraction=1
+both_head_m=5 incremental_pump_kW=15.40396412037037 remaining_kW=94.59603587962964 remaining_fraction=0.8599639625420875
+both_head_m=10 incremental_pump_kW=30.80792824074074 remaining_kW=79.19207175925925 remaining_fraction=0.719927925084175
+both_head_m=20 incremental_pump_kW=61.61585648148148 remaining_kW=48.38414351851852 remaining_fraction=0.43985585016835016
+both_head_m=30 incremental_pump_kW=92.42378472222224 remaining_kW=17.576215277777766 remaining_fraction=0.15978377525252518
+both_head_m=40 incremental_pump_kW=123.23171296296296 remaining_kW=-13.231712962962963 remaining_fraction=-0.12028829966329968
+added_processing_kWh_per_t=0.05 added_kW=39.583333333333336 remaining_kW=70.41666666666666
+added_processing_kWh_per_t=0.1 added_kW=79.16666666666667 remaining_kW=30.83333333333333
+added_processing_kWh_per_t=0.15 added_kW=118.75 remaining_kW=-8.75
+added_processing_kWh_per_t=0.2 added_kW=158.33333333333334 remaining_kW=-48.33333333333334
+10000 randomized incremental hydraulic ledger checks passed.
