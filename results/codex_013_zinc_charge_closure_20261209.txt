@@ -1,0 +1,13 @@
+nominal charge=14.880000 C Zn equivalent=5.041463 mg
+conditional 5% voltage-envelope lower charge=14.136000 C; Zn equivalent=4.789390 mg
+target 0%: maximum metal-loss upper limit 4.789390 mg (zero other store)
+target 10%: maximum metal-loss upper limit 4.310451 mg (zero other store)
+target 25%: maximum metal-loss upper limit 3.592042 mg (zero other store)
+target 50%: maximum metal-loss upper limit 2.394695 mg (zero other store)
+retained ZnO fraction=0.000000; uncleaned electrode change=-5.041463 mg
+retained ZnO fraction=0.803401; uncleaned electrode change=+0.000000 mg
+retained ZnO fraction=1.000000; uncleaned electrode change=+1.233686 mg
+synthetic 4.5 mg metal upper, store upper 0 C: residual >= 6.04231%
+synthetic 4.5 mg metal upper, store upper 1 C: residual >= 0.00000%
+synthetic zinc-source ledger: free-energy draw=10.713600 J, load=4.612800 J, internal loss=6.100800 J
+PASS: Faradaic charge, retained-product mass, 720-step work balance
