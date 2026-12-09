@@ -1,0 +1,11 @@
+function main(csv){
+const hc=1239.8419843320026,eta=.0125,rows=csv.trim().split(/\r?\n/).slice(2).map(l=>{let v=l.split(",").map(Number);return [v[0],v[2]]}),ck=(v,m)=>{if(!v)throw Error(m)},f=x=>x.toFixed(8);
+function band(a,b){let p=0,j=0;for(let i=0;i<rows.length-1;i++){let [l,y]=rows[i],[r,z]=rows[i+1],L=Math.max(l,a),R=Math.min(r,b);if(R<=L)continue;let Y=y+(z-y)*(L-l)/(r-l),Z=y+(z-y)*(R-l)/(r-l),M=(L+R)/2;p+=(R-L)*(Y+Z)/2;j+=(R-L)*(L*Y+4*M*(Y+Z)/2+R*Z)/(6*hc)}return {p,j}}
+let total=band(280,4000).p,o=["ASTER-II-014: ASTM G173 global tilt conditional UV harvesting and matched tandem gate.",`total W/m2 ${f(total)}; 1.25% reported at 375 nm, not broadband; illustrative bottom Vmp=.52 V, EQE=.8`,"band nm | incident W/m2 | hypothetical top W/m2 | fraction total % | bottom displaced W/m2 if opaque | minimum downstream photon transmission"];
+for(let [l,r] of [[370,380],[350,400],[280,400],[280,hc/2.1]]){let b=band(l,r),p=eta*b.p,base=.52*.8*b.j;o.push([l,r,b.p,p,100*p/total,base,Math.max(0,1-p/base)].map(f).join(" "))}
+o.push(`375nm fixed-voltage silicon comparator EQE crossover=${f(eta*hc/(375*.52))}; beta375/beta405=${f(.029/.00015)} (not efficiency ratio); current ratio after -5V poling=${f(.044/.001)}; same-conductance power ratio=${f((.044/.001)**2)} (conditional)`);
+let seed=431,r=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+for(let i=0;i<1000;i++){let l=280+300*r(),u=l+1+200*r(),m=l+(u-l)*r(),a=band(l,u),b=band(l,m),c=band(m,u);ck(Math.abs(a.p-b.p-c.p)<1e-9&&Math.abs(a.j-b.j-c.j)<1e-9,"partition");let v=.2+.6*r(),eq=.1+.9*r(),e=.1*r(),t=r(),base=v*eq*a.j,top=e*a.p,delta=top-(1-t)*base;ck((delta>=0)===(t>=1-top/base),"tandem gate");ck(a.j>=a.p*l/hc-1e-10&&a.j<=a.p*u/hc+1e-10,"units")}
+o.push("PASS 1000 spectral partition, photon-energy and tandem crossover checks.");return o.join("\n")+"\n"
+}
+const fs=require("fs"),crypto=require("crypto");const data=fs.readFileSync(process.argv[2]||"ASTMG173.csv");const hash=crypto.createHash("sha1").update("blob "+data.length+"\0").update(data).digest("hex");if(hash!=="9ccb12c10ea3238d13ab9a02425f013fdbbb4f6e")throw Error("Unexpected ASTM CSV blob SHA "+hash);console.log(main(data.toString("utf8")).trimEnd());

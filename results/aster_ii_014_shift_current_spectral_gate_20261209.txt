@@ -1,0 +1,9 @@
+ASTER-II-014: ASTM G173 global tilt conditional UV harvesting and matched tandem gate.
+total W/m2 1000.37065557; 1.25% reported at 375 nm, not broadband; illustrative bottom Vmp=.52 V, EQE=.8
+band nm | incident W/m2 | hypothetical top W/m2 | fraction total % | bottom displaced W/m2 if opaque | minimum downstream photon transmission
+370.00000000 380.00000000 6.80702500 0.08508781 0.00850563 0.85678484 0.90068940
+350.00000000 400.00000000 32.32860500 0.40410756 0.04039578 4.08399050 0.90105081
+280.00000000 400.00000000 46.10269773 0.57628372 0.05760702 5.62814153 0.89760675
+280.00000000 590.40094492 322.71707319 4.03396341 0.40324688 51.91305908 0.92229386
+375nm fixed-voltage silicon comparator EQE crossover=0.07947705; beta375/beta405=193.33333333 (not efficiency ratio); current ratio after -5V poling=44.00000000; same-conductance power ratio=1936.00000000 (conditional)
+PASS 1000 spectral partition, photon-energy and tandem crossover checks.
