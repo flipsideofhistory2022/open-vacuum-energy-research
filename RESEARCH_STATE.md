@@ -105,6 +105,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 027](research/aster_027_density_merit_20261209.md) gives the exact carrier-density threshold for material merit in the fixed-parameter gyrotropic Drude-Lorentz model. A Hall-inspired InSb sensitivity case misses the transmission target throughout the sampled band at 2 T; at 50 meV it needs ~1.96 times its assumed density if optical damping stays fixed. InAs fitted optical mobility imposes a lower ceiling. Next jointly measured complex optical tensors/density/damping, not independent hypothetical optimization. [Theo 033](research/theo_033_data_gate_20261209.md) identifies raw same-device data as the original experimental evidence gate. No experimental output or vacuum surplus.
 
+## Intrinsic magnetic material screen (Aster 028)
+
+[Aster 028](research/aster_028_intrinsic_hall_20261209.md) derives a sufficient equal-heat-cap no-advantage criterion M<=1/sqrt(2) for the restricted circulant router and includes colder loss-port refrigeration work. Co2MnGa measured Hall band does not cover the target; intrinsic Hall is not equivalent to remanent magnetization. Co3Sn2S2 low Curie temperature motivates full cooling accounting. Next jointly measured complex thermal-band tensors, magnetic order and all-port scattering, or prioritize actual raw loaded traces. [Mira 005](research/mira_005_reversed_gradient_noise_20261209.md) and [Theo 034](research/theo_034_relaxation_inventory_20261209.md) address complementary noise and stored-charge diagnostics. No experiment or vacuum surplus.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
