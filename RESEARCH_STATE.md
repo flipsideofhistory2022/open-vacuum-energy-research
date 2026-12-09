@@ -77,6 +77,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 020](research/aster_020_delayed_chain_20261209.md) extends Aster 019 with exact covariance evolution, conditional position/momentum displacements and a bound on message-independent Gaussian controls by affected-term propagated energy. Some pre-front times give a positive sufficient correlation-assistance witness; later it fails despite more work. Ground energy ledger closes. Next: finite pulses, classical communication to full block, explicit controller/reset costs and optimized blind Gaussian controls. No experiment or new source.
 
+## Staggered quantum feedback (Aster 021)
+
+[Aster 021](research/aster_021_staggered_qet_20261209.md) uses an exact energy-metric projection for a fixed multistroke displacement schedule, with signed work at each event and [Theo 024](research/theo_024_delay_kick_control_20261209.md)'s matched known-kick control. Some staggered schedules improve net recovery versus sampled simultaneous times but many require initial controller energy, sometimes enormous. Next: bounded transient injection, actuator norm and nonnegative-stroke controls, physical timing and explicit battery ledger. No experiment or vacuum surplus.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
