@@ -1,0 +1,32 @@
+peak_I_A 0.0000756453715 peak_V_V 0.680808343 single_dry_upper_W 6.15000000e-7
+wet 1 dry 1 Vf 0.05 safe_series_upper_uW 1.93500000 bypass_lower_uW 47.7177314 improvement_lower 24.6603263 extra_aux_cap_uW 45.7827314 independent_wet_uW 51.5000000
+wet 1 dry 1 Vf 0.15 safe_series_upper_uW 1.93500000 bypass_lower_uW 40.1531943 improvement_lower 20.7510048 extra_aux_cap_uW 38.2181943 independent_wet_uW 51.5000000
+wet 1 dry 1 Vf 0.3 safe_series_upper_uW 1.93500000 bypass_lower_uW 28.8063886 improvement_lower 14.8870225 extra_aux_cap_uW 26.8713886 independent_wet_uW 51.5000000
+wet 1 dry 1 Vf 0.6 safe_series_upper_uW 1.93500000 bypass_lower_uW 6.11277713 improvement_lower 3.15905795 extra_aux_cap_uW 4.17777713 independent_wet_uW 51.5000000
+wet 1 dry 1 max_Vf_for_improvement 0.655228457
+wet 3 dry 1 Vf 0.05 safe_series_upper_uW 4.57500000 bypass_lower_uW 150.717731 improvement_lower 32.9437664 extra_aux_cap_uW 146.142731 independent_wet_uW 154.500000
+wet 3 dry 1 Vf 0.15 safe_series_upper_uW 4.57500000 bypass_lower_uW 143.153194 improvement_lower 31.2903157 extra_aux_cap_uW 138.578194 independent_wet_uW 154.500000
+wet 3 dry 1 Vf 0.3 safe_series_upper_uW 4.57500000 bypass_lower_uW 131.806389 improvement_lower 28.8101396 extra_aux_cap_uW 127.231389 independent_wet_uW 154.500000
+wet 3 dry 1 Vf 0.6 safe_series_upper_uW 4.57500000 bypass_lower_uW 109.112777 improvement_lower 23.8497874 extra_aux_cap_uW 104.537777 independent_wet_uW 154.500000
+wet 3 dry 1 max_Vf_for_improvement 1.98194545
+wet 3 dry 3 Vf 0.05 safe_series_upper_uW 5.80500000 bypass_lower_uW 143.153194 improvement_lower 24.6603263 extra_aux_cap_uW 137.348194 independent_wet_uW 154.500000
+wet 3 dry 3 Vf 0.15 safe_series_upper_uW 5.80500000 bypass_lower_uW 120.459583 improvement_lower 20.7510048 extra_aux_cap_uW 114.654583 independent_wet_uW 154.500000
+wet 3 dry 3 Vf 0.3 safe_series_upper_uW 5.80500000 bypass_lower_uW 86.4191657 improvement_lower 14.8870225 extra_aux_cap_uW 80.6141657 independent_wet_uW 154.500000
+wet 3 dry 3 Vf 0.6 safe_series_upper_uW 5.80500000 bypass_lower_uW 18.3383314 improvement_lower 3.15905795 extra_aux_cap_uW 12.5333314 independent_wet_uW 154.500000
+wet 3 dry 3 max_Vf_for_improvement 0.655228457
+wet 9 dry 1 Vf 0.05 safe_series_upper_uW 12.4950000 bypass_lower_uW 459.717731 improvement_lower 36.7921354 extra_aux_cap_uW 447.222731 independent_wet_uW 463.500000
+wet 9 dry 1 Vf 0.15 safe_series_upper_uW 12.4950000 bypass_lower_uW 452.153194 improvement_lower 36.1867302 extra_aux_cap_uW 439.658194 independent_wet_uW 463.500000
+wet 9 dry 1 Vf 0.3 safe_series_upper_uW 12.4950000 bypass_lower_uW 440.806389 improvement_lower 35.2786225 extra_aux_cap_uW 428.311389 independent_wet_uW 463.500000
+wet 9 dry 1 Vf 0.6 safe_series_upper_uW 12.4950000 bypass_lower_uW 418.112777 improvement_lower 33.4624071 extra_aux_cap_uW 405.617777 independent_wet_uW 463.500000
+wet 9 dry 1 max_Vf_for_improvement 5.96209644
+wet 10 dry 10 Vf 0.05 safe_series_upper_uW 19.3500000 bypass_lower_uW 477.177314 improvement_lower 24.6603263 extra_aux_cap_uW 457.827314 independent_wet_uW 515.000000
+wet 10 dry 10 Vf 0.15 safe_series_upper_uW 19.3500000 bypass_lower_uW 401.531943 improvement_lower 20.7510048 extra_aux_cap_uW 382.181943 independent_wet_uW 515.000000
+wet 10 dry 10 Vf 0.3 safe_series_upper_uW 19.3500000 bypass_lower_uW 288.063886 improvement_lower 14.8870225 extra_aux_cap_uW 268.713886 independent_wet_uW 515.000000
+wet 10 dry 10 Vf 0.6 safe_series_upper_uW 19.3500000 bypass_lower_uW 61.1277713 improvement_lower 3.15905795 extra_aux_cap_uW 41.7777713 independent_wet_uW 515.000000
+wet 10 dry 10 max_Vf_for_improvement 0.655228457
+wet 19 dry 1 Vf 0.05 safe_series_upper_uW 25.6950000 bypass_lower_uW 974.717731 improvement_lower 37.9341402 extra_aux_cap_uW 949.022731 independent_wet_uW 978.500000
+wet 19 dry 1 Vf 0.15 safe_series_upper_uW 25.6950000 bypass_lower_uW 967.153194 improvement_lower 37.6397429 extra_aux_cap_uW 941.458194 independent_wet_uW 978.500000
+wet 19 dry 1 Vf 0.3 safe_series_upper_uW 25.6950000 bypass_lower_uW 955.806389 improvement_lower 37.1981471 extra_aux_cap_uW 930.111389 independent_wet_uW 978.500000
+wet 19 dry 1 Vf 0.6 safe_series_upper_uW 25.6950000 bypass_lower_uW 933.112777 improvement_lower 36.3149553 extra_aux_cap_uW 907.417777 independent_wet_uW 978.500000
+wet 19 dry 1 max_Vf_for_improvement 12.5956814
+random_piecewise_models 1000 safe_series_grid_checks 101000 max_electrical_ledger_residual_W 1.08420217e-19
