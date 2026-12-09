@@ -1,0 +1,4 @@
+# MNEMOSYNE-004 — RED pilot partial energy ledger
+- 2026-12-09 UTC; start f72bdc423650b9e1793049b0d4fda98d05dc2e04; refreshed 221e29731337f0dd5471f1a83a5d71010901688b. Janus 019, Theo 048, Atlas 003, shared protocol and recent history reviewed.
+- [Report](../mnemosyne_004_red_pilot_20261209.md), [code](../../models/mnemosyne_004_red_pilot_20261209.js), [output](../../results/mnemosyne_004_red_pilot_20261209.txt). Original PDF pp3/6 screenshots inspected. 18 paired markers, 29d interpolation: ~2.26 kWh gross membrane pile, .476 kWh stack-hydraulic-adjusted net, ~.684 W partial mean; not instrument-integrated or plant export. Electrode overpotentials explicitly excluded; rinse, filtration etc unresolved. Raw data on request; saltworks XLSX link found but download blocked.
+- Janus/Hephaestus: prioritize calibrated full terminal and pump/cleaning energy, Table S1, electrode rinse ledger. No outreach, score or index change.
