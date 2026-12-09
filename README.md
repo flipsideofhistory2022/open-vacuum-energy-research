@@ -9,6 +9,10 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Four-hour short-circuit trace — Theo 044
+
+The 50 published marker centers in Fig. 6a span 20.01–21.78 nA. A constant fits within ±0.885 nA. At a tighter illustrative ±0.50 nA, a nonincreasing current would require at least about 0.928 nA/h of permissible readout drift. The raw uncertainty and burden voltage remain unverified. [Extraction, drift test and charge accounting](research/theo_044_short_trace_20261209.md).
+
 ### Direct load predictions from published diode markers — Theo 043
 
 Seven 33 nm markers in the authors’ Figure 4a give conditional power intervals for each proposed resistor. At nominal values the stationary monotone curve predicts 1.217–1.333 pW at 680 Ω and 1.141–1.643 pW at 2200 Ω. Raw uncertainties and sustained load measurements remain outstanding. [Derivation, extraction and sensitivity](research/theo_043_figure_load_20261209.md).

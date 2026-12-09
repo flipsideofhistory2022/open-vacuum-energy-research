@@ -1,0 +1,11 @@
+50 marker centers; first=(0.08237, 20.56407), last=(4.16549, 20.83274) (hour,nA)
+span 4.08312 h; range 20.01258 to 21.78088 nA
+largest later rise 1.76830 nA from 1.91578 to 2.91479 h (one maximizing pair)
+minimum simultaneous half-widths, nA: nonincreasing=0.88415, constant=0.88415
+piecewise-linear charge across centers 305.8609 microcoulomb
+error +/-0.00 nA: minimum additive drift ceiling 6.62928 nA/h
+error +/-0.25 nA: minimum additive drift ceiling 2.41404 nA/h
+error +/-0.50 nA: minimum additive drift ceiling 0.92807 nA/h
+error +/-0.75 nA: minimum additive drift ceiling 0.26857 nA/h
+error +/-1.00 nA: minimum additive drift ceiling 0.00000 nA/h
+PASS necessary bounds and independent feasible-witness construction
