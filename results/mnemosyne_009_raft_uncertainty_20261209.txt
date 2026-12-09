@@ -1,0 +1,23 @@
+{
+  "localArea_m2": 0.000804247719318987,
+  "sampleArea_m2": 0.005026548245743669,
+  "areaRatio": 6.25,
+  "nightLocal_mW": 51.471854036415166,
+  "peakLocal_mW": 68.3610561421139,
+  "nightFullFilm_mW_ifUniform": 321.6990877275948,
+  "peakFullFilm_mW_ifUniform": 427.2566008882119,
+  "nightSensorDrop_K": 0.4544,
+  "peakSensorDrop_K": 0.6035,
+  "hermesReportedIntegral_Wh_m2": 1187.9,
+  "hermesMean_W_m2": 49.84195804195805,
+  "localHeatWh": 0.9553658657790247,
+  "fullFilmHeatWh_ifUniform": 5.971036661118905,
+  "fullFilmMeanW_ifUniform": 0.2505330067602338,
+  "fullFilmThermalParityFanCurrent_mA": 20.87775056335282,
+  "expandedRSS_printed": 1.8011873861428187,
+  "expandedRSS_if3pctStandard": 3.6005938399102995,
+  "expandedRSS_if3pctExpandedAt85": 2.5508382935811516,
+  "integralSensitivity_Wh_m2": 42.9,
+  "integralSensitivityIf3pctStandard_Wh_m2": 71.274,
+  "clearSkyRemainderMAE_ifUniformSampling": 6.206666666666665
+}
