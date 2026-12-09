@@ -1,0 +1,21 @@
+Active area m^2: 2e-14
+Inferred power W: 1.4e-12
+Active-area power density W/m^2: 70
+Hypothetical 4-hour matched-load energy J: 2.016e-8
+Ideal static Casimir interaction magnitude J: 2.411861076231096e-19
+U/P seconds: 1.72275791159364e-7
+4-hour energy / U: 83586903900.38179
+Stored voltage 0.001 V: minimum capacitance 4.03200000e-2 F (entire energy, 100% recovery)
+Stored voltage 0.01 V: minimum capacitance 4.03200000e-4 F (entire energy, 100% recovery)
+Stored voltage 0.1 V: minimum capacitance 4.03200000e-6 F (entire energy, 100% recovery)
+Stored voltage 1 V: minimum capacitance 4.03200000e-8 F (entire energy, 100% recovery)
+Illustrative junction er=4, 2 nm, 1 V: C=3.54167513e-16 F, maximum duration 1.26488397e-4 s
+Illustrative junction er=10, 2 nm, 1 V: C=8.85418781e-16 F, maximum duration 3.16220993e-4 s
+Illustrative junction er=100, 2 nm, 1 V: C=8.85418781e-15 F, maximum duration 3.16220993e-3 s
+Hypothetical chemical free energy density 1000000000 J/m^3: minimum volume 20.160000 um^3
+Hypothetical chemical free energy density 10000000000 J/m^3: minimum volume 2.016000 um^3
+Heat engine Tc=300 K dT=0.01 K: minimum heat input 4.20014000e-8 W
+Heat engine Tc=300 K dT=0.1 K: minimum heat input 4.20140000e-9 W
+Heat engine Tc=300 K dT=1 K: minimum heat input 4.21400000e-10 W
+Heat engine Tc=300 K dT=10 K: minimum heat input 4.34000000e-11 W
+All arithmetic identities passed. These are conditional energy-budget estimates, not a fit.
