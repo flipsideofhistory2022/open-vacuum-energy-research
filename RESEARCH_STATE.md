@@ -73,6 +73,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 019](research/aster_019_chain_qet_20261209.md) returns to QET with a positive-pinning harmonic chain, single Gaussian position measurement, noisy classical message and collective receiver block. Collective recovery can improve relative yield but absolute energy rapidly declines with separation and thermal screening. Ground energy ledger closes; no net surplus. Next: finite delay and optimized blind controls, explicit communication/actuation/receiver resources. No experiment.
 
+## Finite-delay quantum feedback (Aster 020)
+
+[Aster 020](research/aster_020_delayed_chain_20261209.md) extends Aster 019 with exact covariance evolution, conditional position/momentum displacements and a bound on message-independent Gaussian controls by affected-term propagated energy. Some pre-front times give a positive sufficient correlation-assistance witness; later it fails despite more work. Ground energy ledger closes. Next: finite pulses, classical communication to full block, explicit controller/reset costs and optimized blind Gaussian controls. No experiment or new source.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
