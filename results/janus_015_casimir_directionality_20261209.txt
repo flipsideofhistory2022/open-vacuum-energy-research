@@ -1,0 +1,9 @@
+Th=350 K Tc=300 K gap=1e-7 m; photon frequency=6250985736998.272 Hz; velocity scale=3927610.17380967 m/s
+directionality=1 leak=0 drag=0 u=0.074357143 v_m/s=292045.87 power_over_Egamma=0.0060116250 efficiency=0.074357143 Carnot_fraction=0.52050000
+directionality=0.9 leak=0 drag=0 u=0.068314286 v_m/s=268311.88 power_over_Egamma=0.0049400481 efficiency=0.052725373 Carnot_fraction=0.36907761
+directionality=0.5 leak=0 drag=0 u=0.040664286 v_m/s=159713.46 power_over_Egamma=0.0015980464 efficiency=0.011850022 Carnot_fraction=0.082950152
+directionality=0.1 leak=0 drag=0 u=0.0084214286 v_m/s=33076.089 power_over_Egamma=0.000065391061 efficiency=0.00042348194 Carnot_fraction=0.0029643736
+directionality=0.9 leak=1 drag=0 u=0.068314286 v_m/s=268311.88 power_over_Egamma=0.0049400481 efficiency=0.019843307 Carnot_fraction=0.13890315
+directionality=0.9 leak=0 drag=0.5 u=0.046935714 v_m/s=184345.19 power_over_Egamma=0.0033310068 efficiency=0.029200149 Carnot_fraction=0.20440104
+directionality=0.9 leak=1 drag=0.5 u=0.046935714 v_m/s=184345.19 power_over_Egamma=0.0033310068 efficiency=0.012367573 Carnot_fraction=0.086573010
+10000 randomized first-law, entropy, Carnot and equilibrium checks passed.
