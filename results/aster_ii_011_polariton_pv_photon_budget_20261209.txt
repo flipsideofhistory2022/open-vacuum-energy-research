@@ -1,0 +1,15 @@
+ASTER-II-011: ASTM G173-03 global tilt spectrum, pvlib CSV; piecewise linear spectral irradiance.
+2026 FTO thickness comparison, both polaritonic:
+integrated irradiance W/m2=1000.37065557; data rows=2002
+delta Jsc mA/cm2=8.49000000; V ratio=1.02217036; J ratio=1.63834586; FF ratio=1.20689655; rounded parameter PCE ratio=2.02115174
+donor FWHM 2.005-2.435 eV photon current ceiling=7.44100787 mA/cm2; delta / ceiling=1.14097447; minimum gain outside window=1.04899213
+assumed weighted initial window EQE 0: maximum gain in window 7.44100787; required outside gain 1.04899213 mA/cm2
+assumed weighted initial window EQE 0.2: maximum gain in window 5.95280629; required outside gain 2.53719371 mA/cm2
+assumed weighted initial window EQE 0.4: maximum gain in window 4.46460472; required outside gain 4.02539528 mA/cm2
+assumed weighted initial window EQE 0.6: maximum gain in window 2.97640315; required outside gain 5.51359685 mA/cm2
+assumed weighted initial window EQE 0.8: maximum gain in window 1.48820157; required outside gain 7.00179843 mA/cm2
+broad 1.4-2.6 eV ceiling=27.84359343 mA/cm2; uniform weighted gain needed=0.30491754
+2019 redshift-only window 1.671-1.727 eV: current ceiling=1.60044407 mA/cm2; at .5 fill factor and 1.146 V gross edge-only PCE increment <=0.91705445 percentage points under fixed V and FF
+2019 rounded baseline inferred Jsc=7.63253408; SC Jsc to match 4.7% at quoted V and FF=8.20244328; required net gain=0.56990920 mA/cm2; allowed current loss elsewhere even with ideal new edge=1.03053487
+symmetric donor-centered width needed with zero initial EQE and unity final=0.48884492 eV
+PASS 1000 randomized photon-budget, partition and units checks.
