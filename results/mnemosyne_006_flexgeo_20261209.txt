@@ -1,0 +1,44 @@
+[
+  {
+    "flow": 0.5,
+    "thermalPct": 5.32258064516129,
+    "heatUtilPct": 48.87096774193548,
+    "systemPct": 2.6011966701352756,
+    "availableKW": 188.1,
+    "absorbedKW": 91.92629032258064,
+    "netKW": 4.892850936524453,
+    "illustrativeReadOffKW": [
+      4.702687904266389,
+      5.086775968782518
+    ],
+    "tenMinuteKWh": 0.8154751560874088
+  },
+  {
+    "flow": 1,
+    "thermalPct": 4.959677419354839,
+    "heatUtilPct": 24.677419354838708,
+    "systemPct": 1.2239203954214362,
+    "availableKW": 376.2,
+    "absorbedKW": 92.83645161290322,
+    "netKW": 4.604388527575442,
+    "illustrativeReadOffKW": [
+      4.3287310114464095,
+      4.887570043704475
+    ],
+    "tenMinuteKWh": 0.7673980879292404
+  },
+  {
+    "flow": 1.5,
+    "thermalPct": 4.887096774193549,
+    "heatUtilPct": 16.451612903225804,
+    "systemPct": 0.804006243496358,
+    "availableKW": 564.3,
+    "absorbedKW": 92.8364516129032,
+    "netKW": 4.537007232049947,
+    "illustrativeReadOffKW": [
+      4.1740349094693014,
+      4.911265554630592
+    ],
+    "tenMinuteKWh": 0.7561678720083246
+  }
+]
