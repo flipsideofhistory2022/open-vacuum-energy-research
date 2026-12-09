@@ -1,0 +1,13 @@
+single: Q_W=2500 P_W=187 gross_eff=0.074800000 wall_exergy_proxy_W=1696.141479100 proxy_exergy_eff=0.110250237 acoustic_to_electric=0.697761194 conditional_rejected_heat_W=2313 conditional_entropy_W_K=5.030471597
+two: Q_W=3500 P_W=317 gross_eff=0.090571429 wall_exergy_proxy_W=2319.577374920 proxy_exergy_eff=0.136662826 acoustic_to_electric=0.733796296 conditional_rejected_heat_W=3183 conditional_entropy_W_K=6.675257916
+gross_power_gain=0.695187166 heat_input_gain=0.400000000 incremental_output_W=130 extra_heat_W=1000
+linear_heat_matched_single_W=261.800000000 residual_W=55.200000000 linear_exergy_matched_single_W=255.733955248 residual_W=61.266044752
+additional_aux_W=0 allowed_alternative_conversion_fraction=0.130000000
+additional_aux_W=25 allowed_alternative_conversion_fraction=0.105000000
+additional_aux_W=50 allowed_alternative_conversion_fraction=0.080000000
+additional_aux_W=100 allowed_alternative_conversion_fraction=0.030000000
+additional_aux_W=130 allowed_alternative_conversion_fraction=0.000000000
+two_stage_all_rejection_via_water_at_5_K_kg_s=0.152296651
+two_stage_all_rejection_via_water_at_10_K_kg_s=0.076148325
+two_stage_all_rejection_via_water_at_20_K_kg_s=0.038074163
+1000 conditional two-reservoir entropy/exergy identities passed.
