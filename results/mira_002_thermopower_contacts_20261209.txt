@@ -1,0 +1,7 @@
+S_eff=100.000 uV/K; R_eff=15000.000 ohm
+1.4 pW thresholds: fixed local gradient 1.183216 K; finite-contact bath gradient 2.898275 K (linear response)
+bath_dT=0.100000 K local_dT=0.041667 K load=14999.99 ohm P=0.0016667 pW Qh=70.00084 pW Qc=69.99917 pW
+bath_dT=1.000000 K local_dT=0.416667 K load=15000.00 ohm P=0.1666667 pW Qh=700.08331 pW Qc=699.91665 pW
+bath_dT=2.898275 K local_dT=1.207615 K load=15000.00 ohm P=1.4000005 pW Qh=2029.49253 pW Qc=2028.09253 pW
+bath_dT=10.000000 K local_dT=4.166673 K load=14999.95 ohm P=16.6667310 pW Qh=7008.32551 pW Qc=6991.65878 pW
+PASS: heat at both contacts, energy, entropy, equilibrium, reversal and small-gradient limit
