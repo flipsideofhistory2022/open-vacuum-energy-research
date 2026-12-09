@@ -1,0 +1,15 @@
+VULCAN-007 witness sampling planning (iid uniform locations, calibrated sensitivity; NOT actual microscopy)
+target defect area fraction | independent samples, sensitivity 1 | sensitivity .8
+0.1 | 29 | 36
+0.05 | 59 | 74
+0.01 | 299 | 373
+0.001 | 2995 | 3744
+0.0001 | 29956 | 37446
+zero detected | number of independent samples | upper 95% fraction s=1 | s=.8
+0 | 10 | 0.25886555 | 0.32358194
+0 | 30 | 0.095033853 | 0.11879232
+0 | 100 | 0.029513050 | 0.036891312
+0 | 300 | 0.0099360819 | 0.012420102
+0 | 1000 | 0.0029912495 | 0.0037390619
+0 | 3000 | 0.00099807901 | 0.0012475988
+PASS 10000 integer minimal-count checks. No physical samples acquired.
