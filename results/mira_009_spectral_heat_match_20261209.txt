@@ -1,0 +1,5 @@
+tau=0.9/0.1 G/(e^2/h)=0.5000000 partition=0.0900000 K=41.23893 pW/K heat/bath_dT=40.09080 pW/K mean_shift/bath_dT=-2.78408 mK/K
+tau=0.1/0.9 G/(e^2/h)=0.5000000 partition=0.0900000 K=242.69043 pW/K heat/bath_dT=207.68777 pW/K mean_shift/bath_dT=-14.42276 mK/K
+tau=0.5/0.5 G/(e^2/h)=0.5000000 partition=0.2500000 K=141.96468 pW/K heat/bath_dT=129.22484 pW/K mean_shift/bath_dT=-8.97395 mK/K
+heat-conductance ratio=5.88498
+PASS: matched G, complementary partition, refinement, finite heat, equilibrium and reversal

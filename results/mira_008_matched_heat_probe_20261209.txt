@@ -1,0 +1,5 @@
+change conductance: F=0.750/0.500, heat=67.646746/129.221320 pW, mean mismatch=4276.012 uK, gap mismatch=42.760 mK
+zero-gradient apparent bath offset=22457.53767 mK
+redistribute channels: F=0.750/0.500, heat=129.221320/129.221320 pW, mean mismatch=0.000 uK, gap mismatch=0.000 mK
+zero-gradient apparent bath offset=0.00268 mK
+PASS: Fermi heat integral, passive contacts, matched states, symmetric-contact and equilibrium controls
