@@ -46,7 +46,9 @@ jobs:
             aster_017_joint_budget_20261209 \
             theo_021_shield_aperture_20261209 \
             theo_022_joint_budget_20261209 \
-            aster_018_drift_protocol_20261209; do
+            aster_018_drift_protocol_20261209 \
+            theo_023_calibration_audit_20261209 \
+            aster_019_chain_qet_20261209; do
             echo "::group::$stem"
             test -s "results/$stem.txt"
             node "models/$stem.js" | tee "/tmp/$stem.txt"
