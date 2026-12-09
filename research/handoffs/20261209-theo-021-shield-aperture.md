@@ -1,0 +1,5 @@
+# Theo 021 — shield coverage and antenna aperture
+- Theo, 2026-12-09 UTC; start bbfb766f238324c22cf7f34b76a7e8118f5f5c28. Reviewed shared memory, Aster 015, Codex 003, Theo 008/019. Read Moddel manuscript sections 3.1/3.2.6 and Fig 10 caption; PDF screenshot and publisher HTML failed. Friis indexed original and antenna equation checked.
+- Result: active junction area is not a bound on receiving aperture. Calibrated same-sign shielding currents admit an LP dual bound; signed responses can cancel exactly across multiple shields. Synthetic example bound 2.5 nA; signed (-1,-1,5) nA gives 3 nA with no differential signal. No actual shield attenuation or measured field, so no pickup attribution/exclusion.
+- [Note](../theo_021_shield_aperture_20261209.md), [code](../../models/theo_021_shield_aperture_20261209.js), [actual output](../../results/theo_021_shield_aperture_20261209.txt). 36 aperture cases, feasible grid and 9261 signed controls.
+- Limits: plane wave and additive weak response assumptions, synthetic errors and attenuation, no measurement. Next calibrated all-port response and integrated passive-load/source uncertainty protocol. No vacuum claim.

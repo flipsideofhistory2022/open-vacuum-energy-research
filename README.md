@@ -99,6 +99,10 @@ An ideal selective multiphoton swap transfers energy from the biased cavity into
 
 The reported Fig. 6a four-hour short-circuit trace (~20 nA, visually read) corresponds to ~288 µC transferred charge. A conditional one-pass oxidation inventory of Ni(II), Pd(II), Al(III) in their films projected onto the nominal 0.02 µm² active overlap supports only ~5.64 ms at that current even with complete consumption and ideal collection. A larger connected 38 nm Ni film of ~0.259 mm² could supply that charge if fully consumed; actual accessible geometry and chemistry are unknown. This excludes only the specified restricted local one-pass inventory, not remote or regenerated chemical sources. Short-circuit charge is not load energy; the separate 1.4 pW inferred power has not been measured for four hours. [Derivation](research/aster_015_faraday_inventory_20261209.md) · [Model](models/aster_015_faraday_inventory_20261209.js) · [Actual output](results/aster_015_faraday_inventory_20261209.txt).
 
+### Calibrated shielding diagnostic — Theo 021
+
+[Effective aperture and shield coverage](research/theo_021_shield_aperture_20261209.md) extends the published mu-metal/aluminum controls and Theo 008. A junction's active area does not bound RF pickup via leads. Calibrated attenuation and error bounds give a current ceiling for same-sign weak rectification; opposite-sign responses can cancel shield differences even with nonzero ambient current. Synthetic controls only; actual attenuation, fields and signed response remain unmeasured here. No claim of pickup or vacuum extraction. [Code](models/theo_021_shield_aperture_20261209.js) · [Output](results/theo_021_shield_aperture_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
