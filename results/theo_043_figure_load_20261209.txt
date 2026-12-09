@@ -1,0 +1,8 @@
+Published marker centers (minus V in microvolts, I in nA): [(70.12, 0.77), (60.12, 16.16), (50.11, 27.92), (40.11, 36.79), (30.1, 42.31), (20.09, 58.42), (10.09, 69.37)]
+0.680 kOhm du=0 uV di=0 nA tol=0.00: 1.217293 .. 1.332368 pW
+0.680 kOhm du=1 uV di=1 nA tol=0.01: 1.148827 .. 1.436735 pW
+0.680 kOhm du=2 uV di=3 nA tol=0.01: 1.040280 .. 1.530615 pW
+2.200 kOhm du=0 uV di=0 nA tol=0.00: 1.141369 .. 1.642916 pW
+2.200 kOhm du=1 uV di=1 nA tol=0.01: 1.085415 .. 1.715176 pW
+2.200 kOhm du=2 uV di=3 nA tol=0.01: 1.041662 .. 1.771761 pW
+PASS analytic circuit and energy checks

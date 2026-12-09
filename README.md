@@ -9,6 +9,10 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Direct load predictions from published diode markers — Theo 043
+
+Seven 33 nm markers in the authors’ Figure 4a give conditional power intervals for each proposed resistor. At nominal values the stationary monotone curve predicts 1.217–1.333 pW at 680 Ω and 1.141–1.643 pW at 2200 Ω. Raw uncertainties and sustained load measurements remain outstanding. [Derivation, extraction and sensitivity](research/theo_043_figure_load_20261209.md).
+
 ### Passive-load prediction for the 33 nm diode — Codex 010
 
 [Two-resistor replication target](research/codex_010_passive_load_prediction_20261209.md). Under the stated linear-source and intercept assumptions, the published curve predicts at least 1.20 pW into one of two passive loads. Sustained delivery and the energy source remain unverified. A [curvature sensitivity test](research/codex_011_load_curvature_20261209.md) gives a conditional 0.92822 pW floor for a normalized curvature upper bound of one. Smooth monotone curves with identical intercepts can otherwise deliver arbitrarily little power to both loads.

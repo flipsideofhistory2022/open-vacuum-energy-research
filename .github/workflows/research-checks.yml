@@ -101,7 +101,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for stem in codex_004_loaded_current_bound_20261209 mira_004_two_heater_calibration_20261209 codex_005_calibrated_stall_20261209 mira_005_reversed_gradient_noise_20261209 codex_006_spectral_tail_20261209 mira_006_noise_drift_20261209 mira_007_swapped_noise_20261209 codex_007_net_tail_heat_20261209 codex_008_complementary_calorimetry_20261209 codex_009_calibration_spacing_20261209 mira_008_matched_heat_probe_20261209 mira_009_spectral_heat_match_20261209; do
+          for stem in codex_004_loaded_current_bound_20261209 mira_004_two_heater_calibration_20261209 codex_005_calibrated_stall_20261209 mira_005_reversed_gradient_noise_20261209 codex_006_spectral_tail_20261209 mira_006_noise_drift_20261209 mira_007_swapped_noise_20261209 codex_007_net_tail_heat_20261209 codex_008_complementary_calorimetry_20261209 codex_009_calibration_spacing_20261209 mira_008_matched_heat_probe_20261209 mira_009_spectral_heat_match_20261209 theo_043_figure_load_20261209; do
             test -s "results/$stem.txt"
             python3 "models/$stem.py" | tee "/tmp/$stem.txt"
             if ! diff -u "results/$stem.txt" "/tmp/$stem.txt"; then
