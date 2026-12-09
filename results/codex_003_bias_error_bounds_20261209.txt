@@ -1,0 +1,14 @@
+mV triplet | leak | lower | upper | error reaching infinite-r shape (eV/s)
+(-40, 0, 40) 0.1 0.081453007 0.11886699 0.0001169206
+(-40, 0, 40) 1 0.93457762 1.068318 4.6186793e-05
+(-40, 0, 40) 10 1.4807352 inf 4.187929e-07
+  nonnegative heat fits: [(5, True), (9, True), (10, True), (11, False), (20, False), (1000, False)]
+  witness: |error|=4.18787841e-07 -> r=1000000.1053
+(-40, 15, 40) 0.1 0.086276698 0.1139059 0.00015131091
+(-40, 15, 40) 1 0.95014252 1.0515774 5.8975121e-05
+(-40, 15, 40) 10 2.1228725 inf 5.2215494e-07
+  nonnegative heat fits: [(5, True), (9, True), (10, True), (11, False), (20, False), (1000, False)]
+  witness: |error|=5.22148681e-07 -> r=999999.9123
+grid: 680 triplets; best threshold 5.22154942e-07 at (-40, 15, 40)
+triplets unbounded at r=10: 680
+PASS: interval inclusion, explicit interior witnesses and exhaustive grid
