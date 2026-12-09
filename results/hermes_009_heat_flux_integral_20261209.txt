@@ -1,0 +1,2 @@
+Actual JS execution on manually transcribed 144 heat-flux values from retrieved published CSV (not execution of file-reading wrapper):
+{"n":144,"negative":143,"min":-85.1,"max":0.8,"duration_h":23.833333333333332,"integral_Wh_m2":-1187.9000000000003,"mean_W_m2":-49.84195804195806,"first6h_Wh_m2":-382.4416666666667}
