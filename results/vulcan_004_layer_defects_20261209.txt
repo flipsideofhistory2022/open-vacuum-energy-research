@@ -1,0 +1,16 @@
+VULCAN-004 | ideal parallel patches, empirical cross-material lead q=40 (NOT measured Ni/Pd)
+missing layers | relative local G | max area fraction for <=10% G increase | area fraction for 50% total current | area fraction for 50x total G
+1.0000000 | 40.000000 | 0.0025641026 | 0.024390244 | 1.2564103
+2.0000000 | 1600.0000 | 0.000062539087 | 0.00062460962 | 0.030644153
+3.0000000 | 64000.000 | 0.0000015625244 | 0.000015624756 | 0.00076563696
+G target S | R ohm | RA ohm um2 at nominal .02 um2
+0.0010000000 | 1000.0000 | 20.000000
+0.000020000000 | 50000.000 | 1000.0000
+Hypothetical ALD thickness increment .117 nm; mphi | conductance ratio for one cycle difference
+0.040000000 | 1.2709494
+0.10000000 | 1.4609699
+0.25000000 | 1.8210450
+0.50000000 | 2.3342590
+1.0000000 | 3.3162051
+2.0000000 | 5.4487653
+PASS 30003 algebra checks (not independent physical validation).
