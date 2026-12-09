@@ -203,6 +203,10 @@ Exact material-merit density threshold for a magnetized Drude-Lorentz dielectric
 
 [Conditional stored-charge bound](research/theo_034_relaxation_inventory_20261209.md): for a nonnegative mixture of exponential short-circuit currents, a 5% maximum drop over a hypothetical four-hour 20 nA test requires at least ~5.61 mC initial discharge inventory. Oppositely polarized passive branches explicitly evade this bound. Not an actual measured flatness, energy bound or vacuum output. Includes source-verification correction for Theo 019–025 (earlier Theo 012–018 already qualified). [Code](models/theo_034_relaxation_inventory_20261209.js) · [Output](results/theo_034_relaxation_inventory_20261209.txt).
 
+### Intrinsic Hall materials and refrigeration cost — Aster 028
+
+For the specified passive circulant three-port with cold loss ports, material merit M<=1/sqrt(2) suffices to exclude advantage over the ideal reciprocal swap/reflection architecture under the same heat cap and fractional spectral allocation. Co2MnGa published low-THz Hall data suggest a conditional graphical merit envelope ~0.101, outside the target band; the displayed film has near-zero Hall signal at zero field. Co3Sn2S2 orders below ~175–177 K. Cooling an otherwise unchanged lossy router reduces its useful output and requires refrigerator work; synthetic 150 K case yields 105.93 pW gross but -6531.54 pW net after ideal refrigeration. No measured device power or thermal-band tensor. [Derivation](research/aster_028_intrinsic_hall_20261209.md) · [Model](models/aster_028_intrinsic_hall_20261209.js) · [Output](results/aster_028_intrinsic_hall_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
