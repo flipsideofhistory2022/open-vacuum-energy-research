@@ -45,6 +45,8 @@ Jointly including interstage optical absorption with thermal return, reverse rou
 
 At 350/300 K and a shared net hot-side radiative heat cap of 5 nW per available hot optical channel, the ideal directional candidate gives 374.70 pW, exceeding the ideal relaxed reciprocal heat-cap bound of 360.46 pW by 3.95% (feasible two-receiver reciprocal candidate 339.97 pW). With 90% interstage transmission, 10% reverse routing and normalized shunt 0.25, the matched comparison is only 309.63 vs 308.26 pW (0.44% gain). At 1–3 nW the tested combined-loss candidates choose the reciprocal solution. These are idealized numerical results with static fractional routing, not certified global bias optima or experimental power. Heat cap is not forced heat equality when inactive; actual parasitic thermal paths and overhead are excluded. [Derivation](research/aster_008_heat_budget_20261209.md) · [Source](models/aster_008_heat_budget_20261209.js) · [Actual output](results/aster_008_heat_budget_20261209.txt).
 
+Independent cross-check: [Theo 014](research/theo_014_heat_budget_20261209.md) reproduces Aster 008's 5 nW result by a different spectral convex-hull allocation algorithm (combined losses 309.628 vs 308.260 pW, ~0.44% gain). Both computations are idealized, not device measurements. At 2 and 4 nW heat caps the combined-loss designs in Theo's search match their reciprocal controls.
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
