@@ -1,0 +1,21 @@
+ASTER-II-020: real digitized TEP curves, modeled p/n pairs; T=310K D=20K L=0.001m; rt=0.001 m2K/W.
+rows 14717, eligible 125
+HOLD sample12; full coverage false; p=64 n=60 pairs=3840
+p id | n id | p composition | n composition | p DOI | n DOI | equal P | optimized P W/m2 | p area fraction | Qmean W/m2 | ideal eta % | contact-free P same f
+34 | 264 | Bi0.4Sb1.6Te3 | BiSbTe + GeTe(nano) | 10.1063/1.3427427 | 10.1109/ICT.2007.4569410 | 66.232670 | 69.427211 | 0.634634 | 10812.330144 | 0.640057 | 348.088401
+34 | 38 | Bi0.4Sb1.6Te3 | Bi2Te2.79Se0.21 | 10.1063/1.3427427 | 10.1002/aenm.201500411 | 65.647244 | 68.292433 | 0.623532 | 11246.971195 | 0.605369 | 378.699983
+34 | 67 | Bi0.4Sb1.6Te3 | Cu0.01Bi2Te2.7Se0.3 | 10.1063/1.3427427 | 10.1088/0957-4484/24/28/285702 | 60.725601 | 66.793312 | 0.685535 | 11628.040480 | 0.572771 | 406.023860
+34 | 260 | Bi0.4Sb1.6Te3 | K0.06Bi2Te3.18 | 10.1063/1.3427427 | 10.1021/jacs.6b09222 | 60.850350 | 65.049043 | 0.656470 | 11417.402747 | 0.568118 | 373.873969
+34 | 14 | Bi0.4Sb1.6Te3 | Cu0.01Bi2Te2.7Se0.3 | 10.1063/1.3427427 | 10.1002/aenm.201100149 | 62.084392 | 64.354640 | 0.616146 | 11150.280907 | 0.575496 | 346.283457
+median area-optimization gain 1.142012; max 13.135618
+winner includes full-coverage curves: false/true; globally best equal pair 34/264 P=66.232670
+HOLD sample12; full coverage true; p=23 n=24 pairs=552
+p id | n id | p composition | n composition | p DOI | n DOI | equal P | optimized P W/m2 | p area fraction | Qmean W/m2 | ideal eta % | contact-free P same f
+19 | 264 | BiSbTe alloy | BiSbTe + GeTe(nano) | 10.1126/science.1156446 | 10.1109/ICT.2007.4569410 | 59.090970 | 59.123856 | 0.514930 | 11893.372951 | 0.495883 | 379.253724
+63 | 38 | Bi 0.42Sb1.51Te3.05Se0.02 | Bi2Te2.79Se0.21 | 10.1016/j.jallcom.2013.03.062 | 10.1002/aenm.201500411 | 54.333400 | 58.690833 | 0.667932 | 11465.013448 | 0.510606 | 337.615439
+63 | 264 | Bi 0.42Sb1.51Te3.05Se0.02 | BiSbTe + GeTe(nano) | 10.1016/j.jallcom.2013.03.062 | 10.1109/ICT.2007.4569410 | 53.833016 | 58.639111 | 0.680110 | 11098.052908 | 0.526981 | 308.869849
+19 | 38 | BiSbTe alloy | Bi2Te2.79Se0.21 | 10.1126/science.1156446 | 10.1002/aenm.201500411 | 58.512025 | 58.513081 | 0.502702 | 12322.109386 | 0.473738 | 420.505515
+63 | 67 | Bi 0.42Sb1.51Te3.05Se0.02 | Cu0.01Bi2Te2.7Se0.3 | 10.1016/j.jallcom.2013.03.062 | 10.1088/0957-4484/24/28/285702 | 49.591200 | 57.550527 | 0.724075 | 11815.304963 | 0.485901 | 360.782495
+median area-optimization gain 1.160210; max 8.175783
+winner includes full-coverage curves: true/true; globally best equal pair 19/264 P=59.090970
+PASS 1000 randomized geometry optimum, contact-free analytic ratio, load/heat balance and Carnot checks.
