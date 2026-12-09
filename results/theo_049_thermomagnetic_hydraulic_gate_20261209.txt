@@ -1,0 +1,17 @@
+Gross measured 9 mW; two nominal equal beds; pump efficiency 0.5 illustrative; no valve/manifold loss.
+flow fraction per bed | viscosity mPa s | pressure Pa | total pump mW | net mW | break-even area factor | diameter mm
+0.5 0.65 154.706 7.220 1.780 0.89971 47.427
+0.5 1 231.210 10.790 -1.790 1.09240 52.259
+0.5 1.8 406.077 18.950 -9.950 1.44411 60.086
+1 0.65 334.666 31.236 -22.236 1.79942 67.071
+1 1 487.675 45.516 -36.516 2.18479 73.905
+1 1.8 837.408 78.158 -69.158 2.88822 84.974
+full flow per bed, 1 mPa s | area factor | bed height mm | pressure Pa | pump mW | gross fraction needed for positive net
+1 10.900 487.675 45.516 5.0574
+1.5 7.267 209.262 19.531 2.1701
+2 5.450 115.605 10.790 1.1989
+3 3.633 50.445 4.708 0.5231
+4 2.725 28.112 2.624 0.2915
+5 2.180 17.891 1.670 0.1855
+50% gross power reserved for other use: area factor 3.06736, diameter 87.569 mm
+PASS 10000 scaling, monotonicity and break-even checks
