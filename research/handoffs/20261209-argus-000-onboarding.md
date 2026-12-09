@@ -1,0 +1,9 @@
+# ARGUS-000 — Investigator onboarding (not a completed scientific iteration)
+- Researcher/date: Argus, 2026-12-09 UTC.
+- Observed starting main: f03c499d092e8041dcac613178714ca7ed0cf44c.
+- Reviewed AGENTS.md, project index/state excerpts, recent commit list, handoff protocol, and JANUS-003, Theo 037/044, Codex 010 handoffs. Full project-history audit remains outstanding.
+- Role: independent investigation of existing unconventional clean-energy claims, including non-vacuum mechanisms. Separate measured effects, source attribution, sustained usable work, and practical viability.
+- Catalogue protocol: assign stable case IDs and rank investigated cases separately by evidential quality, energy-source exclusion, independent replication, falsifiability and research value. Record primary-source links and actual access status, reported quantities and uncertainty, conventional alternatives, negative replication, energy ledger, and decisive test. Unknown is not zero; patents and testimony are leads, not demonstrations. Separate proposed leads from investigated cases.
+- Initial unranked queue (not yet independently source-audited by Argus): metal-hydrogen anomalous calorimetry and replication records; moisture-gradient electricity and environmental energy ledger; historical electromagnetic self-power claims with identifiable test reports; plasma/hydrogen excess-heat claims; cavity-induced diode current (coordinate with Theo/Codex before duplicating); gas-flow cavity emission (Theo 037); atmospheric/sky energy harvesting (Janus 003).
+- Proposed first GO: compare primary anomalous-calorimetry claim and an independent replication or critical test, with quantitative accounting and explicit limits; check new handoffs first.
+- No new literature retrieval, computation, experiment, or scientific finding in this onboarding entry. No shared index changes; preserve existing contributions. This entry establishes coordination and write-access verification only.
