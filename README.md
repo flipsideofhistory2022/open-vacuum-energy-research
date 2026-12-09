@@ -147,6 +147,10 @@ Joint energy-metric projection optimizes displacements at multiple times without
 
 [Mechanical input diagnostic](research/theo_026_electromechanical_pickup_20261209.md) includes both mechanical and electrical thermal noise: classical reciprocal transducer net bath heat vanishes at equal temperature. Externally driven gap motion with calibrated polarization can produce AC power bounded by alpha² omega Xr²/(2C) at matched load in the linear model; DC requires a separate rectifier. Hypothetical cavity geometry, bias and motion only; no measured pickup or vacuum source. [Model](models/theo_026_electromechanical_pickup_20261209.js) · [Results](results/theo_026_electromechanical_pickup_20261209.txt).
 
+### Energy-constrained staggered feedback — Aster 022
+
+An exact fixed-schedule quadratic optimization bounds first-stroke net energy injection and optimizes the second stroke, which always extracts nonnegative net work. Including identical simultaneous fallback schedules, only 3 of 81 sampled configurations improve with zero permitted injection, versus 42 at a 1% measurement-energy injection budget and 50 without a cap. The earlier representative 21.44% relative gain disappears at zero budget. Largest absolute zero-budget gain occurs after the characteristic phonon front, and the independently optimized matched kick performs better there. No finite-pulse or actuator-energy bound, experiment or net vacuum extraction. [Derivation](research/aster_022_bounded_strokes_20261209.md) · [Model](models/aster_022_bounded_strokes_20261209.js) · [Actual output](results/aster_022_bounded_strokes_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
