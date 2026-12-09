@@ -1,0 +1,2 @@
+const f=()=>{const F=96485.33212,M=18.01528,days=86400;return [[5,10.6,7.2],[10,25.5,8.57],[20,59.5,11.4],[40,134.5,8.41],[3.1,8.58,2.66]].map(([I,p,e])=>{const g=1.48*I,r=e/g,water=I*days*M/(2*F);const heat=p-g+e,exported=g-e;if(r>1||Math.abs(heat+exported-p)>1e-10)throw Error("ledger");return {mean_A:I,input_W:p,apparent_excess_W:e,max_recomb_W:g,required_fraction:r,heat_W:heat,remaining_gas_W:exported,water_consumed_g_day:water*(1-r),water_if_no_recomb_g_day:water,water_resolution_g_day_for_10pct_excess:water*r*.1}})};
+console.log(JSON.stringify(f(),null,2));
