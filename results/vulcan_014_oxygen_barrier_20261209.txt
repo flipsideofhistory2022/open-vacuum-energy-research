@@ -1,0 +1,18 @@
+VULCAN-014 | Buntinx 2014 Table 4 means, projected equal exposed wall area 10 cm2, not TREC measurements
+O2 volume assumed STP 22414 cm3/mol; oxygen partial pressure difference .209 atm; 23 C, 50%/90% RH source conditions
+material | sheet OTR | 50 mm tray OTR | factor | sheet 1d % reference charge | tray 1d % | sheet 30d % | tray 30d %
+PP 403um | 149.200000 | 234.000000 | 1.568365 | 129.693045 | 203.405983 | 3890.791359 | 6102.179477
+APET/PE 648um | 4.700000 | 9.300000 | 1.978723 | 4.085505 | 8.084084 | 122.565143 | 242.522518
+PP/EVOH/PP 789um | 0.520000 | 1.400000 | 2.692308 | 0.452013 | 1.216959 | 13.560399 | 36.508766
+PS/EVOH/PE 817um | 0.480000 | 1.220000 | 2.541667 | 0.417243 | 1.060493 | 12.517291 | 31.814782
+PA/EVOH/PA/PE 164um | 0.690000 | 1.220000 | 1.768116 | 0.599787 | 1.060493 | 17.993606 | 31.814782
+Allowed normalized OTR for cumulative 1% of ONE 0.414 C reference leg, entire budget allocated to walls only
+0.08333333 | 13.80490369
+1.00000000 | 1.15040864
+7.00000000 | 0.16434409
+30.00000000 | 0.03834695
+area m2 | 30d OTR allowance
+0.0001 | 0.3834695470276712
+0.001 | 0.038346954702767125
+0.01 | 0.003834695470276712
+PASS 10000 budget inversion checks; no actual chamber or seal tested.
