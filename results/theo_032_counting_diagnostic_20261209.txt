@@ -1,0 +1,12 @@
+Theo 032: conditional independent bidirectional electron tunnelling, synthetic scales from Theo 030 approximate graphical midpoint. No measured noise.
+G_S=0.0010547945205479452 I_A=7.7e-8 T_K=300 equivalent_V=0.000073
+thermal_PSD_A2_per_Hz=1.7475612e-23 sqrt_PSD_A_per_sqrtHz=4.1803841928703154e-12 rate_sum_per_s=340394002264573.06 rate_diff_per_s=480596198733.47876 relative_PSD_shift=6.64471149436352e-7
+bin_s mean_total_events mean_net_events ideal_5SE_elapsed_s ideal_hours with_equal_Gaussian_variance_hours
+1.000000000e-12 3.403940023e+2 4.805961987e-1 2.572684338e-2 7.146345382e-6 5.698257123e-5
+1.000000000e-11 3.403940023e+3 4.805961987e+0 2.562522203e+0 7.118117231e-4 5.692612511e-3
+1.000000000e-10 3.403940023e+4 4.805961987e+1 2.561506318e+2 7.115295328e-2 5.692048141e-1
+1.000000000e-9 3.403940023e+5 4.805961987e+2 2.561404733e+4 7.115013146e+0 5.691991705e+1
+1.000000000e-8 3.403940023e+6 4.805961987e+3 2.561394574e+6 7.114984928e+2 5.691986061e+3
+1.000000000e-7 3.403940023e+7 4.805961987e+4 2.561393558e+8 7.114982106e+4 5.691985497e+5
+1.000000000e-6 3.403940023e+8 4.805961987e+5 2.561393457e+10 7.114981824e+6 5.691985441e+7
+PASS 16 independently enumerated Poisson moment cases, 84 detailed-balance and work checks. Timing estimates asymptotic and optimistic; no measured bandwidth or amplifier model.

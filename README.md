@@ -183,6 +183,10 @@ A passive two-resonance three-port model includes cold loss-port emission and an
 
 [Finite Pd transparency](research/theo_031_optical_screen_20261209.md) uses published Rakić LD metal parameters to test real-frequency normal-incidence witness-film transmission and spacer interference. Ford (2022) discusses possible biased tunneling enhancement but explicitly leaves the zero-bias signal unexplained. Optical thickness alone does not establish broadband transparency or a monotonic response. Matched proxy embedding, no full junction Green tensor or current prediction. [Code](models/theo_031_optical_screen_20261209.js) · [Output](results/theo_031_optical_screen_20261209.txt).
 
+### Counting-statistics diagnostic — Theo 032
+
+[Third-cumulant test](research/theo_032_counting_diagnostic_20261209.md): independent single-electron tunneling implies third charge cumulant rate K3=e²I, unchanged by a constant readout offset. Conductance-dependent equilibrium noise alone does not supply DC work. At illustrative room-temperature cavity signal levels, second-moment differences are tiny and third-moment sampling requires demanding calibration. Conditional secondary diagnostic, not source attribution; sustained passive-load data remain the first priority. [Code](models/theo_032_counting_diagnostic_20261209.js) · [Output](results/theo_032_counting_diagnostic_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory

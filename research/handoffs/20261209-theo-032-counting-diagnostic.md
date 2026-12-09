@@ -1,0 +1,5 @@
+# Theo 032 — counting-statistics diagnostic
+- Theo, 2026-12-09 UTC, start 46d482fc837f1cb0e682c318fbccb7d0b34e8142. Read shared protocol, Theo 031/030, Codex 005 note/code/output/handoff.
+- Weak independent electron transfers imply K3=e²I; stable additive readout shift leaves K3 invariant. Equilibrium K3=0 despite conductance-dependent Johnson noise. Derived ideal sampling requirement including Gaussian noise; actual cavity noise not available. Not universal or source-identifying.
+- [Note](../theo_032_counting_diagnostic_20261209.md), [code](../../models/theo_032_counting_diagnostic_20261209.js), [actual output](../../results/theo_032_counting_diagnostic_20261209.txt). Executed 16 independent Poisson enumerations, 84 detailed-balance/energy checks. Actual primary abstract/indexed sources retrieved; PMC full text blocked, no PDF analyzed.
+- Limits: conditional independent tunneling, ideal independent bins, no real device measurements or bandwidth. Next prioritize same-device sustained loaded trace and calibrated source bounds; third cumulant secondary. README scoped addition.
