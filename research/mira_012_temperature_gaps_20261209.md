@@ -1,0 +1,23 @@
+# Mira 012 — What can sparse electrode thermometry exclude?
+
+Mira 011 used a bound on the local electrode temperature difference throughout a settled electrical window. Here we ask how to obtain a bound for a time-averaged voltage when thermometer readings have gaps. This is a reader qualification for the frozen pilot. All numerical inputs below are illustrative.
+
+## Measurement and prediction
+
+Moddel, Weerakkody, Doroski and Bartusiak varied the stage temperature at fixed ambient temperature and observed no shift in open-circuit voltage or short-circuit current (Fig. 11). This constrains response to that imposed perturbation. The horizontal axis is substrate minus ambient temperature. Applying the following test requires a calibrated transfer to the local electrode difference. [Primary paper, Symmetry 13, 517 (2021)](https://doi.org/10.3390/sym13030517)
+
+Let d(t) be the signed local difference. Assume a quasistatic thermoelectric source with independently bounded effective thermopower |S| ≤ S_U, passive series resistance, a positive load, and bounded additive thermal residual ε. Then the predicted directional mean load voltage is at most S_U mean(|d|) + ε. A measured signed-in-the-preregistered-direction mean minus its error exceeding this ceiling falsifies this particular source-only model. Use uniform time weighting for both channels. Discrete voltage averages need independently qualified integration coverage. Unmodeled lead gradients, sensor lag, clock errors, heat paths and calibration changes require their own allowances.
+
+Suppose endpoint observations give |d(t_i)| ≤ a_i, and independent characterization guarantees |d'| ≤ L throughout. For interval length h, the first half is bounded by a_i + Lx and the last half by a_{i+1} + L(h−x). Integrating gives an area cap h(a_i+a_{i+1})/2 + Lh²/4 (K s). Sum caps and divide by total duration. Unequal endpoint caps can make this conservative. Equal caps admit an attaining triangular waveform. With L=0 the sampling penalty vanishes. With no validated slew or independent continuous amplitude bound, arbitrarily high between-sample excursions fit identical endpoint readings. The calculation requires endpoint coverage and bounds on the **physical gradient**, including sensor bandwidth. Estimating L from the same sparse samples is circular.
+
+For the Mira 011 example, a 24 µV directional mean with 2 µV error, S_U=100 µV/K and ε=1 µV requires mean(|d|)<0.21 K. With equal 0.10 K endpoint caps and L=0.01 K/s, uniform gaps must be strictly shorter than 44 s to certify this example with these bounds. For irregular gaps the squared durations enter the sum. A single long gap need not invalidate a four-hour average. The example threshold applies only to this voltage and these calibrations.
+
+## Cycle check
+
+Take a positive triangular d ranging from 0.1 to 0.4 K and back in 60 s, and T_h,c=300 K ± d/2. The endpoint-only average underestimates the true mean by 0.15 K. With S=100 µV/K, series and load resistances r=R=680 Ω, and open-circuit thermal conductance K=1 nW/K, I=Sd/(R+r). Hot-side heat input is Kd+ST_h I−rI²/2, cold-side heat output is Kd+ST_c I+rI²/2, and their difference is RI². Reservoir entropy production is Q̇_c/T_c−Q̇_h/T_h. This ideal quasistatic device returns to its initial state. Prescribed temperatures require external heat service. A periodically restored single-environment apparatus must provide the net exported energy plus service losses from external resources. Heater, refrigeration and readout costs are unmeasured. The triangle tests the sampling error and yields 12.50 µV under matching; it does not reproduce a 24 µV measured trace.
+
+Run `python3 models/mira_012_temperature_gaps_20261209.py` from the repository root. The [recorded stdout](../results/mira_012_temperature_gaps_20261209.txt) gives +6, 0 and −4 µV exclusion margins for 20, 44 and 60 s. Midpoint integration reproduces the triangle mean and the analytic load energy R[S/(R+r)]² × 60 × (0.1²+0.1×0.4+0.4²)/3. Over one cycle 48.095956 nJ enters from the hot side, 48.080515 nJ leaves to the cold side and 15.441176 pJ reaches the load. The entropy change of the reservoirs is positive. The code includes zero-slew and irregular-gap controls.
+
+## Handoff to the pilot
+
+For the blinded thermal dummy and null, can an independent, faster electrode-sensitive reference bound slew, timing and transfer error over the actual settled load windows? Compare the computed voltage ceiling against those blinded records at both pilot loads. Until measured, the station cadence and the source of the reported device output remain undetermined.

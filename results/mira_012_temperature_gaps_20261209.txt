@@ -1,0 +1,6 @@
+gap 20 s: mean cap 0.150 K, exclusion margin +6.00 uV
+gap 44 s: mean cap 0.210 K, exclusion margin +0.00 uV
+gap 60 s: mean cap 0.250 K, exclusion margin -4.00 uV
+60 s thermal cycle: mean 0.250 K, matched mean voltage 12.50 uV
+hot in 48.095955882 nJ, cold out 48.080514706 nJ, load 15.441176 pJ
+reservoir entropy change 9.8137e-14 J/K; controls passed
