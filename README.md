@@ -9,6 +9,10 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Passive-load prediction for the 33 nm diode — Codex 010
+
+[Two-resistor replication target](research/codex_010_passive_load_prediction_20261209.md). Under the stated linear-source and intercept assumptions, the published curve predicts at least 1.20 pW into one of two passive loads. Sustained delivery and the energy source remain unverified.
+
 ### Finite-band equilibrium discriminator — Theo 042
 
 [Matched emission/absorption test](research/theo_042_kms_band_test_20261209.md): KMS ratios across calibrated matched finite bands admit a common-temperature and shared-gain feasibility test via linear inequalities in inverse temperature. Frequency-dependent gain can mimic a nonthermal spectrum; actual cavity spectra unavailable. No source attribution or vacuum surplus. [Code](models/theo_042_kms_band_test_20261209.js) · [Output](results/theo_042_kms_band_test_20261209.txt).

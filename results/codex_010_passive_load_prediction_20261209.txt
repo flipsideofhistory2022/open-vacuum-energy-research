@@ -1,0 +1,8 @@
+conditional resistance range 345.600 to 4166.667 ohm
+R=345.600 ohm: guaranteed best-load fraction 0.890775
+R=1223.050 ohm: guaranteed best-load fraction 0.915919
+R=4166.667 ohm: guaranteed best-load fraction 0.901756
+two-load power floor 1.202546 pW
+if winning load is 680 ohm: voltage magnitude >= 28.453 uV
+if winning load is 2200 ohm: voltage magnitude >= 51.178 uV
+PASS: 20001 source resistances, direct load-line and electrical energy balance
