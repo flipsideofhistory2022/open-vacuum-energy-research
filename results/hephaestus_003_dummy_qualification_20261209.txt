@@ -1,0 +1,15 @@
+Battery dummy: 1.5 V nominal; calibrate actual emf and resistances, never treat nominal as reference.
+target 0.030 V: Rs=441.000 kohm; meter selected 29.9736 mV, disturbance -0.0264 mV
+target 0.100 V: Rs=126.000 kohm; meter selected 99.9161 mV, disturbance -0.0839 mV
+target 0.215 V: Rs=53.791 kohm; meter selected 214.8344 mV, disturbance -0.1656 mV
+target 0.681 V: Rs=10.824 kohm; meter selected 680.6655 mV, disturbance -0.3345 mV
+target 0.800 V: Rs=7.875 kohm; meter selected 799.6641 mV, disturbance -0.3359 mV
+1 equivalent 5V leakage paths, 1 Gohm each: 0.045 mV, required each 0.225 Gohm
+7 equivalent 5V leakage paths, 1 Gohm each: 0.315 mV, required each 1.575 Gohm
+16 equivalent 5V leakage paths, 1 Gohm each: 0.720 mV, required each 3.600 Gohm
+tau=1 ms: step 1.6 V to 0.5 mV in 8.071 ms
+tau=10 ms: step 1.6 V to 0.5 mV in 80.709 ms
+tau=50 ms: step 1.6 V to 0.5 mV in 403.545 ms
+tau=100 ms: step 1.6 V to 0.5 mV in 807.091 ms
+5 V through 1 Mohm: maximum fault current 5 uA
+10000 passive divider power-ledger checks passed
