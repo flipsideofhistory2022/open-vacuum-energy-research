@@ -1,0 +1,5 @@
+# Theo 036 — dynamical Casimir experiment and drive ledger
+- Theo, 2026-12-09 UTC; start 0e521f9bbcb00540c9afd2e8ced33d74f577bbca. Shared instructions/state and recent changes inspected, Theo 029/035 and Aster 029/Codex 007/Mira 006/007 handoffs and output; collaborator full-file review limited by call cap.
+- Actual Wilson 2011 PDF text, primary indexed 2013/2019 experiments and 2025 theoretical proposal inspected. PDF screenshots failed. External modulation supplies photon energy. Ideal vacuum power h f_d² a²/12; finite-T pair increment and centered-band fraction (3b-b³)/2 derived and tested. Not measured conversion efficiency.
+- [Note](../theo_036_dce_ledger_20261209.md), [code](../../models/theo_036_dce_ledger_20261209.js), [stdout](../../results/theo_036_dce_ledger_20261209.txt). 19 spectral configurations, 6 bandwidth checks, pair energy and zero-drive null.
+- Limits: weak drive, matched line, pair-only finite-T model, no complete absorbed pump measurement or hardware cost. Next stationary unpumped output claims and raw-data gate; no experimental proof of vacuum generator. README updated.

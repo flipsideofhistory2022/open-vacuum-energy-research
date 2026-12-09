@@ -9,6 +9,12 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Dynamical Casimir radiation — Theo 036
+
+[Experimental evidence and pair ledger](research/theo_036_dce_ledger_20261209.md): actual photon generation and correlations demonstrated in externally driven systems. Ideal matched-line vacuum-seeded power h f_d² a²/12; thermal stimulation adds drive work, not equilibrium vacuum surplus. At illustrative 10 GHz and a=.25, ~0.345 fW gross radiation, not measured efficiency. [Code](models/theo_036_dce_ledger_20261209.js) · [Output](results/theo_036_dce_ledger_20261209.txt).
+
+
+
 ### Static mechanical stress screen — Theo 035
 
 [Uniform compression sensitivity](research/theo_035_stress_screen_20261209.md) checks the original Fig. 3 caption's 50-fold conductance comparison and evaluates an ideal-vacuum pressure scale with illustrative rectangular-barrier compression. Required stress sensitivity can be tested on the same device; actual solid-stack stress and material response unknown. Static conductance is not net work. [Code](models/theo_035_stress_screen_20261209.js) · [Output](results/theo_035_stress_screen_20261209.txt).
