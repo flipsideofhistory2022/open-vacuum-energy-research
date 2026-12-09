@@ -1,0 +1,16 @@
+930 K approximate published endpoints: P_F=2 uW Q_F=72 uW P_N=14.8 uW Q_N=1000 uW
+power ratio=7.4, calculated heat ratio=13.88888888888889
+radiative efficiency F=2.7777777777777777% N=1.48%
+additional heat conversion=1.3793103448275863%
+equal heat FF power at Q_N=27.777777777777775 uW, N/FF=0.5328
+FF area factor needed at Q_N=13.88888888888889
+heat budget uW=36, fixed replicated footprint output uW=1, area-unconstrained FF uW=1
+heat budget uW=72, fixed replicated footprint output uW=2, area-unconstrained FF uW=2
+heat budget uW=100, fixed replicated footprint output uW=2.386206896551724, area-unconstrained FF uW=2.7777777777777777
+heat budget uW=250, fixed replicated footprint output uW=4.455172413793104, area-unconstrained FF uW=6.944444444444444
+heat budget uW=500, fixed replicated footprint output uW=7.903448275862069, area-unconstrained FF uW=13.888888888888888
+heat budget uW=750, fixed replicated footprint output uW=11.351724137931036, area-unconstrained FF uW=20.833333333333332
+heat budget uW=1000, fixed replicated footprint output uW=14.8, area-unconstrained FF uW=27.777777777777775
+heat budget uW=1200, fixed replicated footprint output uW=14.8, area-unconstrained FF uW=33.33333333333333
+initial heater input FF uW=411800, FF P/heater percent=0.00048567265662943174
+10000 seeded feasible-allocation and frontier-attainment checks passed.
