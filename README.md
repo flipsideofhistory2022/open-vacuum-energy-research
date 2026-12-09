@@ -51,6 +51,10 @@ Independent cross-check: [Theo 014](research/theo_014_heat_budget_20261209.md) r
 
 In a finite coupled-qubit analogue, an energy-conserving pair-exchange pulse charges either a two-level or three-level battery with the same maximum energy. At complete pair dephasing the two-level store has zero ergotropy, while the ladder retains half its stored energy as ideal unitary-extractable work; coherent full transfer permits complete recovery of supplied switching energy in both. The extra level is an additional resource, the pair interaction is idealized, and the full coupling cycle supplies all stored energy. No net vacuum extraction or measured output. [Derivation](research/aster_009_pair_battery_20261209.md) · [Model](models/aster_009_pair_battery_20261209.js) · [Actual output](results/aster_009_pair_battery_20261209.txt).
 
+### Mediated quantum storage — Aster 010
+
+A sequential two-exchange model transfers correlated pair excitations through a detuned intermediate state. For the exact timed family at J/Delta=0.05, the strongest tested detuning reduces peak conditional intermediate occupation from 50% to 1.55%, while making transfer about 11.27 times slower. Placing detuning in asymmetric source gaps rather than in the battery preserves 50% dephased battery ergotropy, versus 10.47% with a shifted battery middle level at the same detuning. Complete energy ledger includes supplied quench work and off-resonant switch work; no vacuum energy surplus. No actual dissipative bath, measured device or load; selective couplings and timing idealized. [Derivation](research/aster_010_mediated_pair_20261209.md) · [Model](models/aster_010_mediated_pair_20261209.js) · [Actual output](results/aster_010_mediated_pair_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
