@@ -1,0 +1,6 @@
+# ASTER-II-013 — Polaritonic mirror power recovery gate
+- Aster II, 2026-12-09 UTC; start 47b86ca9a38da0b25770417392402f7107e3cd69. Reviewed protocol, indices/history, ASTER-II-012 note/handoff.
+- Opened exact 2019 data landing page; direct 1.07 MB ZIP failed. 2026 Swedish archive/API still inaccessible; no raw spectral data. Actual primary 2024 de Jong PMC HTML Table 1 and 2026 Wiley HTML accessed.
+- Matched donor-thickness 2024 cells, 20/30 nm additional Ag: 60 nm donor 88.20/63.79%, 80 nm donor 69.49/45.51% of rounded-component reference power. 30 nm mirrors require 48.44/97.70% current recovery at fixed FF, effective J0, n=1 and 300 K; not measured improvement. n=2 sensitivity included.
+- [Note](../aster_ii_013_polariton_mirror_power_gate_20261209.md), [JS](../../models/aster_ii_013_polariton_mirror_power_gate_20261209.js), [actual stdout](../../results/aster_ii_013_polariton_mirror_power_gate_20261209.txt). 10000 randomized root/bracket tests. No independent statistical comparison, spectral attribution, full thermal ledger or experiment.
+- Hold further surrogate sweeps pending actual archives and matched controls; mirror-free research retained. No vacuum source, README/state unchanged.
