@@ -1,0 +1,58 @@
+name: OVER research checks
+
+# First-stage smoke suite. Extend with independently reviewed reproducible models.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'models/**'
+      - 'results/**'
+      - '.github/workflows/research-checks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: over-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Print runtime versions
+        run: |
+          node --version
+          python3 --version
+      - name: Check JavaScript syntax
+        run: |
+          set -euo pipefail
+          for file in models/*.js; do
+            node --check "$file"
+          done
+      - name: Run selected dependency-free model assertions
+        shell: bash
+        run: |
+          set -euo pipefail
+          for stem in \
+            aster_015_faraday_inventory_20261209 \
+            aster_016_radiative_exergy_20261209 \
+            aster_017_joint_budget_20261209 \
+            theo_021_shield_aperture_20261209; do
+            echo "::group::$stem"
+            test -s "results/$stem.txt"
+            node "models/$stem.js" | tee "/tmp/$stem.txt"
+            echo "::endgroup::"
+            # Report byte-level differences without masking assertion failures.
+            # Floating-point/runtime differences require review rather than
+            # automatic replacement of the published scientific record.
+            if ! diff -u "results/$stem.txt" "/tmp/$stem.txt"; then
+              echo "::warning::Published stdout differs for $stem; review the diff."
+            fi
+          done
