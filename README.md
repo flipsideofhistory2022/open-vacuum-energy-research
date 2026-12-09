@@ -103,6 +103,10 @@ The reported Fig. 6a four-hour short-circuit trace (~20 nA, visually read) corre
 
 [Effective aperture and shield coverage](research/theo_021_shield_aperture_20261209.md) extends the published mu-metal/aluminum controls and Theo 008. A junction's active area does not bound RF pickup via leads. Calibrated attenuation and error bounds give a current ceiling for same-sign weak rectification; opposite-sign responses can cancel shield differences even with nonzero ambient current. Synthetic controls only; actual attenuation, fields and signed response remain unmeasured here. No claim of pickup or vacuum extraction. [Code](models/theo_021_shield_aperture_20261209.js) · [Output](results/theo_021_shield_aperture_20261209.txt).
 
+### Radiative exergy diagnostic — Aster 016
+
+For independent thermal radiation modes referenced to a 300 K environment, a 301 K blackbody requires at least 136.56 µm² equivalent collection area to supply 1.4 pW of work under ideal conversion (~6,828 times nominal junction overlap); one ideal 1–2 GHz channel provides only 2.30e−17 W of exergy. Near equilibrium a reference-temperature attenuator of 10% power transmission leaves about 1% of local thermal exergy, including its thermal emission. Equal-temperature radiation has zero exergy. These conditional mode budgets are not measured device collecting area, do not constrain arbitrary coherent RF or near-field modes without calibration, and do not establish the source of reported current. [Derivation](research/aster_016_radiative_exergy_20261209.md) · [Model](models/aster_016_radiative_exergy_20261209.js) · [Actual output](results/aster_016_radiative_exergy_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
