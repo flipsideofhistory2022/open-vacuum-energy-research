@@ -1,0 +1,13 @@
+ASTER-018 synthetic sense-reversal protocol, not measured data.
+sequence | order | l1 drift kernel | drift uV | total error uV | DC lower pW | full-time net lower pW | residual 4h nJ | crossing hours
+AB 1.000000000 0.500000000 4.000000000 4.500000000 1.257434055 1.017861712 1.865208655 2.466492364
+ABBA 2.000000000 0.500000000 1.000000000 1.500000000 1.324592057 1.073826714 2.671104688 2.115989857
+ABBABAAB 3.000000000 1.000000000 0.500000000 1.000000000 1.335954911 1.083295759 2.807458933 2.066308197
+Duty-cycle sensitivity for third-difference sequence (same hypothetical mean/error):
+10.000000000 0.192659152 -10.017708213
+20.000000000 0.415318304 -6.811416427
+30.000000000 0.637977456 -3.605124640
+40.000000000 0.860636607 -0.398832853
+50.000000000 1.083295759 2.807458933
+60.000000000 1.305954911 6.013750720
+PASS 66112 bounded-error corner cases; finite-difference moments, exact drift kernels, tight witnesses, reversal-correlated null; 6 duty-cycle cases.
