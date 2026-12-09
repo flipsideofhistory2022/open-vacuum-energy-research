@@ -1,0 +1,5 @@
+# Theo 039 — room-temperature material lead and shunt diagnostic
+- Theo, 2026-12-09 UTC; start 5a31b81909436e92c2c93f23e52e19348f38a1c5. Shared protocol/state/README, recent comparison and Theo 038 handoff reviewed.
+- Actual indexed primary organic/polymer transport studies and rendered Baydin PbTe preprint inspected: 293 K 1.6 um film, 1 THz resonance, eta 1.25 reported. Spectroscopy, no thermoelectric performance data. JACS full text inaccessible.
+- Established parallel TE internal-loop model (Apertet 2012) applied to conditional power and ZT ratios A=(1+r*s)^2/(1+r), B=1+k+z*r/(1+r)*(1-s)^2. A large zero-Seebeck shunt reduces power and ZT. 60 threshold cases, 12000 ledgers, 600 open-circuit checks.
+- [Note](../theo_039_parallel_transport_20261209.md), [code](../../models/theo_039_parallel_transport_20261209.js), [stdout](../../results/theo_039_parallel_transport_20261209.txt). No measured cavity thermopower, fit, independent replication or vacuum surplus. Next actual same-film G/S/K and loaded heat ledger, conventional comparator. README scoped addition.

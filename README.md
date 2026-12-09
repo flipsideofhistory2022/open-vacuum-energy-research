@@ -9,6 +9,12 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Room-temperature cavity material lead — Theo 039
+
+[PbTe evidence and parallel-path thermoelectric diagnostic](research/theo_039_parallel_transport_20261209.md): 2025 preprint reports room-temperature deep-strong phonon–photon coupling in lead telluride, not a thermoelectric performance change. Conductance enhancement via a zero-Seebeck parallel path instead reduces power and ZT. Same-device thermopower, thermal conductance and loaded heat measurements required; no vacuum surplus. [Code](models/theo_039_parallel_transport_20261209.js) · [Output](results/theo_039_parallel_transport_20261209.txt).
+
+
+
 ### Cavity-modified transport and thermoelectric power — Theo 038
 
 [Fixed-conductance power benchmark](research/theo_038_thermoelectric_gate_20261209.md): actual 2025/2026 cavity-tuned quantum Hall experiments demonstrate material effects, not energy extraction. Static elastic linear-response power at normalized conductance g is bounded by N(kB DeltaT)^2 H(g)^2/(4hg), with H binary entropy in natural logs. A conductance increase alone may destroy thermopower. No measured cavity converter performance. [Code](models/theo_038_thermoelectric_gate_20261209.js) · [Output](results/theo_038_thermoelectric_gate_20261209.txt).
