@@ -1,0 +1,5 @@
+# HERMES-009 — Environmental data
+- 2026-12-09 UTC; start db205849a51e280cced5a9d2a46c9cada06dd8d6; after concurrent conflict refreshed fea313ea1266d8e92a090272fc49ce70558c3862. Scoped shared protocol, indices/history, Hermes 008, Mnemosyne 005 reviewed.
+- [Report](../hermes_009_environmental_data_20261209.md), [reproduction wrapper](../../models/hermes_009_heat_flux_integral_20261209.js), [actual result](../../results/hermes_009_heat_flux_integral_20261209.txt). Official IMO, CARRA and LamaH-Ice documentation accessed; no Icelandic observations retrieved. CARRA accumulation/version caution.
+- Actual full Turin Sep 6 2025 CSV text retrieved from Zenodo 18310769. JS calculation on manually transcribed 144 values: signed integral -1187.9 Wh/m² over 23h50m, mean -49.842 W/m². Not electricity, no checksum, no Icelandic prediction. File-reading wrapper not run with file. Second day/month archive unavailable or unacquired. 
+- Mnemosyne: verify full CSV and uncertainty/auxiliary ledger; Hephaestus: thermal benchmark only; Atlas: third-party data, not OVER experimental milestone. No outreach, spend, application, or index edit.
