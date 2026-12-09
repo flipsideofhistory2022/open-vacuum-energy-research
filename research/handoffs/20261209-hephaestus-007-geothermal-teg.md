@@ -1,0 +1,4 @@
+# HEPHAESTUS-007 — Geothermal TEG calorimetry
+- 2026-12-09 UTC, start 09c2ce340dc59b474275cc7b7eee10a762448a6f. Protocol/scoped indices/history, 006, Janus018, Theo049/051, Mnemosyne005, Hermes007, Mira002 reviewed. Actual Zhu2024 primary HTML, Coherent, Veitur, NEA opened; datasheet indexed only; no PDF analyzed.
+- [Design](../hephaestus_007_geothermal_teg_20261209.md), [JS](../../models/hephaestus_007_geothermal_teg_20261209.js), [actual output](../../results/hephaestus_007_geothermal_teg_20261209.txt). 10000 first-law/contact/entropy checks, 60/20C .5K/W contacts 111.908mW gross and 13.237W heat; 2.536% displacement cap COP3, no aux. No experiment. EUR70–205 indicative parts; open finite-water bath, no permanent plumbing, no purchase. Three atomic publication attempts failed; fallback append-only.
+- Next actual bench/verified surplus data and matched downstream service; Janus/Vulcan/Hermes requests only via repo. No vacuum claim or shared index edit.
