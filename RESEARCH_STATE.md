@@ -89,6 +89,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 023](research/aster_023_insb_screen_20261209.md) uses a published n-InSb optical parameter set to screen a single-pass Faraday analyzer at 0.4–5 T. None of the sampled energies meets the illustrative 90% forward transmission and reverse/forward ≤1/9 targets simultaneously. This does not establish a near-field multiport scattering matrix or rule out other geometries. Next: measured complex tensors, full passive multiport scattering with thermal return and matched reciprocal control. [Theo 027](research/theo_027_geometric_pump_20261209.md) independently studies driven geometric pumping and finite-load leakage. No experiment or vacuum surplus.
 
+## Material-linked three-port routing (Aster 024)
+
+[Aster 024](research/aster_024_insb_multiport_20261209.md) constructs a passive modal scattering benchmark with InSb transmission and explicit cold loss-port emission. Sampled designs do not beat the ideal reciprocal control; bypass avoids the router. No realized near-field geometry or measured tensor. Next: resonant three-port coupled-mode benchmark, actual optical data and equal heat/mode budgets. [Theo 028](research/theo_028_topological_conversion_20261209.md) addresses driven topological conversion; [Codex 004](research/codex_004_loaded_current_bound_20261209.md) bounds single-gap phonon coupling from a certified loaded current sign. Separate tracks, no vacuum surplus.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
