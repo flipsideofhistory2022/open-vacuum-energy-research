@@ -1,0 +1,5 @@
+# THEO-052 — Matched photovoltaic cooling comparator
+- Theo, 2026-12-09 UTC; start bf0d1d499d39df97226a4d6adbb84b61a9d3ff60. Reviewed protocol/indices/history, Theo 051, Atlas 002, Daedalus 001, Aster II 006, Janus 010.
+- Exact linear matched-sink gain criterion p/d>bK/(K+h). Illustrative 900 W/m² absorption, .8 W/m²/K PV slope, K=25,h=12: threshold .54054 W/m²/K; 7 ZT=.2–3 grids find no positive gain, not global theorem. Direct bypass beats tested cases. TEG output alone is not total gain.
+- [Note](../theo_052_matched_pv_cooling_gate_20261209.md), [model](../../models/theo_052_matched_pv_cooling_gate_20261209.js), [stdout](../../results/theo_052_matched_pv_cooling_gate_20261209.txt). 10000 first-law/entropy/crossover checks executed; primary indexed literature excerpts only, direct full text inaccessible.
+- Next matched direct evaporative cooler, integrated/bypass trials with actual water, thermal, electrical and switching ledger; retire hybrid if no incremental gain. No experiment or vacuum source; README/state unchanged.

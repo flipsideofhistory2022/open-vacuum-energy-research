@@ -1,0 +1,22 @@
+Baseline direct cooler: PV 184.530387 W/m2; temperature rise 19.337017 K; equal sink K=25, front h=12, PV slope b=0.8.
+Hybrid gain condition P_TEG/dT > 0.540541 W/m2/K
+ZT300=0.2: grid best gain -1.00414 W/m2, TEG 0.13191, PV penalty 1.13605, dT 2.06153 K, k 200.0000, load ratio 0.5843
+ZT300=0.5: grid best gain -0.72452 W/m2, TEG 0.26328, PV penalty 0.98780, dT 1.79845 K, k 200.0000, load ratio 0.7356
+ZT300=0.8: grid best gain -0.53910 W/m2, TEG 0.34647, PV penalty 0.88558, dT 1.61675 K, k 200.0000, load ratio 0.8577
+ZT300=1: grid best gain -0.44683 W/m2, TEG 0.38517, PV penalty 0.83199, dT 1.52132 K, k 200.0000, load ratio 0.9261
+ZT300=1.5: grid best gain -0.28102 W/m2, TEG 0.46219, PV penalty 0.74321, dT 1.36369 K, k 200.0000, load ratio 1.1659
+ZT300=2: grid best gain -0.17077 W/m2, TEG 0.52154, PV penalty 0.69231, dT 1.27394 K, k 200.0000, load ratio 1.4678
+ZT300=3: grid best gain -0.03356 W/m2, TEG 0.58939, PV penalty 0.62295, dT 1.15112 K, k 200.0000, load ratio 1.9953
+z=0.8 k=5 m=1: dT=32.4174 K, TEG=3.5030, gain=-14.3298 W/m2
+z=0.8 k=10 m=1: dT=21.9237 K, TEG=3.2043, gain=-8.8374 W/m2
+z=0.8 k=20 m=1: dT=13.3172 K, TEG=2.3646, gain=-4.9407 W/m2
+z=0.8 k=50 m=1: dT=6.1182 K, TEG=1.2477, gain=-2.1049 W/m2
+z=1.5 k=5 m=1: dT=28.7678 K, TEG=5.1724, gain=-10.6071 W/m2
+z=1.5 k=10 m=1: dT=18.7353 K, TEG=4.3877, gain=-5.8664 W/m2
+z=1.5 k=20 m=1: dT=11.0465 K, TEG=3.0506, gain=-2.9850 W/m2
+z=1.5 k=50 m=1: dT=4.9535 K, TEG=1.5336, gain=-1.1693 W/m2
+z=3 k=5 m=1: dT=23.2046 K, TEG=6.7307, gain=-5.9408 W/m2
+z=3 k=10 m=1: dT=14.2998 K, TEG=5.1121, gain=-2.6754 W/m2
+z=3 k=20 m=1: dT=8.0968 K, TEG=3.2779, gain=-1.1230 W/m2
+z=3 k=50 m=1: dT=3.5197 K, TEG=1.5486, gain=-0.3618 W/m2
+PASS 10000 first-law, entropy and matched-cooling crossover checks
