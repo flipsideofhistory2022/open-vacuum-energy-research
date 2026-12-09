@@ -1,0 +1,20 @@
+{
+  "active_water_area_m2": 0.007296,
+  "average_power_density_W_m2": 0.00024671052631578943,
+  "peak_power_density_W_m2": 0.008223684210526315,
+  "peak_to_mean": 33.333333333333336,
+  "peak_equivalent_duty_fraction": 0.03,
+  "load_rms_V": 0.4242640687119285,
+  "load_peak_V": 2.449489742783178,
+  "hypothetical_24h_gross_Wh": 0.0000432,
+  "ideal_active_area_per_W_m2": 4053.333333333334,
+  "ideal_active_area_per_kW_m2": 4053333.3333333335,
+  "ratio_10W_m2_resource_to_prototype_mean": 40533.33333333334,
+  "auxiliary_break_even_W": 0.0000018,
+  "example_1W_aux_budget_seconds_per_day": 0.15552,
+  "annual_energy_at_325GW_MWh": 2847000000,
+  "annual_energy_at_325GW_TWh": 2847,
+  "ratio_to_printed_2p85million_MWh": 998.9473684210526,
+  "independent_2024_20min_upper_J": 0.000001248,
+  "independent_2024_voltage_power_crosscheck_W": 1.0609e-9
+}
