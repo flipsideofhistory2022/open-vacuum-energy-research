@@ -1,0 +1,11 @@
+R=680 ohm: nominal predicted V 28.767-30.107 uV; I 42.305-44.275 nA; Johnson 3.357 nV/sqrt(Hz)
+0.5 pW lower-bound screen needs 20.448 uV (2 uV error, .1% load)
+R=2200 ohm: nominal predicted V 50.102-60.122 uV; I 22.774-27.328 nA; Johnson 6.037 nV/sqrt(Hz)
+0.5 pW lower-bound screen needs 35.183 uV (2 uV error, .1% load)
+Active area 0.02 um2; cavity area 7 um2; ratio 350; equivalent junction square 141.421 nm, cavity square 2.646 um
+Independent site yield 0.5: P(all four groups >=1 viable site per block)=0.316406, all six blocks=0.001003
+Independent site yield 0.7: P(all four groups >=1 viable site per block)=0.685750, all six blocks=0.103990
+Independent site yield 0.9: P(all four groups >=1 viable site per block)=0.960596, all six blocks=0.785678
+6 independent fair sign blocks all positive: one-sided exact probability 0.015625; batch-only n=3: 0.125000
+1.4 pW over 24 h (hypothetical)=120.960 nJ
+10000 synthetic DC error-interval checks passed
