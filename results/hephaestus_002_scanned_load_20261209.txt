@@ -1,0 +1,21 @@
+Eight channels, 1 s dwell per channel, 8 s revisit (assumed timing)
+Meter loading ratio=0.0009; leakage allocation 0.2 mV: 22.222 nA; 5 V single-path Riso >= 225.0 Mohm
+gap=8 s slope=0.1 mV/s: required active 97.741 mV, max control 27.450 mV; at 100 mV power [1.047938,1.176853] uW
+gap=8 s slope=1.0 mV/s: required active 101.341 mV, max control 23.850 mV; at 100 mV power [0.972057,1.261055] uW
+gap=8 s slope=10.0 mV/s: required active 137.341 mV, max control -12.150 mV; at 100 mV power [0.370077,2.263075] uW
+gap=10 s slope=0.1 mV/s: required active 97.841 mV, max control 27.350 mV; at 100 mV power [1.045792,1.179153] uW
+gap=10 s slope=1.0 mV/s: required active 102.341 mV, max control 22.850 mV; at 100 mV power [0.951485,1.284961] uW
+gap=10 s slope=10.0 mV/s: required active 147.341 mV, max control -22.150 mV; at 100 mV power [0.253465,2.593042] uW
+gap=60 s slope=0.1 mV/s: required active 100.341 mV, max control 24.850 mV; at 100 mV power [0.992849,1.237374] uW
+gap=60 s slope=1.0 mV/s: required active 127.341 mV, max control -2.150 mV; at 100 mV power [0.508691,1.955556] uW
+gap=60 s slope=10.0 mV/s: required active 397.341 mV, max control -272.150 mV; at 100 mV power [0.000000,18.137374] uW
+101000 synthetic point bounds passed
+001 independent arithmetic: 51.500 uW V=0.680808 Q/day=6.535760 C C4e=0.203401 mg water=90.660975 mg
+001 independent arithmetic: 5.150 uW V=0.215291 Q/day=2.066789 C C4e=0.064321 mg water=9.066098 mg
+001 independent arithmetic: 1.000 uW V=0.094868 Q/day=0.910736 C C4e=0.028343 mg water=1.760407 mg
+001 independent arithmetic: 0.100 uW V=0.030000 Q/day=0.288000 C C4e=0.008963 mg water=0.176041 mg
+001 static interval 0.000 V [0.000000,0.000449] uW
+001 static interval 0.020 V [0.035644,0.054321] uW
+001 static interval 0.095 V [0.951485,1.056004] uW
+001 static interval 0.215 V [4.991089,5.284961] uW
+001 static interval 0.681 V [50.719582,52.355668] uW
