@@ -1,0 +1,4 @@
+// Bandyopadhyay et al. 2014 doi:10.1109/JSSC.2014.2350260, figures 14,16,17.
+// Manual read-off of representative published graph features, not raw data.
+function calc(){const C=200e-9, yToV=y=>1.05+(253-y)*.05/(311-253), rows=[["A",250,311,40],["B",374,416,80],["C",402,445,40]].map(([label,yhi,ylo,period])=>{const hi=yToV(yhi),lo=yToV(ylo),E=(a,b)=>.5*C*(a*a-b*b)*1e9;return {label,yhi,ylo,hi,lo,period,drop_nJ:E(hi,lo),dropReadOff_nJ:[E(hi-.005,lo+.005),E(hi+.005,lo-.005)],replenishNet_pW:E(hi,lo)*1000/period}});const control=352.8+91.8+81.9+17.1, load=93.6,stage=control+load;const vin=x=>10+(x-273)*80/(560-273);return {control_pW:control,stage_pW:stage,load_pW:load,loadFractionAtRoundedInput:load/1200,timerShareOfControl:352.8/control,fig14:{blueLowerCross_mV:vin(301),blueUpperCross_mV:vin(469),redUpperCross_mV:vin(552),readOff_mV:2,redLowerCrossNotShown:true},rows}}
+console.log(JSON.stringify(calc(),null,2));
