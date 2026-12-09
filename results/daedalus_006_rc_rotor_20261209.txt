@@ -1,0 +1,28 @@
+quasistatic_work_kB_K 2.0140528 minimum_ground_cap_over_C0 0.39739121 single_torque_min -28.961323
+phase_units 2 mean_torque_min_K -7.3993033 max 8.0194660
+phase_units 3 mean_torque_min_K -0.77412490 max 1.4150447
+phase_units 4 mean_torque_min_K 0.29128195 max 0.34975257
+phase_units 6 mean_torque_min_K 0.31860453 max 0.32250533
+phase_units 8 mean_torque_min_K 0.32051100 max 0.32058193
+omega_RC 0.001 work_kB_K 1.9079778 hot_kB_K 22397.891 power_W 4.1925354e-21 eta_pct 0.0085185603 entropy_kB 10.659302 positive_work true
+omega_RC 0.003 work_kB_K 1.6958144 hot_kB_K 7475.2151 power_W 1.1179001e-20 eta_pct 0.022685827 entropy_kB 3.5539735 positive_work true
+omega_RC 0.01 work_kB_K 0.95313368 hot_kB_K 2251.9311 power_W 2.0943884e-20 eta_pct 0.042325171 entropy_kB 1.0691710 positive_work true
+omega_RC 0.02 work_kB_K -0.10796692 hot_kB_K 1132.1883 power_W -4.7448680e-21 eta_pct -0.0095361280 entropy_kB 0.53949716 positive_work false
+omega_RC 0.03 work_kB_K -1.1689423 hot_kB_K 758.57557 power_W -7.7058005e-20 eta_pct -0.15409702 entropy_kB 0.36512294 positive_work false
+omega_RC 0.04 work_kB_K -2.2294866 hot_kB_K 571.49692 power_W -1.9596038e-19 eta_pct -0.39011349 entropy_kB 0.27957301 positive_work false
+omega_RC 0.05 work_kB_K -3.2892948 hot_kB_K 459.03323 power_W -3.6139007e-19 eta_pct -0.71657009 entropy_kB 0.22955157 positive_work false
+omega_RC 0.06 work_kB_K -4.3480637 hot_kB_K 383.87823 power_W -5.7325858e-19 eta_pct -1.1326674 entropy_kB 0.19729270 positive_work false
+omega_RC 0.08 work_kB_K -6.4612816 hot_kB_K 289.53527 power_W -1.1358267e-18 eta_pct -2.2316043 entropy_kB 0.15941154 positive_work false
+omega_RC 0.1 work_kB_K -8.5667637 hot_kB_K 232.50951 power_W -1.8824359e-18 eta_pct -3.6844789 entropy_kB 0.13927469 positive_work false
+omega_RC 0.15 work_kB_K -13.781530 hot_kB_K 155.28499 power_W -4.5424705e-18 eta_pct -8.8749919 entropy_kB 0.11988367 positive_work false
+omega_RC 0.2 work_kB_K -18.899179 hot_kB_K 115.45420 power_W -8.3057019e-18 eta_pct -16.369416 entropy_kB 0.11797545 positive_work false
+omega_RC 0.3 work_kB_K -28.721953 hot_kB_K 73.401482 power_W -1.8933837e-17 eta_pct -39.129936 entropy_kB 0.13069293 positive_work false
+omega_RC 0.5 work_kB_K -46.090800 hot_kB_K 35.415276 power_W -5.0639297e-17 eta_pct -130.14384 entropy_kB 0.17050042 positive_work false
+omega_RC 1 work_kB_K -73.662652 hot_kB_K 0.064912591 power_W -1.6186419e-16 eta_pct -113479.76 entropy_kB 0.24557308 positive_work false
+sampled_best 0.01 power_W 2.0943884e-20 work_J 1.3159431e-23 eta_pct 0.042325171 max_drag_Js 2.0943884e-28
+refinement 0.003 abs_work_error_K 5.5844218e-13 equal_T_work_K -0.31821647
+refinement 0.02 abs_work_error_K 7.3122064e-14 equal_T_work_K -2.1210436
+refinement 0.08 abs_work_error_K 1.5324630e-11 equal_T_work_K -8.4597817
+refinement 0.3 abs_work_error_K 5.3699267e-11 equal_T_work_K -30.530214
+refinement 1 abs_work_error_K 9.3052677e-11 equal_T_work_K -74.333514
+max_first_law_abs_kB_K 0.0000024683359
