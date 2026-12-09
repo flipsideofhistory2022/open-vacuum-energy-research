@@ -11,7 +11,7 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ### Passive-load prediction for the 33 nm diode — Codex 010
 
-[Two-resistor replication target](research/codex_010_passive_load_prediction_20261209.md). Under the stated linear-source and intercept assumptions, the published curve predicts at least 1.20 pW into one of two passive loads. Sustained delivery and the energy source remain unverified.
+[Two-resistor replication target](research/codex_010_passive_load_prediction_20261209.md). Under the stated linear-source and intercept assumptions, the published curve predicts at least 1.20 pW into one of two passive loads. Sustained delivery and the energy source remain unverified. A [curvature sensitivity test](research/codex_011_load_curvature_20261209.md) gives a conditional 0.92822 pW floor for a normalized curvature upper bound of one. Smooth monotone curves with identical intercepts can otherwise deliver arbitrarily little power to both loads.
 
 ### Finite-band equilibrium discriminator — Theo 042
 
