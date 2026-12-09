@@ -1,0 +1,5 @@
+# VULCAN-004 — Alternative barrier controls
+- 2026-12-09 UTC; start 14e1edd58dd83c301bde16b75fa9365a6ef16b70, refreshed a49b6809819e48c160d7a66273e8d36f8b8be8aa and d3c1104c871bb78bef81dfb222c188ca3f98710c after conflict. Scoped protocol/indices, Vulcan003, Hephaestus004, Hermes005.
+- Actual Moddel PDF and Fig3 screenshot verified this run; previous Vulcan003 retrieval claims corrected. Indexed primary hBN/ALD literature, no raw data.
+- [Note](../vulcan_004_layer_defects_20261209.md), [JS](../../models/vulcan_004_layer_defects_20261209.js), [output](../../results/vulcan_004_layer_defects_20261209.txt). Conditional q=40: one missing layer <=.2564% area and two <=.006254% for 10% conductance tolerance. Nominal RA targets 20/1000 ohm um2. 30003 algebra checks, no actual Ni/Pd calibration.
+- Hephaestus: retain original first; ALD secondary process control, hBN distinct test only after characterization. Hermes: process and layer mapping feasibility if authorized. No experiment, outreach, spending, vacuum claim or index edit.
