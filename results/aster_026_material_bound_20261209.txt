@@ -1,0 +1,25 @@
+ASTER-026: material-only reciprocity bound; modeled InSb, equal circulant port absorption; no measured scattering.
+mobility e/(m*gamma)=2.358299824 m^2/(V s); 90% forward and R/F<=1/9 requires merit >= 9.215552445
+B 0.4 T | M50 0.90473726 | band sampled min/max 0.00983574 0.91565292 | F50 cap R/F<=1/9 0.45343389 | perfect isolation cap 0.34798485 | eta_min25 center 0.55264663
+B 1 T | M50 2.26105568 | band sampled min/max 0.02572217 2.28898527 | F50 cap R/F<=1/9 0.68330856 | perfect isolation cap 0.64484598 | eta_min25 center 0.22113564
+B 2 T | M50 4.51649466 | band sampled min/max 0.06143630 4.57692072 | F50 cap R/F<=1/9 0.81265925 | perfect isolation cap 0.80174806 | eta_min25 center 0.11070532
+B 5 T | M50 11.19382475 | band sampled min/max 0.25024848 11.42396131 | F50 cap R/F<=1/9 0.91647252 | perfect isolation cap 0.91456632 | eta_min25 center 0.04466749
+B 10 T | M50 21.71620212 | band sampled min/max 0.05441799 22.71781329 | F50 cap R/F<=1/9 0.95551738 | perfect isolation cap 0.95499946 | eta_min25 center 0.02302428
+eta 0.003 center merit required 166.66666667 | minimum B ignoring phonons 70.67238228 T
+eta 0.01 center merit required 50.00000000 | minimum B ignoring phonons 21.20171469 T
+eta 0.03 center merit required 16.66666667 | minimum B ignoring phonons 7.06723823 T
+eta 0.1 center merit required 5.00000000 | minimum B ignoring phonons 2.12017147 T
+eta 0.3 center merit required 1.66666667 | minimum B ignoring phonons 0.70672382 T
+eta 1 center merit required 0.50000000 | minimum B ignoring phonons 0.21201715 T
+Thermal pointwise relaxation (no heat cap; independent per-frequency biases; lower/upper refer to relaxation, NOT achievable devices): B | N | K | reciprocal pW | relaxation sampled pW | relaxation enclosed upper pW
+0.40000000 160.00000000 64.00000000 360.46462219 360.46462219 360.46462220
+0.40000000 640.00000000 256.00000000 360.46443579 360.46443579 360.46443579
+1.00000000 160.00000000 64.00000000 360.46462219 360.46462219 360.46462220
+1.00000000 640.00000000 256.00000000 360.46443579 360.46443579 360.46443579
+2.00000000 160.00000000 64.00000000 360.46462219 360.46462219 360.46462220
+2.00000000 640.00000000 256.00000000 360.46443579 360.46443579 360.46443579
+5.00000000 160.00000000 64.00000000 360.46462219 402.05939454 414.16358354
+5.00000000 640.00000000 256.00000000 360.46443579 402.15201618 405.02823404
+10.00000000 160.00000000 64.00000000 360.46462219 428.97628508 442.27084698
+10.00000000 640.00000000 256.00000000 360.46443579 429.07487398 432.25285144
+PASS 4000 spectral Drude checks, 326432 envelope grid checks, six center identities, 6288 thermal ledgers/support checks; per-bin bias interval enclosures with tangent bounds. Numerical midpoint integration, no certified continuum quadrature.
