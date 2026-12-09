@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "d_mm": 4.4,
+      "p_uW": 7.1,
+      "q_mW": 239,
+      "eta_pct": 0.00297071129707113,
+      "estimated_pct": 0.003944444444444444,
+      "overestimate": 1.3277777777777777,
+      "extra_heat_mW": 59,
+      "heat_for_1W_W": 33661.971830985916
+    },
+    {
+      "d_mm": 9.5,
+      "p_uW": 6.1,
+      "q_mW": 248,
+      "eta_pct": 0.0024596774193548386,
+      "estimated_pct": 0.006971428571428572,
+      "overestimate": 2.834285714285714,
+      "extra_heat_mW": 160.5,
+      "heat_for_1W_W": 40655.73770491803
+    },
+    {
+      "d_mm": 18.9,
+      "p_uW": 3.9,
+      "q_mW": 268,
+      "eta_pct": 0.0014552238805970149,
+      "estimated_pct": 0.008705357142857145,
+      "overestimate": 5.982142857142858,
+      "extra_heat_mW": 223.2,
+      "heat_for_1W_W": 68717.94871794872
+    },
+    {
+      "d_mm": 29.3,
+      "p_uW": 3.1,
+      "q_mW": 236,
+      "eta_pct": 0.0013135593220338984,
+      "estimated_pct": 0.010472972972972974,
+      "overestimate": 7.972972972972973,
+      "extra_heat_mW": 206.4,
+      "heat_for_1W_W": 76129.03225806452
+    },
+    {
+      "d_mm": 39.9,
+      "p_uW": 2.3,
+      "q_mW": 259,
+      "eta_pct": 0.000888030888030888,
+      "estimated_pct": 0.011111111111111112,
+      "overestimate": 12.51207729468599,
+      "extra_heat_mW": 238.3,
+      "heat_for_1W_W": 112608.69565217392
+    }
+  ],
+  "large_to_small_actual_eff": 0.2989287073794116,
+  "large_to_small_estimated_eff": 2.8169014084507045,
+  "large_to_small_power": 0.323943661971831,
+  "delta40_ratio": 3.5609756097560976,
+  "delta40_absolute_pct": 0.004520547945205479,
+  "conditional_2026_eta_at_75K_Tcold298": 0.01607932466836393,
+  "conditional_2026_heat_flux_at_8W_m2": 497.5333333333333,
+  "passive_2025_area_m2_per_W": 28.57142857142857
+}
