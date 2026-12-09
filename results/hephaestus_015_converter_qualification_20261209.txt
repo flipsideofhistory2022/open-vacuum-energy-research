@@ -1,0 +1,8 @@
+Recorded mean 0.218428999 uW, peak 3.528 uW, hypothetical converted mean 0.131057399 uW
+TI typical cold-start power / recorded mean 68.672200, / recorded peak 4.251701
+TI 330 nA at 2.2 V (specified UV shutdown state) 0.726000 uW, ratio to optimistic converted mean 5.539558
+21 nW service after hypothetical 20 mV gate: residual average 78.360000 nW; equivalent all-overhead current at 2.5 V 31.344000 nA
+Illustrative peak measured-load voltage 84.000000 mV; assumed Rs=2000 ohm (NOT measured), equivalent open circuit 168.000000 mV
+Illustrative fixed 2 ohm input: voltage 0.167832 mV, power 14.083818 nW; max Rs for 20mV under this constant Thevenin family 6.426993 ohm
+Illustrative fixed 10 ohm input: voltage 0.835821 mV, power 69.859657 nW; max Rs for 20mV under this constant Thevenin family 32.686415 ohm
+Two conditional resistive-port energy balance checks passed; not a converter or MFC model fit.
