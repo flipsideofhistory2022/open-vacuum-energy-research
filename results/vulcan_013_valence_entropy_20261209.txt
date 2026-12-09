@@ -1,0 +1,15 @@
+VULCAN-013 | solution-fit thermodynamic inputs; ideal noninteracting two-state illustration, NOT regular-solution refit
+delta H kJ/mol | equivalent meV/molecule (NOT spectral gap) | delta S J/mol/K | ideal spin multiplicity entropy J/mol/K | residual entropy J/mol/K
+30.000000 | 310.928090 | 80.000000 | 13.381611 | 66.618389
+T K | central ideal HS fraction | spin-only entropy counterfactual fraction
+238.00000 | 0.0039166569 | 0.0000013028658
+300.00000 | 0.082758270 | 0.000029894756
+328.00000 | 0.20121274 | 0.000083458102
+350.00000 | 0.33464052 | 0.00016662118
+375.00000 | 0.50000000 | 0.00033123523
+400.00000 | 0.64596780 | 0.00060420736
+300->350 K ideal fractional swing 0.25188225
+enthalpy associated with population swing kJ/mol 7.55646740
+Carnot fraction for 350/300 K 0.14285714
+if 1 mol complete transition heat supplied at 350 K, reversible exergy kJ/mol 4.28571429 (not electrical output)
+PASS 10000 arithmetic and monotonicity checks, not physical validation.
