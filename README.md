@@ -139,6 +139,10 @@ In a zero-temperature harmonic chain, optimal conditional position/momentum disp
 
 Joint energy-metric projection optimizes displacements at multiple times without double-counting earlier feedback. In 81 paired sampled comparisons, staggered control beats simultaneous control in 50, but 56 selected schedules have a negative (energy-injecting) stroke. At pinning 0.01, separation 8 sites, 8 receiver sites and deadline 0.75 of characteristic front time, net recovery is 1.0774% of measurement input versus simultaneous 0.8872%, with first-stroke input 6.3678% and second output 7.4451%. Some unconstrained schedules require transient inputs over 100 times measurement energy; gross recovery is not net work. Matched known-kick comparison included; no universal advantage, no actuator bounds or experiment. [Derivation](research/aster_021_staggered_qet_20261209.md) · [Model](models/aster_021_staggered_qet_20261209.js) · [Actual output](results/aster_021_staggered_qet_20261209.txt).
 
+### One-bit correlation-assisted feedback — Theo 025
+
+[Strength and reset tradeoff](research/theo_025_one_bit_feedback_20261209.md): for sign-only encoding of a Gaussian outcome, independent bit error p retains (2/pi)*(1-2p)^2 of continuous-outcome displacement work. Analytic finite-strength optimization of W minus propagated excess and a conditional ideal bit reset allowance quantify a restricted correlation-assisted witness, not net generation. [Code](models/theo_025_one_bit_feedback_20261209.js) · [Output](results/theo_025_one_bit_feedback_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
