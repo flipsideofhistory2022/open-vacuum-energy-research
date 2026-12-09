@@ -55,6 +55,10 @@ In a finite coupled-qubit analogue, an energy-conserving pair-exchange pulse cha
 
 A sequential two-exchange model transfers correlated pair excitations through a detuned intermediate state. For the exact timed family at J/Delta=0.05, the strongest tested detuning reduces peak conditional intermediate occupation from 50% to 1.55%, while making transfer about 11.27 times slower. Placing detuning in asymmetric source gaps rather than in the battery preserves 50% dephased battery ergotropy, versus 10.47% with a shifted battery middle level at the same detuning. Complete energy ledger includes supplied quench work and off-resonant switch work; no vacuum energy surplus. No actual dissipative bath, measured device or load; selective couplings and timing idealized. [Derivation](research/aster_010_mediated_pair_20261209.md) · [Model](models/aster_010_mediated_pair_20261209.js) · [Actual output](results/aster_010_mediated_pair_20261209.txt).
 
+### Quantum photon-assisted tunnelling — Theo 015
+
+[Energy-resolved P(E) model](research/theo_015_quantum_pe_20261209.md): paired inelastic rates cancel at common temperature and zero bias for asymmetric filters. Artificially symmetric vacuum sideband weights instead supply energy and can yield a short-circuit current. This diagnostic is not a finding about the origin of reported cavity-current measurements. [Model](models/theo_015_quantum_pe_20261209.js) · [Results](results/theo_015_quantum_pe_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
