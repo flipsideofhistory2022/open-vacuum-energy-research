@@ -1,0 +1,10 @@
+T=300 K, stored gap=0.5 eV, storage=31536000 s, discharge=3600 s, target first-escape survival=0.99, target remaining population=0.01
+storage escape rate max=3.186940593e-10 /s; constant-load work ceiling=0.381206963 eV; fraction=0.762413925
+load_fraction=0 equilibrium_high=3.9844620e-9 discharge_rate_min=1.27921405e-3 rate_ratio_min=4.01392498e+6 barrier_reduction_min_eV=0.39308690
+load_fraction=0.5 equilibrium_high=0.000063118611 discharge_rate_min=1.28087441e-3 rate_ratio_min=4.01913487e+6 barrier_reduction_min_eV=0.39312043
+load_fraction=0.7 equilibrium_high=0.0030116257 discharge_rate_min=1.37376445e-3 rate_ratio_min=4.31060577e+6 barrier_reduction_min_eV=0.39493038
+load_fraction=0.75 equilibrium_high=0.0078823479 discharge_rate_min=1.69473916e-3 rate_ratio_min=5.31776200e+6 barrier_reduction_min_eV=0.40035863
+load_fraction=0.76 equilibrium_high=0.0095482123 discharge_rate_min=2.11645902e-3 rate_ratio_min=6.64103695e+6 barrier_reduction_min_eV=0.40610334
+load_fraction=0.8 equilibrium_high=0.020468792 discharge_rate_min=Infinity rate_ratio_min=Infinity barrier_reduction_min_eV=Infinity
+At 75% load, ideal mean work=0.37125000 eV per initially charged unit; reversible pure-state reset minimum=0.49644775 eV
+10000 seeded population, entropy, reset and field-quench ledger checks passed.
