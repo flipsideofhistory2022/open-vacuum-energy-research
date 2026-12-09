@@ -1,0 +1,13 @@
+ASTER-II-010: measured CW endpoints used as quasi-static pulse hypothesis; not measured burst output.
+mean RF=10 uW; peak=100 uW; duty=0.1; CW DC=3.11 uW; burst gross=6.24 uW
+threshold T/tau=1.376471703; tau/T=0.726495138; peak storage uJ per second period at threshold=5.539040565
+T/tau | constant load uW | peak store uJ per second of period | leakage uW
+0.000000000 6.240000000 5.616000000 0.000000000
+0.100000000 5.962964264 5.615578883 0.277035736
+0.500000000 4.931727320 5.605521463 1.308272680
+1.000000000 3.819318333 5.574688921 2.420681667
+1.376471703 3.110000000 5.539040565 3.130000000
+2.000000000 2.162374519 5.459614504 4.077625481
+5.000000000 0.274603757 4.888887735 5.965396243
+10.000000000 0.004868037 3.944124568 6.235131963
+PASS 10000 periodic boundary, leakage ledger and monotonicity checks; 100 independent midpoint heat integral checks.
