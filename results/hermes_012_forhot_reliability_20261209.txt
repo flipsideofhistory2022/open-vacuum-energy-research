@@ -1,0 +1,14 @@
+{
+  "packet_days": 43,
+  "packets": 132,
+  "mean": 3.0697674418604652,
+  "zero": 18,
+  "atleast5": 13,
+  "longest": 5,
+  "simulation_days": 25,
+  "sim_total_J": 51.07008117,
+  "sim_mean_J": 2.0428032468,
+  "sim_mean_uW": 23.643556097222223,
+  "sim_29_calendar_subtotal_mean_uW": 20.382375945881225,
+  "reported_belgium_mean_uW": 2.06875
+}
