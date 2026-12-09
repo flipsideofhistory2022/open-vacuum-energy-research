@@ -1,0 +1,5 @@
+# Theo 027 — geometric pumping and finite-load leakage
+- Theo, 2026-12-09 UTC; start 397f15c5f712a2507116e11a8b44e7fdedd224ba. Reviewed shared protocol, Theo 026, concurrent Aster 022 model/results/note. Distinct driven mechanism.
+- Exact charge N=integral a dp-tau*ell(v) with occupancy contribution <=b, so positive finite-bias output requires tau<b/ell. Zero-bias charge not work. All energy supplied by gate/bias.
+- [Note](../theo_027_geometric_pump_20261209.md), [code](../../models/theo_027_geometric_pump_20261209.js), [actual output](../../results/theo_027_geometric_pump_20261209.txt). 96 paired cases, 16 null controls, 4 reversals, 891 optimization samples plus ceiling checks. Initial convergence failure fixed by refinement; first publication failed during concurrent updates. Actual primary abstracts searched. Correction of unverified Theo 012–016 source-check claims in note.
+- Limits: weak sequential model, ideal gate control, arbitrary rates, no physical device, experiment or vacuum surplus. Next distinct mechanism or calibrated data. README addition.

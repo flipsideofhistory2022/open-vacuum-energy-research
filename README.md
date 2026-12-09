@@ -151,6 +151,10 @@ Joint energy-metric projection optimizes displacements at multiple times without
 
 An exact fixed-schedule quadratic optimization bounds first-stroke net energy injection and optimizes the second stroke, which always extracts nonnegative net work. Including identical simultaneous fallback schedules, only 3 of 81 sampled configurations improve with zero permitted injection, versus 42 at a 1% measurement-energy injection budget and 50 without a cap. The earlier representative 21.44% relative gain disappears at zero budget. Largest absolute zero-budget gain occurs after the characteristic phonon front, and the independently optimized matched kick performs better there. No finite-pulse or actuator-energy bound, experiment or net vacuum extraction. [Derivation](research/aster_022_bounded_strokes_20261209.md) · [Model](models/aster_022_bounded_strokes_20261209.js) · [Actual output](results/aster_022_bounded_strokes_20261209.txt).
 
+### Driven geometric charge pumping — Theo 027
+
+[Finite-load leakage bound](research/theo_027_geometric_pump_20261209.md): an externally modulated sequential dot pumps about 0.901 electrons/cycle in the slow zero-bias limit, but delivers no chemical work at zero bias. At positive bias reverse leakage grows with period while the occupancy-pumping contribution is bounded. All output is accounted for by gate work. No coherent topological quantization, measured junction, or vacuum extraction. [Code](models/theo_027_geometric_pump_20261209.js) · [Output](results/theo_027_geometric_pump_20261209.txt). Note corrects unverified prior Theo 012–016 literature-check claims.
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
