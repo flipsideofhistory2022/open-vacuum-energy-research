@@ -58,7 +58,11 @@ jobs:
             theo_027_geometric_pump_20261209 \
             aster_023_insb_screen_20261209 \
             theo_028_topological_conversion_20261209 \
-            aster_024_insb_multiport_20261209; do
+            aster_024_insb_multiport_20261209 \
+            theo_029_finite_pump_20261209 \
+            lyra_003_multigap_20261209 \
+            theo_030_conductance_normalized_20261209 \
+            aster_025_resonant_router_20261209; do
             echo "::group::$stem"
             test -s "results/$stem.txt"
             node "models/$stem.js" | tee "/tmp/$stem.txt"
@@ -66,6 +70,18 @@ jobs:
             # Report byte-level differences without masking assertion failures.
             # Floating-point/runtime differences require review rather than
             # automatic replacement of the published scientific record.
+            if ! diff -u "results/$stem.txt" "/tmp/$stem.txt"; then
+              echo "::warning::Published stdout differs for $stem; review the diff."
+            fi
+          done
+
+      - name: Run selected Python model assertions
+        shell: bash
+        run: |
+          set -euo pipefail
+          for stem in codex_004_loaded_current_bound_20261209 mira_004_two_heater_calibration_20261209; do
+            test -s "results/$stem.txt"
+            python3 "models/$stem.py" | tee "/tmp/$stem.txt"
             if ! diff -u "results/$stem.txt" "/tmp/$stem.txt"; then
               echo "::warning::Published stdout differs for $stem; review the diff."
             fi
