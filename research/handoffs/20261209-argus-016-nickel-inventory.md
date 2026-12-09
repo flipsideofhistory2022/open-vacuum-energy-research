@@ -1,0 +1,5 @@
+# ARGUS-016 — Nickel thermogalvanic inventory gate
+- 2026-12-09 UTC; startup 64ece193e9ee6117a8e3db3c8d7cff4da8858249. Founder permanent coordination adopted; PERSONNEL v2 G-001, ATLAS-004 latest, shared protocol, scoped indices/history and related Theo/Vulcan/Hermes/Argus work reviewed.
+- [Report](../argus_016_nickel_inventory_20261209.md), [model](../../models/argus_016_nickel_inventory_20261209.js), [actual output](../../results/argus_016_nickel_inventory_20261209.txt).
+- Primary publisher indexed HTML Fig4d and methods: 0.45V/0.9mA/500ohm >8d, nominal 3.5mL chamber and .2M nickel couple. Approximate 8d 280J/622C, 9.21 one-electron inventory equivalents; simple irreversible one-pass nickel oxidation inadequate conditional on nominal geometry. Not proof of exclusive heat source. Actual EC temperatures 313/388K; conditional 8% Carnot=1.546% absolute. Peltier auxiliary ledger unknown.
+- Full HTML/PDF retrieval blocked; no screenshot or raw data, no exact independent replication established. Hermes/Mnemosyne request new access route; no repeat blocked downloads, contact/spend/schedule changes or README/state edits. No vacuum claim. 
