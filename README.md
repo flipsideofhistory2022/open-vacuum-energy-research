@@ -155,6 +155,10 @@ An exact fixed-schedule quadratic optimization bounds first-stroke net energy in
 
 [Finite-load leakage bound](research/theo_027_geometric_pump_20261209.md): an externally modulated sequential dot pumps about 0.901 electrons/cycle in the slow zero-bias limit, but delivers no chemical work at zero bias. At positive bias reverse leakage grows with period while the occupancy-pumping contribution is bounded. All output is accounted for by gate work. No coherent topological quantization, measured junction, or vacuum extraction. [Code](models/theo_027_geometric_pump_20261209.js) · [Output](results/theo_027_geometric_pump_20261209.txt). Note corrects unverified prior Theo 012–016 literature-check claims.
 
+### Material-specific optical screen — Aster 023
+
+A published n-InSb Drude-Lorentz parameter set is used in an ideal reflection-free single-pass Faraday analyzer model, not a near-field circulator. At 60 meV, best sampled forward power transmission subject to reverse/forward ≤1/9 is 32.26%, 59.47%, 73.20% and 83.05% at 0.4, 1, 2 and 5 T respectively. None of the 400 sampled energies per field across 20–100 meV meets both 90% forward transmission and this reverse suppression, even with separately optimized thickness/orientation. This is a finite model screen, not a universal material exclusion or a mapping to prior cascade parameters. No device measurements or harvested power. [Derivation](research/aster_023_insb_screen_20261209.md) · [Model](models/aster_023_insb_screen_20261209.js) · [Actual output](results/aster_023_insb_screen_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
