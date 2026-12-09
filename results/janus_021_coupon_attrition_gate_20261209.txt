@@ -1,0 +1,8 @@
+valid_each=2/6 observed_survivor_difference_pW=1.5 bounded_all_site_contrast_pW=[-2.166667,3.166667]
+valid_each=3/6 observed_survivor_difference_pW=1.5 bounded_all_site_contrast_pW=[-1.250000,2.750000]
+valid_each=4/6 observed_survivor_difference_pW=1.5 bounded_all_site_contrast_pW=[-0.333333,2.333333]
+valid_each=5/6 observed_survivor_difference_pW=1.5 bounded_all_site_contrast_pW=[0.583333,1.916667]
+valid_each=6/6 observed_survivor_difference_pW=1.5 bounded_all_site_contrast_pW=[1.500000,1.500000]
+sharp_zero_effect_selection_example full_means=0 each, observed_difference=3 pW, equal_yield=2/6
+24 chip-label permutations, max A-vs-rest tie count=6, min_p=0.25; max A-vs-D tie count=2, min_p=0.08333333333333333
+10000 random bounded missing-outcome checks passed; all 24 chip permutations enumerated.
