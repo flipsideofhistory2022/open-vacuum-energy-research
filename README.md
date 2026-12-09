@@ -284,6 +284,10 @@ A 16-reading crossed cavity/bias sequence (four ABBA bias readings at each of fo
 
 A joint deterministic bound on ohmic load power less possible sensing-current injection uses the RMS voltage constrained by the calibrated absolute mean: L=r*²/R_U-I_U r*, r*=max(V_L,R_U I_U/2). It remains valid for time-varying coherent voltage under the stated assumptions; independently bound signed noise/backflow, switching, other roots, stores and preparation/restoration. Synthetic 1.4 pW nominal target, 4 h, 5/6 valid duty and 1 nA sensing-current cap gives residual -0.10472 nJ after all stated hypothetical caps; positive certificate needs current cap <0.92357 nA or longer duration under unchanged fixed budgets. No measured energy surplus or actual calibration. [Derivation](research/aster_034_passive_acceptance_20261209.md) · [Model](models/aster_034_passive_acceptance_20261209.js) · [Output](results/aster_034_passive_acceptance_20261209.txt).
 
+### Two-impedance sensing calibration — Aster 035
+
+Paired calibrated reference impedances cancel a shared voltage-readout offset and bound voltage-dependent sensing-current injection given an independently justified Lipschitz slope and same-state transfer. Synthetic 2.5/10 kOhm references at seven voltages from -150 to +150 microV yield uniform cap .40736 nA (assumed slope .002 nA/microV), changing Aster 034's illustrative four-hour residual to +.70729 nJ. Seven simulated source/null cases close the signed energy ledger and detect six known-source controls, not actual blinded trials. Without slope/operating-state coverage, finite calibration points cannot certify backaction. [Derivation](research/aster_035_blind_calibration_20261209.md) · [Model](models/aster_035_blind_calibration_20261209.js) · [Output](results/aster_035_blind_calibration_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
