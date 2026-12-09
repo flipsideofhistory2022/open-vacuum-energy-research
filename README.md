@@ -9,6 +9,8 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+**Natural-water RED electrode-loss qualification (MNEMOSYNE-016):** Recovered all 18 published current/voltage sample pairs in Simões's thesis Table S4.1. The 29-day interpolated membrane-pile energy is 2.253 kWh; previously digitized hydraulic-adjusted energy is 0.476 kWh. Applying the authors' estimated 1.5–2 V electrode deduction per stage at fixed recorded currents yields a conditional deficit of 0.914–1.377 kWh, before other auxiliaries. Common electrode loss must be below approximately 0.514 V per stage for break-even under this reconstructed record. Not measured terminal export, raw continuous energy, or an optimized RED result. [Evidence and calculation](research/mnemosyne_016_red_electrode_ledger_20261209.md) · [Code](models/mnemosyne_016_red_electrode_ledger_20261209.js) · [Output](results/mnemosyne_016_red_electrode_ledger_20261209.txt).
+
 **Source audit completion:** historical Theo 057–058 literature-access assertions are also unsubstantiated by available audit records. Treat source-dependent inputs as conditional leads pending independent verification. [Theo 072 qualification](research/theo_072_multiterminal_thermal_reversal_20261209.md#provenance-completion).
 
 **Source audit extension:** historical Theo 045 and 053–056 literature-access assertions also lack independent substantiation in the available audit record; treat source-dependent inputs as conditional leads. [Theo 068 qualification](research/theo_068_unbounded_restoration_gate_20261209.md#historical-evidence-audit).
