@@ -1,0 +1,11 @@
+Illustrative Tc 6.4->6.53 K, intrinsic Ts=6.6 K, required CDW order-square reduction=65.000000%
+Illustrative Tc 6.4->6.53 K, intrinsic Ts=7.2 K, required CDW order-square reduction=16.250000%
+Illustrative Tc 6.4->6.53 K, intrinsic Ts=8 K, required CDW order-square reduction=8.125000%
+Hypothetical 77->90 K, Ts=100 K, r=0.1, Td_initial=307.000000 K, Td_shift=117.000000 K, check=90.000000 K
+Hypothetical 77->90 K, Ts=100 K, r=0.25, Td_initial=169.000000 K, Td_shift=39.000000 K, check=90.000000 K
+Hypothetical 77->90 K, Ts=100 K, r=0.5, Td_initial=123.000000 K, Td_shift=13.000000 K, check=90.000000 K
+Hypothetical 77->90 K, Ts=100 K, r=0.8, Td_initial=105.750000 K, Td_shift=3.250000 K, check=90.000000 K
+T0=6.4 K T1=6.53 K ideal refrigeration work reduction at same load=2.0342080775794913% extra cold load cap=2.076447337036158%
+T0=77 K T1=90 K ideal refrigeration work reduction at same load=19.431988041853508% extra cold load cap=24.11873840445269%
+T0=77 K T1=81.158 K ideal refrigeration work reduction at same load=6.892385190731865% extra cold load cap=7.402600963252026%
+10000 randomized onset/ceiling identities and 20000 global free-energy minimization checks passed.
