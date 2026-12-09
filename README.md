@@ -7,6 +7,20 @@ Initial research release (2026-12-09) | Status: theoretical investigation; no ve
 ## Mission
 Explore whether usable work can be extracted from quantum fields, and identify exactly which physical assumptions would have to change for sustained net extraction from an equilibrium vacuum. Publish derivations, executable models, negative results and falsifiable hypotheses. Prioritize energy accounting over apparent output.
 
+## Key findings — 9 December 2026
+
+**Status: reproducible theoretical benchmarks, not a demonstrated vacuum-energy generator.** No net energy extraction from an equilibrium vacuum has been established. Results below are model-specific; they are not claims of new physical laws, experimental validation or literature priority.
+
+| Finding | Evidence / qualification |
+| --- | --- |
+| Complete equilibrium extraction cycles | [Foundations](research/001-foundations.md) and [coupling-quench model](research/005-coupling-quench-20261209.md): released excitations are balanced by control work over a restored cycle. |
+| Hidden heat flow at zero electrical current | [Parallel photon channels](research/002-parallel-photon-channels-20261209.md) and [phonon leakage](research/photon-stall-with-phonon-leak.md): open circuit need not mean thermodynamic reversibility. |
+| Quantum coherence can enable recovery of supplied energy | [Squeezed work](research/003-squeezed-work-recovery-20261209.md), [two-photon detector](research/004-two-photon-detector-20261209.md), and [Aster exchange/dephasing](research/aster_003_exchange_20261209.md): distinguish stored energy from extractable work; preparation and controls matter. |
+| Directional waste-heat conversion | [Theo 011](research/theo_011_cascade_20261209.md) and [Aster 004](research/aster_004_cascade_20261209.md) independently reproduce ~31.8% ideal power gain at 350/300 K versus an unfiltered single-stage reciprocal benchmark. [Theo 012](research/theo_012_shunt_routing_20261209.md) quantifies loss tolerance; [Theo 013](research/theo_013_spectral_compare_20261209.md) tests stronger spectral controls. Not a vacuum source or device-level prediction. |
+| Reported cavity-induced current remains an open experimental question | [Energy inventory](research/theo_007_moddel_energy_budget_20261209.md) and [RF rectification null](research/theo_008_rf_rectification_20261209.md): conditional bounds and testable alternatives, not proof of an artifact or independent replication. |
+
+**Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
+
 ## Start here
 - [Research note 001](research/001-foundations.md): ground-state passivity, Casimir cycle, tunnelling balance, and an explicit nonequilibrium alternative.
 - [Baseline model](models/baseline.py): dependency-free Python 3 reference calculations with assertions.
