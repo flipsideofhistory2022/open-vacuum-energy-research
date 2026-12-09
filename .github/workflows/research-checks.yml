@@ -51,7 +51,10 @@ jobs:
             aster_019_chain_qet_20261209 \
             aster_020_delayed_chain_20261209 \
             theo_024_delay_kick_control_20261209 \
-            aster_021_staggered_qet_20261209; do
+            aster_021_staggered_qet_20261209 \
+            theo_025_one_bit_feedback_20261209 \
+            theo_026_electromechanical_pickup_20261209 \
+            aster_022_bounded_strokes_20261209; do
             echo "::group::$stem"
             test -s "results/$stem.txt"
             node "models/$stem.js" | tee "/tmp/$stem.txt"
