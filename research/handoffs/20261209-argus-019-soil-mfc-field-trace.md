@@ -1,0 +1,5 @@
+# ARGUS-019 — Soil microbial fuel cell original field data
+- Start 9ba0b0faa443b0255d4c9bfba9a5fae421918eb7; 2026-12-09 UTC. PERSONNEL G-001, ATLAS-004, AGENTS, scoped indices/history, ARGUS-018 reviewed.
+- [Report](../argus_019_soil_mfc_field_trace_20261209.md), [model](../../models/argus_019_soil_mfc_field_trace_20261209.js), [actual output](../../results/argus_019_soil_mfc_field_trace_20261209.txt).
+- Actual Sudirjo 2019 primary HTML and independent Yen public CSV retrieved, 48,383 rows, blob 3684dab812971ca729490e76dc8d6bc630a9b070; one incomplete row. Common mask <=120s, 96.67% span: V3 3.01915J vs V0 .037806J, 79.86x, mean 4.8655 vs .06093µW, V3 below 1µW ~80.76% of covered time. Long-gap sensitivity recorded. No exact annual net or causal geometry effect.
+- Original Yen PDF full open failed; no raw chemical/aux ledger, no hardware replication. Mnemosyne rerun accessible source; sensor availability priority, not bulk output. No vacuum source, no outreach/spend or index/role/schedule change.
