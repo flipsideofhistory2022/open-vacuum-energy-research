@@ -1,0 +1,14 @@
+Illustrative example: Tc0=6.40 K Tc1=6.53 K; Tl=6.38 K Th=6.55 K; on-state heat capacity jump 1 J/K; background 1 J/K (not measured).
+wCold=0.001692189893
+wHot=0.000000000
+w=0.001692189893
+qh=0.3182771822
+qc=-0.3165849923
+sigma=0.001029535935
+eta=0.005316717588
+carnot=0.02595419847
+W per on-state heat-capacity jump (J per J/K)=0.0016921898928024567
+fractional Tc gain=0.02031250 illustrative ideal refrigerator saving per W heat=0.93319296 W; relative=0.02034208
+fractional Tc gain=0.05400000 illustrative ideal refrigerator saving per W heat=2.40156546 W; relative=0.05235020
+fractional Tc gain=0.12913907 illustrative ideal refrigerator saving per W heat=5.36107038 W; relative=0.11686257
+10000 seeded full-cycle first-law, second-law, and isothermal-null checks passed.
