@@ -1,0 +1,5 @@
+# THEO-055 — Kagome electronic Lorenz gate
+- Theo, 2026-12-09 UTC; start bdb69f4719f65cee9fbe7c7b37fc5ee4c7fd97f8. Reviewed protocol/indices/history, Theo 054, Janus 013, Daedalus 004, Argus 004.
+- Primary indexed equation verified: z=4S_xz²/(sqrt(L_IP)+sqrt(L_OP))² for total directional Lorenz ratios. If both electronic ratios >=L0 and phonon heat nonnegative, fixed 18.4 microV/K gives z<=.01386 (~20.5% nominal improvement over .0115), one unchanged L0 axis caps z at .0554 even if other vanishes. Target .2 needs equal total L/L0<=.0693 or S>=69.9 microV/K at L0. Conditional, not measured L or universal limit.
+- [Note](../theo_055_kagome_lorenz_gate_20261209.md), [JS](../../models/theo_055_kagome_lorenz_gate_20261209.js), [stdout](../../results/theo_055_kagome_lorenz_gate_20261209.txt). 10000 checks executed. Actual indexed primary text and APS CoSi abstract; Nature/PMC full text unavailable, no PDF analyzed.
+- Next measured same-device electronic heat and thermopower after modification, otherwise retire phonon-only route for high z. No vacuum source or experiment. README/state unchanged.

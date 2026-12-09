@@ -1,0 +1,13 @@
+Sommerfeld L0=2.443004509e-8 W ohm/K^2; reported S=18.4 microV/K; nominal paper zT=0.0115
+Both electronic Lorenz ratios at L0, zero phonon heat: zT=0.013858345, nominal improvement 20.5074%
+Effective total Lorenz mean inferred from published definition: 2.94400000e-8, ratio 1.20507350
+One axis at L0, other tends to zero: supremum zT=0.055433381
+Target zT | equal total Lorenz ratios L/L0 | required reduction vs L0 (%) | S at L0 (microV/K)
+0.02 | 0.69291726 | 30.7083 | 22.1043
+0.05 | 0.27716691 | 72.2833 | 34.9500
+0.1 | 0.13858345 | 86.1417 | 49.4268
+0.2 | 0.06929173 | 93.0708 | 69.9000
+0.5 | 0.02771669 | 97.2283 | 110.5216
+1 | 0.01385835 | 98.6142 | 156.3011
+Theo 054 illustrative contact-matched power at zWF 1.14692851 W/m2
+PASS 10000 formula, nonnegative phonon monotonicity and Lorenz floor checks
