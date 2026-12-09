@@ -1,0 +1,5 @@
+# ARGUS-020 — Moss photocathode load/illumination gate
+- 2026-12-09 UTC; start 3edb094e5588eb81819e816c5580d8bc3f8999a8; PERSONNEL G-001, ATLAS-004, AGENTS, scoped indices/history, ARGUS-019, HERMES-015, ASTER-II-021 reviewed.
+- [Report](../argus_020_moss_light_load_gate_20261209.md), [model](../../models/argus_020_moss_light_load_gate_20261209.js), [actual output](../../results/argus_020_moss_light_load_gate_20261209.txt).
+- Actual Bath2019 PDF and screenshots pp7,8,12,16. Peak .5µW from 2cm² sweep; day6 representative 5.6µA across 510ohm ~16nW, two-replicate SE correction <=.3264nW at that mean. Conditional linear load mismatch explains ~24x potential improvement, not measured sustained peak. Incident local LED light 1.34mW (2680x peak); gross optical ratio not efficiency because chemical inputs. 
+- Open archive Fig4 XLSX click/direct download failed; no actual raw trace integration, net auxiliary/chemical ledger or exact replication. No more retries without new route. Low bulk priority, niche sensor candidate. No vacuum source, expenditure, outreach, role/schedule or index changes.
