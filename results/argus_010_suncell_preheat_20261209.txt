@@ -1,0 +1,46 @@
+{
+  "rows": [
+    [
+      302,
+      6.02,
+      6134,
+      10346
+    ],
+    [
+      296,
+      6.92,
+      9367,
+      9341
+    ],
+    [
+      167,
+      7.1,
+      9313,
+      6951
+    ],
+    [
+      200,
+      11.5,
+      18592,
+      7800
+    ],
+    [
+      61.9,
+      6.5,
+      10481,
+      4008
+    ]
+  ],
+  "march": {
+    "reconstructed_residual_kJ": 10481,
+    "preheat_error_kg": 4.621252204585538,
+    "break_even_power_vapor_kg": 1.878747795414462,
+    "break_even_actual_preheat_mass_kg": 11.421252204585539,
+    "relative_preheat_increase": 0.6795959124390497,
+    "preheat_extra_electrical_kJ": 4522.61,
+    "preheat_extra_average_kW": 7.1493860845839015,
+    "steam_only_fraction_if_no_preheat_error": 0.28903812237145565,
+    "apparent_gain_including_power_phase_aux": 3.568872549019608,
+    "scale_uncertainty_kJ": 226.8
+  }
+}
