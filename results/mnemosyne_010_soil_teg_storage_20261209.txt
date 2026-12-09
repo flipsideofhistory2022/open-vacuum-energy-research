@@ -1,0 +1,55 @@
+{
+  "simN": 35,
+  "simTotalJ": 18.098245538,
+  "simMeanJ": 0.5170927296571429,
+  "simBelowService": 15,
+  "packetN": 43,
+  "packetTotal": 132,
+  "zero": 18,
+  "service5": 13,
+  "clippedDailyReceipts": 84,
+  "dailyServiceJ": 0.1475,
+  "usableCap_mJ": 38.47499999999999,
+  "expandedCap_mJ": 57.37499999999998,
+  "fiveDayIdealReserveF": 0.19281045751633988,
+  "reported12hLeakageAverage_uW": 1.8518518518518519,
+  "reportedHarvestMean_uW": 2.06875,
+  "intervals": [
+    {
+      "start": "2022-03-01 00:00",
+      "end": "05:00",
+      "a": 0.441,
+      "b": 0.311,
+      "min": 300,
+      "delta_mJ": -0.7332,
+      "meanNetStorage_uW": -0.04073333333333333
+    },
+    {
+      "start": "2022-04-12 09:44",
+      "end": "11:15",
+      "a": 0.34,
+      "b": 3.299,
+      "min": 91,
+      "delta_mJ": 80.75850749999998,
+      "meanNetStorage_uW": 14.790935439560435
+    },
+    {
+      "start": "2022-04-12 11:15",
+      "end": "11:16",
+      "a": 3.299,
+      "b": 2.62,
+      "min": 1,
+      "delta_mJ": -30.142507499999986,
+      "meanNetStorage_uW": -502.37512499999974
+    },
+    {
+      "start": "2022-04-12 11:48",
+      "end": "11:50",
+      "a": 3.299,
+      "b": 2.562,
+      "min": 2,
+      "delta_mJ": -32.39667749999999,
+      "meanNetStorage_uW": -269.9723124999999
+    }
+  ]
+}
