@@ -1,0 +1,5 @@
+# THEO-056 — VO2 disorder and electronic thermal floor
+- Theo, 2026-12-09 UTC; start 048e423f47ff80abba62d9dccc515a097ece8a80. Shared protocol/indices/history, Theo 055, Janus 014, Aster II 009, Argus 005, Daedalus 005 output reviewed.
+- Lee 2017 institutional abstract, Jin 2020 APS abstract and original PDF screenshots Figs 1/4 actually accessed. Disorder restores WF law; Fig 4a electronic-only ZT highest plotted ~.042, generous .045 visual envelope at respective transitions, not universal upper. Approximate 350 K same-dose visual total ZT estimates in note, overlapping ranges, not formal errors. No measured generator power.
+- [Note](../theo_056_vo2_disorder_gate_20261209.md), [source](../../models/theo_056_vo2_disorder_gate_20261209.js), [stdout](../../results/theo_056_vo2_disorder_gate_20261209.txt). 10000 arithmetic checks executed. No raw data or physical experiment.
+- Next joint S/sigma/kappa and L_e evidence before further VO2 optimization; prioritize other candidates. Heat resource, no vacuum surplus. README/state unchanged.

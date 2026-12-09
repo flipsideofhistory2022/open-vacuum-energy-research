@@ -1,0 +1,11 @@
+dose 0e15: midpoint ZT=0.006758, visual envelope 0.005040–0.008878; PF midpoint 83.030 uW/m/K2; total L/L0=2.186
+dose 5e15: midpoint ZT=0.008844, visual envelope 0.006739–0.011369; PF midpoint 96.657 uW/m/K2; total L/L0=1.945
+dose 9e15: midpoint ZT=0.009079, visual envelope 0.006448–0.012349; PF midpoint 90.139 uW/m/K2; total L/L0=2.084
+dose 15e15: midpoint ZT=0.008129, visual envelope 0.005994–0.010775; PF midpoint 71.415 uW/m/K2; total L/L0=2.664
+generous visual upper on plotted electronic ZT near each transition: 0.045; full ZT<=electronic ZT assuming additive nonnegative lattice conductivity.
+target 0.1: required S multiplier if L fixed at best electronic envelope 1.49071
+target 0.2: required S multiplier if L fixed at best electronic envelope 2.10819
+target 1: required S multiplier if L fixed at best electronic envelope 4.71405
+illustrative 350 K pristine midpoint with assumed electronic L=.1L0: ke=0.196662 kph=4.103338 W/m/K; electronic-only ZT=0.147769; actual midpoint ZT=0.006758. Not a measured component split.
+fixed S and sigma target .2 requires total k<=0.145303 W/m/K; at assumed .1L0 electronic floor exceeds target.
+PASS 10000 interval and electronic-only ceiling checks
