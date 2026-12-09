@@ -65,7 +65,9 @@ jobs:
             aster_025_resonant_router_20261209 \
             theo_031_optical_screen_20261209 \
             theo_032_counting_diagnostic_20261209 \
-            aster_026_material_bound_20261209; do
+            aster_026_material_bound_20261209 \
+            theo_033_data_gate_20261209 \
+            aster_027_density_merit_20261209; do
             echo "::group::$stem"
             test -s "results/$stem.txt"
             node "models/$stem.js" | tee "/tmp/$stem.txt"
