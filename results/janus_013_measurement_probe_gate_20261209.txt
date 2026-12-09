@@ -1,0 +1,12 @@
+fq=4983000000 Hz fr=7665000000 Hz Wmax=1.6508853778725e-24 J
+equal-prior error=0.1 photons_min=0.255412812 probe_J_min=1.297211730e-24 probe_over_Wmax=0.785767290 recovery_floor=0.000000000
+equal-prior error=0.075 photons_min=0.320483586 probe_J_min=1.627698565e-24 probe_over_Wmax=0.985954923 recovery_floor=0.000000000
+equal-prior error=0.05 photons_min=0.415182802 probe_J_min=2.108664778e-24 probe_over_Wmax=1.277293267 recovery_floor=0.217094440
+equal-prior error=0.015 photons_min=0.707131089 probe_J_min=3.591435902e-24 probe_over_Wmax=2.175460483 recovery_floor=0.540327205
+equal-prior error=0.001 photons_min=1.380615355 probe_J_min=7.011983536e-24 probe_over_Wmax=4.247407864 recovery_floor=0.764562285
+Fig2 ideal theta=0.713769851 outcome_p=0.122050412 W_J=1.080814918e-24 gross_average_W=1.266184300e-19 calibrated_symmetric_probe_over_W=3.322896309 recycling_floor=0.699057717
+prior-adapted target average error .015: photons_min=0.495332876 (not symmetric fidelity)
+ideal perfect-record erase T=0.01 K J=5.122076408e-26 erase_over_W=0.047390874
+ideal perfect-record erase T=0.054 K J=2.765921260e-25 erase_over_W=0.255910722
+ideal perfect-record erase T=300 K J=1.536622922e-21 erase_over_W=1421.726233023
+10000 randomized discrimination, passive-distance and ideal cycle-energy checks passed.
