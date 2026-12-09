@@ -1,0 +1,19 @@
+{
+  "effective_R_ohm": 681.1023622047245,
+  "matched_power_W": 1.09855e-13,
+  "matched_load_V": 0.00000865,
+  "matched_load_A": 1.27e-8,
+  "identical_units_per_W": 9102908379227.162,
+  "identical_units_per_uW": 9102908.379227163,
+  "energy_per_year_J": 0.0000034643872800000003,
+  "endpoint_rectangle_power_W": [
+    9.4405e-14,
+    1.2643e-13
+  ],
+  "equivalent_temperature_bias_K": 0.041486810551558756,
+  "ten_percent_bias_K": 0.004148681055155876,
+  "reported_voltage_error_equiv_K": 0.0035971223021582736,
+  "ABBA_constant_linear_drift_estimate_V": 0.0000173,
+  "ABBA_quadratic_example_V": 0.000018299999999999998,
+  "ABBA_odd_thermal_bias_needed_K": 0.041486810551558756
+}
