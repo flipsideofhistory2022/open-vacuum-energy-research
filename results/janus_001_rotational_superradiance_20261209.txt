@@ -1,0 +1,7 @@
+F=700 f=1181 delta=219 eta=0.843571429 n_lab_300K=5.29296e+09 n_rot_300K=2.85433e+10 T_joint_K=4.38315e-09
+F=643 f=1181 delta=105 eta=0.918351477 n_lab_300K=5.29296e+09 n_rot_300K=5.95332e+10 T_joint_K=2.10151e-09
+F=900 f=900 delta=900 eta=0.500000000 n_lab_300K=6.94554e+09 n_rot_300K=6.94554e+09 T_joint_K=1.8013e-08
+T=0.01 K F=900 Hz m_min=1110312 f_balanced_Hz=499640400
+T=0.1 K F=900 Hz m_min=11103118 f_balanced_Hz=4.9964031e+09
+T=300 K F=900 Hz m_min=33309353665 f_balanced_Hz=1.49892091e+13
+10000 energy identity and common-temperature optimality checks passed
