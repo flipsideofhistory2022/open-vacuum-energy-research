@@ -1,0 +1,15 @@
+VULCAN-016 | Ag/AgCl dense solid volume ratio from measured lattice parameters
+AgCl/Ag volume ratio 2.59498345
+percent dense expansion 159.498345
+initial porosity required in ideal fixed envelope, no binder or strain
+0.10000000 | 0.13755806
+0.25000000 | 0.28507385
+0.50000000 | 0.44366921
+0.75000000 | 0.54467586
+1.00000000 | 0.61464109
+90-day approximation to reported outdoor mean, 36 ohm, assuming reported sampled peak bounds same sampled interval
+energy J 136.080000 | rms voltage V 0.02509980 | peak voltage V 0.11192855
+absolute terminal charge C lower/upper 1215.775615 | 5421.556972
+relative to 54 C formation charge (not measured capacity or cycle count) 22.514363 | 100.399203
+if purely Ag/AgCl Faradaic: cumulative converted Ag equivalent g per electrode 1.359207 | 6.061166
+PASS 10000 volume and rectangular-pulse charge bound checks; no raw trace or physical validation.
