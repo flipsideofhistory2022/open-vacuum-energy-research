@@ -1,0 +1,14 @@
+Dimensionless accepted RF q | optimized efficiency | 4-way concentration gain | minimum combiner transmission vs split
+0.001 0.00024975 3.997005 0.50006247
+0.01 0.00247537 3.970478 0.50062228
+0.1 0.02281789 3.741034 0.50599247
+0.12 0.02693340 3.697306 0.50713336
+1 0.14078101 2.763343 0.54515305
+10 0.40286463 1.721284 0.66505539
+100 0.66006143 1.284083 0.80401539
+Illustrative normalization eta(q)=.026: q=0.11540851; not measured material fit
+N=2: split efficiency 1.36589%, lossless gain 1.903527, min transmission 0.71486167
+N=4: split efficiency 0.70135%, lossless gain 3.707148, min transmission 0.50687303
+N=8: split efficiency 0.35556%, lossless gain 7.312439, min transmission 0.35809001
+N=16: split efficiency 0.17904%, lossless gain 14.521976, min transmission 0.25266216
+PASS 10000 backreaction, dissipation, load optimum and concentration checks
