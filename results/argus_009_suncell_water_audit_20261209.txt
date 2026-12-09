@@ -1,0 +1,18 @@
+{
+  "sensible_kJ": 198.48086439999997,
+  "latent_kJ": 658.899,
+  "thermal_kJ": 818.3798644,
+  "residual_kJ": 625.4298644,
+  "ratio": 4.241408988857217,
+  "pulse_residual_kW": 295.7115198108747,
+  "window_residual_kW": 3.2073326379487184,
+  "latent_fraction_gross": 0.768503002413174,
+  "unity_correction_thermal_kJ": 527.5808643999999,
+  "unity_correction_residual_kJ": 334.6308643999999,
+  "break_even_vapor_fraction": 0.05079554772430982,
+  "break_even_vapor_g": 13.638604563977186,
+  "capacitor_initial_kJ": 944.5,
+  "cap_final_V_if_reported_input": 44.6013457459576,
+  "cap_final_V_if_thermal_energy": 18.27095456828738,
+  "unaccounted_average_kW_over_195s": 3.2073326379487184
+}
