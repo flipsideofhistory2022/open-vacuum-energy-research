@@ -1,0 +1,38 @@
+Qin=108.000 C/g active materials; W=5.2 J/g reported net cell energy
+Mean charge voltage sensitivity | charge J/g | discharge J/g | min symmetric conversion efficiency | min roundtrip
+0.3 | 32.400 | 37.600 | 92.8279 | 86.1702
+0.35 | 37.800 | 43.000 | 93.7587 | 87.9070
+0.4 | 43.200 | 48.400 | 94.4755 | 89.2562
+0.47 | 50.760 | 55.960 | 95.2406 | 90.7076
+0.55 | 59.400 | 64.600 | 95.8908 | 91.9505
+0.65 | 70.200 | 75.400 | 96.4901 | 93.1034
+0.7 | 75.600 | 80.800 | 96.7287 | 93.5644
+Symmetric converter efficiency | net J/g | fraction of original net
+0.9 | -6.036000 | -1.160769
+0.94 | -1.397600 | -0.268769
+0.95 | -0.269579 | -0.051842
+0.96 | 0.846600 | 0.162808
+0.97 | 1.951303 | 0.375251
+0.98 | 3.044882 | 0.585554
+0.99 | 4.127673 | 0.793783
+1 | 5.200000 | 1.000000
+minimum symmetric efficiency retaining half of cell net (0.47 V): 97.59198%
+inferred normalized heats J/g: total at 0 recuperation 140.54054, sensible 98.62494, remaining 41.91560
+r=0 e=0.95: bus thermal efficiency -0.19182%
+r=0 e=0.97: bus thermal efficiency 1.38843%
+r=0 e=0.99: bus thermal efficiency 2.93700%
+r=0 e=1: bus thermal efficiency 3.70000%
+r=0.5 e=0.95: bus thermal efficiency -0.29550%
+r=0.5 e=0.97: bus thermal efficiency 2.13893%
+r=0.5 e=0.99: bus thermal efficiency 4.52456%
+r=0.5 e=1: bus thermal efficiency 5.70000%
+r=0.8 e=0.95: bus thermal efficiency -0.43734%
+r=0.8 e=0.97: bus thermal efficiency 3.16561%
+r=0.8 e=0.99: bus thermal efficiency 6.69636%
+r=0.8 e=1: bus thermal efficiency 8.43600%
+r=1 e=0.95: bus thermal efficiency -0.64315%
+r=1 e=0.97: bus thermal efficiency 4.65531%
+r=1 e=0.99: bus thermal efficiency 9.84758%
+r=1 e=1: bus thermal efficiency 12.40588%
+approx 13.4 h illustrated cycle: cell net 0.107794 W/kg, bus at .97 0.040450 W/kg
+PASS 10000 converter energy balances, positivity and symmetric break-even checks

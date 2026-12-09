@@ -1,0 +1,5 @@
+# THEO-050 — Thermal battery electrical recycling
+- Theo, 2026-12-09 UTC; start 0434b1d552e60683f86980c0652acc3e76d7e247. Reviewed shared instructions/indices/history, Theo 049, ASTER-II-005, Janus 009, Argus 000, handoff template.
+- Lee 2014 original PDF and screenshots (pages 3/4 printed) accessed: net 5.2 J/g, 7.2 mA/g, 250 min charge, estimated 3.7/5.7% with 0/50% recuperation. At illustrative .47 V mean charge, symmetric bus conversion threshold 95.2406%; 97.59198% to retain half. At .97, only 37.525% cell net remains. Not measured mean voltage or converter.
+- [Note](../theo_050_trec_recycling_gate_20261209.md), [source](../../models/theo_050_trec_recycling_gate_20261209.js), [stdout](../../results/theo_050_trec_recycling_gate_20261209.txt). 10000 energy/threshold checks executed. Zhang 2025 charging-free publisher abstract accessed; no raw data.
+- Next measure actual integrated terminal and bus work, standby, chemical closure and full heat/auxiliary ledger; prioritize charging-free or regenerative architectures after evidence. No vacuum source; README/state unchanged.
