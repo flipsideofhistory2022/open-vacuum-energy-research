@@ -1,0 +1,18 @@
+Reported cathode area 10 cm2; stability test 0.3 mA/cm2 -> 3 mA. 0.25 M total redox, 40% oxidized, 323 K.
+max outlet Nernst excursion 1 mV: minimum ideal flow 0.868639 mL/min; ratio to 50 57.561
+max outlet Nernst excursion 2 mV: minimum ideal flow 0.436014 mL/min; ratio to 50 114.675
+max outlet Nernst excursion 5 mV: minimum ideal flow 0.176662 mL/min; ratio to 50 283.027
+max outlet Nernst excursion 10 mV: minimum ideal flow 0.090582 mL/min; ratio to 50 551.987
+Conditional 10 cm2 power normalization: peak 2.91 mW, two 50 mL/min streams, 50% efficiency -> each pressure cap 873.000 Pa
+Conditional 10 cm2 power normalization: peak 5.64 mW, two 50 mL/min streams, 50% efficiency -> each pressure cap 1692.000 Pa
+Illustrative linear hydraulic resistance: 1000 Pa at 50 mL/min each; 20 mV pre-depletion available voltage; idealized equal streams.
+0.1 mL/min; outlet excursion 9.0100 mV; pump 0.0133 uW; conservative net 32.9568 uW
+0.2 mL/min; outlet excursion 4.4047 mV; pump 0.0533 uW; conservative net 46.7326 uW
+0.5 mL/min; outlet excursion 1.7423 mV; pump 0.3333 uW; conservative net 54.4398 uW
+1 mL/min; outlet excursion 0.8682 mV; pump 1.3333 uW; conservative net 56.0620 uW
+2 mL/min; outlet excursion 0.4334 mV; pump 5.3333 uW; conservative net 53.3665 uW
+5 mL/min; outlet excursion 0.1732 mV; pump 33.3333 uW; conservative net 26.1471 uW
+10 mL/min; outlet excursion 0.0866 mV; pump 133.3333 uW; conservative net -73.5930 uW
+50 mL/min; outlet excursion 0.0173 mV; pump 3333.3333 uW; conservative net -3273.3853 uW
+sampled optimum 0.993276 mL/min; net 56.062227 uW; outlet excursion 0.874103 mV
+PASS 10000 flow inversion, monotonicity and electrical ledger checks
