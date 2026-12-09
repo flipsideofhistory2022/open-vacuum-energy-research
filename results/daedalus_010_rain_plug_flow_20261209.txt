@@ -1,0 +1,14 @@
+measured_nominal_efficiency 0.105122324 stages 13 active_head_m 4.16000000 head_used_with_gaps_m 4.76000000 gross_Wh_per_L 0.00119166667 half_eff_hydro_Wh_per_L 0.00681250000
+rain_mm_h 0.2 roof_flow_L_h 20.0000000 lanes_for_full_flow 5 tube_count 65 gross_W 0.0238333333 ideal_hydro_W 0.272500000 hydro_half_W 0.136250000
+rain_mm_h 1 roof_flow_L_h 100.000000 lanes_for_full_flow 21 tube_count 273 gross_W 0.119166667 ideal_hydro_W 1.36250000 hydro_half_W 0.681250000
+rain_mm_h 10 roof_flow_L_h 1000.00000 lanes_for_full_flow 209 tube_count 2717 gross_W 1.19166667 ideal_hydro_W 13.6250000 hydro_half_W 6.81250000
+rain_mm_h 30 roof_flow_L_h 3000.00000 lanes_for_full_flow 625 tube_count 8125 gross_W 3.57500000 ideal_hydro_W 40.8750000 hydro_half_W 20.4375000
+tube_bore_area_m2 0.00000314159265 10mm_h_direct_capture_L_h 0.0000314159265 lab_to_direct_flow_ratio 152788.745 required_catchment_m2_per_lane 0.480000000
+storage_L 0 harvest_L 100.800000 overflow_L 899.200000 end_L 0.00000000 energy_Wh 0.120120000 mean_W_over_10h 0.0120120000 bank_W 0.120120000
+storage_L 50 harvest_L 150.800000 overflow_L 849.200000 end_L 0.00000000 energy_Wh 0.179703333 mean_W_over_10h 0.0179703333 bank_W 0.120120000
+storage_L 100 harvest_L 200.800000 overflow_L 799.200000 end_L 0.00000000 energy_Wh 0.239286667 mean_W_over_10h 0.0239286667 bank_W 0.120120000
+storage_L 500 harvest_L 600.800000 overflow_L 399.200000 end_L 0.00000000 energy_Wh 0.715953333 mean_W_over_10h 0.0715953333 bank_W 0.120120000
+storage_L 900 harvest_L 1000.00000 overflow_L 0.00000000 end_L 0.00000000 energy_Wh 1.19166667 mean_W_over_10h 0.119166667 bank_W 0.120120000
+storage_L 1000 harvest_L 1000.00000 overflow_L 0.00000000 end_L 0.00000000 energy_Wh 1.19166667 mean_W_over_10h 0.119166667 bank_W 0.120120000
+annual_rain_1000mm_L 100000 annual_gross_kWh 0.119166667 annual_half_hydro_kWh 0.681250000 annual_mean_mW 13.6035008 continuous_1W_annual_catchment_m2 7351.04895
+random_mass_energy_checks 10000 max_mass_residual_L 4.54747351e-13
