@@ -29,7 +29,7 @@ function main(){
  let Nmin=Math.ceil(.001/(G0*hard.deriv)),Nfloor=Math.ceil(.001/(G0*Math.sqrt(Math.PI)*gamma/(4*k*T)));lines.push(`analytic Nfloor=${Nfloor}; model Nmin=${Nmin}; nominal area 20000 nm^2 -> ${(20000/Nmin).toFixed(9)} nm^2 per effective spin-resolved channel (not a defect density measurement).`);
  // Smooth kernel midpoint convexity in a subbarrier window; illustrative split WKB amplitude product.
  const Q=.02,t=k*T,therm=2*Math.tanh(Q/(4*t))/(Q/(2*t)),c=Q*Math.tanh(Q/(2*t)),markov=1-m/c;
- lines.push(`at Q=20 meV: midpoint thermal floor=${therm.toFixed(10)}, paired mass floor=${markov.toFixed(10)}, product=${(therm*markov).toFixed(10)}, required certified diagonal window weight for 50x exclusion=${(.02/(therm*markov)).toFixed(10)}`);
+ lines.push(`at Q=20 meV: midpoint thermal floor=${therm.toFixed(10)}, paired mass floor=${markov.toFixed(10)}, KMS pair factor=${(Q/t/Math.sinh(Q/t)).toFixed(10)}, product=${(therm*markov*(Q/t/Math.sinh(Q/t))).toFixed(10)}, required certified diagonal window weight for 50x exclusion=${(.02/(therm*markov*(Q/t/Math.sinh(Q/t)))).toFixed(10)}`);
  let checks=0;
  for(let U of [.1,.2,.3,1])for(let L of [1,2.3,4])for(let M of [.2,1])for(let asym of [.5,1,2]){
   let logK=(z,q)=>-5.12316722*L*Math.sqrt(M)*(Math.sqrt(U-z-q/2)+asym*Math.sqrt(U-z+q/2));
