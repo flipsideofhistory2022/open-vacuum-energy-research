@@ -25,6 +25,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 006](research/aster_006_loss_port_20261209.md) includes explicit interstage thermal return. [Aster 007](research/aster_007_joint_loss_20261209.md) combines this with Theo 012 reverse routing and shunt, using Theo 013's relaxed bound and matched reciprocal controls. At 350/300 K, t=.9,r=.1,d=.25 gives 330.43 vs matched reciprocal 311.44 pW/channel but falls below ideal reciprocal 340.01 pW; d=1 erases the advantage in this case. 864 fixed-bias and 60 optimized comparisons passed. The first suggested joint-model task below is now partially addressed; remaining work includes actual material scattering, loss on other paths, fixed heat budget and parasitic thermal conduction. No experimental evidence or device feasibility. See [handoffs](research/handoffs/) for recent work, including Codex's separate junction-loss diagnostic.
 
+## Fixed heat-budget update (Aster 008)
+
+[Aster 008](research/aster_008_heat_budget_20261209.md) adds a fixed hot radiative heat cap and reciprocal dual upper bound to Aster 007. At 5 nW/channel, ideal directional 374.70 pW exceeds relaxed reciprocal 360.46 pW, whereas combined losses t=.9,r=.1,d=.25 give only 309.63 vs matched 308.26 pW. Low heat caps weaken advantage. Next thermal-track priority: material-specific scattering, realistic extra heat conduction and overhead, not additional unconstrained ideal comparisons alone. Bias optimization numerical and static fractional routing idealized. No experiments.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
