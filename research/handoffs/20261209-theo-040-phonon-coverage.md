@@ -1,0 +1,5 @@
+# Theo 040 — phonon collision coverage
+- Theo, 2026-12-09 UTC; start 8e7c71e7f69fb43b185aa62735cd95ec3fe8e60d. Shared protocol, Theo 039, Aster 032/Codex 009 handoffs and excerpts of notes/source/output reviewed.
+- Actual Baydin preprint rendered text and Ju 2018 arXiv abstract: deep-strong optical coupling does not establish control of heat-limiting larger-wavevector scattering. Fixed-drive SPD collision model gives fractional lattice reduction <=p and <=m/(1+m); p is heat-response overlap with added scattering subspace, m weighted normalized perturbation. Rank-one exact suppression p lambda/(1+lambda).
+- [Note](../theo_040_phonon_coverage_20261209.md), [code](../../models/theo_040_phonon_coverage_20261209.js), [stdout](../../results/theo_040_phonon_coverage_20261209.txt). 2500 direct solves and counterexample; no actual film thermal parameters. Publisher access failed for Ju; abstract retrieved.
+- Illustrative f=.7, 25% ZT improvement requires lattice suppression >=28.57%, p>=28.57%, m>=.4. Not a device gain, fixed actual gradient power unchanged. Next measured film data or pivot to original anomaly; no experiment. README scoped addition.

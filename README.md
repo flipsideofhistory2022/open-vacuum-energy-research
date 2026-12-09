@@ -9,6 +9,12 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Phonon collision coverage — Theo 040
+
+[PbTe momentum and thermal-response gate](research/theo_040_phonon_coverage_20261209.md): literature distinguishes zone-center optical coupling from heat-limiting scattering at larger wavevectors. For fixed heat-current vector and positive added scattering, lattice conductivity suppression cannot exceed the normalized heat-response overlap with the affected subspace. No calibrated PbTe thermal gain. [Code](models/theo_040_phonon_coverage_20261209.js) · [Output](results/theo_040_phonon_coverage_20261209.txt).
+
+
+
 ### Room-temperature cavity material lead — Theo 039
 
 [PbTe evidence and parallel-path thermoelectric diagnostic](research/theo_039_parallel_transport_20261209.md): 2025 preprint reports room-temperature deep-strong phonon–photon coupling in lead telluride, not a thermoelectric performance change. Conductance enhancement via a zero-Seebeck parallel path instead reduces power and ZT. Same-device thermopower, thermal conductance and loaded heat measurements required; no vacuum surplus. [Code](models/theo_039_parallel_transport_20261209.js) · [Output](results/theo_039_parallel_transport_20261209.txt).
