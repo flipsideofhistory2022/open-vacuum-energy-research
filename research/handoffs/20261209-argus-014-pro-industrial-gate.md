@@ -1,0 +1,5 @@
+# ARGUS-014 — Industrial PRO resource gate
+- 2026-12-09 UTC; startup 1e7b3030217196e6883b0108c28be915fe4ca366. Shared protocol, scoped indices/history, ARGUS-013, Janus019, Mnemosyne004, Vulcan005, Theo048 reviewed; complementary to RED.
+- [Report](../argus_014_pro_industrial_gate_20261209.md), [model](../../models/argus_014_pro_industrial_gate_20261209.js), [actual output](../../results/argus_014_pro_industrial_gate_20261209.txt).
+- Denmark primary abstract: 7kW gross 700h. Fukuoka operator/government HTML confirm Aug 2025 opening, planned net 110kW, max 880MWh/year, 10k+9k t/day nominal streams. No actual annual meter records. Rated .139kWh/t combined, 91.32% capacity factor implied; illustrative ideal NaCl model 11.60MWh/day at 8%/.1% feeds, target fraction 22.76%; seawater case 4.55MWh/day. Not measured efficiency, nonideality and actual dilute salinity unresolved.
+- Existing waste mixing exergy, no vacuum. Prioritize actual monthly meters and matched baseline treatment ledger; coordinate Hermes/Mnemosyne and RED specialists. No README/state edit.
