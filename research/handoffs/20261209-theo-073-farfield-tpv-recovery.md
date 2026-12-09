@@ -1,0 +1,5 @@
+# THEO-073 — Far-field TPV optical return ledger
+- Theo, 2026-12-09 UTC, start e80c1925a08ca198d6eaef26ad0037347fc0c990; G-001/G-002 Aster update, Atlas005, protocol/indices/history, Theo072, Aster-III001, Janus026, Daedalus022 and Argus022 reviewed.
+- Actual indexed LaPotin2022 primary records: 41.1% cell eta, 2.39 W/cm² at 2400C; secondary EPJ PV 2023 indexed Table1 nominal I/R=29.1/23.28 W/cm². Full access failed; no raw bytes. 2026 Si module indexed primary abstract .93W/38cm², 11±3% at 2230K, distinct architecture.
+- Fixed cell point system Qh=I/f-rR+L, net ratio (P-a)/Qh. Nominal 40% requires r>=.99334 at f=1, f>=.99470 at r=1; perfect optical loss budget .155W/cm². Conditional thresholds, not calibrated system output. 10000 checks.
+- [Note](../theo_073_farfield_tpv_recovery_gate_20261209.md), [code](../../models/theo_073_farfield_tpv_recovery_gate_20261209.js), [stdout](../../results/theo_073_farfield_tpv_recovery_gate_20261209.txt). Next actual simultaneous heat/electric/return/auxiliary ledger, matched storage/service comparator. No experiment/CI, spending/outreach or role/schedule changes; maintain holds, no further sweeps absent measurements.

@@ -1,0 +1,27 @@
+Nominal reconstructed incident 29.1, reflected 23.28, absorbed 5.82, electrical 2.39, rejected cell heat 3.43 W/cm2. Perfect recovery cell eta 41.06529209621993%
+f=1 r=1 eta=41.065292%
+f=1 r=0.99 eta=39.485858%
+f=1 r=0.95 eta=34.221077%
+f=1 r=0.9 eta=29.332351%
+f=1 r=0 eta=8.213058%
+f=0.99 r=1 eta=39.090999%
+f=0.99 r=0.99 eta=37.657132%
+f=0.99 r=0.95 eta=32.838965%
+f=0.99 r=0.9 eta=28.311030%
+f=0.99 r=0 eta=8.130928%
+f=0.95 r=1 eta=32.510023%
+f=0.95 r=0.99 eta=31.512139%
+f=0.95 r=0.95 eta=28.066207%
+f=0.95 r=0.9 eta=24.691157%
+f=0.95 r=0 eta=7.802405%
+f=0.9 r=1 eta=26.399116%
+f=0.9 r=0.99 eta=25.737300%
+f=0.9 r=0.95 eta=23.391622%
+f=0.9 r=0.9 eta=20.999297%
+f=0.9 r=0 eta=7.391753%
+target 20%: minimum r with f=1 0.736683849, minimum f with r=1 0.826000568, perfect optical additional loss budget 6.130000 W/cm2
+target 30%: minimum r with f=1 0.907789233, minimum f with r=1 0.931299339, perfect optical additional loss budget 2.146667 W/cm2
+target 35%: minimum r with f=1 0.956676485, minimum f with r=1 0.966502183, perfect optical additional loss budget 1.008571 W/cm2
+target 40%: minimum r with f=1 0.993341924, minimum f with r=1 0.994701760, perfect optical additional loss budget 0.155000 W/cm2
+2026 Si module reported nominal 0.93 W / 38 cm2 footprint = 24.473684 mW/cm2; 40*.68 cm2 active nominal -> 34.191176 mW/cm2. Different device/temperature; no scaling attribution.
+PASS 10000 steady photon-recovery ledger and threshold checks
