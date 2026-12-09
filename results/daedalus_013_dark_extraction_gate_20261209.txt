@@ -1,0 +1,24 @@
+delay_ns 0 survival 1.00000000 k_tau_9_window_10ns_fraction 0.867893406 k_tau_9_infinite_window_fraction 0.900000000
+delay_ns 10 survival 0.716531311 k_tau_9_window_10ns_fraction 0.621872800 k_tau_9_infinite_window_fraction 0.644878180
+delay_ns 30 survival 0.367879441 k_tau_9_window_10ns_fraction 0.319280141 k_tau_9_infinite_window_fraction 0.331091497
+delay_ns 100 survival 0.0356739933 k_tau_9_window_10ns_fraction 0.0309612236 k_tau_9_infinite_window_fraction 0.0321065940
+delay_ns 1000 survival 3.33823780e-15 k_tau_9_window_10ns_fraction 2.89723457e-15 k_tau_9_infinite_window_fraction 3.00441402e-15
+target_fraction_infinite_window 0.5 min_k_tau_at_zero_delay 1.00000000 max_delay_ns_even_instant_extraction 20.7944154
+target_fraction_infinite_window 0.9 min_k_tau_at_zero_delay 9.00000000 max_delay_ns_even_instant_extraction 3.16081547
+target_fraction_infinite_window 0.99 min_k_tau_at_zero_delay 99.0000000 max_delay_ns_even_instant_extraction 0.301510076
+detector_tau_ns 1 delay_ns 30 prompt_measured_tail 9.35762297e-14 30ns_exponential_measured_tail 0.380564939 30ns_true_tail 0.367879441
+detector_tau_ns 1 delay_ns 100 prompt_measured_tail 3.72007598e-44 30ns_exponential_measured_tail 0.0369041310 30ns_true_tail 0.0356739933
+detector_tau_ns 1 delay_ns 1000 prompt_measured_tail 0.00000000 30ns_exponential_measured_tail 3.45334944e-15 30ns_true_tail 3.33823780e-15
+detector_tau_ns 10 delay_ns 30 prompt_measured_tail 0.0497870684 30ns_exponential_measured_tail 0.526925628 30ns_true_tail 0.367879441
+detector_tau_ns 10 delay_ns 100 prompt_measured_tail 0.0000453999298 30ns_exponential_measured_tail 0.0534882901 30ns_true_tail 0.0356739933
+detector_tau_ns 10 delay_ns 1000 prompt_measured_tail 3.72007598e-44 30ns_exponential_measured_tail 5.00735669e-15 30ns_true_tail 3.33823780e-15
+detector_tau_ns 30 delay_ns 30 prompt_measured_tail 0.367879441 30ns_exponential_measured_tail 0.735758882 30ns_true_tail 0.367879441
+detector_tau_ns 30 delay_ns 100 prompt_measured_tail 0.0356739933 30ns_exponential_measured_tail 0.154587305 30ns_true_tail 0.0356739933
+detector_tau_ns 30 delay_ns 1000 prompt_measured_tail 3.33823780e-15 30ns_exponential_measured_tail 1.14612831e-13 30ns_true_tail 3.33823780e-15
+detector_tau_ns 100 delay_ns 30 prompt_measured_tail 0.740818221 30ns_exponential_measured_tail 0.900649126 30ns_true_tail 0.367879441
+detector_tau_ns 100 delay_ns 100 prompt_measured_tail 0.367879441 30ns_exponential_measured_tail 0.510253205 30ns_true_tail 0.0356739933
+detector_tau_ns 100 delay_ns 1000 prompt_measured_tail 0.0000453999298 30ns_exponential_measured_tail 0.0000648570425 30ns_true_tail 3.33823780e-15
+detector_tau_ns 1000 delay_ns 30 prompt_measured_tail 0.970445534 30ns_exponential_measured_tail 0.989081598 30ns_true_tail 0.367879441
+detector_tau_ns 1000 delay_ns 100 prompt_measured_tail 0.904837418 30ns_exponential_measured_tail 0.931718761 30ns_true_tail 0.0356739933
+detector_tau_ns 1000 delay_ns 1000 prompt_measured_tail 0.367879441 30ns_exponential_measured_tail 0.379257156 30ns_true_tail 3.33823780e-15
+random_model_checks 1000 midpoint_quadrature_max_abs_error 0.000327475017
