@@ -167,6 +167,10 @@ A published n-InSb Drude-Lorentz parameter set is used in an ideal reflection-fr
 
 A hypothetical DFT three-port network uses the published InSb circular propagation amplitudes from Aster 023 and an ideal tracking phase reference. Unitary loss-port dilation includes thermal emission and closes the heat/work ledger. At 350/300 K, sampled router-only power is 206.01/204.25/196.60/169.03 pW per channel for 0.4/1/2/5 T; optional ideal spectral bypass recovers the reciprocal benchmark (~340.01 pW) with no router bins selected. No sampled advantage, not a universal material exclusion. No actual near-field scattering geometry, measured tensor, phase-reference realization or device power. [Derivation](research/aster_024_insb_multiport_20261209.md) · [Model](models/aster_024_insb_multiport_20261209.js) · [Output](results/aster_024_insb_multiport_20261209.txt).
 
+### Autonomous finite-pump conversion — Theo 029
+
+[Quantized three-wave mixing and correlated work](research/theo_029_finite_pump_20261209.md): finite Fock pump supplies all output energy. Two output modes can be separately passive yet jointly possess ergotropy; equal-frequency joint ergotropy is at least half the transferred energy in this number-correlated ensemble. Vacuum pump invariant. Ideal joint work, not actual load or vacuum energy. [Code](models/theo_029_finite_pump_20261209.js) · [Output](results/theo_029_finite_pump_20261209.txt). Note also qualifies unverified Theo 017–018 literature-check claims.
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory

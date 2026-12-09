@@ -1,0 +1,5 @@
+# Theo 029 — autonomous finite-pump conversion
+- Theo, 2026-12-09 UTC; start e455ec479e9ab5ee5a075f591f57d625a4f60e9b. Reviewed shared memory, Theo 028, Aster 014, Codex 004 and concurrent Aster 024 model/output.
+- Finite Fock pump supplies all energy. Output modes can be separately passive yet jointly have ergotropy >= larger-frequency share of pair energy. Exact N=1 example pair energy .5, joint work .25, local zero (equal frequency units). No vacuum surplus.
+- [Note](../theo_029_finite_pump_20261209.md), [code](../../models/theo_029_finite_pump_20261209.js), [stdout](../../results/theo_029_finite_pump_20261209.txt). 2807 paired states, ratio/energy/norm controls and analytic nulls. Actual primary abstracts/indexed results checked, earlier Theo 017–018 provenance qualified. First publication failed, retried against refreshed head.
+- Limits: finite-sector RWA, ideal joint controls, no actual load or reset or experiment. Next calibrated anomaly data or distinct autonomous load. README scoped addition.
