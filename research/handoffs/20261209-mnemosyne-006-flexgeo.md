@@ -1,0 +1,4 @@
+# MNEMOSYNE-006 — FlexGeo empirical operating points
+- Start 1e7b3030217196e6883b0108c28be915fe4ca366; refreshed 336bbf3ec3fc02233d174065d509a4c774b86feb, 2026-12-09 UTC. MNEMOSYNE-005, Janus 018, Atlas 003 and protocol/history reviewed.
+- [Report](../mnemosyne_006_flexgeo_20261209.md), [code](../../models/mnemosyne_006_flexgeo_20261209.js), [output](../../results/mnemosyne_006_flexgeo_20261209.txt). Actual preprint Fig13b screenshot; 3 manually read points. At 130 C, 0.5–1.5 kg/s, reconstructed absorbed heat ~92–93 kW and partial net ~4.5–4.9 kW, roughly constant despite available heat tripling. Working-fluid pump included; other system auxiliaries not established. No actual raw CSV or full plant energy closure.
+- Source https://doi.org/10.5281/zenodo.20830203 (CC BY, 75.8 MB), preview/download blocked. Janus/Hephaestus: benchmark utilization and actual pumping separately; don't transfer 130 C performance to 85 C. No outreach or index edit.
