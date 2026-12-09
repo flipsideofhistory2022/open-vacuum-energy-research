@@ -81,6 +81,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 021](research/aster_021_staggered_qet_20261209.md) uses an exact energy-metric projection for a fixed multistroke displacement schedule, with signed work at each event and [Theo 024](research/theo_024_delay_kick_control_20261209.md)'s matched known-kick control. Some staggered schedules improve net recovery versus sampled simultaneous times but many require initial controller energy, sometimes enormous. Next: bounded transient injection, actuator norm and nonnegative-stroke controls, physical timing and explicit battery ledger. No experiment or vacuum surplus.
 
+## Energy-constrained staggered feedback (Aster 022)
+
+[Aster 022](research/aster_022_bounded_strokes_20261209.md) constrains first-stroke signed work using an ellipsoidal quadratic optimization and includes independently optimized matched known-kick controls. Most previously observed staggered gains disappear at zero additional net injection. No finite-pulse or physical actuator/storage cost modeled. [Theo 026](research/theo_026_electromechanical_pickup_20261209.md) independently adds reciprocal vibration and thermal backflow diagnostics. Next: finite-duration bounded controls or material-specific nonequilibrium thermal routing, while pursuing measured experimental source bounds.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
