@@ -1,0 +1,12 @@
+ASTER-III-002: published sediment MFC averages; resource-normalized reconstruction, not new measurements.
+continuous | 11.340000 uW | 0.408240 J/10h | 1.000000 ratio to continuous
+intermittent (if wall average) | 14.580000 uW | 0.524880 J/10h | 1.285714 ratio to continuous
+alternating | 21.150000 uW | 0.761400 J/10h | 1.865079 ratio to continuous
+published active-area ratio 3.730159; equal-installed-area ratio 1.865079; relative gain % 86.507937
+IEH alternative interpretation (on-time average): 7.290000 uW wall mean; alternation ratios 1.450617 or 2.901235
+gross incremental laboratory power 9.810000 uW; equal 60% hypothetical bus capture allows incremental overhead strictly below 5.886000 uW
+Walter burst-only comparison: necessary duty > 0.560000 if 500uW upper envelope during on-time, zero rest output; 50% gives <=250uW, less than 280uW continuous. Actual burst summary not a certified upper envelope.
+Yen same-area transfer illustration only: gross 407.387418 nW; 60% bus 244.432451 nW; incremental switching budget 113.375052 nW; event interval zero new overhead 2.849067 d
+daily service 657.574074 nW; required multiplier vs Yen at 60% 5.017451; at ideal 100% 3.010471
+30min switching: incremental 60%-capture Yen budget per switch 204.075093 uJ before added standby; lab budget 10.594800 mJ
+PASS 7 area, energy, incremental overhead and service identities.
