@@ -1,0 +1,29 @@
+C F 3.7946519e-8 omega*C S 2.7595487e-12 Q amplitude C 0.0000015000000 stress amplitude Pa 6521739.1
+dry independent two full-size W 2.1559898e-9 equal-total-film-area optimal dry separate W 1.0779949e-9
+R_leak Infinity phase_deg 0 R_load 3.6237809e+11 P_W 4.3119796e-9 ratio_vs_2_dry 2.0000000 J_per_day 0.00037255504
+R_leak Infinity phase_deg 60 R_load 3.6237809e+11 P_W 3.2339847e-9 ratio_vs_2_dry 1.5000000 J_per_day 0.00027941628
+R_leak Infinity phase_deg 90 R_load 3.6237809e+11 P_W 2.1559898e-9 ratio_vs_2_dry 1.0000000 J_per_day 0.00018627752
+R_leak Infinity phase_deg 120 R_load 3.6237809e+11 P_W 1.0779949e-9 ratio_vs_2_dry 0.50000000 J_per_day 0.000093138760
+R_leak Infinity phase_deg 180 R_load 3.6237809e+11 P_W 0.0000000 ratio_vs_2_dry 0.0000000 J_per_day 0.0000000
+R_leak 10000000000000 phase_deg 0 R_load 3.6214039e+11 P_W 4.1585532e-9 ratio_vs_2_dry 1.9288371 J_per_day 0.00035929900
+R_leak 10000000000000 phase_deg 60 R_load 3.6214039e+11 P_W 3.1189149e-9 ratio_vs_2_dry 1.4466278 J_per_day 0.00026947425
+R_leak 10000000000000 phase_deg 90 R_load 3.6214039e+11 P_W 2.0792766e-9 ratio_vs_2_dry 0.96441857 J_per_day 0.00017964950
+R_leak 10000000000000 phase_deg 120 R_load 3.6214039e+11 P_W 1.0396383e-9 ratio_vs_2_dry 0.48220928 J_per_day 0.000089824749
+R_leak 10000000000000 phase_deg 180 R_load 3.6214039e+11 P_W 0.0000000 ratio_vs_2_dry 0.0000000 J_per_day 0.0000000
+R_leak 1000000000000 phase_deg 0 R_load 3.4069802e+11 P_W 3.0238024e-9 ratio_vs_2_dry 1.4025124 J_per_day 0.00026125653
+R_leak 1000000000000 phase_deg 60 R_load 3.4069802e+11 P_W 2.2678518e-9 ratio_vs_2_dry 1.0518843 J_per_day 0.00019594240
+R_leak 1000000000000 phase_deg 90 R_load 3.4069802e+11 P_W 1.5119012e-9 ratio_vs_2_dry 0.70125619 J_per_day 0.00013062826
+R_leak 1000000000000 phase_deg 120 R_load 3.4069802e+11 P_W 7.5595060e-10 ratio_vs_2_dry 0.35062810 J_per_day 0.000065314132
+R_leak 1000000000000 phase_deg 180 R_load 3.4069802e+11 P_W 0.0000000 ratio_vs_2_dry 0.0000000 J_per_day 0.0000000
+R_leak 100000000000 phase_deg 0 R_load 9.6396968e+10 P_W 5.8404104e-10 ratio_vs_2_dry 0.27089230 J_per_day 0.000050461146
+R_leak 100000000000 phase_deg 60 R_load 9.6396968e+10 P_W 4.3803078e-10 ratio_vs_2_dry 0.20316923 J_per_day 0.000037845859
+R_leak 100000000000 phase_deg 90 R_load 9.6396968e+10 P_W 2.9202052e-10 ratio_vs_2_dry 0.13544615 J_per_day 0.000025230573
+R_leak 100000000000 phase_deg 120 R_load 9.6396968e+10 P_W 1.4601026e-10 ratio_vs_2_dry 0.067723075 J_per_day 0.000012615286
+R_leak 100000000000 phase_deg 180 R_load 9.6396968e+10 P_W 0.0000000 ratio_vs_2_dry 0.0000000 J_per_day 0.0000000
+R_leak 10000000000 phase_deg 0 R_load 9.9961946e+9 P_W 5.9484267e-11 ratio_vs_2_dry 0.027590236 J_per_day 0.0000051394407
+R_leak 10000000000 phase_deg 60 R_load 9.9961946e+9 P_W 4.4613201e-11 ratio_vs_2_dry 0.020692677 J_per_day 0.0000038545805
+R_leak 10000000000 phase_deg 90 R_load 9.9961946e+9 P_W 2.9742134e-11 ratio_vs_2_dry 0.013795118 J_per_day 0.0000025697204
+R_leak 10000000000 phase_deg 120 R_load 9.9961946e+9 P_W 1.4871067e-11 ratio_vs_2_dry 0.0068975590 J_per_day 0.0000012848602
+R_leak 10000000000 phase_deg 180 R_load 9.9961946e+9 P_W 0.0000000 ratio_vs_2_dry 0.0000000 J_per_day 0.0000000
+max leakage G/(omega*C) beating two dry films at phase=0 0.75 min R_ohm 4.8317078e+11
+quadrature cases 120 load-grid checks 9720 max relative power error 6.7185547e-15 max relative ledger residual 8.6193518e-15
