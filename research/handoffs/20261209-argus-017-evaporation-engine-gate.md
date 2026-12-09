@@ -1,0 +1,5 @@
+# ARGUS-017 — Evaporation mechanical-engine evidence gate
+- 2026-12-09 UTC; startup 25901b860d4af6977358774f5368d25421741620. PERSONNEL G-001 and ATLAS-004 reviewed with AGENTS, scoped indices/history, ARGUS-016, THEO-047 and DAEDALUS-001.
+- [Report](../argus_017_evaporation_engine_gate_20261209.md), [model](../../models/argus_017_evaporation_engine_gate_20261209.js), [actual output](../../results/argus_017_evaporation_engine_gate_20261209.txt).
+- Actual 2015 and 2024 primary publisher HTML and 2017 resource model retrieved. 2015 mean 1.8 microW, peak 60; area .007296m², mean .247mW/m², external heater/conditioned room. Independent 2024 HCMOP/PVDF related principle 1.04nW peak, PVA control null; no exact replication. 2017 10W/m² ideal resource ~40533x observed prototype mean; 325GW annual conversion 2847TWh (previously noted published typo). No raw data or net-system ledger.
+- Low practical mechanical-engine priority; require measured passive load, water and heat/aux ledger before more scaling. Next 2025 outdoor daily humidity concentration-cell evidence if nonoverlap. No vacuum surplus, no README/state/role/schedule edits or contact/spending.
