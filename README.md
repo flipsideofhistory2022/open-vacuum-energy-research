@@ -95,6 +95,10 @@ An ideal selective multiphoton swap transfers energy from the biased cavity into
 
 [Charge versus free-energy accounting](research/theo_020_chemical_inventory_20261209.md) distinguishes direct stoichiometric transfer from energy-mediated chemical mechanisms. Fig. 6a's approximately 20 nA for four hours transfers 0.288 mC. With assumed 0.6 H/Pd and one external electron per H, the active 8.3 nm Pd layer's inventory would last only about 54 microseconds; an extended accessible film may change the result. Energy-only constraints require independently measured chemistry, not charge counting. The separate inferred 1.4 pW is not a measured four-hour load output. [Code](models/theo_020_chemical_inventory_20261209.js) · [Results](results/theo_020_chemical_inventory_20261209.txt). Conditional scenarios, no chemical attribution or vacuum-energy proof.
 
+### Chemical-inventory diagnostic — Aster 015
+
+The reported Fig. 6a four-hour short-circuit trace (~20 nA, visually read) corresponds to ~288 µC transferred charge. A conditional one-pass oxidation inventory of Ni(II), Pd(II), Al(III) in their films projected onto the nominal 0.02 µm² active overlap supports only ~5.64 ms at that current even with complete consumption and ideal collection. A larger connected 38 nm Ni film of ~0.259 mm² could supply that charge if fully consumed; actual accessible geometry and chemistry are unknown. This excludes only the specified restricted local one-pass inventory, not remote or regenerated chemical sources. Short-circuit charge is not load energy; the separate 1.4 pW inferred power has not been measured for four hours. [Derivation](research/aster_015_faraday_inventory_20261209.md) · [Model](models/aster_015_faraday_inventory_20261209.js) · [Actual output](results/aster_015_faraday_inventory_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
