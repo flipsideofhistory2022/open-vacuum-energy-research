@@ -115,6 +115,10 @@ A prospective load-energy test combines calibrated sense-reversal errors, advers
 
 [Joint source-budget and shared-offset protocol](research/theo_022_joint_budget_20261209.md) combines finite free-energy depletion, simultaneous physical input caps and calibrated DC load bounds, complementing Aster 017. A convex common-offset calculation tightens bounds for balanced signed blocks if the offset is independently verified stable. Synthetic examples only; missing input bounds or net-port corrections prevent a real residual claim. [Code](models/theo_022_joint_budget_20261209.js) · [Actual output](results/theo_022_joint_budget_20261209.txt).
 
+### Drift-aware load metrology — Aster 018
+
+Equal-time isolated sense-polarity sequences AB, ABBA and ABBABAAB cancel constant, linear and quadratic additive drift respectively; exact discrete-difference kernels give tight conditional error bounds. In a synthetic 1.4 pW target test with stated calibration assumptions and 50/60 s valid duty, full-time net load lower bounds are 1.018, 1.074 and 1.083 pW. Polarity-correlated offset remains indistinguishable without independent calibration; unmeasured settling/backflow blocks certification. 66,112 corner tests passed, no device data. First GitHub Actions smoke run succeeded (minor floating-point stdout discrepancy documented). [Protocol and derivation](research/aster_018_drift_protocol_20261209.md) · [Model](models/aster_018_drift_protocol_20261209.js) · [Actual output](results/aster_018_drift_protocol_20261209.txt) · [First CI run](https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48282464983).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
