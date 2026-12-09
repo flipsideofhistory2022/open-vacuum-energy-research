@@ -1,0 +1,7 @@
+in_C=117 out_C=85 Q_J_kg=133760.000000 exergy_J_kg=32471.061072 exergy_fraction=0.242756138 illustrative_3.83pct_W_per_kg_s=5123.008000 net_after_100kPa_W_per_kg_s=4980.150857 max_pressure_Pa_no_other_cost=3586105.600000 COP3_displaced_fraction_cap=0.111695967
+in_C=85 out_C=80 Q_J_kg=20900.000000 exergy_J_kg=4260.234854 exergy_fraction=0.203838988 illustrative_3.83pct_W_per_kg_s=800.470000 net_after_100kPa_W_per_kg_s=657.612857 max_pressure_Pa_no_other_cost=560329.000000 COP3_displaced_fraction_cap=0.094394190
+in_C=85 out_C=65 Q_J_kg=83600.000000 exergy_J_kg=15589.507277 exergy_fraction=0.186477360 illustrative_3.83pct_W_per_kg_s=3201.880000 net_after_100kPa_W_per_kg_s=3059.022857 max_pressure_Pa_no_other_cost=2241316.000000 COP3_displaced_fraction_cap=0.109773548
+in_C=65 out_C=45 Q_J_kg=83600.000000 exergy_J_kg=11441.927163 exergy_fraction=0.136865157 illustrative_3.83pct_W_per_kg_s=3201.880000 net_after_100kPa_W_per_kg_s=3059.022857 max_pressure_Pa_no_other_cost=2241316.000000 COP3_displaced_fraction_cap=0.109773548
+in_C=60 out_C=40 Q_J_kg=83600.000000 exergy_J_kg=10324.739696 exergy_fraction=0.123501671 illustrative_3.83pct_W_per_kg_s=3201.880000 net_after_100kPa_W_per_kg_s=3059.022857 max_pressure_Pa_no_other_cost=2241316.000000 COP3_displaced_fraction_cap=0.109773548
+Kopsvatn conditional flow lower bound at 600kW reversible 117->85 C and 10 C sink: 18.47799179301831 kg/s; nameplate not measured flow or power
+10000 randomized energy/entropy and heat-displacement identities passed.
