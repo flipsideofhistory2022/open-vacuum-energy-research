@@ -1,0 +1,10 @@
+VULCAN-005: 0.05/0.5 M ideal concentration voltage, 298.15 K; measured membrane inputs, synthetic channel resistance
+commercial alpha sum 1.82000 | lab alpha sum 1.88000
+common extra R (ohm cm2/pair) | commercial gross W/m2 | lab gross W/m2 | ratio | max extra lab R for tie (ohm cm2/pair) | minimum lab uptime relative to commercial (gross-only)
+0.000000 | 4.391224 | 23.077975 | 5.255476 | 2.851169 | 0.190278
+5.000000 | 1.745908 | 2.727027 | 1.561953 | 3.186273 | 0.640224
+10.000000 | 1.089552 | 1.449132 | 1.330026 | 3.521378 | 0.751865
+20.000000 | 0.621933 | 0.748052 | 1.202786 | 4.191587 | 0.831403
+50.000000 | 0.271877 | 0.305156 | 1.122404 | 6.202214 | 0.890945
+100.000000 | 0.140281 | 0.153593 | 1.094897 | 9.553258 | 0.913328
+PASS 10000 equality and monotonicity checks; not experimental validation.
