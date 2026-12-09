@@ -1,0 +1,84 @@
+{
+  "assumption": "Same capacitance, zero initial voltage; representative endpoint, not average of energies",
+  "endpoint": [
+    {
+      "name": "lab",
+      "V": 0.8497,
+      "reported_spread_V": 0.0538,
+      "relative_energy_to_lab": 1,
+      "capacitance_scenarios": [
+        {
+          "C_uF": 1,
+          "energy_uJ": 0.360995045,
+          "mean_net_storage_nW": 3.60995045
+        },
+        {
+          "C_uF": 4.7,
+          "energy_uJ": 1.6966767115,
+          "mean_net_storage_nW": 16.966767115
+        }
+      ]
+    },
+    {
+      "name": "roof",
+      "V": 0.3525,
+      "reported_spread_V": 0.021,
+      "relative_energy_to_lab": 0.17210243148905266,
+      "capacitance_scenarios": [
+        {
+          "C_uF": 1,
+          "energy_uJ": 0.06212812499999999,
+          "mean_net_storage_nW": 0.6212812499999999
+        },
+        {
+          "C_uF": 4.7,
+          "energy_uJ": 0.29200218749999995,
+          "mean_net_storage_nW": 2.9200218749999998
+        }
+      ]
+    },
+    {
+      "name": "rain",
+      "V": 0.0519,
+      "reported_spread_V": 0.015,
+      "relative_energy_to_lab": 0.0037308129811033834,
+      "capacitance_scenarios": [
+        {
+          "C_uF": 1,
+          "energy_uJ": 0.0013468050000000002,
+          "mean_net_storage_nW": 0.01346805
+        },
+        {
+          "C_uF": 4.7,
+          "energy_uJ": 0.0063299835,
+          "mean_net_storage_nW": 0.063299835
+        }
+      ]
+    }
+  ],
+  "roof_to_rain_energy_ratio": 46.13000768485414,
+  "direct_to_lab_voltage_fraction": 0.06108038131105096,
+  "direct_to_lab_representative_energy_fraction": 0.0037308129811033834,
+  "field_fraction_spread_sensitivity": [
+    0.0016680014296000093,
+    0.007065375143729216
+  ],
+  "illustrative_rain_resource": [
+    {
+      "mm_h": 1,
+      "kinetic_W_m2": 0.003472222222222222,
+      "at_10pct_W_m2": 0.00034722222222222224
+    },
+    {
+      "mm_h": 10,
+      "kinetic_W_m2": 0.034722222222222224,
+      "at_10pct_W_m2": 0.0034722222222222225
+    },
+    {
+      "mm_h": 50,
+      "kinetic_W_m2": 0.1736111111111111,
+      "at_10pct_W_m2": 0.017361111111111112
+    }
+  ],
+  "independent_2023_energy_fraction": 0.027414965986394563
+}
