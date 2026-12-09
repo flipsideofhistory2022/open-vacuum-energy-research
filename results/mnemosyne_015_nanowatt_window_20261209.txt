@@ -1,0 +1,58 @@
+{
+  "control_pW": 543.6,
+  "stage_pW": 637.2,
+  "load_pW": 93.6,
+  "loadFractionAtRoundedInput": 0.078,
+  "timerShareOfControl": 0.6490066225165563,
+  "fig14": {
+    "blueLowerCross_mV": 17.804878048780488,
+    "blueUpperCross_mV": 64.6341463414634,
+    "redUpperCross_mV": 87.77003484320558,
+    "readOff_mV": 2,
+    "redLowerCrossNotShown": true
+  },
+  "rows": [
+    {
+      "label": "A",
+      "yhi": 250,
+      "ylo": 311,
+      "hi": 1.0525862068965517,
+      "lo": 1,
+      "period": 40,
+      "drop_nJ": 10.793772294887027,
+      "dropReadOff_nJ": [
+        8.741186087990528,
+        12.84635850178356
+      ],
+      "replenishNet_pW": 269.84430737217565
+    },
+    {
+      "label": "B",
+      "yhi": 374,
+      "ylo": 416,
+      "hi": 0.9456896551724139,
+      "lo": 0.9094827586206897,
+      "period": 80,
+      "drop_nJ": 6.7170035671819335,
+      "dropReadOff_nJ": [
+        4.861831153388829,
+        8.572175980975038
+      ],
+      "replenishNet_pW": 83.96254458977417
+    },
+    {
+      "label": "C",
+      "yhi": 402,
+      "ylo": 445,
+      "hi": 0.9215517241379311,
+      "lo": 0.8844827586206897,
+      "period": 40,
+      "drop_nJ": 6.694782996432813,
+      "dropReadOff_nJ": [
+        4.888748513674191,
+        8.500817479191435
+      ],
+      "replenishNet_pW": 167.36957491082032
+    }
+  ]
+}
