@@ -1,0 +1,12 @@
+function main(csv){
+ const lines=csv.trim().split(/\r?\n/),head=lines.shift().split(","),rows=lines.map(l=>{const s=l.split(",");if(s.length!==14||s.some(x=>x.trim()===""||!Number.isFinite(+x)))throw Error("invalid row");return s.map(Number)}),N=[2,4,8,16,32],x=N.map(n=>2/n),f=v=>v.toFixed(6),mean=a=>a.reduce((s,v)=>s+v,0)/a.length,ck=(v,m)=>{if(!v)throw Error(m)};
+ ck(rows.length===750&&new Set(rows.map(r=>r[0])).size===750,"rows");let groups=N.map((n,i)=>rows.filter(r=>r[13]===i));ck(groups.every(g=>g.length===150),"groups");let y=head.slice(1,13).map((h,j)=>groups.map(g=>mean(g.map(r=>r[j+1]))));
+ function fit(x,y){let a=mean(x),b=mean(y),s=x.reduce((t,z,i)=>t+(z-a)*(y[i]-b),0)/x.reduce((t,z)=>t+(z-a)**2,0),c=b-s*a;if(c<0){c=0;s=x.reduce((t,z,i)=>t+z*y[i],0)/x.reduce((t,z)=>t+z*z,0)}if(s<0){s=0;c=b}return {c,s}}
+ let o=["ASTER-II-018: actual public RF CSV; receiver readout, not DC power. Input proxy assumes no additional tone-dependent rescaling.","condition | 2 tone mean | 32 tone mean | 32/2 readout | normalized 32/2 proxy | affine floor | slope | R2 | LOO relative RMSE"];
+ for(let j=0;j<y.length;j++){let v=y[j],z=fit(x,v),sse=v.reduce((s,u,i)=>s+(u-z.c-z.s*x[i])**2,0),sst=v.reduce((s,u)=>s+(u-mean(v))**2,0),loo=Math.sqrt(mean(v.map((u,i)=>{let m=fit(x.filter((_,k)=>k!==i),v.filter((_,k)=>k!==i));return ((m.c+m.s*x[i]-u)/v[0])**2})));o.push([head[j+1],...[v[0],v[4],v[4]/v[0],16*v[4]/v[0],z.c,z.s,1-sse/sst,loo].map(f)].join(" "))}
+ let ratios=y.map(v=>16*v[4]/v[0]);o.push(`raw normalization proxy range ${f(Math.min(...ratios))}..${f(Math.max(...ratios))}; NOT efficiencies`);
+ let seed=1818,r=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+ for(let i=0;i<1000;i++){let n=2+Math.floor(31*r()),phase=Array.from({length:n},()=>r()*2*Math.PI),M=2*n+1,p=0;for(let j=0;j<M;j++){let t=j/M*2*Math.PI,v=phase.reduce((s,ph,k)=>s+Math.cos((k+1)*t+ph)/n,0);p+=v*v/M}ck(Math.abs(p-1/(2*n))<1e-12,"orthogonality");let c=r(),s=r()*10,v=x.map(u=>c+s*u),z=fit(x,v);ck(Math.abs(z.c-c)<1e-12&&Math.abs(z.s-s)<1e-12,"fit")}
+ o.push("PASS 1000 randomized orthogonal-tone power and noiseless fit checks.");return o.join("\n")+"\n"
+}
+const fs=require("fs"),crypto=require("crypto"),data=fs.readFileSync(process.argv[2]);if(crypto.createHash("sha1").update("blob "+data.length+"\0").update(data).digest("hex")!=="e9fc5bbb818394fc54963f6997d9b005dff88844")throw Error("CSV blob mismatch");console.log(main(data.toString("utf8")).trimEnd());
