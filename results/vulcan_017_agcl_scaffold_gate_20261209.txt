@@ -1,0 +1,18 @@
+VULCAN-017 | fixed-load passive affine source comparison; not measured electrode performance
+Outdoor 36 ohm; reported mean and peak load power imply rms and peak sampled voltage 0.02509980 | 0.11192855 V
+Ag-MOF experiment: endpoint retention vs same-study controls
+Ag-MOF / AgNC 1.260140
+Ag-MOF / bulk Ag 2.407601
+Ag-MOF cycle-100 capacity / retention implies cycle-1 capacity mg chloride/g 98.431858
+Allowable added total series resistance in ohms | retained power fraction target | original internal R=0 | 5 | 36
+0.990000 | 0.181361 | 0.206550 | 0.362723
+0.950000 | 0.935221 | 1.065112 | 1.870441
+0.900000 | 1.947332 | 2.217795 | 3.894664
+0.800000 | 4.249224 | 4.839394 | 8.498447
+0.500000 | 14.911688 | 16.982756 | 29.823376
+Additional series resistance budget at 90% retained power, same EMF, Rint>=0: 1.947332 ohm sufficient in model
+With 5% reduced EMF and 90% power target, same worst-case series budget 0.049965 ohm
+Maximum voltage loss at constant current model, as fraction of original load voltage for 90% retained power 0.05131670
+At reported rms and peak load voltage, corresponding voltage change mV 1.2880389964409518 | 5.743803970046878 (voltage difference at fixed R, NOT electrode overpotential)
+Reported historical material cost JPY: 36980; approximate LICGC share 36240.40; remaining 739.60
+PASS 10000 algebra checks; no lifetime fit or material validation.
