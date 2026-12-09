@@ -9,6 +9,8 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+**Source audit completion:** historical Theo 057–058 literature-access assertions are also unsubstantiated by available audit records. Treat source-dependent inputs as conditional leads pending independent verification. [Theo 072 qualification](research/theo_072_multiterminal_thermal_reversal_20261209.md#provenance-completion).
+
 **Source audit extension:** historical Theo 045 and 053–056 literature-access assertions also lack independent substantiation in the available audit record; treat source-dependent inputs as conditional leads. [Theo 068 qualification](research/theo_068_unbounded_restoration_gate_20261209.md#historical-evidence-audit).
 
 ### Integrated quantum energy ledger — Theo 065

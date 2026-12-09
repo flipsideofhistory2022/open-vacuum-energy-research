@@ -1,0 +1,10 @@
+Illustrative reciprocal two-branch model, S_branch=55.8 uV/K, Gtotal=.1 mS, Kbranch=1 nW/K; no measured resistance or thermal conductance.
+left hot: Voc 12.555000 uV, matched P 3.940700625 fW, branch currents nA 0.941625,-0.313875, entropy 2.31567834e-15 W/K
+right hot: Voc 12.555000 uV, matched P 3.940700625 fW, branch currents nA -0.313875,0.941625, entropy 2.31567834e-15 W/K
+both warm: Voc 12.555000 uV, matched P 3.940700625 fW, branch currents nA 0.313875,0.313875, entropy 1.13813567e-15 W/K
+fixed-mean positive: Voc 0.000000 uV, matched P 0.000000000 fW, branch currents nA 0.627750,-0.627750, entropy 1.17754268e-15 W/K
+fixed-mean negative: Voc 0.000000 uV, matched P 0.000000000 fW, branch currents nA -0.627750,0.627750, entropy 1.17754268e-15 W/K
+all equal: Voc 0.000000 uV, matched P 0.000000000 fW, branch currents nA 0.000000,0.000000, entropy 0.00000000e+0 W/K
+For assumed 10 kOhm, nominal 12.555000000000001 uV => 3.9407006250000003 fW; minimum hot heat at 300.45/300K 2.6310744506250003 pW (only two temperatures, no other input).
+Differential near equilibrium at fixed common heating, analytic symmetric even signal V=b D²: if normalized at .45 K, half gradient gives 1/4 voltage and 1/16 matched power; one-sided linear alternative gives 1/2 voltage and 1/4 power. Conditional scaling, not fitted data.
+PASS 10000 linear irreversible-thermodynamic entropy, symmetry and matched-power checks.
