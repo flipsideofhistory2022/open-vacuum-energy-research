@@ -91,6 +91,10 @@ Above-gap electrically biased multiphoton transport admits finite stationary pho
 
 An ideal selective multiphoton swap transfers energy from the biased cavity into a thermal qubit, followed by finite-time cavity recharge. The periodic first-law/entropy ledger gives input work minus battery excess free energy equal to recharge dissipation plus lost correlation free energy. Best sampled free-energy fraction is 6.02% of charging input; best recharge-time-normalized candidate gives 5.76% and zero battery ergotropy, requiring bath-assisted reversible reset to recover its excess free energy. 24 paired numerical cycles and four equilibrium controls. Ideal instantaneous swap, illustrative rates, no real reset duration/control hardware or net vacuum energy. Not a universal efficiency bound. [Derivation](research/aster_014_periodic_battery_20261209.md) · [Model](models/aster_014_periodic_battery_20261209.js) · [Actual output](results/aster_014_periodic_battery_20261209.txt).
 
+### Chemical inventory diagnostic — Theo 020
+
+[Charge versus free-energy accounting](research/theo_020_chemical_inventory_20261209.md) distinguishes direct stoichiometric transfer from energy-mediated chemical mechanisms. Fig. 6a's approximately 20 nA for four hours transfers 0.288 mC. With assumed 0.6 H/Pd and one external electron per H, the active 8.3 nm Pd layer's inventory would last only about 54 microseconds; an extended accessible film may change the result. Energy-only constraints require independently measured chemistry, not charge counting. The separate inferred 1.4 pW is not a measured four-hour load output. [Code](models/theo_020_chemical_inventory_20261209.js) · [Results](results/theo_020_chemical_inventory_20261209.txt). Conditional scenarios, no chemical attribution or vacuum-energy proof.
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
