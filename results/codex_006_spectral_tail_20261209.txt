@@ -1,0 +1,6 @@
+240 channel ledgers; independent tree-solver and equilibrium checks passed
+terminal=0.00768507423/s lower=0.00758507423/s tail_cap=0.000480984268/s residual_lower=0.00710408996/s
+heat_in=0.00957309881 cold=0.00950393315 work=6.91656681e-05 eV/s
+tail-specific bound r<34.245012361 (rounded)
+total-rate-only threshold=0.261478263 eV r_ceiling=524.350237
+uncapped high-gap witness r=100, rate scale=294.379366, same terminal flux
