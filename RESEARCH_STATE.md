@@ -45,6 +45,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Theo 015](research/theo_015_quantum_pe_20261209.md) and [Theo 016](research/theo_016_dynamic_cavity_20261209.md) establish equilibrium and finite single-photon relaxation controls. [Aster 012](research/aster_012_multiphoton_cavity_20261209.md) extends to displacement matrix elements and a finite-Fock stationary population solver. Stronger displacement can yield nonthermal photon distributions and different normalized heat/current suppression, without breaking equilibrium nulls. Next: transient relaxation, measured sidebands, nonlinear above-gap dynamics. Mira 002 finite-contact thermopower calibration is complementary. No measured device or new energy source.
 
+## Nonlinear saturation and ergotropy (Aster 013)
+
+[Theo 017](research/theo_017_multiphoton_cold_20261209.md) independently extends zero-bias multiphoton feedback to cold baths and jump-resolved charge/heat identities. [Aster 013](research/aster_013_cavity_saturation_20261209.md) addresses above-gap bias: bounded positive drift and nonzero damping cap mean excitation; 60 linear-unstable reference cases yield converged nonlinear stationary populations, some nonpassive. All energy supplied by bias. Next: explicit discharge, reset and control ledger; measured rates or transient validation. No experiment or equilibrium vacuum extraction.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
