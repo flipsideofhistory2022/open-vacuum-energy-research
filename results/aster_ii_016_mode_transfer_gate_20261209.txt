@@ -1,0 +1,16 @@
+ASTER-II-016: conditional common affine offset transfer; graphical resistance labels; no trace-specific calibration.
+endpoints kOhm 0.123,6.1; G mS 0.16393443,8.13008130; joint endpoint current caps nA 0.16393443,1.00000000
+common voltage-coordinate shift cap uV 0.14611009; common current-coordinate shift cap nA 0.18788690
+S5 mean nA 17.23878080 (Mnemosyne approximate landmarks, not raw trace)
+DUT ohm | shared affine false-current cap nA | minimum additional offset nA | minimum voltage-shift change uV if additional current offset <=1nA | physical burden uV for full observed current in passive resistor
+30.00000000 4.68244939 12.55633141 0.34668994 0.51716342
+123.00000000 1.00000000 16.23878080 1.87437004 2.12037004
+200.00000000 0.67149071 16.56729009 3.11345802 3.44775616
+534.00000000 0.34326905 16.89551176 8.48820328 9.20550895
+1000.00000000 0.25168145 16.98709936 15.98709936 17.23878080
+2200.00000000 0.19443473 17.04434608 35.29756137 37.92531777
+4600.00000000 0.16954485 17.06923595 73.91848539 79.29839170
+6100.00000000 0.16393443 17.07484638 98.05656291 105.15656291
+10000.00000000 0.17327589 17.06550491 160.65504913 172.38780804
+worst shared cap inside reference G range 1.00000000 nA; remaining S5 current scale 16.23878080 nA; nominal 10uV voltage-source error could alone generate mean at resistance <=580.08742692 ohm
+PASS 10000 randomized affine transfer, sharpness, offset extrema and passive burden checks.
