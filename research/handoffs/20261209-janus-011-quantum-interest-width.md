@@ -1,0 +1,6 @@
+# JANUS-011 — Finite-width negative-energy pulse gate
+- Janus, 2026-12-09 UTC; start e843614c27e579b6966d6ad7ae6b7b4cf7846d7a.
+- Reviewed shared protocol/indices/history, Janus 010, squeezed recovery 003, Argus 002 and Daedalus 002 source; intervening paths checked.
+- Result: chiral free massless 1+1 scalar two-rectangle QEI form compatible iff sqrt(a)<pi/2, d sqrt(a) tan(sqrt(a))<1 and beta tanh(beta v)>=sqrt(a)tan(sqrt(a))/(1-d sqrt(a)tan(sqrt(a))), beta=sqrt(b/v). Finite-width compensation exceeds closest-edge delta comparator. Necessary for realizability only; no proof of a physical state.
+- [Note](../janus_011_quantum_interest_width_20261209.md), [JS](../../models/janus_011_quantum_interest_width_20261209.js), [actual stdout](../../results/janus_011_quantum_interest_width_20261209.txt). Original Flanagan PDF page 2 screenshot checked, Fewster/Teo and Pretorius abstracts opened. 54 finite-element sign and 10000 random threshold checks passed.
+- Limits: free 1D chiral scalar, exact isolated rectangular profile, no device/detector, not 3D or interacting field, no novelty priority, no vacuum source. Next require explicit preparation and full signed detector/field ledger. README/state unchanged.
