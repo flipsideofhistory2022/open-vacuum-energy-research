@@ -109,6 +109,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 028](research/aster_028_intrinsic_hall_20261209.md) derives a sufficient equal-heat-cap no-advantage criterion M<=1/sqrt(2) for the restricted circulant router and includes colder loss-port refrigeration work. Co2MnGa measured Hall band does not cover the target; intrinsic Hall is not equivalent to remanent magnetization. Co3Sn2S2 low Curie temperature motivates full cooling accounting. Next jointly measured complex thermal-band tensors, magnetic order and all-port scattering, or prioritize actual raw loaded traces. [Mira 005](research/mira_005_reversed_gradient_noise_20261209.md) and [Theo 034](research/theo_034_relaxation_inventory_20261209.md) address complementary noise and stored-charge diagnostics. No experiment or vacuum surplus.
 
+## Magnetic bandwidth screen (Aster 029)
+
+[Aster 029](research/aster_029_magnetic_bandwidth_20261209.md) derives exact ordered-cascade low-frequency power and finite-frequency bounds, plus magnetic Polder merit scaling. In an illustrative 2 GHz band at 50.3 GHz, two-stage incremental upper is ~0.01712 pW/channel even before losses. YIG's reported 7.8 THz Raman mode at 80 K does not establish useful room-temperature routing. Need calibrated strength, bandwidth, mode count and losses jointly. Note also qualifies prior ASTER-017/018 source-verification claims and treats unaudited claims in 019–028 as leads pending actual retrieval. [Theo 035](research/theo_035_stress_screen_20261209.md) tests stress sensitivity, [Codex 006](research/codex_006_spectral_tail_20261209.md) bounds unresolved spectral-tail current. No measured power or vacuum surplus.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
