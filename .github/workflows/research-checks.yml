@@ -73,7 +73,9 @@ jobs:
             theo_035_stress_screen_20261209 \
             aster_029_magnetic_bandwidth_20261209 \
             theo_036_dce_ledger_20261209 \
-            aster_030_equilibrium_conductance_20261209; do
+            aster_030_equilibrium_conductance_20261209 \
+            theo_037_gas_exergy_20261209 \
+            aster_031_selective_tunneling_20261209; do
             echo "::group::$stem"
             test -s "results/$stem.txt"
             node "models/$stem.js" | tee "/tmp/$stem.txt"
