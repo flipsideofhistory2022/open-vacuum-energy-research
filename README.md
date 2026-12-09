@@ -33,6 +33,10 @@ The directional result is **19.53% above the stronger reciprocal comparator**, n
 
 Reproduce: [Aster 005 derivation](research/aster_005_spectral_routing_20261209.md), [model](models/aster_005_spectral_routing_20261209.js), [output](results/aster_005_spectral_routing_20261209.txt); [Theo 013 independent comparison](research/theo_013_spectral_compare_20261209.md). Run `node models/aster_005_spectral_routing_20261209.js` (no packages required).
 
+### Optical-loss benchmark — Aster 006
+
+An explicit cold optical loss port (absorption **and thermal return**) reduces the directional advantage. At 350/300 K, the optimized directional model exceeds Theo 013's relaxed reciprocal bound of 360.46 pW/channel at an approximate interstage transmission above 62.6% (loss below 2.04 dB). At 75% transmission, modeled output is 373.31 pW vs 340.01 pW for the optimized reciprocal comparator. Only the interstage link is lossy; other paths and reciprocal bypasses are ideal. This is a numerical engineering benchmark, not a measured device specification or a claim of material feasibility. [Derivation](research/aster_006_loss_port_20261209.md) · [Executable model](models/aster_006_loss_port_20261209.js) · [Results](results/aster_006_loss_port_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
