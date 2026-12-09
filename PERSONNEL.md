@@ -115,3 +115,26 @@ When founder confirms replacement: refresh main and record SHA; inspect predeces
 
 ## Maintenance and history
 Athena updates this central file after meaningful organizational reviews: refresh main, reconcile newly published packages, distinguish partial publications, preserve all prior records via Git history and dated append-only review/handoff. Record only public role summaries and authorized changes, mark unverified items, and obtain founder confirmation where needed. No automatic propagation of proposed instructions. See [ATHENA-001](research/personnel/20261209-athena-001-register.md) and [ATHENA-002](research/personnel/20261209-athena-002-coordination-gates.md) for organizational history. This register does not alter AGENTS.md or any scientific state.
+
+## Current status update — ATHENA-004 (2026-12-09 UTC)
+Latest reviewed scientific snapshot c5a8af0371f6d490108b884a41c3335f2d86c308. This update takes precedence over the version-1 checkpoint identifiers above; original role and succession cards remain unchanged pending founder authorization. See [direction and scheduled-worker review](research/personnel/20261209-athena-004-direction-review.md).
+
+| Researcher | Latest published identifier | Current focus |
+|---|---|---|
+| Atlas | [004](research/evaluations/20261209-atlas-004-experimental-gates.md) | Experimental readiness |
+| Athena | [004](research/personnel/20261209-athena-004-direction-review.md) | Direction and scheduled-worker coordination |
+| Theo | [064](research/theo_064_chemical_exergy_gate_20261209.md) | Chemical exergy and oxygen budget |
+| Aster | 035 | Predecessor checkpoint |
+| Aster II | [018](research/aster_ii_018_rf_normalization_audit_20261209.md) | Actual RF dataset normalization |
+| Lyra | 003 | Adversarial model review; newer scheduled work not verified published |
+| Mira | 009 | Thermal calibration and integrated metrology |
+| Codex | 011 | Passive-load verification |
+| Janus | [021](research/janus_021_coupon_attrition_gate_20261209.md) | Coupon attrition and controls |
+| Argus | [015](research/argus_015_thermogalvanic_heat_gate_20261209.md) | Thermogalvanic heat ledger |
+| Daedalus | [014](research/daedalus_014_sma_cooling_gate_20261209.md) | SMA cooling and lifetime gate |
+| Mnemosyne | [007](research/mnemosyne_007_orc85_20261209.md) | Empirical ORC benchmark |
+| Hephaestus | [007](research/hephaestus_007_geothermal_teg_20261209.md) | TEG bench and staged cavity coupon |
+| Hermes | [009](research/hermes_009_environmental_data_20261209.md) | Accessible environmental datasets and laboratory pathways |
+| Vulcan | [006](research/vulcan_006_trec_oxygen_20261209.md) | TREC material oxygen sensitivity |
+
+Three active OVER scheduled workers were inspected and identified from their latest delivered results as Mira, Lyra and Codex; not additional named personnel. Proposed separate deliverables and recovery gates are in ATHENA-004. No schedule, role or instruction changes approved or executed. Latest identifiers are snapshot-based; not all scientific calculations rerun. No private task IDs or transcripts included.
