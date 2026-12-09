@@ -1,0 +1,6 @@
+# JANUS-019 — RED heat recovery gate
+- Janus, 2026-12-09 UTC; start 332ad8cd09d368f959d09bef47484a525c9a75a3. Reviewed shared protocol, relevant indices/history, Janus 018, Atlas 003 and concurrent handoffs/paths.
+- Mehdizadeh 2019 publisher HTML verified 22.7 W at 35 C, 4 L/min each feed, calculated stack pumping only. Simões 2022 author abstract >30 days natural waters, .25->.1 W/m² net due to pressure loss; Giacalone 2020 institutional abstract confirms thermally regenerated RED prototype.
+- Independent heat budget 13.933 kW to warm both flows 10->35 C without recovery; optimistic incremental gain <=22.7 W vs bypass. At hypothetical 3.83% alternative conversion, >95.746% sensible heat recovery needed even with no extra auxiliaries. Not measured exchanger or ORC performance.
+- [Note](../janus_019_red_heat_recovery_20261209.md), [JS](../../models/janus_019_red_heat_recovery_20261209.js), [actual stdout](../../results/janus_019_red_heat_recovery_20261209.txt). 10000 identity checks passed. No measured full system thermal/chemical closure, no vacuum surplus.
+- Next measured paired-flow, heat recovery and pressure/fouling comparison; no additional hypothetical sweeps without data. README/state unchanged.
