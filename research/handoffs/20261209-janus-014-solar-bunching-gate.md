@@ -1,0 +1,6 @@
+# JANUS-014 — Solar photon-bunching filtering gate
+- Janus, 2026-12-09 UTC; start 9655926d948178436faea54d3ddf269b64dba5ef. Read shared protocol/indices/history, Janus 013, Aster-II-008/009, Argus 005, Daedalus 004; intervening paths inspected.
+- Actual Jechow 2013 author HTML verified ~2x simultaneous TPA with thermal light; indexed solar HBT and 2022 coherence data, PV/TTA abstracts retrieved. Publisher access limits documented.
+- Result: fixed weak sequential exponential-memory receiver has positive pair kernel 1+1/(1+(2pi tau delta_nu)^2); any pointwise passive spectral mask decreases absolute pair rate despite increased normalized coherence. Uniform band exact enhancement 1+2 atan(z)/z-ln(1+z²)/z². No general nonlinear converter no-go.
+- [Note](../janus_014_solar_bunching_gate_20261209.md), [model](../../models/janus_014_solar_bunching_gate_20261209.js), [actual stdout](../../results/janus_014_solar_bunching_gate_20261209.txt). 10000 bandwidth, 7 quadrature, 1000 arbitrary-mask checks passed.
+- Limits: Gaussian chaotic light, fixed flat coupling, weak sequential response, illustrative band, no calibrated device or efficiency; solar resource not vacuum. Next matched aperture photon/heat/output ledger before any optical optimization. README/state unchanged.
