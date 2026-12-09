@@ -1,0 +1,16 @@
+water_packet_molecules 8 RH_high 0.8 RH_low 0.3 A_kBT 7.84663402 ideal_stall_V 0.201600265 state_energies_kBT 0.00000000,-0.980829253,-1.96165851,4.90414627
+leak_prefactor_ratio 0 stall_grid_V 0.201499465 best_V 0.0983809296 net_ion_per_k0 0.261679201 water_packet_per_k0 0.261679201 best_power_kBT_k0 1.00201085 eff_pct 48.8000000 power_per_site_at_k0_1000_W 4.12468246e-18 sites_per_m2_for_1W 2.42442905e+17
+leak_prefactor_ratio 0.00001 stall_grid_V 0.201398665 best_V 0.0983809296 net_ion_per_k0 0.261599034 water_packet_per_k0 0.261807468 best_power_kBT_k0 1.00170388 eff_pct 48.7611487 power_per_site_at_k0_1000_W 4.12341885e-18 sites_per_m2_for_1W 2.42517202e+17
+leak_prefactor_ratio 0.0001 stall_grid_V 0.200289864 best_V 0.0981793293 net_ion_per_k0 0.261415714 water_packet_per_k0 0.263495126 best_power_kBT_k0 0.998950683 eff_pct 48.3156766 power_per_site_at_k0_1000_W 4.11208558e-18 sites_per_m2_for_1W 2.43185600e+17
+leak_prefactor_ratio 0.001 stall_grid_V 0.190915451 best_V 0.0965665272 net_ion_per_k0 0.258644700 water_packet_per_k0 0.279017114 best_power_kBT_k0 0.972125855 eff_pct 44.4025849 power_per_site_at_k0_1000_W 4.00166372e-18 sites_per_m2_for_1W 2.49896061e+17
+leak_prefactor_ratio 0.003 stall_grid_V 0.177005033 best_V 0.0932401228 net_ion_per_k0 0.252619154 water_packet_per_k0 0.311175791 best_power_kBT_k0 0.916772146 eff_pct 37.5467378 power_per_site_at_k0_1000_W 3.77380544e-18 sites_per_m2_for_1W 2.64984514e+17
+leak_prefactor_ratio 0.01 stall_grid_V 0.150595398 best_V 0.0836641102 net_ion_per_k0 0.233143713 water_packet_per_k0 0.405002359 best_power_kBT_k0 0.759198259 eff_pct 23.8898957 power_per_site_at_k0_1000_W 3.12516750e-18 sites_per_m2_for_1W 3.19982849e+17
+leak_prefactor_ratio 0.03 stall_grid_V 0.115516952 best_V 0.0657216866 net_ion_per_k0 0.189555608 water_packet_per_k0 0.588120157 best_power_kBT_k0 0.484883756 eff_pct 10.5072284 power_per_site_at_k0_1000_W 1.99597791e-18 sites_per_m2_for_1W 5.01007548e+17
+leak_prefactor_ratio 0.1 stall_grid_V 0.0674352888 best_V 0.0372960491 net_ion_per_k0 0.106567954 water_packet_per_k0 0.912162219 best_power_kBT_k0 0.154696950 eff_pct 2.16135585 power_per_site_at_k0_1000_W 6.36795300e-19 sites_per_m2_for_1W 1.57036335e+18
+leak_prefactor_ratio 0.3 stall_grid_V 0.0230832304 best_V 0.0119952158 net_ion_per_k0 0.0322886004 water_packet_per_k0 1.24471935 best_power_kBT_k0 0.0150747314 eff_pct 0.154345774 power_per_site_at_k0_1000_W 6.20536997e-20 sites_per_m2_for_1W 1.61150746e+19
+leak_prefactor_ratio 1 stall_grid_V 0.00000000 best_V 0.00000000 net_ion_per_k0 -4.16333634e-17 water_packet_per_k0 1.52051659 best_power_kBT_k0 0.00000000 eff_pct 0.00000000 power_per_site_at_k0_1000_W 0.00000000 sites_per_m2_for_1W infinite
+equilibrium_leak 0 ion_flux -1.90819582e-17 water_flux -2.77555756e-17
+equilibrium_leak 0.001 ion_flux -2.78097857e-17 water_flux -2.78402789e-17
+equilibrium_leak 0.1 ion_flux -1.21430643e-17 water_flux 2.64545330e-17
+equilibrium_leak 1 ion_flux -5.20417043e-17 water_flux -3.12250226e-17
+random_thermo_checks 10000 max_dimensionless_ledger_residual 7.10542736e-15
