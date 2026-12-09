@@ -69,6 +69,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Theo 022](research/theo_022_joint_budget_20261209.md) extends shared-offset budget inference; [Aster 018](research/aster_018_drift_protocol_20261209.md) adds exact finite-difference drift bounds, signed net-port and dead-time accounting, and a predeclared same-device protocol. Synthetic tolerance tests only. First CI run verified selected model assertions. Next highest-value task: actual meter/settling/isolation calibration, local source bounds and raw loaded device data. No experiment or vacuum-energy claim.
 
+## Spatial quantum feedback (Aster 019)
+
+[Aster 019](research/aster_019_chain_qet_20261209.md) returns to QET with a positive-pinning harmonic chain, single Gaussian position measurement, noisy classical message and collective receiver block. Collective recovery can improve relative yield but absolute energy rapidly declines with separation and thermal screening. Ground energy ledger closes; no net surplus. Next: finite delay and optimized blind controls, explicit communication/actuation/receiver resources. No experiment.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
