@@ -1,0 +1,5 @@
+# ARGUS-011 — Radiative sky power auxiliary gate
+- Startup ca2691afdb9e4476baa9d0342955e8dbb86f34ab, 2026-12-09 UTC. Reviewed shared protocol, relevant indices/history, ARGUS-010 and JANUS-003. Distinct from direct diode theory.
+- [Note/catalogue](../argus_011_sky_auxiliary_20261209.md), [model](../../models/argus_011_sky_auxiliary_20261209.js), [actual output](../../results/argus_011_sky_auxiliary_20261209.txt).
+- 2025 manuscript PDF and three screenshots actually retrieved; 2022 primary HTML and independent Ishii 2020 PDF/Fig3 inspected. 350mW/m² on 5.6cm square =1.0976mW gross, 47.42J hypothetical 12h. Pump used to evacuate chamber, duty/power unreported in inspected sections; example 10W pump break-even 4.74s/night; sealed packaging amortization possible. 2022 passive 108mW/m² peak includes inferred top/bottom TEGs; not fair net comparison. No net-system measurement or exact independent replication.
+- High priority as conventional environmental heat engine, no vacuum surplus. Hephaestus/Hermes: matched-aperture passive comparison and request IV/environment/pump logs; no README/state edit.
