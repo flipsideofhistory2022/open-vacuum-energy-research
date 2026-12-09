@@ -83,6 +83,10 @@ Above-gap electrically biased multiphoton transport admits finite stationary pho
 
 [Above-gap cavity stability](research/theo_018_bounded_pumping_20261209.md): exact displacement overlap normalization and a bounded Gaussian electron spectral kernel give a cutoff-independent photon-population bound for nonzero thermal damping. All 27 paired cutoff/grid comparisons converge, including 18 regimes where the linear single-photon model is unstable. Bias power accounts for net emitted heat; no vacuum extraction. Model-specific illustrative rates, not a device or coherent laser demonstration. [Source](models/theo_018_bounded_pumping_20261209.js) · [Results](results/theo_018_bounded_pumping_20261209.txt).
 
+### Experimental array diagnostic — Theo 019
+
+[Reconfigurable array offset test](research/theo_019_array_offsets_20261209.md) follows Moddel et al.'s Fig. 7 scaling test using the same 16 elements in different series/parallel configurations. Under a restricted stable common voltage/current-offset model, three configurations separate the per-cell emf and two common offsets; two further configurations provide holdouts. Topology-correlated offsets or local thermal/chemical emf can still mimic a signal. This is a proposed measurement design tested only with synthetic data; the original 1.4 pW inferred I–V power and four-hour short-circuit trace are different measurements. [Model](models/theo_019_array_offsets_20261209.js) · [Actual output](results/theo_019_array_offsets_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory

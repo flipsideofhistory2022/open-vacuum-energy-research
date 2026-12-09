@@ -1,0 +1,22 @@
+Synthetic design based on approximate Figure 7b single-device scale; not measured data.
+Units microvolt, nanoampere, kilohm, femtowatt.
+S | P parallel | Req | intrinsic Voc | intrinsic Isc | measured Voc(e=.5,b=1) | intrinsic matched power
+1.00000000 16.00000000 0.01406250 1.15000000 81.77777778 1.66406250 23.51111111
+2.00000000 8.00000000 0.05625000 2.30000000 40.88888889 2.85625000 23.51111111
+4.00000000 4.00000000 0.22500000 4.60000000 20.44444444 5.32500000 23.51111111
+8.00000000 2.00000000 0.90000000 9.20000000 10.22222222 10.60000000 23.51111111
+16.00000000 1.00000000 3.60000000 18.40000000 5.11111111 22.50000000 23.51111111
+Three-topology combinations, worst-case voltage-error multiplier for inferred per-cell emf:
+1,8,16 0.60714286
+2,8,16 0.75000000
+1,4,16 0.94444444
+4,8,16 1.25000000
+1,4,8 1.50000000
+2,4,16 1.50000000
+1,2,16 2.42857143
+2,4,8 2.50000000
+1,2,8 3.00000000
+1,2,4 5.00000000
+best=1,8,16; weights=-0.2285714286,0.3035714286,-0.0750000000
+max observed per-cell error with bounded .1 uV/readout = 0.06071429 uV; analytic 0.06071429 uV
+PASS 45 exact synthetic cases, 360 signed error controls, 675 load balances; topology-correlated-offset counterexample retained.
