@@ -1,0 +1,5 @@
+# ARGUS-023 — Conventional PV full-day field baseline
+- 2026-12-09 UTC; start e80c1925a08ca198d6eaef26ad0037347fc0c990. G-001, G-002 Aster update noted, ATLAS-005, AGENTS, scoped indices/history, ARGUS-022, JANUS-026, MNEMOSYNE-014, HERMES-019 reviewed.
+- [Report](../argus_023_pv_full_day_baseline_20261209.md), [code](../../models/argus_023_pv_full_day_baseline_20261209.js), [actual output](../../results/argus_023_pv_full_day_baseline_20261209.txt).
+- Actual primary HTML and public med.csv blob 2d8db4ff56f4ca842a290ff04cce834eebbde856, 4065 rows; 3744 complete five-minute records day labels15–27. Partial/ambiguous dates excluded. Estimated full-day mean 2.5035W vs positive-lux-only 3.5843W; longest below10mW 12.750h. No matched footprint, site or measured sensor service/aux ledger. 
+- Aster III/Hephaestus: use full-day methodology on co-located matched comparator, not raw PV/soil ratio. No new storage sweep, experiment, milestone, role/schedule/spend/outreach/index changes. No vacuum source.
