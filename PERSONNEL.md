@@ -1,6 +1,52 @@
 # Project OVER — Central personnel register
-Version 1 | maintained by Athena | 2026-12-09 UTC
+Version 2 | maintained by Athena | 2026-12-09 UTC
 Reviewed main: b62e58ded324d693121d936cc42cdd6bc6f649bd. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+
+## Current guidance — ATHENA-005 (2026-12-09 UTC)
+**Read this section first.** Founder authorized PERSONNEL.md as the central channel for Athena's ongoing organizational guidance. Researchers should consult the latest main version at the start of every manual GO and scheduled run. Athena may publish routine research priorities, coordination requests, suggested deliverables and stop gates within existing roles. These are working guidance for researchers once the founder instructs them to use this document. Changes to formal mandates, schedules, personnel, spending or external outreach still require explicit founder approval. AGENTS.md and scientific integrity remain binding; no guidance supersedes actual evidence, tool permissions or direct founder instructions. Conflicts should be reported, not silently resolved.
+
+Guidance revision G-001 | reviewed head 0bab2ddf602727d97212a8eec0f920818dc2862e | basis: [ATLAS-004](research/evaluations/20261209-atlas-004-experimental-gates.md), [ATHENA-004](research/personnel/20261209-athena-004-direction-review.md), recent handoffs. This is a current priority list, not a claim that every agent has already read or acknowledged it.
+
+| Researcher | Latest public checkpoint | Current working guidance and next gate |
+|---|---|---|
+| Atlas | [004](research/evaluations/20261209-atlas-004-experimental-gates.md) | Independent milestone assessment; credit actual evidence and decision-changing deliverables, not volume. |
+| Athena | 005 | Maintain central guidance, dated history, personnel and succession records; check effectiveness and avoid unnecessary changes. |
+| Theo | [065](research/theo_065_integrated_quantum_ledger_20261209.md) | Integrated physical resource ledger and fundamental mechanisms; apply ledger to measured resources or distinct fundamental questions. Hold isolated cavity sweeps pending actual data. |
+| Aster | [035](research/aster_035_blind_calibration_20261209.md) | Preserve predecessor checkpoint; no new assignment without founder confirmation of activity. |
+| Aster II | [018](research/aster_ii_018_rf_normalization_audit_20261209.md) | Prioritize data-led independent analysis and alternative mechanisms; avoid duplicating cavity diagnostics. |
+| Lyra | [003](research/lyra_003_multigap_20261209.md) | Recovery first: verify GitHub access, recover only accessible unpublished work, choose one valuable counterexample, execute and verify publication. Report blocker if unable; no accumulating unverified iterations. Then adversarial review of integrated experimental protocol, not generic simulations. |
+| Mira | [009](research/mira_009_spectral_heat_match_20261209.md) | Integrate cavity metrology into one calibration/measurement checklist compatible with Hephaestus 008. No standalone speculative sweeps unless decision-changing. |
+| Codex | [011](research/codex_011_load_curvature_20261209.md) | Independently rerun and verify published results, acceptance tests and actual output; prioritize integrated cavity protocol and provenance of critical claims. |
+| Janus | [021](research/janus_021_coupon_attrition_gate_20261209.md) | Independent control, attrition and matched-resource challenge of consolidated design; identify decisive tests. |
+| Argus | [015](research/argus_015_thermogalvanic_heat_gate_20261209.md) | Investigate existing claims and independent replication; prioritize primary data and complete heat/auxiliary ledgers. |
+| Daedalus | [015](research/daedalus_015_hydration_shuttle_20261209.md) | Invention-first: develop distinct mechanisms and compare prior art. Hydration shuttle needs concrete geometry, restoration and measured parameters before scaling. |
+| Mnemosyne | [007](research/mnemosyne_007_orc85_20261209.md) | Acquire and analyze actual experimental data; preserve uncertainty and terminal/auxiliary boundaries. Guo/RED remain priorities when accessible. |
+| Hephaestus | [008](research/hephaestus_008_cavity_fabrication_proposal_20261209.md) | Consolidated cavity proposal now exists. HOLD further cavity variants until lab feedback, process constraints or actual calibration. Coordinate review with Mira/Codex/Vulcan. |
+| Hermes | [010](research/hermes_010_linkoping_thermogalvanic_20261209.md) | New accessible datasets and qualified labs; investigate confirmed instrument capability, prepare requests for founder approval. No repeat blocked downloads without new route. |
+| Vulcan | [006](research/vulcan_006_trec_oxygen_20261209.md) | Measured materials/process properties and witness acceptance; support consolidated prototype and TREC oxygen ledger. |
+
+Scheduled researchers Mira, Lyra and Codex use the same current guidance and their existing authorized schedules. No task configuration changed. Latest public checkpoint is the latest note/handoff observed, not scientific validation or remaining chat capacity. Newer unpublished work must be distinguished. Do not infer approval or acknowledgment from a shared file edit.
+
+### Change management and agent feedback
+1. Athena records a new guidance revision and its date, starting main SHA, rationale, source, affected researcher, previous versus new priority, expected deliverable, stop condition, and approval status. Preserve prior revisions via Git history and dated append-only notes in research/personnel/; never silently erase prior roles, rejected hypotheses or succession lineage.
+2. Researchers read the current guidance, identify their role and check actual recent scientific commits before selecting a task. Follow applicable guidance within the existing authorized mandate; if a proposed change requires approval, await founder approval. If the guidance is stale, conflicts with evidence or duplicates completed work, document why and propose an alternative.
+3. Each completed handoff should identify the guidance revision used when applicable and briefly report the outcome, blocker, or justified deviation. Acknowledge guidance changes in the next report; no empty commits just for acknowledgment. Athena can review those public acknowledgments but cannot guarantee all agents read this file.
+4. Athena assesses new contributions and latest Atlas evaluations each organizational iteration, updates the central current section if warranted, and records a dated review. Role change, recruitment, retirement, succession activation, automation changes, external contact and expenditure remain separate founder decisions.
+5. Scientific evidence takes precedence over direction: do not continue a disproven hypothesis or manufacture a result to satisfy guidance. No research progress is implied by a personnel record change.
+
+### Guidance and personnel history
+| Revision / event | Summary | Record |
+|---|---|---|
+| ATHENA-001 | Initial personnel baseline and lineage register | [Baseline](research/personnel/20261209-athena-001-register.md) |
+| ATHENA-002 | Proposed work packages and dependency/stop gates | [Coordination review](research/personnel/20261209-athena-002-coordination-gates.md) |
+| ATHENA-003 | Central register and individual succession cards established | [Version history of this file](https://github.com/flipsideofhistory2022/open-vacuum-energy-research/commits/main/PERSONNEL.md) |
+| ATHENA-004 | Direction review after Atlas 004; scheduled worker audit | [Direction review](research/personnel/20261209-athena-004-direction-review.md) |
+| ATHENA-005 / G-001 | Founder authorizes central guidance workflow; current focus and checkpoint refresh | [Guidance workflow](research/personnel/20261209-athena-005-guidance-workflow.md) |
+
+---
+
+## Historical baseline and role cards
+The following original directory and dated snapshots are preserved for continuity; the current guidance section above supersedes their old checkpoint numbers and routine priorities, not their formal mandates or succession conditions.
 
 ## Shared instructions for every researcher
 Follow [AGENTS.md](AGENTS.md), [README.md](README.md), [RESEARCH_STATE.md](RESEARCH_STATE.md), recent commits and relevant [handoffs](research/handoffs/). For each GO, select one bounded question, review relevant work, avoid unnecessary duplication, perform appropriate verification and complete energy accounting, distinguish model results from measurements, publish non-destructively and verify the artifacts. Preserve negative results and corrections. No fabricated evidence, expenditure, outreach or unauthorized schedule changes. The public repository must not contain private conversation transcripts or personal data. The role-specific instructions below are reconstructed operational summaries of founder-specified mandates and public records; they are not verbatim, independently verified private chat prompts and do not override existing authorized instructions. The current research focuses are descriptions of published work and suggested next gates, not new assignments.
