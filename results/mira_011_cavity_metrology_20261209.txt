@@ -1,0 +1,6 @@
+680 ohm, 24 uV, dT cap 0.1 K: directional DC floor 0.711054 pW, thermal-only margin +11.000 uV
+680 ohm, 24 uV, dT cap 0.5 K: directional DC floor 0.711054 pW, thermal-only margin -29.000 uV
+2200 ohm, 40 uV, dT cap 0.1 K: directional DC floor 0.655708 pW, thermal-only margin +27.000 uV
+2200 ohm, 40 uV, dT cap 0.5 K: directional DC floor 0.655708 pW, thermal-only margin -13.000 uV
+thermal control: load 0.919118 pW, heat in/out 1603.400735/1602.481618 pW, DC floor 0.777164 pW
+PASS: strict boundary, polarity, thermal control, energy and entropy

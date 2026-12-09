@@ -1,0 +1,8 @@
+peak transmissions 0.84571828, 1.00000000; K300=5.73994784 pW/K
+dT=   1 K  Q_low/high=5.73995587/5.73994890 pW  mismatch=0.000006963 pW (0.000121% of linear heat)
+dT=   2 K  Q_low/high=11.47995988/11.47990417 pW  mismatch=0.000055706 pW (0.000485% of linear heat)
+dT=  10 K  Q_low/high=57.40750289/57.40054145 pW  mismatch=0.006961439 pW (0.012128% of linear heat)
+dT=  30 K  Q_low/high=172.41508959/172.22753670 pW  mismatch=0.187552884 pW (0.108917% of linear heat)
+dT=  60 K  Q_low/high=346.12984124/344.64033641 pW  mismatch=1.489504827 pW (0.432497% of linear heat)
+1 pW crossing in 30-60 K bracket: 52.497663 K
+PASS: thermal matching, physical transmissions, reversal, entropy, cubic scaling and integrated K
