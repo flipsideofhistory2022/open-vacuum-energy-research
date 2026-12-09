@@ -1,0 +1,54 @@
+feed_L_s 1 T_K 298.15 pressure_Pa 101325 ambient_CO2 0.00042 feed_mol_s 0.0408740445
+capture_fraction 0 residual_CO2 0.100000000 residual_L_s 1.00000000 infinite_air_reversible_W 45.8820565
+capture 0 conversion_fraction 0.01 air_dp_Pa 1 air_feed_ratio 34.1984105 gross_W 0.322503255 air_fan_W 0.0683968209 high_fan_W 0.0200000000 net_W 0.234106434 bypass_selected_W 0.234106434
+capture 0 conversion_fraction 0.01 air_dp_Pa 10 air_feed_ratio 3.70476701 gross_W 0.153259623 air_fan_W 0.0740953402 high_fan_W 0.0200000000 net_W 0.0591642830 bypass_selected_W 0.0591642830
+capture 0 conversion_fraction 0.01 air_dp_Pa 50 air_feed_ratio 0.0368270408 gross_W 0.00375464314 air_fan_W 0.00368270408 high_fan_W 0.0200000000 net_W -0.0199280609 bypass_selected_W 0.00000000
+capture 0 conversion_fraction 0.01 air_dp_Pa 100 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0200000000 net_W -0.0200000000 bypass_selected_W 0.00000000
+capture 0 conversion_fraction 0.05 air_dp_Pa 1 air_feed_ratio 114.306607 gross_W 1.96066713 air_fan_W 0.228613213 high_fan_W 0.0200000000 net_W 1.71205392 bypass_selected_W 1.71205392
+capture 0 conversion_fraction 0.05 air_dp_Pa 10 air_feed_ratio 18.8759896 gross_W 1.39785149 air_fan_W 0.377519792 high_fan_W 0.0200000000 net_W 1.00033170 bypass_selected_W 1.00033170
+capture 0 conversion_fraction 0.05 air_dp_Pa 50 air_feed_ratio 3.70476701 gross_W 0.766298116 air_fan_W 0.370476701 high_fan_W 0.0200000000 net_W 0.375821415 bypass_selected_W 0.375821415
+capture 0 conversion_fraction 0.05 air_dp_Pa 100 air_feed_ratio 1.45542660 gross_W 0.453461458 air_fan_W 0.291085321 high_fan_W 0.0200000000 net_W 0.142376137 bypass_selected_W 0.142376137
+capture 0 conversion_fraction 0.2 air_dp_Pa 1 air_feed_ratio 277.924481 gross_W 8.49206483 air_fan_W 0.555848962 high_fan_W 0.0200000000 net_W 7.91621587 bypass_selected_W 7.91621587
+capture 0 conversion_fraction 0.2 air_dp_Pa 10 air_feed_ratio 59.1016918 gross_W 7.14963108 air_fan_W 1.18203384 high_fan_W 0.0200000000 net_W 5.94759725 bypass_selected_W 5.94759725
+capture 0 conversion_fraction 0.2 air_dp_Pa 50 air_feed_ratio 15.4168453 gross_W 5.28236883 air_fan_W 1.54168453 high_fan_W 0.0200000000 net_W 3.72068430 bypass_selected_W 3.72068430
+capture 0 conversion_fraction 0.2 air_dp_Pa 100 air_feed_ratio 7.89065667 gross_W 4.23152900 air_fan_W 1.57813133 high_fan_W 0.0200000000 net_W 2.63339766 bypass_selected_W 2.63339766
+capture_fraction 0.5 residual_CO2 0.0526315789 residual_L_s 0.950000000 infinite_air_reversible_W 19.5819098
+capture 0.5 conversion_fraction 0.01 air_dp_Pa 1 air_feed_ratio 17.4551575 gross_W 0.127919169 air_fan_W 0.0331647993 high_fan_W 0.0190000000 net_W 0.0757543697 bypass_selected_W 0.0757543697
+capture 0.5 conversion_fraction 0.01 air_dp_Pa 10 air_feed_ratio 1.46679367 gross_W 0.0436185729 air_fan_W 0.0278690798 high_fan_W 0.0190000000 net_W -0.00325050693 bypass_selected_W 0.00000000
+capture 0.5 conversion_fraction 0.01 air_dp_Pa 50 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0190000000 net_W -0.0190000000 bypass_selected_W 0.00000000
+capture 0.5 conversion_fraction 0.01 air_dp_Pa 100 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0190000000 net_W -0.0190000000 bypass_selected_W 0.00000000
+capture 0.5 conversion_fraction 0.05 air_dp_Pa 1 air_feed_ratio 59.4573207 gross_W 0.813010494 air_fan_W 0.112968909 high_fan_W 0.0190000000 net_W 0.681041585 bypass_selected_W 0.681041585
+capture 0.5 conversion_fraction 0.05 air_dp_Pa 10 air_feed_ratio 9.42133762 gross_W 0.532670883 air_fan_W 0.179005415 high_fan_W 0.0190000000 net_W 0.334665468 bypass_selected_W 0.334665468
+capture 0.5 conversion_fraction 0.05 air_dp_Pa 50 air_feed_ratio 1.46679367 gross_W 0.218092864 air_fan_W 0.139345399 high_fan_W 0.0190000000 net_W 0.0597474654 bypass_selected_W 0.0597474654
+capture 0.5 conversion_fraction 0.05 air_dp_Pa 100 air_feed_ratio 0.287424181 gross_W 0.0622682904 air_fan_W 0.0546105943 high_fan_W 0.0190000000 net_W -0.0113423039 bypass_selected_W 0.00000000
+capture 0.5 conversion_fraction 0.2 air_dp_Pa 1 air_feed_ratio 145.245105 gross_W 3.57550759 air_fan_W 0.275965700 high_fan_W 0.0190000000 net_W 3.28054189 bypass_selected_W 3.28054189
+capture 0.5 conversion_fraction 0.2 air_dp_Pa 10 air_feed_ratio 30.5123943 gross_W 2.90683862 air_fan_W 0.579735492 high_fan_W 0.0190000000 net_W 2.30810313 bypass_selected_W 2.30810313
+capture 0.5 conversion_fraction 0.2 air_dp_Pa 50 air_feed_ratio 7.60764625 gross_W 1.97675150 air_fan_W 0.722726394 high_fan_W 0.0190000000 net_W 1.23502511 bypass_selected_W 1.23502511
+capture 0.5 conversion_fraction 0.2 air_dp_Pa 100 air_feed_ratio 3.66153065 gross_W 1.45332605 air_fan_W 0.695690824 high_fan_W 0.0190000000 net_W 0.738635227 bypass_selected_W 0.738635227
+capture_fraction 0.9 residual_CO2 0.0109890110 residual_L_s 0.910000000 infinite_air_reversible_W 2.33829630
+capture 0.9 conversion_fraction 0.01 air_dp_Pa 1 air_feed_ratio 2.73581429 gross_W 0.0102169394 air_fan_W 0.00497918201 high_fan_W 0.0182000000 net_W -0.0129622426 bypass_selected_W 0.00000000
+capture 0.9 conversion_fraction 0.01 air_dp_Pa 10 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0182000000 net_W -0.0182000000 bypass_selected_W 0.00000000
+capture 0.9 conversion_fraction 0.01 air_dp_Pa 50 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0182000000 net_W -0.0182000000 bypass_selected_W 0.00000000
+capture 0.9 conversion_fraction 0.01 air_dp_Pa 100 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0182000000 net_W -0.0182000000 bypass_selected_W 0.00000000
+capture 0.9 conversion_fraction 0.05 air_dp_Pa 1 air_feed_ratio 11.2381682 gross_W 0.0847103785 air_fan_W 0.0204534662 high_fan_W 0.0182000000 net_W 0.0460569123 bypass_selected_W 0.0460569123
+capture 0.9 conversion_fraction 0.05 air_dp_Pa 10 air_feed_ratio 1.10955566 gross_W 0.0303515890 air_fan_W 0.0201939130 high_fan_W 0.0182000000 net_W -0.00804232400 bypass_selected_W 0.00000000
+capture 0.9 conversion_fraction 0.05 air_dp_Pa 50 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0182000000 net_W -0.0182000000 bypass_selected_W 0.00000000
+capture 0.9 conversion_fraction 0.05 air_dp_Pa 100 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0182000000 net_W -0.0182000000 bypass_selected_W 0.00000000
+capture 0.9 conversion_fraction 0.2 air_dp_Pa 1 air_feed_ratio 28.6038954 gross_W 0.401562580 air_fan_W 0.0520590897 high_fan_W 0.0182000000 net_W 0.331303490 bypass_selected_W 0.331303490
+capture 0.9 conversion_fraction 0.2 air_dp_Pa 10 air_feed_ratio 5.37894599 gross_W 0.271905427 air_fan_W 0.0978968170 high_fan_W 0.0182000000 net_W 0.155808610 bypass_selected_W 0.155808610
+capture 0.9 conversion_fraction 0.2 air_dp_Pa 50 air_feed_ratio 0.742416330 gross_W 0.0915584200 air_fan_W 0.0675598861 high_fan_W 0.0182000000 net_W 0.00579853389 bypass_selected_W 0.00579853389
+capture 0.9 conversion_fraction 0.2 air_dp_Pa 100 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0182000000 net_W -0.0182000000 bypass_selected_W 0.00000000
+capture_fraction 0.99 residual_CO2 0.00110987791 residual_L_s 0.901000000 infinite_air_reversible_W 0.0355027739
+capture 0.99 conversion_fraction 0.01 air_dp_Pa 1 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.01 air_dp_Pa 10 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.01 air_dp_Pa 50 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.01 air_dp_Pa 100 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.05 air_dp_Pa 1 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.05 air_dp_Pa 10 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.05 air_dp_Pa 50 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.05 air_dp_Pa 100 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.2 air_dp_Pa 1 air_feed_ratio 0.932354279 gross_W 0.00282885289 air_fan_W 0.00168010241 high_fan_W 0.0180200000 net_W -0.0168712495 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.2 air_dp_Pa 10 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.2 air_dp_Pa 50 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+capture 0.99 conversion_fraction 0.2 air_dp_Pa 100 air_feed_ratio 0.00000000 gross_W 0.00000000 air_fan_W 0.00000000 high_fan_W 0.0180200000 net_W -0.0180200000 bypass_selected_W 0.00000000
+random_optimization_grid_checks 101000 max_dimensionless_entropy_identity_residual 1.03805853e-14
