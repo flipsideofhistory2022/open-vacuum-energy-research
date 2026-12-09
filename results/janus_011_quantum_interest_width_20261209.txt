@@ -1,0 +1,22 @@
+a=0.1 maximum gap/w=9.66442307
+  gap/w=0.00000000 B/A=1.07141557 delta lower comparator=1.00000000
+  gap/w=2.41610577 B/A=1.44547261 delta lower comparator=1.31858379
+  gap/w=7.24831730 B/A=4.77799281 delta lower comparator=3.63413994
+  gap/w=9.18120191 B/A=45.32086941 delta lower comparator=12.21302316
+a=0.5 maximum gap/w=1.65499859
+  gap/w=0.00000000 B/A=1.49568202 delta lower comparator=1.00000000
+  gap/w=0.41374965 B/A=2.15144192 delta lower comparator=1.26083502
+  gap/w=1.24124894 B/A=12.03412142 delta lower comparator=2.63591067
+  gap/w=1.57224866 B/A=292.07523140 delta lower comparator=4.67561367
+a=1 maximum gap/w=0.64209262
+  gap/w=0.00000000 B/A=2.79387760 delta lower comparator=1.00000000
+  gap/w=0.16052315 B/A=4.55988294 delta lower comparator=1.19121808
+  gap/w=0.48156946 B/A=38.80890363 delta lower comparator=1.92889872
+  gap/w=0.60998799 B/A=970.20752833 delta lower comparator=2.56402357
+a=2 maximum gap/w=0.11163459
+  gap/w=0.00000000 B/A=40.12106828 delta lower comparator=1.00000000
+  gap/w=0.02790865 B/A=71.32633890 delta lower comparator=1.05911705
+  gap/w=0.08372594 B/A=641.93704996 delta lower comparator=1.20113178
+  gap/w=0.10605286 B/A=16048.42624892 delta lower comparator=1.26920581
+one chiral scalar, w=1 ns, a=.5, d/w=.5, v/w=1: negative_J=1.39866931e-27, positive_J_min=3.30926409e-27, positive/negative=2.36600893
+54 finite-element sign checks and 10000 randomized threshold/monotonicity checks passed.
