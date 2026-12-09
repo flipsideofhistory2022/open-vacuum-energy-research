@@ -1,0 +1,15 @@
+Simplified small-delta-T thermal model; all values conditional, not weather measurements.
+A=0.0121 m2, q=10 W/m2, n=1: TEG delta 0.214 K, heat 0.0857 W, gross 7.337 uW, density 0.606 mW/m2, 8h 0.05870 mWh
+A=0.0121 m2, q=10 W/m2, n=3: TEG delta 0.437 K, heat 0.0582 W, gross 10.171 uW, density 0.841 mW/m2, 8h 0.08137 mWh
+A=0.0121 m2, q=30 W/m2, n=1: TEG delta 0.642 K, heat 0.2570 W, gross 66.034 uW, density 5.457 mW/m2, 8h 0.52827 mWh
+A=0.0121 m2, q=30 W/m2, n=3: TEG delta 1.310 K, heat 0.1747 W, gross 91.537 uW, density 7.565 mW/m2, 8h 0.73230 mWh
+A=0.0121 m2, q=60 W/m2, n=1: TEG delta 1.285 K, heat 0.5139 W, gross 264.137 uW, density 21.829 mW/m2, 8h 2.11309 mWh
+A=0.0121 m2, q=60 W/m2, n=3: TEG delta 2.620 K, heat 0.3494 W, gross 366.149 uW, density 30.260 mW/m2, 8h 2.92919 mWh
+A=0.0121 m2, q=90 W/m2, n=1: TEG delta 1.927 K, heat 0.7709 W, gross 594.307 uW, density 49.116 mW/m2, 8h 4.75446 mWh
+A=0.0121 m2, q=90 W/m2, n=3: TEG delta 3.930 K, heat 0.5240 W, gross 823.834 uW, density 68.085 mW/m2, 8h 6.59068 mWh
+zero-contact optimum n=1: area 0.03636 m2, circle diameter 21.52 cm
+zero-contact optimum n=3: area 0.01212 m2, circle diameter 12.42 cm
+10000 simplified thermal balance and P<=Q checks passed
+Load 3 ohm, P=50 uW => V=12.247 mV; 8h 0.4 mWh
+Load 3 ohm, P=100 uW => V=17.321 mV; 8h 0.8 mWh
+Load 3 ohm, P=1000 uW => V=54.772 mV; 8h 8 mWh
