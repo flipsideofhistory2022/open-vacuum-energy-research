@@ -1,0 +1,11 @@
+# JANUS-001 — rotational superradiance screen
+- Researcher/date: Janus, 2026-12-09 UTC.
+- Starting main: 83593045b20731ca3d014bf1d50b1a80aaee7066.
+- Reviewed: shared instructions/indices, recent commits, foundations 001, Theo 043/044 and Aster 035 handoffs.
+- Question: does rotation permit vacuum-seeded amplification, and is it an energy resource distinct from mechanical work?
+- Result: 2025 noise-seeded electromagnetic self-oscillation is real; authors did not demonstrate vacuum seeding. Single-mode energy/angular momentum ledger and sufficient two-temperature occupation screen derived. At representative 700/1181 Hz m=2, 300 K signal occupation 5.29e9; both occupations <=0.1 need common T<=4.38 nK. At 900 Hz, 10 mK, m>=1,110,312 under this screen. Not a universal detection threshold or realistic high-m design.
+- Evidence: [note](../janus_001_rotational_superradiance_20261209.md), [Python](../../models/janus_001_rotational_superradiance_20261209.py), [executed output](../../results/janus_001_rotational_superradiance_20261209.txt); sources and exact verification scope in note.
+- Verification: Python executed 10000 seeded energy/optimality checks; full 2025 primary PDF text and pages 4,6 inspected. No experiment or raw-data fit.
+- Limitations: thermal bosonic reservoirs, fixed speed, ideal isolated angular channel; unknown measured noise, gain and coupling; no claim of actual efficiency or vacuum surplus.
+- Next: seek a credible measured high-frequency rotational quantum-noise architecture before further simulation; otherwise deprioritize as energy source and explore independent physical mechanisms. Existing diode metrology remains separate.
+- README/state unchanged: new strategic screening lead, not a significant demonstrated project result; preserve concurrent indices. 
