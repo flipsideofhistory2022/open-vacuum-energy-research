@@ -1,0 +1,19 @@
+R=680 ohm; prior conditional P=1.217 pW; V=28.767343 uV; DC bias work cap 0.0014384 pW; parallel R=404.761905 ohm
+Worst range-only AC meter work cap 0.252976 pW; sinusoidal example 0.126488 pW; fraction of target 20.787%; C for 1% AC budget 34.981549 uF
+ C=0 uF: AC cap 0.2529762 pW; fraction 20.7869%; load-only AC fraction 12.3731%
+ C=1 uF: AC cap 0.2489508 pW; fraction 20.4561%; load-only AC fraction 12.1763%
+ C=10 uF: AC cap 0.0966680 pW; fraction 7.9431%; load-only AC fraction 4.7281%
+ C=33 uF: AC cap 0.0135945 pW; fraction 1.1171%; load-only AC fraction 0.6649%
+ C=47 uF: AC cap 0.0068896 pW; fraction 0.5661%; load-only AC fraction 0.3370%
+ C=100 uF: AC cap 0.0015549 pW; fraction 0.1278%; load-only AC fraction 0.0761%
+Single ideal capacitor at calculated C: DC stored energy 14.474665 fJ; parallel DC leakage R must exceed 68000 ohm to dissipate <1% of nominal load power (does not certify dielectric absorption or external leakage).
+R=2200 ohm; prior conditional P=1.141 pW; V=50.101896 uV; DC bias work cap 0.0025051 pW; parallel R=687.500000 ohm
+Worst range-only AC meter work cap 0.429687 pW; sinusoidal example 0.214844 pW; fraction of target 37.659%; C for 1% AC budget 28.032824 uF
+ C=0 uF: AC cap 0.4296875 pW; fraction 37.6589%; load-only AC fraction 11.7684%
+ C=1 uF: AC cap 0.4105363 pW; fraction 35.9804%; load-only AC fraction 11.2439%
+ C=10 uF: AC cap 0.0758504 pW; fraction 6.6477%; load-only AC fraction 2.0774%
+ C=33 uF: AC cap 0.0082950 pW; fraction 0.7270%; load-only AC fraction 0.2272%
+ C=47 uF: AC cap 0.0041297 pW; fraction 0.3619%; load-only AC fraction 0.1131%
+ C=100 uF: AC cap 0.0009191 pW; fraction 0.0806%; load-only AC fraction 0.0252%
+Single ideal capacitor at calculated C: DC stored energy 35.183998 fJ; parallel DC leakage R must exceed 220000 ohm to dissipate <1% of nominal load power (does not certify dielectric absorption or external leakage).
+PASS 10000 phasor dissipation, current and attenuation checks

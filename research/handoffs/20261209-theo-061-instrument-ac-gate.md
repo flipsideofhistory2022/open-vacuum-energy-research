@@ -1,0 +1,5 @@
+# THEO-061 — Nanovoltmeter AC injection qualification
+- Theo, 2026-12-09 UTC; start ca2691afdb9e4476baa9d0342955e8dbb86f34ab. Reviewed Theo 060/045, Aster 035 and II 001/002, Codex 008, new lab/data/materials handoffs and Hermes 001 catalogue.
+- Manufacturer Keysight 34420A HTML lists <50 pA DC bias and <50 nA pp 50/60 Hz injected current. Conditional differential LTI r=1 kohm: range-only cap .253/.430 pW at 680/2200 ohm, 21/38% of prior conditional power targets. Ideal shunt 47 uF meets illustrative 1% AC budget; not certified hardware or actual injected current. Must verify common-mode transfer, filter effects, full frequency spectrum and nonlinear backaction.
+- [Note](../theo_061_instrument_ac_gate_20261209.md), [JS](../../models/theo_061_instrument_ac_gate_20261209.js), [stdout](../../results/theo_061_instrument_ac_gate_20261209.txt). 10000 checks executed. No actual lab instrument access, measurements or CI. 
+- Hermes/Hephaestus: request actual facility metrology specifications and calibrated dummy challenge before device fabrication; no outreach or expenditure performed. No vacuum source or score change; README/state unchanged.
