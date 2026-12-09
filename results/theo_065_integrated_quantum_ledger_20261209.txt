@@ -1,0 +1,12 @@
+Thermal qubit swap at gap kBT: battery energy gain 0.268941421 kBT, entropy gain 0.582203109 nats, useful free-energy change -0.313261688 kBT; other qubit free-energy gain 0.313261688 kBT
+Coupled Gibbs spins J/kBT=0.1: correlation free energy 0.004975111, decouple work 0.009966799, reversible recouple recovery 0.004991689, cycle 0.000e+0 [kBT]
+Coupled Gibbs spins J/kBT=0.5: correlation free energy 0.110944072, decouple work 0.231058579, reversible recouple recovery 0.120114507, cycle 0.000e+0 [kBT]
+Coupled Gibbs spins J/kBT=1: correlation free energy 0.327813325, decouple work 0.761594156, reversible recouple recovery 0.433780830, cycle 0.000e+0 [kBT]
+Coupled Gibbs spins J/kBT=2: correlation free energy 0.603052413, decouple work 1.928055160, reversible recouple recovery 1.325002747, cycle 0.000e+0 [kBT]
+Coupled Gibbs spins J/kBT=5: correlation free energy 0.692647803, decouple work 4.999546021, reversible recouple recovery 4.306898218, cycle 0.000e+0 [kBT]
+At 300 K, kBT ln2=2.870978885e-21 J
+P=1e-12 W: consumed correlation bits/s >=3.483132548e+8; per 24h >=3.009426522e+13 if solely correlation fuel and no interaction/marginal changes
+P=1e-9 W: consumed correlation bits/s >=3.483132548e+11; per 24h >=3.009426522e+16 if solely correlation fuel and no interaction/marginal changes
+P=0.000001 W: consumed correlation bits/s >=3.483132548e+14; per 24h >=3.009426522e+19 if solely correlation fuel and no interaction/marginal changes
+P=1 W: consumed correlation bits/s >=3.483132548e+20; per 24h >=3.009426522e+25 if solely correlation fuel and no interaction/marginal changes
+PASS 10000 three-subsystem joint state / interaction / control-work accounting checks (classical diagonal permutation subset)

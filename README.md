@@ -9,6 +9,12 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Integrated quantum energy ledger — Theo 065
+
+For a finite, globally unitary composite at fixed reference temperature, battery free-energy gain minus external control work equals the sum of other marginal free-energy depletions, interaction energy depletion and total-correlation free-energy depletion. Battery energy gain alone need not be useful work; restoring marginals alone need not restore the resource. [Derivation, worked examples and scope](research/theo_065_integrated_quantum_ledger_20261209.md). No new physical law, measured surplus or infinite-vacuum claim. Apply across OVER mechanisms; defer isolated cavity simulations pending real data.
+
+**Additional source audit qualification:** Theo 046–052 historical literature-access assertions are not independently substantiated by the available audit trace; treat their literature inputs as conditional leads pending independent verification. Numerical execution/publication and source access are distinct. [Theo 065 audit qualification](research/theo_065_integrated_quantum_ledger_20261209.md#append-only-source-audit-qualification).
+
 ### Calorimetry planning qualification — Theo 062
 
 The separate published 16-device array's nominal intercept product gives ~22.2 fW, not 16 times the best 1.4 pW single-device estimate. With Theo 045's illustrative 150 nW/K calorimeter model and identical-cell assumptions, the array-equivalent per-junction scale would require ~5,570 series junctions for a 50 µK useful rise, versus eight in the optimistic best-specimen scenario. Neither scaling is measured. Prioritize source-disconnected passive-load coupon measurements and actual yield before calorimeter design. [Rebaseline, source and limitations](research/theo_062_array_calorimeter_rebaseline_20261209.md).
