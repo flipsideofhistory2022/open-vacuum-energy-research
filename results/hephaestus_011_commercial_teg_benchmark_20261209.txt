@@ -1,0 +1,10 @@
+face_delta_K=5, fitted_mW_per_module=0.491000, fitted_W_per_m2_module_face=0.156569
+face_delta_K=10, fitted_mW_per_module=5.903000, fitted_W_per_m2_module_face=1.882334
+face_delta_K=15, fitted_mW_per_module=16.715000, fitted_W_per_m2_module_face=5.330038
+face_delta_K=20, fitted_mW_per_module=32.927000, fitted_W_per_m2_module_face=10.499681
+face_delta_K=25, fitted_mW_per_module=54.539000, fitted_W_per_m2_module_face=17.391263
+face_delta_K=30, fitted_mW_per_module=81.551000, fitted_W_per_m2_module_face=26.004783
+Two module face areas=0.006272000000000001 m2; peak combined reported power=0.16369 W; correct sum-face density=26.098533 W/m2; single-face denominator=52.197066 W/m2
+Table7 0.6m/s 180C: reported system electrical efficiency recalculated=0.00116920 percent
+Table7 1.7m/s 115C: reported system electrical efficiency recalculated=0.00521638 percent
+1001 module count normalization checks passed
