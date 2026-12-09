@@ -1,0 +1,74 @@
+{
+  "active_leaf_area_m2": 0.0078000000000000005,
+  "observed_nW": 0.18,
+  "observed_nW_m2": 23.076923076923077,
+  "observed_V": 0.03,
+  "observed_A": 6e-9,
+  "approx_hydraulic_nW": 160,
+  "approx_hydraulic_efficiency": 0.001125,
+  "paper_fit_efficiency": 0.0014,
+  "fit_predicted_nW": 0.2222222222222222,
+  "fit_matched_nW": 0.4,
+  "match_gain": 1.8,
+  "match_gain_for_R_20_30M": [
+    1.5625,
+    2.0416666666666665
+  ],
+  "matched_at_1bar_limit_nW": 3.906249999999999,
+  "hydraulic_energy_per_kg_J": 32.06412825651302,
+  "liquid_vapor_exergy_J_kg": 94099.53608716225,
+  "approx_environment_exergy_W": 0.00046955668507493964,
+  "approx_total_exergy_eff": 3.833402988848356e-7,
+  "observed_leaf_area_m2_per_W": 43333333.333333336,
+  "model_scaling": [
+    {
+      "leaves": 1,
+      "bar": 0.065,
+      "cavitation_risk": false,
+      "matched_nW": 0.016503906250000002,
+      "matched_nW_m2": 10.579427083333336
+    },
+    {
+      "leaves": 2,
+      "bar": 0.13,
+      "cavitation_risk": false,
+      "matched_nW": 0.06601562500000001,
+      "matched_nW_m2": 21.15885416666667
+    },
+    {
+      "leaves": 5,
+      "bar": 0.325,
+      "cavitation_risk": false,
+      "matched_nW": 0.41259765625,
+      "matched_nW_m2": 52.897135416666664
+    },
+    {
+      "leaves": 10,
+      "bar": 0.65,
+      "cavitation_risk": false,
+      "matched_nW": 1.650390625,
+      "matched_nW_m2": 105.79427083333333
+    },
+    {
+      "leaves": 15,
+      "bar": 0.9750000000000001,
+      "cavitation_risk": false,
+      "matched_nW": 3.713378906250001,
+      "matched_nW_m2": 158.69140625000003
+    },
+    {
+      "leaves": 16,
+      "bar": 1.04,
+      "cavitation_risk": true,
+      "matched_nW": null,
+      "matched_nW_m2": null
+    },
+    {
+      "leaves": 20,
+      "bar": 1.3,
+      "cavitation_risk": true,
+      "matched_nW": null,
+      "matched_nW_m2": null
+    }
+  ]
+}
