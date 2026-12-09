@@ -1,0 +1,39 @@
+C_F 3.7946519e-8 charge_step_C 0.0000030000000 ideal_step_cycle_J 0.00023717590 ideal_step_W 2.7450915e-9
+leak_R Infinity ramp_s 0.1 load_R 7.7088846e+10 cycle_uJ 237.17302 mean_nW 2.7450581 ratio_vs_sine 2.5464481 input_uJ 237.17302
+leak_R Infinity ramp_s 1 load_R 9.1327659e+10 cycle_uJ 237.15126 mean_nW 2.7448063 ratio_vs_sine 2.5462145 input_uJ 237.15126
+leak_R Infinity ramp_s 10 load_R 1.1200895e+11 cycle_uJ 236.97173 mean_nW 2.7427283 ratio_vs_sine 2.5442869 input_uJ 236.97173
+leak_R Infinity ramp_s 100 load_R 1.4468299e+11 cycle_uJ 235.56103 mean_nW 2.7264008 ratio_vs_sine 2.5291407 input_uJ 235.56103
+leak_R Infinity ramp_s 1000 load_R 2.0272117e+11 cycle_uJ 225.50139 mean_nW 2.6099698 ratio_vs_sine 2.4211337 input_uJ 225.50139
+leak_R 1000000000000 ramp_s 0.1 load_R 9.3746498e+8 cycle_uJ 236.73168 mean_nW 2.7399501 ratio_vs_sine 3.6245094 input_uJ 236.95361
+leak_R 1000000000000 ramp_s 1 load_R 2.9660199e+9 cycle_uJ 235.77365 mean_nW 2.7288617 ratio_vs_sine 3.6098413 input_uJ 236.47296
+leak_R 1000000000000 ramp_s 10 load_R 9.3941696e+9 cycle_uJ 232.76640 mean_nW 2.6940555 ratio_vs_sine 3.5637984 input_uJ 234.95305
+leak_R 1000000000000 ramp_s 100 load_R 2.9850061e+10 cycle_uJ 223.47757 mean_nW 2.5865460 ratio_vs_sine 3.4215807 input_uJ 230.14839
+leak_R 1000000000000 ramp_s 1000 load_R 9.5624191e+10 cycle_uJ 196.23716 mean_nW 2.2712634 ratio_vs_sine 3.0045131 input_uJ 215.00218
+leak_R 100000000000 ramp_s 0.1 load_R 2.9660193e+8 cycle_uJ 235.77365 mean_nW 2.7288617 ratio_vs_sine 18.689520 input_uJ 236.47296
+leak_R 100000000000 ramp_s 1 load_R 9.3941712e+8 cycle_uJ 232.76640 mean_nW 2.6940555 ratio_vs_sine 18.451139 input_uJ 234.95305
+leak_R 100000000000 ramp_s 10 load_R 2.9850053e+9 cycle_uJ 223.47757 mean_nW 2.5865460 ratio_vs_sine 17.714823 input_uJ 230.14839
+leak_R 100000000000 ramp_s 100 load_R 9.5657510e+9 cycle_uJ 196.23811 mean_nW 2.2712744 ratio_vs_sine 15.555581 input_uJ 215.00976
+leak_R 100000000000 ramp_s 1000 load_R 3.0862599e+10 cycle_uJ 129.05275 mean_nW 1.4936661 ratio_vs_sine 10.229871 input_uJ 168.88178
+leak_R 10000000000 ramp_s 0.1 load_R 93941727 cycle_uJ 232.76640 mean_nW 2.6940555 ratio_vs_sine 181.16088 input_uJ 234.95305
+leak_R 10000000000 ramp_s 1 load_R 2.9850059e+8 cycle_uJ 223.47757 mean_nW 2.5865460 ratio_vs_sine 173.93143 input_uJ 230.14839
+leak_R 10000000000 ramp_s 10 load_R 9.5657507e+8 cycle_uJ 196.23811 mean_nW 2.2712744 ratio_vs_sine 152.73110 input_uJ 215.00976
+leak_R 10000000000 ramp_s 100 load_R 3.0862599e+9 cycle_uJ 129.05275 mean_nW 1.4936661 ratio_vs_sine 100.44108 input_uJ 168.88178
+leak_R 10000000000 ramp_s 1000 load_R 8.0085227e+9 cycle_uJ 36.968785 mean_nW 0.42787946 ratio_vs_sine 28.772614 input_uJ 66.575321
+leak_R 1000000000 ramp_s 0.1 load_R 29850058 cycle_uJ 223.47757 mean_nW 2.5865460 ratio_vs_sine 1738.9866 input_uJ 230.14839
+leak_R 1000000000 ramp_s 1 load_R 95657508 cycle_uJ 196.23811 mean_nW 2.2712744 ratio_vs_sine 1527.0232 input_uJ 215.00976
+leak_R 1000000000 ramp_s 10 load_R 3.0862599e+8 cycle_uJ 129.05275 mean_nW 1.4936661 ratio_vs_sine 1004.2216 input_uJ 168.88178
+leak_R 1000000000 ramp_s 100 load_R 8.0085228e+8 cycle_uJ 36.968785 mean_nW 0.42787946 ratio_vs_sine 287.67193 input_uJ 66.575322
+leak_R 1000000000 ramp_s 1000 load_R 9.8085034e+8 cycle_uJ 4.4150331 mean_nW 0.051099920 ratio_vs_sine 34.355499 input_uJ 8.7455198
+leak_R 100000000 ramp_s 0.1 load_R 9565751.2 cycle_uJ 196.23811 mean_nW 2.2712744 ratio_vs_sine 15270.204 input_uJ 215.00976
+leak_R 100000000 ramp_s 1 load_R 30862601 cycle_uJ 129.05275 mean_nW 1.4936661 ratio_vs_sine 10042.197 input_uJ 168.88178
+leak_R 100000000 ramp_s 10 load_R 80085227 cycle_uJ 36.968785 mean_nW 0.42787946 ratio_vs_sine 2876.7139 input_uJ 66.575321
+leak_R 100000000 ramp_s 100 load_R 98085035 cycle_uJ 4.4150331 mean_nW 0.051099920 ratio_vs_sine 343.55434 input_uJ 8.7455198
+leak_R 100000000 ramp_s 1000 load_R 99810089 cycle_uJ 0.44914661 mean_nW 0.0051984561 ratio_vs_sine 34.950195 input_uJ 0.89744024
+leak_R 10000000 ramp_s 0.1 load_R 3086259.9 cycle_uJ 129.05275 mean_nW 1.4936661 ratio_vs_sine 100421.97 input_uJ 168.88178
+leak_R 10000000 ramp_s 1 load_R 8008522.7 cycle_uJ 36.968785 mean_nW 0.42787946 ratio_vs_sine 28767.138 input_uJ 66.575321
+leak_R 10000000 ramp_s 10 load_R 9808503.6 cycle_uJ 4.4150331 mean_nW 0.051099920 ratio_vs_sine 3435.5434 input_uJ 8.7455198
+leak_R 10000000 ramp_s 100 load_R 9981009.0 cycle_uJ 0.44914661 mean_nW 0.0051984561 ratio_vs_sine 349.50195 input_uJ 0.89744024
+leak_R 10000000 ramp_s 1000 load_R 9998102.7 cycle_uJ 0.044991462 mean_nW 0.00052073452 ratio_vs_sine 35.009958 input_uJ 0.089974389
+quadrature_cases 100 max_abs_ledger_error_normalized_by_E 1.3184522e-12
+example_R10G_1s_sine_uJ 1.2848602 snap_uJ 223.47757 max_extra_loss_uJ 222.19271 actuator_input_floor_uJ 230.14839
+daily_two_snap_prior_prototype_storage_nW 0.10416667 daily_1uW_required_snap_mJ 43.200000
