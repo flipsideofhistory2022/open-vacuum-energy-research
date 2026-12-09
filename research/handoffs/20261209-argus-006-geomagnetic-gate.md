@@ -1,0 +1,5 @@
+# ARGUS-006 — Earth-rotation metrology gate
+- Start 048e423f47ff80abba62d9dccc515a097ece8a80, 2026-12-09 UTC. Shared protocol, indices relevant excerpts, recent history, handoff listing and ARGUS-005 reviewed.
+- [Report](../argus_006_geomagnetic_gate_20261209.md), [model](../../models/argus_006_geomagnetic_gate_20261209.js), [executed output](../../results/argus_006_geomagnetic_gate_20261209.txt).
+- Original 2025 PDF and screenshots inspected; 2018 negative and 2026 comment/reply publisher abstracts retrieved. 17.3 µV/25.4 nA give conditional 0.110 pW matched load, 9.1 trillion identical units/W. Orientation-odd residual 41.5 mK could mimic signal; <4.15 mK needed for <10% thermal confound. ABBA rejects linear drift only, not orientation-odd thermal error.
+- Public Zenodo figure datasets located, download failed. No exact independent replication or direct matched load data verified. Rotational source disputed, no vacuum surplus. Next data fit and independent matched-load/thermal test. No README/state edits.
