@@ -1,0 +1,16 @@
+Nominal PF YSR=2.458268482e-16 W/K² Kondo=4.880385956e-17 W/K² ratio=5.037037037037037
+Illustrative affine constant-PF dT=0.09 K: YSR=0.4977993675083727 aW Kondo=0.09882781560827988 aW (not uncertainty interval; reported PF itself uses measured dT)
+Illustrative affine constant-PF dT=0.105 K: YSR=0.6775602502197297 aW Kondo=0.13451563791126986 aW (not uncertainty interval; reported PF itself uses measured dT)
+Illustrative affine constant-PF dT=0.12 K: YSR=0.8849766533482182 aW Kondo=0.1756938944147198 aW (not uncertainty interval; reported PF itself uses measured dT)
+Nominal matched-power proxy difference 0.5430446123084597 aW; Carnot refrigerator COP at assumed Tc=0.15 K and T0=300 K = 0.0005002501250625312
+P=0.13451563791126986 aW eta_export=1 ideal refrigerator facility benefit 0.2690312758225398 fW at zero added cold load/auxiliary work; cold parasitic threshold 0.13458292937595784 aW
+P=0.13451563791126986 aW eta_export=0.5 ideal refrigerator facility benefit 0.1345156379112699 fW at zero added cold load/auxiliary work; cold parasitic threshold 0.06729146468797892 aW
+P=0.13451563791126986 aW eta_export=0.1 ideal refrigerator facility benefit 0.026903127582253977 fW at zero added cold load/auxiliary work; cold parasitic threshold 0.013458292937595784 aW
+P=0.6775602502197297 aW eta_export=1 ideal refrigerator facility benefit 1.3551205004394593 fW at zero added cold load/auxiliary work; cold parasitic threshold 0.6778991998196394 aW
+P=0.6775602502197297 aW eta_export=0.5 ideal refrigerator facility benefit 0.6775602502197297 fW at zero added cold load/auxiliary work; cold parasitic threshold 0.3389495999098197 aW
+P=0.6775602502197297 aW eta_export=0.1 ideal refrigerator facility benefit 0.13551205004394595 fW at zero added cold load/auxiliary work; cold parasitic threshold 0.06778991998196396 aW
+P=0.5430446123084597 aW eta_export=1 ideal refrigerator facility benefit 1.0860892246169196 fW at zero added cold load/auxiliary work; cold parasitic threshold 0.5433162704436816 aW
+P=0.5430446123084597 aW eta_export=0.5 ideal refrigerator facility benefit 0.5430446123084598 fW at zero added cold load/auxiliary work; cold parasitic threshold 0.2716581352218408 aW
+P=0.5430446123084597 aW eta_export=0.1 ideal refrigerator facility benefit 0.10860892246169197 fW at zero added cold load/auxiliary work; cold parasitic threshold 0.05433162704436817 aW
+If cold maintained by refrigerator and hot heat is sole supplied reservoir at 0.255 K: net upper per unit hot heat -1175.4705882352941; if heater creates gradient with electricity, count heater input separately.
+PASS 10000 Carnot cascade and matched-refrigeration accounting checks
