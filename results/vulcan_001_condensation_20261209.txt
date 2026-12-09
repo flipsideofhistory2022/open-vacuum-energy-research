@@ -1,0 +1,9 @@
+VULCAN-001: ambient vapor partial pressure held fixed; liquid water saturation, above freezing.
+Ta C | RHcrit at 2 K (%) | 4 K (%) | 6 K (%) | dew at 70% C | dew at 90% C
+10.0000 | 87.3832 | 76.1931 | 66.2887 | 4.7786 | 8.4349
+15.0000 | 87.8385 | 76.9986 | 67.3555 | 9.5724 | 13.3726
+20.0000 | 88.2700 | 77.7660 | 68.3770 | 14.3623 | 18.3091
+25.0000 | 88.6796 | 78.4976 | 69.3555 | 19.1483 | 23.2444
+30.0000 | 89.0685 | 79.1955 | 70.2931 | 23.9305 | 28.1786
+25 C, RH 70%, hypothetical 6 K cooling: saturation ratio 1.0093
+PASS 10201 inverse and monotonicity checks (same approximation, not independent validation).
