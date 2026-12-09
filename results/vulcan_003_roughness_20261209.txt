@@ -1,0 +1,15 @@
+VULCAN-003 bounded roughness screen; illustrative WKB products (mass ratio * barrier eV)
+mphi | beta nm^-1 | uniform shift for 50x nm | symmetric roughness half-range for 50x nm | max ratio at +/-0.35 nm | pairwise tol for <=10% thickness-only ratio nm | min shift at area ratio 26/14 nm
+0.040000 | 2.049267 | 1.908987 | 2.247179 | 1.268437 | 0.046509 | 1.606908
+0.100000 | 3.240175 | 1.207349 | 1.421241 | 1.714989 | 0.029415 | 1.016298
+0.250000 | 5.123167 | 0.763595 | 0.898872 | 3.087271 | 0.018604 | 0.642763
+0.500000 | 7.245253 | 0.539943 | 0.635598 | 6.353104 | 0.013155 | 0.454502
+1.000000 | 10.246334 | 0.381797 | 0.449436 | 18.062483 | 0.009302 | 0.321382
+2.000000 | 14.490505 | 0.269971 | 0.317799 | 79.723863 | 0.006577 | 0.227251
+Illustrative beta at mphi=1: thin-patch area fraction | minimum thinning (nm), same mean and two thicknesses | thickening (nm) | ratio
+0.01000000 | 0.82945320 | 0.00837832 | 50.00000000
+0.05000000 | 0.67286982 | 0.03541420 | 50.00000000
+0.10000000 | 0.60563455 | 0.06729273 | 50.00000000
+0.25000000 | 0.51684306 | 0.17228102 | 50.00000000
+0.50000000 | 0.44943586 | 0.44943586 | 50.00000000
+PASS 10000 seeded convex chord checks; analytic endpoints, no device fit.
