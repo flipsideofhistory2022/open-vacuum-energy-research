@@ -1,0 +1,27 @@
+Order 8: period 256; exact word counts over all uniformly random phases
+m=1 H=1.00000000 bits, free-energy deficit per physical bit 0.00000000 kBTln2
+m=2 H=2.00000000 bits, free-energy deficit per physical bit 0.00000000 kBTln2
+m=4 H=4.00000000 bits, free-energy deficit per physical bit 0.00000000 kBTln2
+m=8 H=8.00000000 bits, free-energy deficit per physical bit 0.00000000 kBTln2
+m=9 H=8.00000000 bits, free-energy deficit per physical bit 0.11111111 kBTln2
+m=12 H=8.00000000 bits, free-energy deficit per physical bit 0.33333333 kBTln2
+m=16 H=8.00000000 bits, free-energy deficit per physical bit 0.50000000 kBTln2
+m=32 H=8.00000000 bits, free-energy deficit per physical bit 0.75000000 kBTln2
+m=64 H=8.00000000 bits, free-energy deficit per physical bit 0.87500000 kBTln2
+flip probability 0: entropy rate 0.000000000, asymptotic free-energy fraction 1.000000000; 64-symbol lower bound 0.875000000
+flip probability 0.01: entropy rate 0.080793136, asymptotic free-energy fraction 0.919206864; 64-symbol lower bound 0.794206864
+flip probability 0.1: entropy rate 0.468995594, asymptotic free-energy fraction 0.531004406; 64-symbol lower bound 0.406004406
+flip probability 0.25: entropy rate 0.811278124, asymptotic free-energy fraction 0.188721876; 64-symbol lower bound 0.063721876
+flip probability 0.5: entropy rate 1.000000000, asymptotic free-energy fraction 0.000000000; 64-symbol lower bound 0.000000000
+noisy order4 m=1 exact entropy 1.000000000 bits
+noisy order4 m=2 exact entropy 2.000000000 bits
+noisy order4 m=3 exact entropy 3.000000000 bits
+noisy order4 m=4 exact entropy 4.000000000 bits
+noisy order4 m=5 exact entropy 4.815242560 bits
+noisy order4 m=6 exact entropy 5.592668869 bits
+noisy order4 m=7 exact entropy 6.342549463 bits
+noisy order4 m=8 exact entropy 7.034704750 bits
+noisy order4 m=9 exact entropy 7.673385881 bits
+noisy order4 m=10 exact entropy 8.268880348 bits
+At 300 K, ideal 1e9 physical symbols/s ceiling 2.8709788850787237 pW; flip .1 ceiling 1.5245024386889348 pW. No transduction costs included.
+PASS 190 exhaustive block-distribution and exact noisy-entropy checks
