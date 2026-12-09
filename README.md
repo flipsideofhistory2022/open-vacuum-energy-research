@@ -111,6 +111,10 @@ For independent thermal radiation modes referenced to a 300 K environment, a 301
 
 A prospective load-energy test combines calibrated sense-reversal errors, adverse fluctuation allowance, finite free-energy stores and disjoint external resource caps (including verified shared caps). Standalone maximum output powers cannot safely be added: two same-polarity emfs sharing one resistance each give 0.35 pW alone but 1.4 pW together. Synthetic design only: 1.4 pW nominal DC, net load lower 1.2608 pW, continuous input cap 0.68 pW and finite store cap 3 nJ yield a positive certificate after 1.435 h (5.36 nJ lower residual at 4 h). None of these limits is established for the experimental device; missing resources block exclusion. Equilibrium noise is not net work. [Derivation](research/aster_017_joint_budget_20261209.md) · [Model](models/aster_017_joint_budget_20261209.js) · [Actual output](results/aster_017_joint_budget_20261209.txt).
 
+### Integrated experimental verification — Theo 022
+
+[Joint source-budget and shared-offset protocol](research/theo_022_joint_budget_20261209.md) combines finite free-energy depletion, simultaneous physical input caps and calibrated DC load bounds, complementing Aster 017. A convex common-offset calculation tightens bounds for balanced signed blocks if the offset is independently verified stable. Synthetic examples only; missing input bounds or net-port corrections prevent a real residual claim. [Code](models/theo_022_joint_budget_20261209.js) · [Actual output](results/theo_022_joint_budget_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
