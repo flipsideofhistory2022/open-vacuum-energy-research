@@ -49,7 +49,9 @@ jobs:
             aster_018_drift_protocol_20261209 \
             theo_023_calibration_audit_20261209 \
             aster_019_chain_qet_20261209 \
-            aster_020_delayed_chain_20261209; do
+            aster_020_delayed_chain_20261209 \
+            theo_024_delay_kick_control_20261209 \
+            aster_021_staggered_qet_20261209; do
             echo "::group::$stem"
             test -s "results/$stem.txt"
             node "models/$stem.js" | tee "/tmp/$stem.txt"
