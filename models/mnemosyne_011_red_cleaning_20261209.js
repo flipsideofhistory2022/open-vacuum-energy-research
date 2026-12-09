@@ -1,0 +1,4 @@
+// Vital et al. 2024, doi:10.1016/j.jwpe.2024.105236, Figure 4C.
+// Approximate visual read-off, three paired landmarks, not raw or integrated metered power.
+function analyze(){const A=.1,days=[45,50,55],asY=[1094,1095,1094],rfY=[1129,1113,1129],read=y=>(1152-y)*.4/(1152-949),as=asY.map(read),rf=rfY.map(read),gap=as.map((v,i)=>v-rf[i]),integ=v=>v.slice(1).reduce((s,x,i)=>s+(x+v[i])/2*(days[i+1]-days[i])*24*A,0);const span=(days.at(-1)-days[0])*24;return {days,as,rf,gap,asWh:integ(as),rfWh:integ(rf),incrementWh:integ(gap),incrementMean_mW:integ(gap)/span*1000,incrementWhIllustrativeReadOffRange:[integ(gap)-.02*A*span,integ(gap)+.02*A*span],dailyCleaningEnergyBudget_Wh:integ(gap)/(span/24),powerBudgetAtFiveMinutesDaily_W:integ(gap)/(span/24)/(5/60)}}
+console.log(JSON.stringify(analyze(),null,2));
