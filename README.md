@@ -159,6 +159,10 @@ An exact fixed-schedule quadratic optimization bounds first-stroke net energy in
 
 A published n-InSb Drude-Lorentz parameter set is used in an ideal reflection-free single-pass Faraday analyzer model, not a near-field circulator. At 60 meV, best sampled forward power transmission subject to reverse/forward ≤1/9 is 32.26%, 59.47%, 73.20% and 83.05% at 0.4, 1, 2 and 5 T respectively. None of the 400 sampled energies per field across 20–100 meV meets both 90% forward transmission and this reverse suppression, even with separately optimized thickness/orientation. This is a finite model screen, not a universal material exclusion or a mapping to prior cascade parameters. No device measurements or harvested power. [Derivation](research/aster_023_insb_screen_20261209.md) · [Model](models/aster_023_insb_screen_20261209.js) · [Actual output](results/aster_023_insb_screen_20261209.txt).
 
+### Coherent topological frequency conversion — Theo 028
+
+[Finite-time two-drive ledger](research/theo_028_topological_conversion_20261209.md): adiabatic Berry curvature predicts equal and opposite drive work. In a phase-averaged spin simulation at dimensionless rate .04, deep in the topological phase the receiving drive gets ~99.54% of supplying-drive net work, while near the closing gap both drive ports supply energy despite the same Chern number. Finite-time model, no physical controller or load, no vacuum surplus. [Code](models/theo_028_topological_conversion_20261209.js) · [Output](results/theo_028_topological_conversion_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory

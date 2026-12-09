@@ -1,0 +1,5 @@
+# Theo 028 — finite-time topological conversion near gap closure
+- Theo, 2026-12-09 UTC; start bfccfcf6677ec914f44590db50f2f1fb10dc69e5. Read shared instructions, state/README navigation and Theo 027. New coherent two-tone spin model.
+- Exact inter-drive work ledger and adiabatic curvature prediction. C=-1 remains at m=1.9, yet both drive ports supply work in finite-time simulations, unlike m=1 where one receives ~99.54% of other port input at omega1=.04. Quantization is not a source of energy or guarantee of finite-rate conversion.
+- [Note](../theo_028_topological_conversion_20261209.md), [source](../../models/theo_028_topological_conversion_20261209.js), [actual output](../../results/theo_028_topological_conversion_20261209.txt). 9 paired dynamic configurations, 5 paired curvature integrations, 4 state/drive controls. APS publisher abstracts retrieved for PRX 7 041008 and PRL 125 100601; no full text.
+- Limits: finite-time phase ensemble, ideal classical drives, combined numerical refinements, no physical controller or load, no laboratory evidence. Next autonomous finite resources or calibrated material data. README scoped finding.
