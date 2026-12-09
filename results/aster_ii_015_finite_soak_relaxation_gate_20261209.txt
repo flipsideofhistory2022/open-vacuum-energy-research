@@ -1,0 +1,9 @@
+ASTER-II-015: finite-soak dielectric relaxation challenge; ALL calibration limits hypothetical.
+Soak hours | endpoint capacitance threshold mF | integrated charge threshold mF | endpoint cap nA at C=1mF | 4h charge cap uC at C=1mF
+0.250000000 3.951022638 1.735074367 5.808881584 172.087765598
+1.000000000 4.648261927 2.557046416 5.087549346 121.398448796
+4.000000000 7.437219083 5.472000000 3.554718341 64.400000000
+8.000000000 11.155828624 9.234000000 2.703145561 44.029629630
+24.000000000 26.030266789 24.147094136 1.729919526 25.730555903
+Nominal observation charge uC 288.000000000; bare endpoint threshold mF 3.914325833; bare charge threshold mF 1.440000000; 1mF .2V energy inventory uJ 20.000000000
+PASS 10000 randomized mixed-sign RC bounds, sharp residual extrema and step energy ledgers.
