@@ -1,0 +1,8 @@
+Published nominal output 5 aW; -126 dBm 251.18864315095817 aW; ratio 1.990535852767485% (incident-noise setting ratio, not heat efficiency)
+Photon flux 23862223.376057807 /s; output energy per 3.2 ns 0.07635911480338498 photon energies; independent 1 pW scaling count 199999.99999999997 (not feasible scale prediction)
+Ideal Lorentzian FWHM 30000 Hz contains half of integrated power, narrowband approximation at 316230000 Hz.
+T=0.04 K: reference n=2.16717080, excess mean n=397.703723, conditional in-band free-energy lower bound 2.41687456 aW, fraction 0.966749823
+T=0.1 K: reference n=6.10171332, excess mean n=397.703723, conditional in-band free-energy lower bound 2.32952579 aW, fraction 0.931810317
+T=1 K: reference n=65.3919744, excess mean n=397.703723, conditional in-band free-energy lower bound 1.69190383 aW, fraction 0.676761531
+T=300 K: reference n=19766.7129, excess mean n=397.703723, conditional in-band free-energy lower bound 0.0248168887 aW, fraction 0.00992675548
+PASS 10000 entropy concavity and tangent checks; no experimental data fitting
