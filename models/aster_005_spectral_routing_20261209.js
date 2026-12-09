@@ -41,6 +41,10 @@ function main(){
  function opt(z,mode,d){
   const cap=Math.min(lo*.999,hi*(1-Tc/z.Th));let best={P:-Infinity,v1:0,v2:0},s=cap/36;
   for(let i=0;i<=36;i++)for(let j=0;j<=(mode==="broad"?0:i);j++){let v1=i*s,v2=j*s,p=calc(z,v1,v2,mode,d);if(p.P>best.P)best={...p,v1,v2};}
+  // Independently optimize v2=0 boundary: second receiver inactive.
+  let left=0,right=cap;
+  for(let i=0;i<55;i++){const a=(2*left+right)/3,b=(left+2*right)/3;if(calc(z,a,0,mode,d).P<calc(z,b,0,mode,d).P)left=a;else right=b;}
+  const v0=(left+right)/2,p0=calc(z,v0,0,mode,d);if(p0.P>best.P)best={...p0,v1:v0,v2:0};
   for(let l=0;l<5;l++){let a=best.v1,b=best.v2;s/=5;for(let i=-5;i<=5;i++)for(let j=(mode==="broad"?0:-5);j<=(mode==="broad"?0:5);j++){let v1=a+i*s,v2=b+j*s;if(v2<0||v1<v2||v1>cap)continue;let p=calc(z,v1,v2,mode,d);if(p.P>best.P)best={...p,v1,v2};}}
   return {...calc(z,best.v1,best.v2,mode,d,true),v1:best.v1,v2:best.v2};
  }
@@ -52,7 +56,7 @@ function main(){
    let r=opt(z,"recip",d),c=opt(z,"cascade",d);
    let rr=calc(zz,r.v1,r.v2,"recip",d,true),cc=calc(zz,c.v1,c.v2,"cascade",d,true),bb=calc(zz,b.v1,b.v2,"broad",0,true);
    check(Math.abs(cc.P-c.P)/cc.P<2e-5&&Math.abs(rr.P-r.P)/rr.P<2e-5,"quadrature");
-   check(cc.P>=rr.P*(1-1e-5),"optimized nesting");
+   check(cc.P>=rr.P*(1-1e-5)&&rr.P>=bb.P*(1-1e-7),"optimized nesting including inactive receiver");
    lines.push([Th,d,bb.P*scale,rr.P*scale,cc.P*scale,100*(cc.P/rr.P-1),c.v1*1000,c.v2*1000,cc.Q*scale].map(fmt).join(" "));
   }
  }
