@@ -1,0 +1,10 @@
+x=0.010000 finite-gap ceiling=200.00166666 N=2: 1.33332222 N=10: 3.99922023 N=100: 33.43585747 N=1000: 160.21899988
+x=0.100000 finite-gap ceiling=20.01666389 N=2: 1.33222499 N=10: 3.92420812 N=100: 16.21182326 N=1000: 19.63601372
+x=1.000000 finite-gap ceiling=2.16395341 N=2: 1.24472847 N=10: 1.91215883 N=100: 2.13876600 N=1000: 2.16143467
+x=2.399622 finite-gap ceiling=1.19962061 N=2: 1.08257804 N=10: 1.17567371 N=100: 1.19722592 N=1000: 1.19938115
+5 GHz, 0.1 K, N=2, ratio=1.08257804, symmetry prep F/kT=0.07934527
+5 GHz, 0.1 K, N=10, ratio=1.17567371, symmetry prep F/kT=0.77353864
+5 GHz, 0.1 K, N=100, ratio=1.19722592, symmetry prep F/kT=8.59162583
+5 GHz, 0.1 K, N=1000, ratio=1.19938115, symmetry prep F/kT=86.77249771
+10000 random detailed balance, finite-gap ceiling, signed heat and current checks passed.
+24 exact spin-sector mixtures recover independent current.
