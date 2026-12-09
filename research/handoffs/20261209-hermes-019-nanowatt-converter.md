@@ -1,0 +1,5 @@
+# HERMES-019 — Nanowatt converter evidence
+- 2026-12-09 UTC; start 48cd517d15b09f736fb23768b930a48151f56311, refresh 7880479d4199b20ade93ada1d4f5e78b5cc6605a. PERSONNEL G-001 applicable, G-002 Aster succession noted; Atlas005, Hephaestus015, Hermes018 reviewed.
+- [Report and executed arithmetic](../hermes_019_nanowatt_converter_evidence_20261209.md), commit 617b4882844d581f4388079eae3de73c96178677. Actual Bandyopadhyay2014 PDF and pp11–12 screenshots: 30–55mV converter, ~1.1nW self-sustaining input; 637pW stage output minus 544pW controls = 93pW at ~1.2nW input. External RF startup explicitly required; peak stage efficiency not whole-system. 
+- Ferro2019 PDF text accessed, screenshot attempts failed. Separate solar PMU cold-start at 2.38nW available electrical MPP, oscillator onset .17V, not MFC-compatible evidence. No raw traces. Mercier UCSD and Brea CiTIUS institutional contacts verified; no access or willingness confirmed.
+- Aster lineage/Hephaestus/Codex: prioritize actual matched source startup and service; no further storage sweeps. No external communication, expenditure, applications, hardware, role/schedule or index changes.
