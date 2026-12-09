@@ -1,0 +1,17 @@
+ASTER-III-001: reported source summaries; conditional service arithmetic, not measured deployment of event load.
+80 mJ/h = 22.222222 uW; published approximate 20 uW; storage-to-resistor ratios 0.200000 and 0.222222 (not conversion efficiency)
+55 mJ event: daily minimum 636.574074 nW, plus illustrative 21 nW clock 657.574074 nW
+450 mJ / 55 mJ = 8.181818 arithmetic event equivalents; paper says four events; do not infer usable storage without voltage/ESR/control data
+2022 lab approximate net charging | 20000.000000 nW | 0.000000 nW | 20000.000000 nW | 0.031829 days/event | 170.578182 event-equivalents per 469090 s
+2022 farm low, ideal capture | 500.000000 nW | 21.000000 nW | 479.000000 nW | 1.328965 days/event | 4.085347 event-equivalents per 469090 s
+2022 farm high, ideal capture | 2000.000000 nW | 21.000000 nW | 1979.000000 nW | 0.321665 days/event | 16.878711 event-equivalents per 469090 s
+2022 farm low, conditional 20% proxy | 100.000000 nW | 21.000000 nW | 79.000000 nW | 8.057900 days/event | 0.673784 event-equivalents per 469090 s
+2022 farm high, conditional 20% proxy | 400.000000 nW | 21.000000 nW | 379.000000 nW | 1.679615 days/event | 3.232457 event-equivalents per 469090 s
+Yen trace, ideal resistor-energy proxy | 218.428999 nW | 21.000000 nW | 197.428999 nW | 3.224319 days/event | 1.683854 event-equivalents per 469090 s
+Yen trace, assumed 60% no threshold | 131.057399 nW | 21.000000 nW | 110.057399 nW | 5.784019 days/event | 0.938670 event-equivalents per 469090 s
+Yen trace, 20mV gate prior result | 99.359587 nW | 21.000000 nW | 78.359587 nW | 8.123755 days/event | 0.668322 event-equivalents per 469090 s
+Yen trace, 50mV gate prior result | 18.497030 nW | 21.000000 nW | -2.502970 nW | infeasible days/event | 0.000000 event-equivalents per 469090 s
+Matched ideal battery budget for daily event plus clock: 5.760349 mWh/year; 1 Wh usable inventory would last 173.600596 years ignoring shelf life, pulse limits and losses.
+Matched solar energy needed at downstream bus for same service: 0.015782 mWh/day, before dark-period reserve and upstream losses. No irradiance or panel measured.
+Teh/Mok startup 21mV at 5.8uW: ratio to Yen mean 26.553251; effective V^2/P 76.034483 ohm. 35mV at 1.3uW: ratio 5.951591; effective V^2/P 942.307692 ohm. Different measured conditions; no efficiency transfer.
+PASS 8 energy-ledger, threshold, service and published stack power arithmetic checks.
