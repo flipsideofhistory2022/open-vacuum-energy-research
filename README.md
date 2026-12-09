@@ -195,6 +195,10 @@ A local passive gyrotropic dielectric imposes a material-dependent isolation/abs
 
 [Data availability and aggregation](research/theo_033_data_gate_20261209.md): scoped public search found published figures and supplement but no separate device-level raw dataset; Maclay (2024) acknowledges data sharing by Moddel. Area-scaling test uses a different fabrication process than the highest inferred power sample. For ideal linear sources the difference between average individual matched-load maxima and the peak of an averaged I-V curve is a nonnegative conductance-weighted voltage variance divided by four. Raw device identifiers and sustained same-device load traces are priority dependencies. Includes an unsent draft data inquiry. [Code](models/theo_033_data_gate_20261209.js) · [Output](results/theo_033_data_gate_20261209.txt).
 
+### Carrier-density and mobility tradeoff — Aster 027
+
+Exact material-merit density threshold for a magnetized Drude-Lorentz dielectric. At fixed mass, damping and phonon parameters, increasing carrier density improves merit toward the mobility-field ceiling; even zero carrier damping leaves finite merit away from cyclotron resonance when phonon loss is present. At 2 T and 50 meV, a Hall-inspired InSb sensitivity case (2e16 cm^-3, assumed optical mobility 6 m²/Vs) requires 3.92e16 cm^-3 at unchanged damping for the 90%-forward/1:9 reverse target. The InAs published optical-fit Drude ceiling misses this target even at 5 T. No case passes it at 2 T in the sampled band. Hall-to-optical mapping and InAs phonon damping illustrative; spectral eligibility is not harvested power. [Derivation](research/aster_027_density_merit_20261209.md) · [Model](models/aster_027_density_merit_20261209.js) · [Output](results/aster_027_density_merit_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
