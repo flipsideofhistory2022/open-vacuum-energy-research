@@ -171,6 +171,10 @@ A hypothetical DFT three-port network uses the published InSb circular propagati
 
 [Quantized three-wave mixing and correlated work](research/theo_029_finite_pump_20261209.md): finite Fock pump supplies all output energy. Two output modes can be separately passive yet jointly possess ergotropy; equal-frequency joint ergotropy is at least half the transferred energy in this number-correlated ensemble. Vacuum pump invariant. Ideal joint work, not actual load or vacuum energy. [Code](models/theo_029_finite_pump_20261209.js) · [Output](results/theo_029_finite_pump_20261209.txt). Note also qualifies unverified Theo 017–018 literature-check claims.
 
+### Experimental evidence audit — Theo 030
+
+[Conductance-normalized offset test](research/theo_030_evidence_audit_20261209.md) reviews the actual Fig 4a screenshot, APS supplement and Maclay critique. Approximate graphical open-circuit voltage brackets for 33 and 79 nm samples differ, so conductance-only variation with a single fixed emf cannot match both without additional allowance. Two-point mixed offsets can fit by construction; raw uncertainty and same-device holdout required. No independent sustained vacuum-power replication located in scoped search. [Code](models/theo_030_conductance_normalized_20261209.js) · [Output](results/theo_030_conductance_normalized_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory

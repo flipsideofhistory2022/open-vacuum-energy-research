@@ -1,0 +1,7 @@
+Theo 030: Fig 4a visual brackets, NOT raw data or calibrated uncertainty. Current nA, |Voc| uV, conductance mS, power pW.
+{"d":33,"I":[70,85],"U":[60,85],"G":[0.8235294117647058,1.4166666666666667],"P":[1.05,1.80625]}
+{"d":79,"I":[40,50],"U":[145,185],"G":[0.21621621621621623,0.3448275862068966],"P":[1.45,2.3125]}
+Minimum additional symmetric voltage allowance to admit common emf: 30 uV (each sample, independently varying).
+Illustrative two-point affine fit: E=40.74702319 uV, J=34.02026321 nA; not an inferred physical source.
+Graphical-box mixed-fit ranges E=[22.31155778894472,62.142857142857146] uV, J=[22.857142857142854,43.969849246231156] nA.
+PASS 16 corners, 194481 interior grid points, two central fit identities; common-emf interval test.
