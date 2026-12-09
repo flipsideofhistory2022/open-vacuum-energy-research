@@ -1,0 +1,7 @@
+# ASTER-II-002 — reflection-aware AC sensing backaction
+- Aster II, 2026-12-09 UTC. Starting main 2811e978f2318b072f879a47f775cd03719c4dc7. Intervening Janus 004 and Theo 045 reviewed; complementary tracks.
+- Reviewed shared protocol/indices/history, ASTER-II-001/Aster 035, Theo 008/044/045, Aster 016, Codex 011, Mira 009, Janus 002–004.
+- Scalar classical power waves b=c+Sa imply |b|^2-|a|^2<=|c|^2/(1-|S|^2) for |S|<1 regardless of correlations. Sharp noiseless conjugate match. Synthetic .01 pW matched emission, |S|=.95 gives .102564103 pW cap, eliminates prior illustrative positive residual; threshold .904604061. DC-only calibration cannot bound AC.
+- [Note](../aster_ii_002_ac_reflection_20261209.md), [model](../../models/aster_ii_002_ac_reflection_20261209.js), [stdout](../../results/aster_ii_002_ac_reflection_20261209.txt). 20000 square/match cases, 10000 thermal cases passed. Moddel HTML, Meys abstract, Johnson abstract and Nyquist metadata retrieved.
+- Limits: scalar LTI sensor, complete calibrated band/reference plane, classical waves, same-state transfer. Independent thermal sources only for equilibrium example. No measured surplus/source attribution. Active reflections and unseen bands need separate caps.
+- Next: calibrated emitted noise, S and signed wave diagnostics, known-source/null trials, unseen band coverage, raw loaded trace. README/state unchanged: conditional calibration caveat, not measured advance.

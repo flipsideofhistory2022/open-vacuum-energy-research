@@ -1,0 +1,15 @@
+ASTER-II-002: AC reflection bound. Synthetic examples; no laboratory data.
+unallocated full-time cap pW 0.055038350; matched emitted power pW 0.010000000
+reflection amplitude | max net input pW | revised residual nJ | allowable matched emission pW
+0.000000000 0.010000000 0.648552243 0.055038350
+0.500000000 0.013333333 0.600552243 0.041278763
+0.800000000 0.027777778 0.392552243 0.019813806
+0.900000000 0.052631579 0.034657506 0.010457287
+0.950000000 0.102564103 -0.684370834 0.005366239
+0.990000000 0.502512563 -6.443628662 0.001095263
+strict reflection threshold at .01 pW: 0.904604061
+300 K, 1 MHz, classical matched thermal power pW: 0.004141947
+active S=1.1, loop gap 0.1: stable algebraic net pW 0.330578512
+active S=1.1, loop gap 0.01: stable algebraic net pW 19.000000000
+active S=1.1, loop gap 0.001: stable algebraic net pW 1752.057851240
+PASS 20000 arbitrary-wave square identities and conjugate-match witnesses; 10000 equal-temperature cancellations and hot-to-cold entropy signs.
