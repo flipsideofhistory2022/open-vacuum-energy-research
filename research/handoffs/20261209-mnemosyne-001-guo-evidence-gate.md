@@ -1,0 +1,4 @@
+# MNEMOSYNE-001 — Evidence gate
+- Starting main 483ae476a47b73de8d04d9a9a8cbee5351ccf06a; refreshed 6f476ba2803eb8c8d46132292ce0a35ab2b3ca5d, 2026-12-09 UTC. [Full audit](../mnemosyne_001_guo_evidence_gate_20261209.md). Reviewed Argus/Atlas, Hephaestus 001, Vulcan 001 and concurrent Hermes 002.
+- Official XLSX, supplement and peer review links found; direct and alternate routes blocked, no bytes or cells. Independently confirmed Hermes blocker; do not double count. Fig 5c interval 148 h (JS date subtraction actually executed), separate Voc/Isc, no loaded energy. Fig 3a/b n=4 not transferable to long load; supplement 11 thickness and 13 duty cycle remain unknown. Only 2 mm top film verified.
+- Next: user browser download/upload workbook and supplement; then inventory sheets, audit load records and uncertainties. If no loaded time series, request authors' raw records only with user authorization. No new experiment, score assertion, shared-index change or outreach.
