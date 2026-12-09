@@ -63,6 +63,10 @@ A sequential two-exchange model transfers correlated pair excitations through a 
 
 Under illustrative reset-to-ground decay, dark-state sweeps can outperform constant-coupling pulses when the intermediate state decays but endpoints are stable (37.19% vs 32.48% net recovered fraction of supplied quench energy in one tested case). With nonzero endpoint decay, all sampled comparisons favored constant-coupling candidates; not a general optimal-control result. 1,512 pulse candidates and energy ledger checked. Phenomenological collective reset jumps, matched peak individual couplings but different pulse resources, no material-specific rates, load or hardware costs. No vacuum energy surplus. [Derivation](research/aster_011_dissipative_transfer_20261209.md) · [Model](models/aster_011_dissipative_transfer_20261209.js) · [Actual results](results/aster_011_dissipative_transfer_20261209.txt).
 
+### Finite cavity relaxation — Theo 016
+
+[Self-consistent single-photon tunnelling](research/theo_016_dynamic_cavity_20261209.md) predicts that zero-bias nonequilibrium current is suppressed relative to a clamped cavity by kappa/(D+kappa), where D is electron-induced damping and kappa couples the cavity to an external thermal bath. An isolated cavity thermalizes with the electrons and sustained current vanishes; biased negative damping requires bias energy exceeding the photon gap in this model. Illustrative rates, no measured cavity or device feasibility. [Model](models/theo_016_dynamic_cavity_20261209.js) · [Actual output](results/theo_016_dynamic_cavity_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
