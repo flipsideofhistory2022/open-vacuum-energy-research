@@ -1,0 +1,21 @@
+donor_meV 10 cold_leak 0 pair_best_mV 1.43428571 pair_W_meV_k0 0.00777411061 pair_eta_pct 7.17142857 series_W_meV_k0 0.00442602650 series_best_mV 1.43142857 pair_to_series_power 1.75645370
+donor_meV 10 cold_leak 0.01 pair_best_mV 1.42285714 pair_W_meV_k0 0.00765054839 pair_eta_pct 6.34860879 series_W_meV_k0 0.00435378650 series_best_mV 1.41714286 pair_to_series_power 1.75721717
+donor_meV 10 cold_leak 0.1 pair_best_mV 1.32285714 pair_W_meV_k0 0.00665986951 pair_eta_pct 3.00420387 series_W_meV_k0 0.00377628019 series_best_mV 1.31714286 pair_to_series_power 1.76360576
+donor_meV 25 cold_leak 0 pair_best_mV 3.65000000 pair_W_meV_k0 0.0273071343 pair_eta_pct 7.30000000 series_W_meV_k0 0.0215152892 series_best_mV 3.60000000 pair_to_series_power 1.26919671
+donor_meV 25 cold_leak 0.01 pair_best_mV 3.62142857 pair_W_meV_k0 0.0268857973 pair_eta_pct 6.73243279 series_W_meV_k0 0.0211770890 series_best_mV 3.56428571 pair_to_series_power 1.26957002
+donor_meV 25 cold_leak 0.1 pair_best_mV 3.36428571 pair_W_meV_k0 0.0234976355 pair_eta_pct 3.83903081 series_W_meV_k0 0.0184623776 series_best_mV 3.31428571 pair_to_series_power 1.27273074
+donor_meV 50 cold_leak 0 pair_best_mV 7.57142857 pair_W_meV_k0 0.0295334899 pair_eta_pct 7.57142857 series_W_meV_k0 0.0472379721 series_best_mV 7.31428571 pair_to_series_power 0.625206558
+donor_meV 50 cold_leak 0.01 pair_best_mV 7.51428571 pair_W_meV_k0 0.0290593340 pair_eta_pct 6.78959831 series_W_meV_k0 0.0465172741 series_best_mV 7.25714286 pair_to_series_power 0.624699846
+donor_meV 50 cold_leak 0.1 pair_best_mV 6.97142857 pair_W_meV_k0 0.0252638342 pair_eta_pct 3.38561486 series_W_meV_k0 0.0407155813 series_best_mV 6.74285714 pair_to_series_power 0.620495480
+donor_meV 100 cold_leak 0 pair_best_mV 16.0571429 pair_W_meV_k0 0.00504551621 pair_eta_pct 8.02857143 series_W_meV_k0 0.0402956845 series_best_mV 15.1714286 pair_to_series_power 0.125212322
+donor_meV 100 cold_leak 0.01 pair_best_mV 15.9428571 pair_W_meV_k0 0.00495498617 pair_eta_pct 5.40593001 series_W_meV_k0 0.0396948771 series_best_mV 15.0571429 pair_to_series_power 0.124826842
+donor_meV 100 cold_leak 0.1 pair_best_mV 14.8285714 pair_W_meV_k0 0.00423939063 pair_eta_pct 1.28801190 series_W_meV_k0 0.0348480213 series_best_mV 14.0571429 pair_to_series_power 0.121653697
+donor_meV 150 cold_leak 0 pair_best_mV 25.2428571 pair_W_meV_k0 0.000392684202 pair_eta_pct 8.41428571 series_W_meV_k0 0.0168086922 series_best_mV 23.4857143 pair_to_series_power 0.0233619723
+donor_meV 150 cold_leak 0.01 pair_best_mV 25.0714286 pair_W_meV_k0 0.000385207898 pair_eta_pct 2.39234694 series_W_meV_k0 0.0165654111 series_best_mV 23.3142857 pair_to_series_power 0.0232537482
+donor_meV 150 cold_leak 0.1 pair_best_mV 23.4428571 pair_W_meV_k0 0.000326485705 pair_eta_pct 0.297334731 series_W_meV_k0 0.0145973068 series_best_mV 21.8571429 pair_to_series_power 0.0223661604
+fixed_sum_100meV_donor1 10 donor2 90 W_meV_k0 0.0228037152 eta_pct 7.03080739
+fixed_sum_100meV_donor1 20 donor2 80 W_meV_k0 0.0253811608 eta_pct 6.91079225
+fixed_sum_100meV_donor1 30 donor2 70 W_meV_k0 0.0273743655 eta_pct 6.84107793
+fixed_sum_100meV_donor1 40 donor2 60 W_meV_k0 0.0286306700 eta_pct 6.80211087
+fixed_sum_100meV_donor1 50 donor2 50 W_meV_k0 0.0290593340 eta_pct 6.78959831
+random_ledger_checks 10000 max_residual 2.28532471e-13 equal_T_I 3.64291930e-17 equal_T_Qh 2.25514052e-15
