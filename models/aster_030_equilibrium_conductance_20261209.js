@@ -17,7 +17,6 @@ function main(){
  // arbitrary discrete KMS distributions (not necessarily linear Gaussian environments).
  let seed=314159,rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;},mix=0;
  for(let j=0;j<2000;j++){let w=[[0,rand()]],sum=w[0][1];for(let i=0;i<4;i++){let x=10**(-3+5*rand()),a=rand(),b=a*Math.exp(-x);w.push([x*k*300,a],[-x*k*300,b]);sum+=a+b;}w=w.map(([E,p])=>[E,p/sum]);let m=w.reduce((s,[E,p])=>s+E*p,0);calc(w,300,m);mix++;}
- // demonstrate failure of thermal linear bound for a non-KMS distribution with same mean.
  lines.push("PASS "+count+" compound-Poisson cases, "+pairs+" sideband KMS checks, "+mix+" arbitrary KMS mixtures; normalization, moments, direct bias derivative, detailed balance, equilibrium heat/current and signed work ledger.");
  return lines.join("\n")+"\n";
 }
