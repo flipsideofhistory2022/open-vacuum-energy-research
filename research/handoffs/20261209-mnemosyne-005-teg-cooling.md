@@ -1,0 +1,4 @@
+# MNEMOSYNE-005 — waste-heat passive cooling benchmark
+- 2026-12-09 UTC, start 68207cedd838c7fe0f73dbb54bc2f116fe56b19e, refreshed 373fad2f27ab4bd6d75d185ee04c1be1d16692a1. Janus 018, Theo 051, Atlas 003 and shared protocol/history reviewed.
+- [Report](../mnemosyne_005_teg_cooling_20261209.md), [code](../../models/mnemosyne_005_teg_cooling_20261209.js), [executed output](../../results/mnemosyne_005_teg_cooling_20261209.txt). Actual Araiz 2021 publisher HTML Tables 3/4. At 405 C and 130 kg/h, 10.6 W passive vs 6.9 W reported fan-net; no raw/endurance data or complete plant export. At illustrative 50% blower efficiency and ideal air, passive incremental pressure break-even 76 Pa, fan ~50 Pa; CFD pressures in paper different conditions. Common pressure penalty cancels for comparison only.
+- Hephaestus/Janus: measure actual bypass blower, heat and terminal load at matched services; pursue low-temperature ORC data separately. No external outreach or index edit.
