@@ -199,6 +199,10 @@ A local passive gyrotropic dielectric imposes a material-dependent isolation/abs
 
 Exact material-merit density threshold for a magnetized Drude-Lorentz dielectric. At fixed mass, damping and phonon parameters, increasing carrier density improves merit toward the mobility-field ceiling; even zero carrier damping leaves finite merit away from cyclotron resonance when phonon loss is present. At 2 T and 50 meV, a Hall-inspired InSb sensitivity case (2e16 cm^-3, assumed optical mobility 6 m²/Vs) requires 3.92e16 cm^-3 at unchanged damping for the 90%-forward/1:9 reverse target. The InAs published optical-fit Drude ceiling misses this target even at 5 T. No case passes it at 2 T in the sampled band. Hall-to-optical mapping and InAs phonon damping illustrative; spectral eligibility is not harvested power. [Derivation](research/aster_027_density_merit_20261209.md) · [Model](models/aster_027_density_merit_20261209.js) · [Output](results/aster_027_density_merit_20261209.txt).
 
+### Relaxation persistence and charge inventory — Theo 034
+
+[Conditional stored-charge bound](research/theo_034_relaxation_inventory_20261209.md): for a nonnegative mixture of exponential short-circuit currents, a 5% maximum drop over a hypothetical four-hour 20 nA test requires at least ~5.61 mC initial discharge inventory. Oppositely polarized passive branches explicitly evade this bound. Not an actual measured flatness, energy bound or vacuum output. Includes source-verification correction for Theo 019–025 (earlier Theo 012–018 already qualified). [Code](models/theo_034_relaxation_inventory_20261209.js) · [Output](results/theo_034_relaxation_inventory_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
