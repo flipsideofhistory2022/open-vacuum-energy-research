@@ -1,0 +1,16 @@
+n 8 A 7.84663402 fixed_load_V 0.100800133 endpoint_independent 0.00628377057 endpoint_two_state_limit 0.727272727
+K 0 desired_endpoint_conditional_equilibrium_probability 0.00628377057 current_per_water_attempt 0.00324682155 power_kBT_kw 0.0127383102 actual_wet_oxidized_probability 0.00259996158
+K 1 desired_endpoint_conditional_equilibrium_probability 0.0333109382 current_per_water_attempt 0.0134652454 power_kBT_kw 0.0528284265 actual_wet_oxidized_probability 0.0119740575
+K 2 desired_endpoint_conditional_equilibrium_probability 0.135809226 current_per_water_attempt 0.0319484350 power_kBT_kw 0.125343838 actual_wet_oxidized_probability 0.0377617100
+K 3 desired_endpoint_conditional_equilibrium_probability 0.347070425 current_per_water_attempt 0.0295453831 power_kBT_kw 0.115915904 actual_wet_oxidized_probability 0.0734795351
+K 4 desired_endpoint_conditional_equilibrium_probability 0.546064992 current_per_water_attempt 0.0108957297 power_kBT_kw 0.0427474018 actual_wet_oxidized_probability 0.103408266
+K 5 desired_endpoint_conditional_equilibrium_probability 0.651838387 current_per_water_attempt 0.00238691904 power_kBT_kw 0.00936464006 actual_wet_oxidized_probability 0.121504748
+K 6 desired_endpoint_conditional_equilibrium_probability 0.696643545 current_per_water_attempt 0.000421291009 power_kBT_kw 0.00165285818 actual_wet_oxidized_probability 0.130092295
+K 8 desired_endpoint_conditional_equilibrium_probability 0.722131772 current_per_water_attempt 0.0000105669439 power_kBT_kw 0.0000414574706 actual_wet_oxidized_probability 0.135288788
+K 10 desired_endpoint_conditional_equilibrium_probability 0.726390387 current_per_water_attempt 2.40172319e-7 power_kBT_kw 9.42272144e-7 actual_wet_oxidized_probability 0.136178754
+electron_to_water_attempt 0.01 sampled_best_K 3.8200000000000003 best_current_per_kw 0.00289217301 independent_current 0.0000439344727 gain 65.8292414 endpoint_at_best 0.517083209
+electron_to_water_attempt 0.1 sampled_best_K 3.06 best_current_per_kw 0.0141526493 independent_current 0.000425678389 gain 33.2472817 endpoint_at_best 0.360989616
+electron_to_water_attempt 1 sampled_best_K 2.43 best_current_per_kw 0.0351108239 independent_current 0.00324682155 gain 10.8139063 endpoint_at_best 0.217182220
+electron_to_water_attempt 10 sampled_best_K 2.13 best_current_per_kw 0.0460777770 independent_current 0.00962707272 gain 4.78627079 endpoint_at_best 0.158108541
+electron_to_water_attempt 100 sampled_best_K 2.07 best_current_per_kw 0.0479271883 independent_current 0.0119815355 gain 4.00008731 endpoint_at_best 0.147548987
+random_ledger_checks 10000 max_residual 3.47360487e-14 equilibrium_J 0.00000000 stall_J -4.96090989e-18
