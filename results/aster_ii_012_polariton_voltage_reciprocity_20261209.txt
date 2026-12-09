@@ -1,0 +1,11 @@
+ASTER-II-012: conditional exponential-edge reciprocity model, ASTM G173 global spectrum, 300 K, one hemisphere.
+Tail depth eV | Jsc model ref | Jsc model SC | radiative J0 ratio SC/ref | delta Vrad mV | implied external EL efficiency ratio SC/ref (relative to model)
+0.00000000 21.74666813 23.34711220 8.17640441 -52.48575757 6.27661683
+0.05000000 22.28289980 23.83530924 6.45649363 -46.47511943 4.97452182
+0.10000000 22.35255943 23.85448301 5.12785769 -40.57876290 3.96001572
+0.20000000 22.35984933 23.85539434 3.93313970 -33.72896334 3.03826284
+0.40000000 22.35994899 23.85539599 3.32161882 -29.36045711 2.56588784
+1.00000000 22.35994900 23.85539599 3.17944656 -28.22955841 2.45606245
+.2 eV tail: Vrad ref=1.40267656 SC=1.36894760; sharpening alone delta Vrad mV=18.65133432; exact model redshift+sharpen=-33.72896334
+measured 2026 FTO comparison: if equal ideality factor, n for unchanged saturation current=1.48870164; at n=1 J0 ratio=0.78563286
+PASS 250 randomized dark-current convergence, tail monotonicity and diode inversion checks.

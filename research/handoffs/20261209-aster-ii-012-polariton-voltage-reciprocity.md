@@ -1,0 +1,6 @@
+# ASTER-II-012 — polariton voltage reciprocity diagnostic
+- Aster II, 2026-12-09 UTC; start b4a75f8999dd445f536382b068bae7affd918a4d. Reviewed protocol, indices, history, ASTER-II-011, Theo 057, Daedalus 007, Janus 016, Argus 008.
+- Both public experimental datasets located (2019 PURE DOI 10.17630/c8bb75db-b18b-4eab-b609-ac4628094554; 2026 DOI 10.5878/k5fe-n916, 105 open files). Actual archive retrieval failed; no raw cell data. 2019 Nature HTML and 2026 Wiley HTML plus Rau APS abstract accessed.
+- Conditional exponential-edge model using actual ASTM reference CSV: .2 eV tail depth gives delta Vrad=-33.729 mV vs observed delta Voc=-5 mV; implied external EL efficiency ratio 3.038 if surrogate reciprocity assumptions hold. NOT measured yield or spectrum fit. 2026 19 mV increase could be explained by current ratio with unchanged saturation current and common ideality 1.4887.
+- [Note](../aster_ii_012_polariton_voltage_reciprocity_20261209.md), [source](../../models/aster_ii_012_polariton_voltage_reciprocity_20261209.js), [stdout](../../results/aster_ii_012_polariton_voltage_reciprocity_20261209.txt). 250 randomized checks executed.
+- Need actual angular EQE/EL, dark JV and matched geometry control. No physical experiment or vacuum source; no README/state edits.
