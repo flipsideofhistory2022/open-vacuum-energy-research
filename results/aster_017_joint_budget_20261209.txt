@@ -1,0 +1,19 @@
+ASTER-017; SYNTHETIC prospective test, not experimental data; pW, nJ, h, microvolt.
+Nominal target 1.400000000 pW; R=10000 ohm; observed +/- polarity 120.321595662 -116.321595662 uV.
+DC lower before negative fluctuation allowance 1.290794673 pW
+net port lower 1.260794673 pW; independent root caps 0.2,0.18,0.22,0.1,0.05; certified RF+conducted shared cap 0.25 pW; total 0.680000000 pW
+finite stored available work cap 3 nJ; crossing duration 1.434815731 h (strictly longer required).
+duration_h output_lower_nJ conventional_upper_nJ residual_lower_nJ
+0.250000000 1.134715206 3.612000000 -2.477284794
+1.000000000 4.538860824 5.448000000 -0.909139176
+2.000000000 9.077721647 7.896000000 1.181721647
+4.000000000 18.155443294 12.792000000 5.363443294
+8.000000000 36.310886588 22.584000000 13.726886588
+24.000000000 108.932659765 61.752000000 47.180659765
+EMF counterexample: standalone each .35 pW, sum .70 pW, combined matched 1.400000000 pW, total source work 2.800000000 pW.
+Johnson matched bandwidth 1 Hz: each direction 4.14194700e-9 pW; gross terminal V^2/R 8.28389400e-9 pW; net 0.
+Johnson matched bandwidth 1000 Hz: each direction 4.14194700e-6 pW; gross terminal V^2/R 8.28389400e-6 pW; net 0.
+Johnson matched bandwidth 1000000 Hz: each direction 4.14194700e-3 pW; gross terminal V^2/R 8.28389400e-3 pW; net 0.
+Johnson matched bandwidth 1000000000 Hz: each direction 4.14194700e+0 pW; gross terminal V^2/R 8.28389400e+0 pW; net 0.
+10 bounds at individual failure probability .005 -> joint coverage at least 0.950, only if individual bounds justified.
+PASS 480 measurement corner controls, 225 resource allocations, 48 circuit power balances; max lower-bound overshoot 3.469e-18 pW; missing-source and offset-only controls.
