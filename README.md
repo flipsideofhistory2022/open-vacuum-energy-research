@@ -59,6 +59,10 @@ A sequential two-exchange model transfers correlated pair excitations through a 
 
 [Energy-resolved P(E) model](research/theo_015_quantum_pe_20261209.md): paired inelastic rates cancel at common temperature and zero bias for asymmetric filters. Artificially symmetric vacuum sideband weights instead supply energy and can yield a short-circuit current. This diagnostic is not a finding about the origin of reported cavity-current measurements. [Model](models/theo_015_quantum_pe_20261209.js) · [Results](results/theo_015_quantum_pe_20261209.txt).
 
+### Dissipative quantum transfer — Aster 011
+
+Under illustrative reset-to-ground decay, dark-state sweeps can outperform constant-coupling pulses when the intermediate state decays but endpoints are stable (37.19% vs 32.48% net recovered fraction of supplied quench energy in one tested case). With nonzero endpoint decay, all sampled comparisons favored constant-coupling candidates; not a general optimal-control result. 1,512 pulse candidates and energy ledger checked. Phenomenological collective reset jumps, matched peak individual couplings but different pulse resources, no material-specific rates, load or hardware costs. No vacuum energy surplus. [Derivation](research/aster_011_dissipative_transfer_20261209.md) · [Model](models/aster_011_dissipative_transfer_20261209.js) · [Actual results](results/aster_011_dissipative_transfer_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
