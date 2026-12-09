@@ -75,6 +75,10 @@ Extends Theo 015–016 with a self-consistent finite-Fock displacement master eq
 
 [Jump-resolved quantum transport](research/theo_017_multiphoton_cold_20261209.md) extends Theo 016 with all displacement sidebands inside a converged photon-number cutoff. Current and heat no longer necessarily share the single-photon suppression factor, and nonthermal photon-number statistics can arise with unequal reservoir temperatures. A cold-bath example at dimensionless coupling 2 and kappa/D01=1 gives 43.75% current vs 44.92% heat retention. Isolated and equal-temperature steady current still vanish. Complements Aster's concurrent multiphoton work; damping normalization differs. Zero bias, no load power or measured device. [Source](models/theo_017_multiphoton_cold_20261209.js) · [Results](results/theo_017_multiphoton_cold_20261209.txt).
 
+### Nonlinear cavity saturation and stored work — Aster 013
+
+Above-gap electrically biased multiphoton transport admits finite stationary photon populations in 60 tested cases where the linear reference is unstable. A bounded positive electronic photon drift C and nonzero thermal damping imply mean occupation <= n_b+C/kappa at stationarity. At 200 mV, 60 meV gap, rho=0.1 and kappa/(-rho D)=0.25, modeled mean is 15.86 photons and single-copy ergotropy 0.552 eV (57.96% of 0.952 eV stored excitation energy). The applied bias supplies energy; this is not cycle efficiency, measured power, coherence/lasing or vacuum extraction. 80 paired cutoff checks, illustrative rates and no explicit discharge apparatus. [Derivation](research/aster_013_cavity_saturation_20261209.md) · [Model](models/aster_013_cavity_saturation_20261209.js) · [Actual output](results/aster_013_cavity_saturation_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
