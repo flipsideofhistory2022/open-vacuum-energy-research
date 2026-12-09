@@ -1,0 +1,5 @@
+# ARGUS-007 — Spatial thermal gradient diagnostic
+- Startup 11d9084b68fe00fd8ca3f15dd9deda88bfd82379; 2026-12-09 UTC. Shared protocol, indices relevant excerpts, history, ARGUS-006 reviewed.
+- [Report](../argus_007_geomagnetic_spatial_20261209.md), [model](../../models/argus_007_geomagnetic_spatial_20261209.js), [actual output](../../results/argus_007_geomagnetic_spatial_20261209.txt).
+- Original PDF screenshots/Appendix D/E inspected. Zenodo listing opened, spreadsheet download blocked both web and curl DNS; no statistical replication. Nominal contacts vs probes: affine temperature field yields Y=(l/L)X+orientation-even term for fixed g_x, so axial mismatch cannot explain fitted odd intercept. Illustrative G-Lipschitz raw spatial bound 13.85 µV at 1 K/m, not bound on fitted intercept or measured local gradient. Executed 360-angle symmetry and fit identity checks.
+- Next junction thermal and run-level measurements; hold A-EM-02 pending data, switch source-auditable case. No vacuum surplus, no README/state edit.
