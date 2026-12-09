@@ -1,0 +1,13 @@
+Th=350 K Tc=300 K Gh=Gc=1 W/K
+Carnot efficiency=0.1428571428571429; optimum r=0.9258200997725514; maximum bound W=0.4814825398034945
+peak factor=1 halfwidth_K=5.99896594 Qhot_J=11.9979319 P_W=0.445002695 bound_fraction=0.924234334 entropy_J_per_K=0.00274661626
+peak factor=2 halfwidth_K=5.49452157 Qhot_J=12.2423573 P_W=0.454068421 bound_fraction=0.943063109 entropy_J_per_K=0.00280257114
+peak factor=11 halfwidth_K=0.828604012 Qhot_J=12.9686515 P_W=0.481006637 bound_fraction=0.999011589 entropy_J_per_K=0.00296883742
+peak factor=101 halfwidth_K=0.0644404283 Qhot_J=12.9813761 P_W=0.481478594 bound_fraction=0.999991804 entropy_J_per_K=0.00297175040
+peak factor=1001 halfwidth_K=0.00648443806 Qhot_J=12.9814815 P_W=0.481482500 bound_fraction=0.999999917 entropy_J_per_K=0.00297177451
+Carnot gap=0.05 ceiling_W=0.447834646 equal_contact_G_for_0.1W=0.223296703 W/K
+Carnot gap=0.01 ceiling_W=0.134060956 equal_contact_G_for_0.1W=0.745929339 W/K
+Carnot gap=0.001 ceiling_W=0.0144643749 equal_contact_G_for_0.1W=6.91353762 W/K
+Carnot gap=0.0001 ceiling_W=0.00145714250 equal_contact_G_for_0.1W=68.6274678 W/K
+Carnot gap=0.00001 ceiling_W=0.000145821424 equal_contact_G_for_0.1W=685.770290 W/K
+10000 randomized positive heat-capacity curves, unequal contacts, entropy and global bound checks passed.
