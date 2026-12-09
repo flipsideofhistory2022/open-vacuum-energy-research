@@ -1,0 +1,64 @@
+{
+  "table": [
+    {
+      "a": 2.321,
+      "b": 2.438,
+      "min": 19.9,
+      "es_mJ": 194.88,
+      "em_mJ": 264.35,
+      "impliedF": 0.6999962284685961,
+      "eff": 0.7372044637790807,
+      "inputPower_uW": 221.39865996649917
+    },
+    {
+      "a": 2.321,
+      "b": 2.443,
+      "min": 20.53,
+      "es_mJ": 203.42,
+      "em_mJ": 272.72,
+      "impliedF": 0.6999903648951846,
+      "eff": 0.7458932238193017,
+      "inputPower_uW": 221.3995778535476
+    },
+    {
+      "a": 2.325,
+      "b": 2.448,
+      "min": 21.1,
+      "es_mJ": 205.48,
+      "em_mJ": 280.29,
+      "impliedF": 0.7000080057368778,
+      "eff": 0.733097862927682,
+      "inputPower_uW": 221.39810426540285
+    },
+    {
+      "a": 2.33,
+      "b": 2.443,
+      "min": 20.2,
+      "es_mJ": 188.77,
+      "em_mJ": 268.34,
+      "impliedF": 0.6999920274256562,
+      "eff": 0.7034732056346428,
+      "inputPower_uW": 221.40264026402642
+    }
+  ],
+  "coldImpliedF": 0.7012417823228633,
+  "mainImpliedF": 0.6984674801758496,
+  "coldPower_uW": 35.842293906810035,
+  "mainPower_uW": 168.65079365079364,
+  "mainColdPowerRatio": 4.705357142857143,
+  "mainColdTimeRatio": 0.15053763440860213,
+  "referenceSourcePower_uW": 221.4,
+  "yenRecordedResistorMean_nW": 218.4289983270946,
+  "ratio": 1013.601681533403,
+  "Eload_mJ": 161.71,
+  "estimatedCombinedEfficiency": 0.5957815234410979,
+  "estimatedFirstStageEfficiency": 0.7299898682877406,
+  "estimatedSecondStageEfficiency": 0.8161504006056401,
+  "estimatedMeanUseful_uW": 131.90586891798196,
+  "conditionalYenOneTransmissionDays": 14.376943986721672,
+  "conditionalSourceEnergyForFiveTransmissions_J": 1.3566275167785238,
+  "conditionalYenFivePerDayDemand_uW": 15.701707370121802,
+  "conditionalColdStartDays": 182.25672606999825,
+  "sourceLinearMax_uW": 221.8848818897638,
+  "sourceLinearAt236mV_uW": 221.87716535433069
+}
