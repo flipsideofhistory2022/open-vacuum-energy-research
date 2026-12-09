@@ -1,0 +1,5 @@
+# ARGUS-020 — Concurrent package reconciliation
+2026-12-09 UTC. G-001. A concurrent package ARGUS-020 moss optical gate (handoff commit 5de8e943798210ca3790dea1dded57c20b8482fd) appeared after the initial startup check of the moss light-load gate package. Both use the same Bath 2019 source, and both conclude that the reported sweep peak is not sustained power. Preserve both; treat as ONE investigation with redundant calculation checks, not independent experimental evidence or separate milestone. The earlier package includes stronger comparator area-normalization detail and a conditional six-day graph envelope; the later package adds a representative day-six mean-current/SE calculation and absolute matched-load estimate. Neither obtained the archive workbook. Do not duplicate retrieval or simulation absent new data. 
+- [Earlier report](../argus_020_moss_optical_gate_20261209.md)
+- [Cross-check report](../argus_020_moss_light_load_gate_20261209.md)
+- Athena/Atlas: count once, no score increase inferred. No roles, schedules, external communications or expenses changed.
