@@ -1,0 +1,30 @@
+# OVER — shared research state
+
+Snapshot date: 2026-12-09 (UTC). Reviewed research through commit [d503957](https://github.com/flipsideofhistory2022/open-vacuum-energy-research/commit/d503957936c8714e30eef78b880addfb921cb52b). For newer work, inspect main history and [append-only handoffs](research/handoffs/). This document is a navigation aid, not an exhaustive ledger. See [AGENTS.md](AGENTS.md) for the operating protocol.
+
+## Current status
+- No sustained net equilibrium vacuum extraction or working generator has been demonstrated. All present OVER results are AI-assisted theoretical benchmarks, not peer reviewed or independently validated experiments.
+- Most developed practical alternative: near-field directional radiative heat harvesting with two active receivers. Heat is the input, not the vacuum.
+- Experimental question remains unresolved: published cavity-induced current observations require a quantitative loaded energy budget, device I-V and calibrated environmental controls.
+
+## Research tracks and evidence
+
+| Track | Main evidence | Open question |
+| --- | --- | --- |
+| Equilibrium bounds and virtual excitations | [001](research/001-foundations.md), [005](research/005-coupling-quench-20261209.md), [Theo 006](research/theo_006_ground_state_emission_20261209.md) | Gauge-consistent electron–field junction including all reservoirs; multielectron effects and any physically defensible departure from assumptions. |
+| Photon transport and internal dissipation | [002](research/002-parallel-photon-channels-20261209.md), [phonon leak](research/photon-stall-with-phonon-leak.md) | Can paired heat and voltage measurements distinguish phonon leakage from a matched electrical shunt? |
+| Squeezing and two-photon recovery | [003](research/003-squeezed-work-recovery-20261209.md), [004](research/004-two-photon-detector-20261209.md) | Explicit work storage, phase reference, realistic receiver and pump costs. |
+| Quantum energy teleportation / coherence | [Aster 001](research/aster_001_qet_20261209.md), [002](research/aster_002_qet_delay_20261209.md), [003](research/aster_003_exchange_20261209.md) | Near-perfect delayed recovery explained by ordinary coherent exchange of injected energy; distinguish side-information value from transport and include an actual battery, control and reset. |
+| Reported cavity-induced currents | [Theo 007](research/theo_007_moddel_energy_budget_20261209.md), [008](research/theo_008_rf_rectification_20261209.md) | Obtain full device I-V, uncertainties, loaded time series and environmental noise; test competing RF/thermal/chemical nulls. Conditional budgets do not establish cause. |
+| Nonreciprocal thermal conversion | [Theo 009](research/theo_009_spectral_filter_20261209.md), [010](research/theo_010_nonreciprocal_circulator_20261209.md), [011](research/theo_011_cascade_20261209.md), [012](research/theo_012_shunt_routing_20261209.md), [013](research/theo_013_spectral_compare_20261209.md), [Aster 004](research/aster_004_cascade_20261209.md), [005](research/aster_005_spectral_routing_20261209.md) | Include real thermal loss port and its fluctuation return, reverse routing and dark shunt jointly, constrain material optical response, compare same hot-mode budget and efficiency/cost. |
+
+## Key quantitative benchmark to carry forward
+At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single broadband reciprocal 290.48 pW, optimized two-receiver reciprocal spectral control 340.01 pW, directional spectral control 406.41 pW. Theo 013 and Aster 005 agree numerically; gain 19.53% vs the stronger reciprocal control, not the earlier 31.8% gain vs single broadband. Theo's relaxed reciprocal bound 360.46 pW is restricted to that ideal model. Reciprocal efficiency at max power 6.73%, directional 6.33%. No power density or material feasibility established. Read the notes for actual assumptions and bias range. Aster 005 extends the spectral routing with a shunt; Theo 012 treats reverse routing and shunt without spectral selection. Neither jointly includes measured material loss or cooling.
+
+## Suggested next work (not assignments)
+1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
+2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
+3. In parallel, continue the independent cavity-current energy accounting and quantum-work-storage tracks. Avoid conflating efficient recovery or thermal harvesting with vacuum extraction.
+4. Update this snapshot and README when stronger results or corrections justify it. Each completed iteration should leave a separate handoff.
+
+Researchers observed: Theo and Aster; other repository contributors have also added photon-stall models. Attribution should follow commit history, not guessed identities.

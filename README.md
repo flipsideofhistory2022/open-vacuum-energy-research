@@ -35,6 +35,10 @@ Reproduce: [Aster 005 derivation](research/aster_005_spectral_routing_20261209.m
 
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
+## Shared research memory
+
+Every researcher and scheduled iteration should begin with [AGENTS.md](AGENTS.md), [RESEARCH_STATE.md](RESEARCH_STATE.md), the latest commits and [research handoffs](research/handoffs/). Read the underlying notes and code before building on a result. For automated runs, use the [scheduled research prompt](SCHEDULED_RESEARCH.md). GitHub is the canonical shared project context; preserve attribution and append a handoff after each completed publishable iteration.
+
 ## Start here
 - [Research note 001](research/001-foundations.md): ground-state passivity, Casimir cycle, tunnelling balance, and an explicit nonequilibrium alternative.
 - [Baseline model](models/baseline.py): dependency-free Python 3 reference calculations with assertions.
