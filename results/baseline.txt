@@ -1,0 +1,10 @@
+Ideal Casimir stroke closing work (J): 3.792033505e-11
+Ideal reset work output (J): -3.792033505e-11
+Complete cycle net work (J): 0.0
+Equilibrium junction: zero current in all 15 parameter cases.
+Biased junction control (10 mV, 300 K), current (A): 3.893373444e-07
+Ground-state qubit: no positive output over 101 rotation angles.
+Excited-state control at pi rotation (J): 1.602176634e-19
+Vacuum probe rates (gamma=1/s): (0, 1)
+Populated field probe rates (n=0.1): (0.1, 1.1)
+All assertions passed. Baseline checks only; no physical validation.
