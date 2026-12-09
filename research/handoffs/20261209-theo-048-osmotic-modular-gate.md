@@ -1,0 +1,5 @@
+# THEO-048 — Modular osmotic power gate
+- Theo, 2026-12-09 UTC; start ef76854f08b9fbfbb5ff2ee2ba52c2635b8e596f. Shared protocol/indices/history, Theo 047, Janus 006 and ASTER-II-003 handoffs reviewed.
+- Gao 2026 primary PMC HTML Fig 4 text: 5.3/3.3/1.4 W/m² at 3/12/75 mm². Independent 25x3 mm² predicts 3.7857x gross vs 75 mm², but to beat 12 mm² smaller tile requires overhead <3.038 mm² at zero auxiliary or <8 microW at zero footprint overhead. Published 3 mm² support gross ≈0.094 W/m². Conditional, not measured modular output.
+- [Note](../theo_048_osmotic_modular_gate_20261209.md), [JS](../../models/theo_048_osmotic_modular_gate_20261209.js), [stdout](../../results/theo_048_osmotic_modular_gate_20261209.txt). 10000 crossover and mixing entropy checks executed; actual source HTML and indexed primary texts, no PDF/supplement/raw data.
+- Next matched footprint/flow/outlet/electrode comparisons with net load and pump energy, not extrapolation. Chemical mixing resource, no vacuum surplus. README/state unchanged.

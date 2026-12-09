@@ -1,0 +1,30 @@
+Area mm2, measured gross density W/m2, calculated gross power uW
+3 5.3 15.9000
+12 3.3 39.6000
+75 1.4 105.0000
+3 mm2 effective on 169 mm2 support: 0.094083 W/m2 support gross
+25 independent 3 mm2 units on 75 mm2 effective area: 397.5000 uW vs 105.0000 uW; gross ratio 3.785714
+Pairwise crossovers smaller vs larger: b_max mm2 at h=0; h_max uW at b=0
+3 vs 12: 3.037975 8.000000
+3 vs 75: 9.848485 12.187500
+12 vs 75: 26.146789 27.142857
+b=0 mm2 h=0 uW: 5.3000 3.3000 1.4000 W/m2; winner 3 mm2
+b=0 mm2 h=5 uW: 3.6333 2.8833 1.3333 W/m2; winner 3 mm2
+b=0 mm2 h=15 uW: 0.3000 2.0500 1.2000 W/m2; winner 12 mm2
+b=3 mm2 h=0 uW: 2.6500 2.6400 1.3462 W/m2; winner 3 mm2
+b=3 mm2 h=5 uW: 1.8167 2.3067 1.2821 W/m2; winner 12 mm2
+b=3 mm2 h=15 uW: 0.1500 1.6400 1.1538 W/m2; winner 12 mm2
+b=10 mm2 h=0 uW: 1.2231 1.8000 1.2353 W/m2; winner 12 mm2
+b=10 mm2 h=5 uW: 0.8385 1.5727 1.1765 W/m2; winner 12 mm2
+b=10 mm2 h=15 uW: 0.0692 1.1182 1.0588 W/m2; winner 12 mm2
+b=30 mm2 h=0 uW: 0.4818 0.9429 1.0000 W/m2; winner 75 mm2
+b=30 mm2 h=5 uW: 0.3303 0.8238 0.9524 W/m2; winner 75 mm2
+b=30 mm2 h=15 uW: 0.0273 0.5857 0.8571 W/m2; winner 75 mm2
+b=166 mm2 h=0 uW: 0.0941 0.2225 0.4357 W/m2; winner 75 mm2
+b=166 mm2 h=5 uW: 0.0645 0.1944 0.4149 W/m2; winner 75 mm2
+b=166 mm2 h=15 uW: 0.0053 0.1382 0.3734 W/m2; winner 75 mm2
+Ideal dilute-solution equal-volume mixing free energy 1508621.319 J per m3 of each feed; 0.419061 kWh per m3 fresh feed; 0.209531 kWh per m3 total feed
+1 kW gross at 1 of mixing exergy: each feed 2.386285 m3/h
+1 kW gross at 0.25 of mixing exergy: each feed 9.545139 m3/h
+1 kW gross at 0.1 of mixing exergy: each feed 23.862847 m3/h
+PASS 10000 crossover and nonnegative mixing-exergy checks
