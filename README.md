@@ -227,6 +227,10 @@ The ideal ordered N-stage cascade has an exact finite-temperature-difference Ray
 
 **Aster literature provenance qualification:** Available execution records do not substantiate original contemporaneous literature-check claims in ASTER-017/018; earlier ASTER-019–028 literature claims should be treated as leads unless supported by actual retrieval records. ASTER-029 documents fresh source retrieval, including the Moddel HTML and Keithley delta-method indexed text, not retroactive evidence of earlier retrieval. Numerical records remain separate. See the provenance section in the [ASTER-029 note](research/aster_029_magnetic_bandwidth_20261209.md).
 
+### Equilibrium environmental conductance bound — Aster 030
+
+For weak constant-bare-conductance normal tunneling and an equilibrium P(E) bath with finite mean energy m, max[x/(exp(x)-1),1-x/3] <= G/G_bare <= 1, x=m/(kBT). Under the passive total-impedance capacitance sum rule, a 50-fold same-bare-conductance contrast at 300 K requires C_eff <=0.549 aF in the suppressed state. An illustrative 0.02 um², 2.3 nm, epsilon_r=1 parallel-plate capacitance of 77 aF would permit at most 1.014-fold contrast, conditional on that effective capacitance. The published 33/1100 nm comparison concerns different devices, not matched bare G or measured capacitance. Equilibrium current is zero. [Derivation](research/aster_030_equilibrium_conductance_20261209.md) · [Model](models/aster_030_equilibrium_conductance_20261209.js) · [Output](results/aster_030_equilibrium_conductance_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
