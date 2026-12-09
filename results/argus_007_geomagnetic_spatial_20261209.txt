@@ -1,0 +1,13 @@
+{
+  "contact_probe_distance_pos_m": 0.011669172684565144,
+  "contact_probe_distance_neg_m": 0.02153672233321027,
+  "sum_distance_m": 0.03320589501777541,
+  "arbitrary_lipschitz_bound_uV_at_1K_m": 13.846858222412347,
+  "local_gradient_needed_K_m": 1.2493808864164178,
+  "affine_odd_amplitude_uV_at_1K_m": 8.339999999999984,
+  "affine_gradient_for_17p3_K_m": 2.0743405275779416,
+  "affine_slope_ratio": 0.9331103678929767,
+  "affine_fit_identity_max_residual_uV": 4.792390442820427e-14,
+  "reported_slope_difference_uV_over_0p15K": 0.3,
+  "probe_pair_offset_scatter_equiv_uV": 2.7104999999999997
+}
