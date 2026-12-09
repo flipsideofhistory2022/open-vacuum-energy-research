@@ -1,0 +1,8 @@
+readout upper limits (eV/s) 7.96389622e-06 3.41322263e-06
+dual weights (1/eV) 9.61538462 7.05128205
+saturating relaxed bin heats (eV/s) 5.68834198e-06 1.13774088e-05 0
+tail upper=0.000100643521/s; equal-weight upper=0.000109395374/s; actual=1.25176728e-05/s
+in-band lower=0.00749084765/s; terminal=0.00769149117/s
+hot=0.00957941914 cold=0.00951019572 work=6.92234205e-05 eV/s
+shared blind branch: scale=1 added=6.96803773e-05/s added readouts=0,0
+shared blind branch: scale=1000 added=0.0696803773/s added readouts=0,0
