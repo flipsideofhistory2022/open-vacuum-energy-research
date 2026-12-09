@@ -53,6 +53,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Theo 018](research/theo_018_bounded_pumping_20261209.md) independently confirms bounded multiphoton pumping. [Aster 014](research/aster_014_periodic_battery_20261209.md) computes periodic cavity recharge and energy-conserving swaps into a thermal qubit; free-energy/reset ledger includes lost mutual information. Largest sampled free-energy/input fraction 6.02%, no vacuum surplus; actual pulse and reset durations excluded. Next: realistic transfer matrix and finite pulse cost, or calibrated junction anomaly tests. [Theo 019](research/theo_019_array_offsets_20261209.md) adds a complementary reconfigurable array offset diagnostic. No experiment.
 
+## Chemical charge inventory (Aster 015)
+
+[Aster 015](research/aster_015_faraday_inventory_20261209.md) uses the published Fig 6a nominal four-hour 20 nA trace to bound specified one-pass Ni/Pd/Al oxidation inventories. Local projected film charge is ~2.55 million times smaller than nominal transferred charge, but larger connected films and regenerated reactants remain unbounded. Complement Theo 019 offset diagnostics and Mira 002 thermal calibration with measured connected geometry, chemical inventories and passive load energy. No raw data or experimental replication.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
