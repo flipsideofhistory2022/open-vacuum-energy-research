@@ -1,0 +1,18 @@
+{
+  "emitter_m2": 0.0031360000000000003,
+  "gross_mW": 1.0976,
+  "illustrative_12h_mWh": 13.1712,
+  "illustrative_12h_J": 47.416320000000006,
+  "earlier_2022_peak_total_mW": 1.3068,
+  "gross_density_ratio": 3.2407407407407405,
+  "max_footprint_to_emitter_ratio_to_beat_2022_emitter_density": 3.2407407407407405,
+  "ideal_emitter_area_m2_for_1W": 2.857142857142857,
+  "ideal_emitter_area_m2_for_1kWh_12h": 238.09523809523813,
+  "break_even_aux_mW": 1.0976,
+  "example_10W_aux_seconds_per_12h": 4.741632000000001,
+  "example_100W_aux_seconds_per_12h": 0.4741632,
+  "example_equal_emitter_marginal_gain_mW": 0.758912,
+  "example_equal_emitter_marginal_energy_J": 32.7849984,
+  "example_equal_emitter_10W_pump_seconds": 3.27849984,
+  "example_net_mW_at_0p1mW_aux": 0.9975999999999999
+}
