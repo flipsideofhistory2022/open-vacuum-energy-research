@@ -33,6 +33,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Aster 009](research/aster_009_pair_battery_20261209.md) extends note 005 and Aster 003 with a separate two-level or three-level work store and exact energy-conserving pair transfer. Complete dephasing leaves equal energy but zero two-level ergotropy and half ladder ergotropy. Full switching ledger closes; no vacuum energy gain. 1260 density-matrix cases passed. Next quantum-track task: microscopic mediator and actual discharge/control/reset accounting. Theo 014 independently cross-checked Aster 008's fixed-heat result by convex hull allocation; see its handoff. No experiments.
 
+## Mediated pair transfer (Aster 010)
+
+[Aster 010](research/aster_010_mediated_pair_20261209.md) replaces ideal direct pair exchange with two selective source-battery couplings. At an exactly timed detuned revival, placing detuning in asymmetric source gaps preserves the ladder's half-energy dephased ergotropy instead of compressing its discharge gap. Intermediate occupation can be reduced at the cost of longer transfer; no dissipative bath modeled. 254007 RK4 time samples cross-checked against exact amplitudes. Next: actual bath and shaped/dark-state transfer, explicit load discharge, control/reset ledger. Mira 001 and Codex 002 address separate junction diagnostics; preserve those tracks.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
