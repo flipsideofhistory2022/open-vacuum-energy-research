@@ -1,0 +1,163 @@
+{
+  "rows": 4065,
+  "selected_rows": 3744,
+  "complete_days": 13,
+  "energy_Wh": 781.0866666666664,
+  "mean_W": 2.503482905982905,
+  "mean_daily_Wh": 60.08358974358972,
+  "min_daily_Wh": 51.61916666666667,
+  "max_daily_Wh": 65.54749999999997,
+  "vi_energy_Wh": 781.0111333333333,
+  "max_point_power_difference_W": 0.08550000000000058,
+  "zero_lux_hours": 94.08333333333333,
+  "zero_lux_energy_Wh": 0,
+  "zero_power_fraction": 0.5261752136752137,
+  "positive_lux_only_mean_W": 3.5843365200764805,
+  "daylight_bias_ratio": 1.4317399617590822,
+  "longest_below_10mW_hours": 12.75,
+  "days": [
+    {
+      "day_of_month": 15,
+      "energy_Wh": 61.25666666666666,
+      "vi_Wh": 61.258525000000006,
+      "zero_lux_hours": 11.416666666666666,
+      "zero_power_hours": 12.5,
+      "below_10mW_hours": 12.5,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 12.583333333333334,
+      "positive_lux_energy_Wh": 61.25666666666666
+    },
+    {
+      "day_of_month": 16,
+      "energy_Wh": 61.61333333333334,
+      "vi_Wh": 61.597133333333375,
+      "zero_lux_hours": 11.5,
+      "zero_power_hours": 12.5,
+      "below_10mW_hours": 12.5,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 12.5,
+      "positive_lux_energy_Wh": 61.61333333333334
+    },
+    {
+      "day_of_month": 17,
+      "energy_Wh": 65.54749999999997,
+      "vi_Wh": 65.49240000000002,
+      "zero_lux_hours": 8.416666666666666,
+      "zero_power_hours": 12.5,
+      "below_10mW_hours": 12.5,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 15.583333333333334,
+      "positive_lux_energy_Wh": 65.54749999999997
+    },
+    {
+      "day_of_month": 18,
+      "energy_Wh": 60.91583333333334,
+      "vi_Wh": 60.85400833333335,
+      "zero_lux_hours": 6.583333333333333,
+      "zero_power_hours": 12.666666666666666,
+      "below_10mW_hours": 12.666666666666666,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 17.416666666666668,
+      "positive_lux_energy_Wh": 60.91583333333334
+    },
+    {
+      "day_of_month": 19,
+      "energy_Wh": 64.79083333333332,
+      "vi_Wh": 64.8161666666667,
+      "zero_lux_hours": 6.5,
+      "zero_power_hours": 12.5,
+      "below_10mW_hours": 12.5,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 17.5,
+      "positive_lux_energy_Wh": 64.79083333333332
+    },
+    {
+      "day_of_month": 20,
+      "energy_Wh": 63.349166666666655,
+      "vi_Wh": 63.32939166666668,
+      "zero_lux_hours": 6.083333333333333,
+      "zero_power_hours": 12.583333333333334,
+      "below_10mW_hours": 12.583333333333334,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 17.916666666666668,
+      "positive_lux_energy_Wh": 63.349166666666655
+    },
+    {
+      "day_of_month": 21,
+      "energy_Wh": 60.633333333333304,
+      "vi_Wh": 60.62784999999999,
+      "zero_lux_hours": 5.25,
+      "zero_power_hours": 12.666666666666666,
+      "below_10mW_hours": 12.666666666666666,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 18.75,
+      "positive_lux_energy_Wh": 60.633333333333304
+    },
+    {
+      "day_of_month": 22,
+      "energy_Wh": 60.01583333333335,
+      "vi_Wh": 59.91395833333334,
+      "zero_lux_hours": 3.9166666666666665,
+      "zero_power_hours": 12.583333333333334,
+      "below_10mW_hours": 12.583333333333334,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 20.083333333333332,
+      "positive_lux_energy_Wh": 60.01583333333335
+    },
+    {
+      "day_of_month": 23,
+      "energy_Wh": 59.7708333333333,
+      "vi_Wh": 59.759991666666686,
+      "zero_lux_hours": 4.333333333333333,
+      "zero_power_hours": 12.833333333333334,
+      "below_10mW_hours": 12.833333333333334,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 19.666666666666668,
+      "positive_lux_energy_Wh": 59.7708333333333
+    },
+    {
+      "day_of_month": 24,
+      "energy_Wh": 57.80499999999999,
+      "vi_Wh": 57.87569999999999,
+      "zero_lux_hours": 5.083333333333333,
+      "zero_power_hours": 12.5,
+      "below_10mW_hours": 12.5,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 18.916666666666668,
+      "positive_lux_energy_Wh": 57.80499999999999
+    },
+    {
+      "day_of_month": 25,
+      "energy_Wh": 59.45083333333335,
+      "vi_Wh": 59.50654999999998,
+      "zero_lux_hours": 5.916666666666667,
+      "zero_power_hours": 12.75,
+      "below_10mW_hours": 12.75,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 18.083333333333332,
+      "positive_lux_energy_Wh": 59.45083333333335
+    },
+    {
+      "day_of_month": 26,
+      "energy_Wh": 54.3183333333333,
+      "vi_Wh": 54.322475000000026,
+      "zero_lux_hours": 7.5,
+      "zero_power_hours": 12.833333333333334,
+      "below_10mW_hours": 12.833333333333334,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 16.5,
+      "positive_lux_energy_Wh": 54.3183333333333
+    },
+    {
+      "day_of_month": 27,
+      "energy_Wh": 51.61916666666667,
+      "vi_Wh": 51.65698333333334,
+      "zero_lux_hours": 11.583333333333334,
+      "zero_power_hours": 12.75,
+      "below_10mW_hours": 12.75,
+      "zero_lux_energy_Wh": 0,
+      "positive_lux_hours": 12.416666666666666,
+      "positive_lux_energy_Wh": 51.61916666666667
+    }
+  ]
+}
