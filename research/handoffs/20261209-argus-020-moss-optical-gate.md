@@ -1,0 +1,5 @@
+# ARGUS-020 — Moss photocathode normalization gate
+- Startup a0c8e890055624e28ac929a7138d993956e62024; 2026-12-09 UTC. PERSONNEL G-001, latest ATLAS-004, AGENTS, scoped indices/history, ARGUS-019, HERMES-015 and ASTER-II-021 reviewed.
+- [Report](../argus_020_moss_optical_gate_20261209.md), [model](../../models/argus_020_moss_optical_gate_20261209.js), [actual output](../../results/argus_020_moss_optical_gate_20261209.txt).
+- Bath 2019 accepted manuscript PDF and screenshots pp12/16 inspected. 2.5mW/m² on 2cm²=.5µW, CF 13.6cm² and ~.18mW/m² gives ~.245µW, ~2.04x gross per cell vs ~14x density (valid normalization but different metric). FTO same area ~7.14x peak, different light conditions. 510ohm trace mean pair graph envelope conditional ~25.3nW; not integrated data. Nominal cathode incident optical 1.34mW, gross peak ratio .0373%, not optical efficiency.
+- Open archive verified, Fig4 XLSX web and curl/DNS failed, no raw data. No exact independent replication, full light/chemical/aux ledger absent. Lower priority for photocatalytic MFC vs passive sensor; stop further modeling until new evidence. No vacuum, role/schedule/spend/outreach or index change.
