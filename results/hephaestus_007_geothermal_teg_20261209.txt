@@ -1,0 +1,15 @@
+Hot 40 C / cold 20 C, each contact 0.25 K/W: face dT 16.057 K, P 40.227 mW, Qh 7.906 W, efficiency 0.509%, load 4.315 ohm, hot flow 56.74 mL/min at 2 K drop, heat displacement cap COP3 1.526%
+Hot 40 C / cold 20 C, each contact 0.5 K/W: face dT 13.434 K, P 28.087 mW, Qh 6.580 W, efficiency 0.427%, load 4.541 ohm, hot flow 47.22 mL/min at 2 K drop, heat displacement cap COP3 1.281%
+Hot 40 C / cold 20 C, each contact 1 K/W: face dT 10.145 K, P 15.935 mW, Qh 4.935 W, efficiency 0.323%, load 4.845 ohm, hot flow 35.42 mL/min at 2 K drop, heat displacement cap COP3 0.969%
+Hot 50 C / cold 20 C, each contact 0.25 K/W: face dT 24.071 K, P 90.402 mW, Qh 11.903 W, efficiency 0.760%, load 4.319 ohm, hot flow 85.43 mL/min at 2 K drop, heat displacement cap COP3 2.279%
+Hot 50 C / cold 20 C, each contact 0.5 K/W: face dT 20.133 K, P 63.071 mW, Qh 9.899 W, efficiency 0.637%, load 4.549 ohm, hot flow 71.04 mL/min at 2 K drop, heat displacement cap COP3 1.911%
+Hot 50 C / cold 20 C, each contact 1 K/W: face dT 15.198 K, P 35.752 mW, Qh 7.419 W, efficiency 0.482%, load 4.857 ohm, hot flow 53.25 mL/min at 2 K drop, heat displacement cap COP3 1.446%
+Hot 60 C / cold 20 C, each contact 0.25 K/W: face dT 32.077 K, P 160.522 mW, Qh 15.926 W, efficiency 1.008%, load 4.327 ohm, hot flow 114.30 mL/min at 2 K drop, heat displacement cap COP3 3.024%
+Hot 60 C / cold 20 C, each contact 0.5 K/W: face dT 26.819 K, P 111.908 mW, Qh 13.237 W, efficiency 0.845%, load 4.557 ohm, hot flow 95.00 mL/min at 2 K drop, heat displacement cap COP3 2.536%
+Hot 60 C / cold 20 C, each contact 1 K/W: face dT 20.237 K, P 63.379 mW, Qh 9.913 W, efficiency 0.639%, load 4.868 ohm, hot flow 71.15 mL/min at 2 K drop, heat displacement cap COP3 1.918%
+Hot 80 C / cold 20 C, each contact 0.25 K/W: face dT 48.059 K, P 360.308 mW, Qh 24.061 W, efficiency 1.497%, load 4.335 ohm, hot flow 172.69 mL/min at 2 K drop, heat displacement cap COP3 4.492%
+Hot 80 C / cold 20 C, each contact 0.5 K/W: face dT 40.155 K, P 250.814 mW, Qh 19.970 W, efficiency 1.256%, load 4.575 ohm, hot flow 143.33 mL/min at 2 K drop, heat displacement cap COP3 3.768%
+Hot 80 C / cold 20 C, each contact 1 K/W: face dT 30.280 K, P 141.797 mW, Qh 14.931 W, efficiency 0.950%, load 4.901 ohm, hot flow 107.16 mL/min at 2 K drop, heat displacement cap COP3 2.849%
+10000 first-law, thermal-contact and entropy checks passed
+60/20 C illustrative 10 min fixed-state equivalent: electrical 67.145 J, hot heat 7942.134 J, 1 kg hot water cooling 1.900 K (not dynamic prediction)
+Hot-side pump threshold at 2K drop, eta=.5: 35.339 kPa if no other costs (one loop only).
