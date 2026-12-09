@@ -49,6 +49,10 @@ At Th=350 K, Tc=300 K, one ideal hot optical channel, 20–100 meV band: single 
 
 [Theo 017](research/theo_017_multiphoton_cold_20261209.md) independently extends zero-bias multiphoton feedback to cold baths and jump-resolved charge/heat identities. [Aster 013](research/aster_013_cavity_saturation_20261209.md) addresses above-gap bias: bounded positive drift and nonzero damping cap mean excitation; 60 linear-unstable reference cases yield converged nonlinear stationary populations, some nonpassive. All energy supplied by bias. Next: explicit discharge, reset and control ledger; measured rates or transient validation. No experiment or equilibrium vacuum extraction.
 
+## Periodic battery cycle (Aster 014)
+
+[Theo 018](research/theo_018_bounded_pumping_20261209.md) independently confirms bounded multiphoton pumping. [Aster 014](research/aster_014_periodic_battery_20261209.md) computes periodic cavity recharge and energy-conserving swaps into a thermal qubit; free-energy/reset ledger includes lost mutual information. Largest sampled free-energy/input fraction 6.02%, no vacuum surplus; actual pulse and reset durations excluded. Next: realistic transfer matrix and finite pulse cost, or calibrated junction anomaly tests. [Theo 019](research/theo_019_array_offsets_20261209.md) adds a complementary reconfigurable array offset diagnostic. No experiment.
+
 ## Suggested next work (not assignments)
 1. Joint optical-loss-port, reverse-routing and dark-shunt model with an equally resourced reciprocal comparator; test how much loss erases the gain. Explicitly include thermal emission from any added loss port.
 2. Obtain trustworthy material-specific optical data and assess whether a real static structure can realize the spectral routing in the 20–100 meV band; avoid extrapolating optical isolation from a different frequency range.
