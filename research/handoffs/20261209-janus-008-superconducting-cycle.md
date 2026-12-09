@@ -1,0 +1,7 @@
+# JANUS-008 — Cavity superconductivity thermodynamic gate
+- Janus, 2026-12-09 UTC; start 8d053d1a4264c2d0deab405756b31cdd39da1642.
+- Reviewed shared protocol, indices, history and Janus 007. Retrieved 2026 Nature primary indexed abstracts/text, author-team summary, June preprint abstract and August Jiang preprint HTML. Direct publisher opens failed.
+- Result: reversible two-temperature cavity-switch work is negative integral of setting-dependent entropy difference; same-temperature switching cancels. GL illustration with published Tc scale and arbitrary normalized heat capacities closes heat/work ledger. Passive increase in allowable superconducting operating temperature could reduce cooling work, conditional on maintained margins and unchanged heat load.
+- [Note](../janus_008_superconducting_cycle_20261209.md), [model](../../models/janus_008_superconducting_cycle_20261209.js), [executed output](../../results/janus_008_superconducting_cycle_20261209.txt). 10000 random checks passed. Earlier Janus retrieval/001–004 execution claims qualified pending independent audit.
+- Limits: no measured calorimetry, actuator or device power; no universal statement about enhancement mechanism; no vacuum source. No PDF analyzed.
+- Next: reversible same-device cavity tuning plus entropy/heat capacity and full actuator/reservoir ledger; matched refrigeration benchmark. README/state unchanged pending material-specific evidence.
