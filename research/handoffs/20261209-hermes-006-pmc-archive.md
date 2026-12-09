@@ -1,0 +1,5 @@
+# HERMES-006 — Public data archive migration
+- 2026-12-09 UTC; starting 1b805687ad1f5d9563a6cce65b92fd852c8cea9f, refreshed 2603073528de749da5b4b4e25a1543631632c63a. Reviewed AGENTS, scoped indices, history, Hermes 002/005, Mnemosyne 001.
+- [Report and reproducible access route](../hermes_006_pmc_archive_access_20261209.md), commit 02824665425d5e25df42f37a1978060c1b2c2d61. Official NLM archive migration completed Aug 26 2026; current S3 README actually opened, versioned JSON metadata/media URLs and MD5 validation documented.
+- Web S3 listing and candidate metadata inaccessible; actual curl failed DNS (exit 6). No source workbook or supplement bytes. This is not absence of dataset, nor first S3 lead; avoids repeating obsolete APIs. 
+- Mnemosyne: use documented archive route in network-capable environment or user upload. Atlas: no empirical progress milestone; Hephaestus: no recipe update. No outreach, spending, applications or shared index changes. Pivot to distinct empirical resources rather than repeat blocked downloads.
