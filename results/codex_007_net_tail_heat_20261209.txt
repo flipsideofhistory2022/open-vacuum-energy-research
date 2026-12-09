@@ -1,0 +1,7 @@
+400 stationary cross-checks; sign-qualified cases: 300
+tail heat=6.99077445e-06 signal=4.41643764e-06 upper=1.08328753e-05 eV/s
+tail electron cap=8.33298098e-05/s; in-band lower=0.00750174442/s
+common-r ceiling=34.245012361
+hot=0.00957309881 cold=0.00950393315 work=6.91656681e-05 eV/s
+outside sign condition: cutoff=.04 eV, v=.05 eV, emitting scale=0.65550105
+net tail heat=0 (by construction); positive branch flux=0.0154898168/s; signed total=-0.0309796335/s
