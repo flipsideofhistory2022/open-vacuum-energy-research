@@ -1,0 +1,9 @@
+300 K, 1 pW continuous output, fixed degenerate catalyst; global endpoint trace distance <=0.01
+N=10 qubits: cap 5.190128073e-22 J, runtime 5.190128073e-10 s
+N=1000 qubits: cap 2.894174424e-20 J, runtime 2.894174424e-8 s
+N=1000000 qubits: cap 2.871002081e-17 J, runtime 2.871002081e-5 s
+N=1000000000 qubits: cap 2.870978908e-14 J, runtime 2.870978908e-2 s
+N=1000000000000 qubits: cap 2.870978885e-11 J, runtime 2.870978885e+1 s
+24h at 1 pW: W=8.640000000e-8 J; necessary degenerate log2(d) >= 3.009426522e+15 (using log(d-1)<=log(d)); zero entropy budget energy range >= 8.640000000e-6 J
+Endpoint vs per-cycle: use ONE endpoint bound for the entire run, not multiply it by number of cycles; actual accumulated trace distance may grow.
+PASS 10000 sharp commuting witnesses, 10000 diagonal state pairs, 10000 arbitrary Bloch qubit pairs
