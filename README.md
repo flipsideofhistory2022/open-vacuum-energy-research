@@ -9,6 +9,10 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+### Calorimetry planning qualification — Theo 062
+
+The separate published 16-device array's nominal intercept product gives ~22.2 fW, not 16 times the best 1.4 pW single-device estimate. With Theo 045's illustrative 150 nW/K calorimeter model and identical-cell assumptions, the array-equivalent per-junction scale would require ~5,570 series junctions for a 50 µK useful rise, versus eight in the optimistic best-specimen scenario. Neither scaling is measured. Prioritize source-disconnected passive-load coupon measurements and actual yield before calorimeter design. [Rebaseline, source and limitations](research/theo_062_array_calorimeter_rebaseline_20261209.md).
+
 ### Four-hour short-circuit trace — Theo 044
 
 The 50 published marker centers in Fig. 6a span 20.01–21.78 nA. A constant fits within ±0.885 nA. At a tighter illustrative ±0.50 nA, a nonincreasing current would require at least about 0.928 nA/h of permissible readout drift. The raw uncertainty and burden voltage remain unverified. [Extraction, drift test and charge accounting](research/theo_044_short_trace_20261209.md).

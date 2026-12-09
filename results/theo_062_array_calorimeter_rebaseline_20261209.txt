@@ -1,0 +1,21 @@
+single comparator: V=1.15 uV I=5.1000000000000005 nA; affine total 1.4663 fW; equivalent per junction 1.46625 fW; r=225.49020 ohm (4x4 same r only under identical-cell model)
+  hypothetical reconfigured 16 all series: 19.03068 fW load, 0.102918 uK rise
+  10 uK: minimum N 1082, matched load 250885.718 ohm, P 1.542816 pW, lead fraction 0.028303, achieved 10.002349 uK
+  30 uK: minimum N 3172, matched load 727078.159 ohm, P 4.575314 pW, lead fraction 0.016530, achieved 30.006092 uK
+  50 uK: minimum N 5248, matched load 1198580.387 ohm, P 7.597246 pW, lead fraction 0.012851, achieved 50.005669 uK
+  100 uK: minimum N 10418, matched load 2370583.930 ohm, P 15.137322 pW, lead fraction 0.009121, achieved 100.003335 uK
+staggered array: V=3.55 uV I=20 nA; affine total 17.7500 fW; equivalent per junction 1.10938 fW; r=177.50000 ohm (4x4 same r only under identical-cell model)
+  hypothetical reconfigured 16 all series: 14.20000 fW load, 0.074233 uK rise
+  10 uK: minimum N 1429, matched load 260688.300 ohm, P 1.542480 pW, lead fraction 0.027758, achieved 10.005469 uK
+  30 uK: minimum N 4189, matched load 755602.330 ohm, P 4.573031 pW, lead fraction 0.016213, achieved 30.000489 uK
+  50 uK: minimum N 6933, matched load 1246115.883 ohm, P 7.595576 pW, lead fraction 0.012602, achieved 50.006973 uK
+  100 uK: minimum N 13765, matched load 2465139.642 ohm, P 15.135182 pW, lead fraction 0.008944, achieved 100.006776 uK
+series-parallel array: V=3.7 uV I=24 nA; affine total 22.2000 fW; equivalent per junction 1.38750 fW; r=154.16667 ohm (4x4 same r only under identical-cell model)
+  hypothetical reconfigured 16 all series: 17.76000 fW load, 0.089906 uK rise
+  10 uK: minimum N 1154, matched load 183804.977 ohm, P 1.549808 pW, lead fraction 0.033144, achieved 10.000589 uK
+  30 uK: minimum N 3371, matched load 529773.996 ohm, P 4.588285 pW, lead fraction 0.019392, achieved 30.006662 uK
+  50 uK: minimum N 5570, matched load 871663.099 ohm, P 7.613515 pW, lead fraction 0.015086, achieved 50.002413 uK
+  100 uK: minimum N 11044, matched load 1720858.361 ohm, P 15.161115 pW, lead fraction 0.010714, achieved 100.002680 uK
+Prior illustrative best-specimen comparator: N50uK=8, N100uK=14
+Existing 16-array nominal 22.2 fW: no-added-lead rise 0.148000 uK; no-added-lead G needed for 50 uK 0.444000 nW/K
+PASS 1000 minimal array count, retention and thermal upper bound tests

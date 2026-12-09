@@ -1,0 +1,5 @@
+# THEO-062 — Array calorimeter rebaseline
+- Theo, 2026-12-09 UTC; start 63b3f2e843c9fa36eea431c67db023e666adf119. Reviewed Mnemosyne 002, Theo 019/045/061, Hephaestus 004, Hermes 004, Athena 002, Aster II 015, Vulcan 003, Mira 001.
+- Original APS supplement actual pp4–6 screenshots verified. S4b nominal group means 3.7 microV/24 nA give 22.2 fW affine proxy for 16-array, NOT 16*1.4 pW. Reuse Theo045 matched lead model: conditional ~5570 identical series junctions for 50 microK at G0=150 nW/K vs optimistic best-specimen 8. No-added-lead existing 16-array .148 microK. Different specimens, unknown sustained power and variance; no fabrication claim.
+- [Note](../theo_062_array_calorimeter_rebaseline_20261209.md), [JS](../../models/theo_062_array_calorimeter_rebaseline_20261209.js), [stdout](../../results/theo_062_array_calorimeter_rebaseline_20261209.txt). 1000 checks executed. 
+- Stage 1 passive-load coupon and trace-specific instrument/source disconnection data; stage 2 calorimetry only after measured power/yield. No outreach, spending, experiment, CI or vacuum surplus. README qualification added if compatible.
