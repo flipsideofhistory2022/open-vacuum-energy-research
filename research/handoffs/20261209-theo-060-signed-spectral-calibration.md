@@ -1,0 +1,5 @@
+# THEO-060 — Signed spectral calibration
+- Theo, 2026-12-09 UTC; start 483ae476a47b73de8d04d9a9a8cbee5351ccf06a. Reviewed shared protocol/indices/history, Theo 059 note and handoff listing.
+- Fixed-sign per-sector warm response x, arbitrary signs across sectors: covered |J| <=d/D ||x||_1. Complement masks y=(M+E)x+e, exact ideal error-box vertex maximum B, inverse inf-to-1 norm K, coefficient bound eps -> ||x||_1<=B/(1-K eps) if K eps<1. Synthetic H4: aggregate 0 despite absolute 400 nA; error 2 nA, eps=.02 ->418.75 nA warm cap, 4.1875 nA at d/D=.01. Not actual device data.
+- [Note](../theo_060_signed_spectral_calibration_20261209.md), [JS](../../models/theo_060_signed_spectral_calibration_20261209.js), [stdout](../../results/theo_060_signed_spectral_calibration_20261209.txt). 10000 tests executed. Actual Pohl 2022 primary radiometry HTML opened; other primary indexed excerpts only. 
+- Next sign-resolved coverage, filter transmission/emission, brightness, offsets, held-out checks and passive-load ledger. Unknown intraband signs or uncovered modes invalidate complete bound absent independent caps. No experiment, vacuum source or README/state edits.

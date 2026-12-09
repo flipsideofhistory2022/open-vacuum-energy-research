@@ -1,0 +1,10 @@
+Synthetic warm-band currents nA: 120,-110,80,-90; aggregate 0 nA; absolute sum 400 nA
+Exact ideal matrix calibration box maximum 402 nA; inverse inf-to-1 norm 2
+Conservative coefficient uncertainty 0.02 per entry: absolute sum <=418.750000000 nA
+Residual brightness +/-0.1 K at warm span 100 K: covered-current bound 0.418750000 nA; assuming fixed sign within each covered band
+Residual brightness +/-1 K at warm span 100 K: covered-current bound 4.187500000 nA; assuming fixed sign within each covered band
+Residual brightness +/-5 K at warm span 100 K: covered-current bound 20.937500000 nA; assuming fixed sign within each covered band
+Residual brightness +/-10 K at warm span 100 K: covered-current bound 41.875000000 nA; assuming fixed sign within each covered band
+Direct individual calibration with same component error and zero coefficient uncertainty: 408 nA
+Broadband aggregate alone: no finite signed-band bound (null vector [a,-a,0,0])
+PASS 10000 ideal-box and uncertain-matrix tests
