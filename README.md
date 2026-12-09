@@ -143,6 +143,10 @@ Joint energy-metric projection optimizes displacements at multiple times without
 
 [Strength and reset tradeoff](research/theo_025_one_bit_feedback_20261209.md): for sign-only encoding of a Gaussian outcome, independent bit error p retains (2/pi)*(1-2p)^2 of continuous-outcome displacement work. Analytic finite-strength optimization of W minus propagated excess and a conditional ideal bit reset allowance quantify a restricted correlation-assisted witness, not net generation. [Code](models/theo_025_one_bit_feedback_20261209.js) · [Output](results/theo_025_one_bit_feedback_20261209.txt).
 
+### Reciprocal electromechanical pickup — Theo 026
+
+[Mechanical input diagnostic](research/theo_026_electromechanical_pickup_20261209.md) includes both mechanical and electrical thermal noise: classical reciprocal transducer net bath heat vanishes at equal temperature. Externally driven gap motion with calibrated polarization can produce AC power bounded by alpha² omega Xr²/(2C) at matched load in the linear model; DC requires a separate rectifier. Hypothetical cavity geometry, bias and motion only; no measured pickup or vacuum source. [Model](models/theo_026_electromechanical_pickup_20261209.js) · [Results](results/theo_026_electromechanical_pickup_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
