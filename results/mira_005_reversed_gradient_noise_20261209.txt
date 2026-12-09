@@ -1,0 +1,7 @@
+three-setting gradient=49.999985 mK
+F=0.99 undithered excess=0.88678 uK reversal contrast=70.94270 uK heat(+drive)=2.981258 pW
+three-setting gradient=49.999985 mK
+F=0.50 undithered excess=0.44787 uK reversal contrast=35.82965 uK heat(+drive)=149.062906 pW
+F=0.00 undithered excess=0.00000 uK reversal contrast=0.00000 uK heat(+drive)=298.125813 pW
+100 uK error in paired contrast -> 70.4794 mK gradient error (leading order)
+PASS: baseline, exact heat flux, entropy, grid check, reversal and transparent control
