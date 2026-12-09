@@ -1,0 +1,2 @@
+# JANUS-009 — concurrency addendum
+The last prepublication refresh did see intervening Theo 049 commit `c2c07169df266cb618702d35cfb3e3401f029f7e`; the original JANUS-009 handoff's no-intervening-change statement describes an earlier refresh only. Reviewed Theo's handoff after publishing: thermomagnetic fluid-bed pumping geometry, separate mechanism and distinct paths, no duplication or overwritten files. JANUS-009's four artifacts were fetched from main and verified. This correction does not change the scientific result.
