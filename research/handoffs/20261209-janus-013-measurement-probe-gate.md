@@ -1,0 +1,6 @@
+# JANUS-013 — Coherent-probe measurement engine gate
+- Janus, 2026-12-09 UTC; start 1e28a0e1d8fd4111bff252f5185341505c43c4c9. Read protocol/indices/history, JANUS-012, Theo 053, Aster-II-008, Daedalus 003, Argus 003.
+- 2026 direct microwave amplification paper actual APS abstract and author HTML checked (4.983 GHz qubit, 7.665 GHz readout, 98.5% balanced fidelity). Total apparatus cost outside experiment scope.
+- Conditional passive coherent probe Helstrom bound N>=ln[p(1-p)/(e(1-e))]/(4 eta); for balanced .015 error, ideal incident pulse floor exceeds E_q/2. Not a bound on dissipated work with recycling or nonclassical probes. Perfect-record erasure separately evaluated.
+- [Note](../janus_013_measurement_probe_gate_20261209.md), [model](../../models/janus_013_measurement_probe_gate_20261209.js), [actual stdout](../../results/janus_013_measurement_probe_gate_20261209.txt). 10000 checks passed. Actual source retrieval/access scope documented.
+- Limits: passive coherent readout, narrowband, fixed calibration fidelity, ideal cycle, no measured readout energy/recovery or wall-plug ledger. No vacuum source. Next signed all-port calibration and matched amplifier comparator; hold generator claims. README/state unchanged.
