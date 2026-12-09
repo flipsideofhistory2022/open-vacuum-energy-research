@@ -1,0 +1,5 @@
+// Platek-Mielczarek et al. 2023 doi:10.1021/acsami.3c10680, Table 1 and Fig 3.
+// Actual published summary values and approximate visual maxima; not raw traces.
+// Pilot transfer is illustrative fixed-current sensitivity, not measured retrofitted operation.
+function calc(){const A=.011,n=5,g=.263*A*n,h=.039*A*n;const pump=[1,.75,.5,.25,.2,.15].map(eta=>({eta,pumpElectrical_mW:1000*h/eta,remaining_mW:1000*(g-h/eta)}));const flow=[{q:.05,gross:160,hyd:18},{q:.14,gross:168,hyd:42},{q:.21,gross:160,hyd:63}].map(x=>({...x,net:x.gross-x.hyd,net50:x.gross-2*x.hyd}));const G=2253.488484,H=1777.7489988886284,Q=926.472,T=696;const pilot=[1,.9,.85,.8,.75].map(eta=>({eta,remainingWh:G-H/eta-.1*Q,allowedCommonElectrodeV:(G-H/eta)/Q}));return {gross_mW:1000*g,hydraulic_mW:1000*h,partialNet_mW:1000*(g-h),totalMembraneArea_m2:2*A*n,netPerTwoMembranes_W_m2:(g-h)/(2*A*n),minPumpEfficiency:h/g,pump,flow,pilot,minimumPilotPumpEfficiencyAtPoint1V:H/(G-.1*Q),pilotRemainingWhAtIdeal:G-H-.1*Q,pilotRemainingMeanW:(G-H-.1*Q)/T,controlBaselineFrom60pct_mW_m2:224/1.6,inventoryJforTwoMinuteAtPeak:120*g}}
+console.log(JSON.stringify(calc(),null,2));
