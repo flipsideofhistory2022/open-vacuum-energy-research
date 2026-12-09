@@ -1,0 +1,12 @@
+{
+  "best_row_raw_input_W": 10.434782608695652,
+  "best_row_raw_load_W": 8.034782608695652,
+  "best_row_raw_deficit_W": 2.4000000000000004,
+  "corrected_upper_fraction": 0.73,
+  "missing_output_fraction_of_input_at_upper": 0.27,
+  "required_output_increase_fraction_at_upper": 0.36986301369863006,
+  "required_output_increase_fraction_at_center": 0.4925373134328357,
+  "highpass_to_lowpass_max_cross_range": 0.029729729729729728,
+  "illustrative_deficit_to_highpass_W_ratio": 21.818181818181817,
+  "active_attenuator_best_upper": 0.64
+}
