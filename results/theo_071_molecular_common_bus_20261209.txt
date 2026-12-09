@@ -1,0 +1,15 @@
+Calculated Seebeck ratio 6.805555555555555; nominal thermal conductance ratio 0.5866666666666667
+Minimum G1/G0 for equal power at fixed junction gradient 0.021591003748438156; for equal zT 0.012666722199083718
+Baseline G=8e-11 S: zT=0.0000020736000000000004; 20 K matched proxy 10.367999999999999 aW; G1 thresholds power 1.7272802998750524e-12 S, zT 1.0133377759266973e-12 S
+  If finite-T conductance ratio equals calculated Fermi transmission ratio 1e-4 (assumption): alkyl power 0.04802 aW, power ratio 0.00463155864197531, zT ratio 0.00789470223063973
+Baseline G=2.7e-10 S: zT=0.000006998400000000001; 20 K matched proxy 34.992000000000004 aW; G1 thresholds power 5.829571012078302e-12 S, zT 3.4200149937526035e-12 S
+  If finite-T conductance ratio equals calculated Fermi transmission ratio 1e-4 (assumption): alkyl power 0.16206749999999998 aW, power ratio 0.004631558641975307, zT ratio 0.007894702230639731
+At assumed S1,K1 and T: zT=0.01 needs G=4.886852700263779e-9 S; G/Gquantum=0.00006307169392397599; vs baseline body 61.085658753297245
+At assumed S1,K1 and T: zT=0.1 needs G=4.886852700263779e-8 S; G/Gquantum=0.0006307169392397599; vs baseline body 610.8565875329724
+At assumed S1,K1 and T: zT=1 needs G=4.886852700263779e-7 S; G/Gquantum=0.006307169392397598; vs baseline body 6108.565875329724
+Mixed fraction alkyl 0: common-bus power ratio 1, zT ratio 1, extra heat pW/K 0
+Mixed fraction alkyl 0.1: common-bus power ratio 0.9001261148560112, zT ratio 0.9389354459664118, extra heat pW/K 1.0483323518627572e-8
+Mixed fraction alkyl 0.5: common-bus power ratio 0.5006307240610817, zT ratio 0.6310471283900678, extra heat pW/K 5.241195880411959e-8
+Mixed fraction alkyl 0.9: common-bus power ratio 0.10113772760765312, zT ratio 0.16104733534325785, extra heat pW/K 9.42661204915576e-8
+Mixed fraction alkyl 1: common-bus power ratio 0.00463155864197531, zT ratio 0.00789470223063973, extra heat pW/K 0
+PASS 10000 common-bus electrical and linear thermal ledger tests
