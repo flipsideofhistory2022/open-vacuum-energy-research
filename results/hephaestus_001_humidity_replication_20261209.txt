@@ -1,0 +1,11 @@
+Published peak equivalent: 0.680808 V, 75.645 uA
+10 Mohm meter parallel load: 8991.907 ohm; meter/load power ratio 0.000900
+51.500 uW: V=0.680808 V, E/day=4.449600 J, Q/day=6.535760 C, C(4e)=0.203401 mg, water min=90.660975 mg
+5.150 uW: V=0.215291 V, E/day=0.444960 J, Q/day=2.066789 C, C(4e)=0.064321 mg, water min=9.066098 mg
+1.000 uW: V=0.094868 V, E/day=0.086400 J, Q/day=0.910736 C, C(4e)=0.028343 mg, water min=1.760407 mg
+0.100 uW: V=0.030000 V, E/day=0.008640 J, Q/day=0.288000 C, C(4e)=0.008963 mg, water min=0.176041 mg
+V=0.000 V: P interval [0.000000,0.000449] uW
+V=0.020 V: P interval [0.035644,0.054321] uW
+V=0.095 V: P interval [0.951485,1.056004] uW
+V=0.215 V: P interval [4.991089,5.284961] uW
+V=0.681 V: P interval [50.719582,52.355668] uW
