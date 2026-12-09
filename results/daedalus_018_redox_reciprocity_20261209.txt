@@ -1,0 +1,16 @@
+T_K 298.15 RH_high 0.8 RH_low 0.3 single_water_mV 25.2000332 water_only_8_ceiling_mV 201.600265
+K 0 delta_N_dry 1.37341776 delta_N_wet 1.37341776 mean_delta_N 1.42731436 relaxed_redox_swing_mV 35.9683692 identity_error 2.66453526e-15
+K 1 delta_N_dry 1.93780995 delta_N_wet 1.93780995 mean_delta_N 2.20131023 relaxed_redox_swing_mV 55.4730907 identity_error 8.88178420e-16
+K 2.43 delta_N_dry 2.45873419 delta_N_wet 2.45873419 mean_delta_N 3.86237286 relaxed_redox_swing_mV 97.3319243 identity_error 4.92939023e-14
+K 4 delta_N_dry 2.28908172 delta_N_wet 2.28908172 mean_delta_N 4.99824433 relaxed_redox_swing_mV 125.955923 identity_error 8.52651283e-14
+K 8 delta_N_dry 2.17572618 delta_N_wet 2.17572618 mean_delta_N 5.34469855 relaxed_redox_swing_mV 134.686581 identity_error 9.32587341e-14
+target_voltage_mV 25 required_mean_differential_water_per_electron 0.992062186 water_mass_ug_per_mC 0.185233109 water_mass_ng_for_10uC 1.85233109
+target_voltage_mV 50 required_mean_differential_water_per_electron 1.98412437 water_mass_ug_per_mC 0.370466218 water_mass_ng_for_10uC 3.70466218
+target_voltage_mV 100 required_mean_differential_water_per_electron 3.96824874 water_mass_ug_per_mC 0.740932436 water_mass_ng_for_10uC 7.40932436
+target_voltage_mV 150 required_mean_differential_water_per_electron 5.95237311 water_mass_ug_per_mC 1.11139865 water_mass_ng_for_10uC 11.1139865
+target_voltage_mV 201.6 required_mean_differential_water_per_electron 7.99998946 water_mass_ug_per_mC 1.49371979 water_mass_ng_for_10uC 14.9371979
+hypothetical_constant_water_per_e 1 redox_swing_mV 25.2000332 water_mass_slope_ug_per_mC 0.186715220
+hypothetical_constant_water_per_e 2.2 redox_swing_mV 55.4400730 water_mass_slope_ug_per_mC 0.410773484
+hypothetical_constant_water_per_e 3.9 redox_swing_mV 98.2801294 water_mass_slope_ug_per_mC 0.728189357
+hypothetical_constant_water_per_e 8 redox_swing_mV 201.600265 water_mass_slope_ug_per_mC 1.49372176
+random_reciprocity_checks 1000 max_error_dimensionless 2.22704077e-11
