@@ -1,0 +1,12 @@
+source rows=48383; day2+ duration_h=130.302778; maxgap_s=276; gross interpolated energy_J=0.102462859; mean_nW=218.428999
+eta=0.6, demand_nW=21, net_mJ=51.626826, min_initial_unbounded_mJ=0.000000, full_initial_min_usable_buffer_mJ=0.025371, worst_deficit_h=2.319221, ideal_C_mF_2_to_3V=0.010148
+eta=0.6, demand_nW=50, net_mJ=38.023216, min_initial_unbounded_mJ=0.000000, full_initial_min_usable_buffer_mJ=1.188191, worst_deficit_h=22.913712, ideal_C_mF_2_to_3V=0.475276
+eta=0.6, demand_nW=100, net_mJ=14.568716, min_initial_unbounded_mJ=0.000000, full_initial_min_usable_buffer_mJ=7.172348, worst_deficit_h=46.509381, ideal_C_mF_2_to_3V=2.868939
+eta=0.6, demand_nW=150, net_mJ=-8.885784, min_initial_unbounded_mJ=8.885784, full_initial_min_usable_buffer_mJ=21.797698, worst_deficit_h=115.279631, ideal_C_mF_2_to_3V=8.719079
+eta=0.6, demand_nW=781, net_mJ=-304.881574, min_initial_unbounded_mJ=304.881574, full_initial_min_usable_buffer_mJ=304.881574, worst_deficit_h=130.302778, ideal_C_mF_2_to_3V=121.952630
+eta=1, demand_nW=21, net_mJ=92.611969, min_initial_unbounded_mJ=0.000000, full_initial_min_usable_buffer_mJ=0.001180, worst_deficit_h=0.130312, ideal_C_mF_2_to_3V=0.000472
+eta=1, demand_nW=50, net_mJ=79.008359, min_initial_unbounded_mJ=0.000000, full_initial_min_usable_buffer_mJ=0.202846, worst_deficit_h=5.320139, ideal_C_mF_2_to_3V=0.081138
+eta=1, demand_nW=100, net_mJ=55.553859, min_initial_unbounded_mJ=0.000000, full_initial_min_usable_buffer_mJ=3.392517, worst_deficit_h=24.069162, ideal_C_mF_2_to_3V=1.357007
+eta=1, demand_nW=150, net_mJ=32.099359, min_initial_unbounded_mJ=0.000000, full_initial_min_usable_buffer_mJ=9.165810, worst_deficit_h=46.450272, ideal_C_mF_2_to_3V=3.666324
+eta=1, demand_nW=781, net_mJ=-263.896431, min_initial_unbounded_mJ=263.896431, full_initial_min_usable_buffer_mJ=263.896431, worst_deficit_h=130.302778, ideal_C_mF_2_to_3V=105.558572
+All 10 case energy identities passed. Exact continuous extrema only for piecewise-linear voltage; no actual storage/converter tested.
