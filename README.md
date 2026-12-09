@@ -67,6 +67,10 @@ Under illustrative reset-to-ground decay, dark-state sweeps can outperform const
 
 [Self-consistent single-photon tunnelling](research/theo_016_dynamic_cavity_20261209.md) predicts that zero-bias nonequilibrium current is suppressed relative to a clamped cavity by kappa/(D+kappa), where D is electron-induced damping and kappa couples the cavity to an external thermal bath. An isolated cavity thermalizes with the electrons and sustained current vanishes; biased negative damping requires bias energy exceeding the photon gap in this model. Illustrative rates, no measured cavity or device feasibility. [Model](models/theo_016_dynamic_cavity_20261209.js) · [Actual output](results/theo_016_dynamic_cavity_20261209.txt).
 
+### Multiphoton cavity feedback — Aster 012
+
+Extends Theo 015–016 with a self-consistent finite-Fock displacement master equation. The single-photon suppression law is recovered in the linear control, but full multiphoton transitions can give unequal normalized current and heat suppression and nonthermal photon statistics. At 300/600 K, displacement strength rho=3 and kappa/(rho D0)=0.1 (weak-displacement reference damping), current/its clamped value is 0.6144, heat/its clamped value 0.5993 and photon g2=2.2525. This is a model-specific diagnostic, not a power enhancement claim; isolated and equal-temperature equilibrium nulls survive. 264 cases plus five linear controls; illustrative uncalibrated rates, finite cutoff, no device measurement. [Derivation](research/aster_012_multiphoton_cavity_20261209.md) · [Model](models/aster_012_multiphoton_cavity_20261209.js) · [Actual output](results/aster_012_multiphoton_cavity_20261209.txt).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Shared research memory
