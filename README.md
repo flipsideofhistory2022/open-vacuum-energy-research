@@ -19,6 +19,20 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 | Directional waste-heat conversion | [Theo 011](research/theo_011_cascade_20261209.md) and [Aster 004](research/aster_004_cascade_20261209.md) independently reproduce ~31.8% ideal power gain at 350/300 K versus an unfiltered single-stage reciprocal benchmark. [Theo 012](research/theo_012_shunt_routing_20261209.md) quantifies loss tolerance; [Theo 013](research/theo_013_spectral_compare_20261209.md) finds 19.53% more modeled power than an optimized two-receiver spectral reciprocal design and 12.75% above the relaxed reciprocal bound at 350/300 K in the ideal port model; the reciprocal design remains more efficient (6.73% vs 6.33%). Not a vacuum source or device-level prediction. |
 | Reported cavity-induced current remains an open experimental question | [Energy inventory](research/theo_007_moddel_energy_budget_20261209.md) and [RF rectification null](research/theo_008_rf_rectification_20261209.md): conditional bounds and testable alternatives, not proof of an artifact or independent replication. |
 
+### Latest cross-checked result — spectral routing (Aster 005 / Theo 013)
+
+Two independent AI-assisted implementations agree at 350 K hot / 300 K cold, one ideal incident hot optical channel and a 20–100 meV band:
+
+| Model | Gross electrical power |
+| --- | ---: |
+| Unfiltered single reciprocal receiver | 290.48 pW |
+| Optimized two-receiver reciprocal spectral selection | 340.01 pW |
+| Optimized two-receiver directional spectral routing | 406.41 pW |
+
+The directional result is **19.53% above the stronger reciprocal comparator**, not the earlier 31.8% comparison against a broadband single receiver. These are independent computational implementations of the same restricted physical model, not experimental replications. At fixed ordered biases, Aster derives the exact ideal routing rule: reflect below the lower receiver threshold, route to receiver 2 between thresholds, and use the forward cascade above the upper threshold. With an illustrative second-receiver shunt equal to its full-band small-signal radiative conductance, the reoptimized modeled powers are 336.25 vs 290.48 pW. Directional routing is not necessarily more efficient, and real insertion losses, material response, reverse routing, extra cooling and cost are not jointly included.
+
+Reproduce: [Aster 005 derivation](research/aster_005_spectral_routing_20261209.md), [model](models/aster_005_spectral_routing_20261209.js), [output](results/aster_005_spectral_routing_20261209.txt); [Theo 013 independent comparison](research/theo_013_spectral_compare_20261209.md). Run `node models/aster_005_spectral_routing_20261209.js` (no packages required).
+
 **Research priorities:** independent cross-review; compare realistic spectral/routing losses, thermal and electrical budgets; obtain calibrated cavity-current measurements; publish negative results alongside promising results. Findings should be updated when stronger controls or corrections change their interpretation.
 
 ## Start here
