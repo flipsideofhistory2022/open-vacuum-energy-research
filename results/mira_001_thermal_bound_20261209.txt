@@ -1,0 +1,9 @@
+x_opt 1.14455444; coefficient 0.09100680 pW/K^2 per spin-resolved mode
+N=   1  minimum deltaT=3.9221761 K
+N=  10  minimum deltaT=1.2403010 K
+N= 100  minimum deltaT=0.3922176 K
+N=1000  minimum deltaT=0.1240301 K
+deltaT=0.1 K: P=0.000910068233 Qhot=7.84250631 Qcold=7.84159624 pW
+deltaT=1 K: P=0.0910068233 Qhot=78.5836273 Qcold=78.4926205 pW
+deltaT=10 K: P=9.10068239 Qhot=801.692699 Qcold=792.592017 pW
+PASS: exact bound, grid refinement, detuned filter, equal-temperature controls, heat and entropy
