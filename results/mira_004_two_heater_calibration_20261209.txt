@@ -1,0 +1,7 @@
+contact_h contact_c bridge (nW/K): 2.4 3.6 1.2
+readout fractions: 0.6 0.3
+extrapolated heat (pW): 24.0 12.0
+hot-only alternative (nW/K): 2.67 2.52 0.84
+cold-electrode rise for 120 pW cold pulse (mK): 27.272727 versus 37.987013
+apparent heat from +1 mK hot sensor zero (pW): 3.6 -1.2
+PASS: reciprocity, full power balance, held-out excitation and hot-only degeneracy
