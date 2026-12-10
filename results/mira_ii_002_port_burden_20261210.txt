@@ -1,0 +1,8 @@
+soil fixed-load RMS equivalent: V=20.901148 mV I=10450.574130 nA P=218.428999 nW
+  1 mV series burden: 10.450574 nW; 1 nA signed branch: 0.020901 nW; joint cap 10.471475 nW (4.793995%)
+  illustrative 5% single-term caps: burden 1.045057 mV OR branch current 522528.706479 pA; not joint allocation
+illustrative 3 V / 21 nW service: V=3000.000000 mV I=7.000000 nA P=21.000000 nW
+  1 mV series burden: 0.007000 nW; 1 nA signed branch: 3.000000 nW; joint cap 3.007000 nW (14.319048%)
+  illustrative 5% single-term caps: burden 150.000000 mV OR branch current 350.000000 pA; not joint allocation
+PASS 18 signed Kirchhoff energy-balance and absolute-bound fixtures; no physical measurement.
+Illustrative stationary source (60 mV emf, 2 kohm source/load, 1 kohm series measurement): uninstrumented load 450.000000 nW, instrumented load 288.000000 nW; actual reduction 36.000000%
