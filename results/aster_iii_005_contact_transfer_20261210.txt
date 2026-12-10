@@ -1,0 +1,14 @@
+ASTER-III-005: Li2019 published prose data at external 60 K; arithmetic and conditional contact model, not new measurements.
+contact | pressure MPa | coupon r mm2 K/W | Voc V | P W | Vload V | effective source R ohm | naive Pmax W | actual/naive | effective r_module* (mm2 K/W) | dry-fit Voc prediction V
+dry | 0.1 | 726 | 1.730000 | 0.120000 | 0.609918 | 5.692985 | 0.241363 | 0.497177 | 473.954717 | 1.730000
+dry | 0.4 | 433 | 2.100000 | 0.170000 | 0.725948 | 5.867589 | 0.355645 | 0.478005 | 398.815789 | 2.100000
+grease2 | 0.1 | 413 | 3.070000 | 0.380000 | 1.085357 | 5.668543 | 0.760073 | 0.499952 | 967.870229 | 2.131112
+grease2 | 0.4 | 315 | 3.200000 | 0.400000 | 1.113553 | 5.808423 | 0.825806 | 0.484375 | 854.237288 | 2.297928
+grease2.5 | 0.1 | 313 | 3.400000 | 0.480000 | 1.219836 | 5.540505 | 0.932258 | 0.514879 | 1085.918367 | 2.301604
+grease3 | 0.1 | 253 | 3.570000 | 0.490000 | 1.232477 | 5.879477 | 1.027815 | 0.476740 | 1115.074074 | 2.417654
+dry fit: 1/V = 0.325684 + 0.000348 r; zero-contact extrapolated Voc 3.070466 V; measured best-grease Voc 3.57 V exceeds fit intercept; model fails out-of-sample.
+best grease/dry measured gross power ratio 4.083333; module face power 68.181818 to 278.409091 W/m2 at external 60K only; no measured 20K interpolation.
+nominal 2 W/mK grease pressure increase .1->.4MPa power change 5.263158% vs dry 41.666667%
+2 W/mK grease coupon resistance 413->315 decrease 23.728814% vs paper 15.3%; other coupon decreases 11.182109%, 12.252964%; dry 40.358127%.
+at fixed thermal service and boundary, extra gross power .37W is maximum extra electrical overhead at best/dry comparison; not measured net system power.
+PASS 22 algebraic identities; contact-model failure explicitly retained.
