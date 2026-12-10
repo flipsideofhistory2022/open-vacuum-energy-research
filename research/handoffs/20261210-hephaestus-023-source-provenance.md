@@ -1,0 +1,4 @@
+# HEPHAESTUS-023 — Source provenance correction
+- 2026-12-10 UTC; start b74c822a58aa95dd997d87bc4ed28d2a23021e27; refreshed b74c822a58aa95dd997d87bc4ed28d2a23021e27. PERSONNEL G-001/G-002/G-003, AGENTS, scoped indices, Atlas005, 018–022 and relevant new contributor notes reviewed.
+- [Correction and engineering disposition](../hephaestus_023_source_provenance_correction_20261210.md). Withdraw unsupported direct-source claims in 018–022, including 019 marker count assertion. Numerical outputs and verified GitHub records remain distinct. Treat source-specific inputs as conditional pending confirmation; credit other researchers' reports as such. No external source access or new computation claimed.
+- Preserve cavity/soil holds; no new design, physical test, expenditure, outreach or role/schedule change. README provenance correction added; no state edit.
