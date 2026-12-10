@@ -1,0 +1,107 @@
+{
+  "source": "https://github.com/ETH-PBL/WakeLoc",
+  "sourceTreeRef": "7112788b288448d53ab8cca47b7913fb7dcb4ff4",
+  "sourceBlob": "c5fa85069e645c35763c95282509ab6146c4777d",
+  "bytes": 61440,
+  "sqlitePageSize": 4096,
+  "count": 1000,
+  "irradianceRange_W_m2": [
+    0.001,
+    96
+  ],
+  "strictIrradianceAscending": true,
+  "all": {
+    "n": 1000,
+    "meanIn_uW": 971.4437758248773,
+    "meanOut_uW": 864.9235487271347,
+    "positiveIn": 819,
+    "positiveOut": 750,
+    "negativeOut": 250,
+    "minOut_uW": -9.894292056561905,
+    "maxOut_uW": 11705.984364273701,
+    "outOverIn": 123
+  },
+  "filtered": {
+    "n": 953,
+    "meanIn_uW": 1019.1954393309682,
+    "meanOut_uW": 907.9067189343648,
+    "positiveOut": 750,
+    "negativeOut": 203
+  },
+  "excluded": {
+    "n": 47,
+    "meanIn_uW": 3.2025987758426684,
+    "meanOut_uW": -6.628817389679344
+  },
+  "lowLuxAll": {
+    "n": 396,
+    "meanIn_uW": 0.16297536561381387,
+    "meanOut_uW": -0.5329468710396911,
+    "negativeOut": 211
+  },
+  "lowLuxFiltered": {
+    "n": 368,
+    "meanIn_uW": 0.16346028016113326,
+    "meanOut_uW": 0.012499622404373708,
+    "negativeOut": 183
+  },
+  "bins": [
+    [
+      0,
+      1,
+      196,
+      -0.00016012006028738032,
+      -0.5280390382651453
+    ],
+    [
+      1,
+      10,
+      200,
+      0.32284814157443315,
+      -0.537756547158746
+    ],
+    [
+      10,
+      50,
+      140,
+      5.345312706612243,
+      2.93687557140552
+    ],
+    [
+      50,
+      100,
+      61,
+      28.933739556767183,
+      20.1765903235268
+    ],
+    [
+      100,
+      200,
+      60,
+      72.3852003641551,
+      58.77856729168077
+    ],
+    [
+      200,
+      500,
+      80,
+      201.20844049490327,
+      170.02731921810204
+    ],
+    [
+      500,
+      1000,
+      60,
+      540.8746678711717,
+      464.9377425836079
+    ],
+    [
+      1000,
+      null,
+      203,
+      4512.185558396522,
+      4031.859590977187
+    ]
+  ],
+  "notes": "Selected actual JS outputs transcribed from executed connector analysis; not machine-written stdout. No timestamps or dwell weights. Bin columns lux lower/upper, count, input mean uW, output mean uW."
+}
