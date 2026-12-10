@@ -1,0 +1,12 @@
+R=680 ohm; signed threshold=20.448306 uV; at threshold nominal current=30.071038 nA
+  illustrative equal-bias curvature cap=0.049986 uV; unequal-bias addition=0.107712 uV; offset-difference addition=0.100000 uV; total=0.257698 uV
+R=2200 ohm; signed threshold=35.182827 uV; at threshold nominal current=15.992194 nA
+  illustrative equal-bias curvature cap=0.104881 uV; unequal-bias addition=0.137894 uV; offset-difference addition=0.100000 uV; total=0.342775 uV
+Conditional Mira015 difference error target strictly below 0.928955 uV
+illustrative u1=u2=0.4 uV, k=2, rho=-1: U_difference=1.600000 uV
+illustrative u1=u2=0.4 uV, k=2, rho=0: U_difference=1.131371 uV
+illustrative u1=u2=0.4 uV, k=2, rho=0.9: U_difference=0.357771 uV
+illustrative u1=u2=0.4 uV, k=2, rho=1: U_difference=0.000000 uV
+illustrative |blind residual|=1.200000 uV, ref cap=0.3, transfer cap=0.2: bound=1.700000 uV; within 2 uV
+illustrative |blind residual|=1.800000 uV, ref cap=0.3, transfer cap=0.2: bound=2.300000 uV; outside 2 uV
+PASS: directional threshold, rounded contrast target and unequal-injection root checks (synthetic only).
