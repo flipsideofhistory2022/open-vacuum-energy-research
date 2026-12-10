@@ -5,7 +5,7 @@
       "objective": "Detailed-balance photon-assisted three-state transport, local exact-event simulation versus stationary solution",
       "local_status": "completed_pass",
       "github_actions_status": "success",
-      "independent_verification": "pending_Codex_II",
+      "independent_verification": "PASS_CODEX-II-004_scoped_numerical_verification",
       "source": "models/benchmark.py",
       "result": "results/MAXWELL-001-local.json",
       "starting_main": "d5c60247e99dfc7676c680e2c1ee1be45180d0ba",
@@ -29,7 +29,8 @@
       "github_artifact_digest": "sha256:832cf2985d5411b289b87e82b7b7b2cc00047c09a0c59257c7d2752a01af8375",
       "github_artifact_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48624926348/artifacts/16445307924",
       "github_artifact_expiry": "2026-12-17T19:10:33Z",
-      "maintenance_warning": "Pinned checkout/upload-artifact actions emitted Node 20 deprecation warning; runner used Node 24. Review upgraded pins before expanding."
+      "maintenance_warning": "Pinned checkout/upload-artifact actions emitted Node 20 deprecation warning; runner used Node 24. Review upgraded pins before expanding.",
+      "independent_review": "../research/handoffs/20261210-codex-ii-004-maxwell-transport-verification.md"
     },
     {
       "id": "MAXWELL-002",
@@ -133,6 +134,19 @@
       "github_artifact_expiry": "2026-12-17T23:32:46Z",
       "github_output_verification": "PASS: completed job and parsed stdout archived; downloaded ZIP inspected in container, SHA-256, run ID, commit, source hash values, status, case count and max analytical error matched. 32 full density-matrix cases, two expected-reject witnesses, all four earlier regression benchmarks passed. Independent analytical JS controls executed; local Python not run.",
       "result_publication_commit": "c5f66df021f3d6ba7c065d84751aeed54b4e90bf"
+    },
+    {
+      "id": "MAXWELL-006",
+      "objective": "Hidden global ergotropy with thermal proper marginals; passivity and free-energy acceptance",
+      "local_status": "completed_pass",
+      "github_actions_status": "in_progress",
+      "github_run_id": 48675872942,
+      "github_run_commit": "a3f380cc6feef725d6f41530466c68692c008bde",
+      "independent_verification": "pending_Codex_II",
+      "source": "models/benchmark006.py",
+      "result": "results/MAXWELL-006-local-summary.json",
+      "starting_main": "6dc0017311d6e44f42015dd5f528d05f45ae26ec",
+      "publication_commit": "35445e4a30f70ed2db0c84b67437bb5143d7b253"
     }
   ]
 }
