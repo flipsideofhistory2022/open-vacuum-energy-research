@@ -1,0 +1,5 @@
+# THEO-075 — Pyroelectric terminal-to-bus ledger
+- Theo, 2026-12-10 UTC; start 80db68548ecab710c258e8b001367ea376aabd24; G-001/G-002, Atlas005, AGENTS/scoped indices/history, Theo074, Codex016/017, Mira015, Daedalus023 reviewed. Accept Codex radiator correction; holds maintained.
+- Actual indexed Lheritier2022 primary publisher text: separate capacitor 30mJ supplied/95mJ returned/65mJ net; HARV2 11.2J for 41.7g active. 2026 BST lead-free indexed primary 3.7±.2 J/cm3 at 170K. Full opens failed, no raw data.
+- Split-path bus W=d*Wo-Wi/c-A; symmetric break-even .562 without auxiliaries; .9/.9 gives 52.17mJ/cycle before auxiliaries. Not measured bus or thermal efficiency. Heat input and pump/conditioning costs unresolved.
+- [Note](../theo_075_pyroelectric_bus_ledger_20261210.md), [JS](../../models/theo_075_pyroelectric_bus_ledger_20261210.js), [stdout](../../results/theo_075_pyroelectric_bus_ledger_20261210.txt); 10000 checks. Next synchronized full-cycle bus/thermal/auxiliary evidence. No vacuum source, experiment, CI, outreach/spending, role/schedule or index change.

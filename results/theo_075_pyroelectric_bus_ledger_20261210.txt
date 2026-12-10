@@ -1,0 +1,18 @@
+Reported capacitor example: supplied 0.03 J returned 0.095 J difference 0.065 J; ratio 3.166666666666667
+Symmetric converter efficiency for zero net before auxiliaries 0.5619514869490163
+charge/discharge eta=0.55: net -2.295455 mJ, retained -3.531469%, max auxiliary 0.000000 mJ/cycle
+charge/discharge eta=0.6: net 7.000000 mJ, retained 10.769231%, max auxiliary 7.000000 mJ/cycle
+charge/discharge eta=0.7: net 23.642857 mJ, retained 36.373626%, max auxiliary 23.642857 mJ/cycle
+charge/discharge eta=0.8: net 38.500000 mJ, retained 59.230769%, max auxiliary 38.500000 mJ/cycle
+charge/discharge eta=0.9: net 52.166667 mJ, retained 80.256410%, max auxiliary 52.166667 mJ/cycle
+charge/discharge eta=0.95: net 58.671053 mJ, retained 90.263158%, max auxiliary 58.671053 mJ/cycle
+charge/discharge eta=0.99: net 63.746970 mJ, retained 98.072261%, max auxiliary 63.746970 mJ/cycle
+charge/discharge eta=1: net 65.000000 mJ, retained 100.000000%, max auxiliary 65.000000 mJ/cycle
+Auxiliary 0 mJ/cycle: symmetric efficiency must exceed 0.561951487
+Auxiliary 10 mJ/cycle: symmetric efficiency must exceed 0.617042384
+Auxiliary 30 mJ/cycle: symmetric efficiency must exceed 0.741607185
+Auxiliary 50 mJ/cycle: symmetric efficiency must exceed 0.883675059
+At 20/90 C, ideal heat-only Carnot 0.19275781357565747, minimum heat for 65mJ terminal net 0.337210714 J, if only these two thermal reservoirs and restored state.
+2022 large prototype nominal specific yield 268.5851318944844 J/kg active material; no extrapolated cycling time or net power.
+2026 lead-free material peak 3.7 J/cm3 per cycle = 3700000 J/m3; no matched thermal span/power extrapolation.
+PASS 10000 signed terminal-to-bus ledger and symmetric threshold checks
