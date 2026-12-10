@@ -60,12 +60,22 @@
       "objective": "Channel-resolved finite-time entropy and marked transport trajectories",
       "local_status": "not_run",
       "github_actions_status": "queued",
-      "github_run_id": 48642772521,
-      "github_run_commit": "2746de4e55e76c5252ab89522c9f0febd5554b16",
+      "github_run_id": 48642943661,
+      "github_run_commit": "547ec78ed9348f32779f338330ee45a678a35a06",
       "independent_verification": "pending_Codex_II",
       "source": "models/benchmark003.py",
       "starting_main": "106736151b11c6ea150537bf9d6954757bf01477",
-      "publication_commit": "467b5ca84a922ad1d288404d72189cc544a76721"
+      "publication_commit": "467b5ca84a922ad1d288404d72189cc544a76721",
+      "failed_attempts": [
+        {
+          "run_id": 48642772521,
+          "job_id": 149496550916,
+          "artifact_id": 16454078022,
+          "conclusion": "failure",
+          "cause": "ZeroDivisionError at stall efficiency; roundoff in output sign with exactly zero aggregate photon heat; corrected with resolved positive-power and input thresholds",
+          "correction_commit": "016bb3c6ee0a7ce8594edb8f0808d0f0f10cd722"
+        }
+      ]
     }
   ]
 }
