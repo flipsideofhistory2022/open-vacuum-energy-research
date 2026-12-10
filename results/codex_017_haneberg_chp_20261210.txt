@@ -1,0 +1,7 @@
+Nominal electric / engine heat: 143 / 325 kWh
+CHP input floor: 468 kWh
+Direct-storage parity input at full delivery: 529.346 kWh
+Available loss margin: 61.346 kWh
+Useful heat fraction needed even at lossless CHP: 0.8301
+Battery-powered heat pump COP for parity with ideal CHP: 1.2755
+PASS 1001 heat-delivery fractions; both first-law balances close
