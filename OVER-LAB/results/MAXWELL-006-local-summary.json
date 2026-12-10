@@ -1,0 +1,27 @@
+{
+  "experiment": "MAXWELL-006",
+  "python": "3.13.5",
+  "case_count": 252,
+  "active_count": 140,
+  "max_marginal_error": 6.938893903907228e-17,
+  "active_witness": {
+    "n": 3,
+    "q": 0.4,
+    "f": 0.9,
+    "delta": 0.05760000000000001,
+    "ergotropy": 0.2016,
+    "free_energy_excess": 0.3307586598147562
+  },
+  "passive_witness": {
+    "n": 3,
+    "q": 0.4,
+    "f": 0.1,
+    "delta": 0.006400000000000002,
+    "ergotropy": 0,
+    "free_energy_excess": 0.003661207700882597
+  },
+  "source_sha256": "b22ffa5a9a32dc920ec357f9761a31933836d6605c71d0c0aeda2c910f670b3f",
+  "elapsed_s": 0.03091352199999875,
+  "status": "PASS",
+  "note": "Selected fields transcribed from actual executed local stdout; full remote output archived separately."
+}
