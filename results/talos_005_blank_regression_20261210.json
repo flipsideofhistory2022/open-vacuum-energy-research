@@ -1,0 +1,1215 @@
+{
+  "status": "PASS",
+  "startingCommit": "e27fea9b4c39570bc1364ed4cf11633da99f8d0b",
+  "blob": "c2ea34ca95407bdccb7e82f55b192f68094d4adb",
+  "bytes": 614400,
+  "records": 27927,
+  "nominalC": 0.01,
+  "nominalADCfullScale": 5,
+  "cases": [
+    {
+      "D": 300,
+      "order": "AABB",
+      "method": "endpoint",
+      "count": 23,
+      "medianAbs": 63.62176684260038,
+      "maxAbs": 1407.4186230123928,
+      "above21": 17,
+      "maxQuantizationBound": 133.05782567299684,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 1407.4186230123928,
+          "quantizationBound": 133.05782567299684,
+          "injectedExact": 20.999999999995453,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000594578417
+        },
+        {
+          "start": 1200,
+          "contrast": 67.72158904181742,
+          "quantizationBound": 131.8651511835157,
+          "injectedExact": 20.999999999997726,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000025031297
+        },
+        {
+          "start": 2400,
+          "contrast": -129.9022073824674,
+          "quantizationBound": 131.13215245482556,
+          "injectedExact": 21.000000000001137,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.000000626503166
+        },
+        {
+          "start": 3600,
+          "contrast": -64.49142571819664,
+          "quantizationBound": 130.49854441043647,
+          "injectedExact": 20.999999999995225,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000020872628
+        },
+        {
+          "start": 4800,
+          "contrast": 65.70895143989378,
+          "quantizationBound": 129.9270533802025,
+          "injectedExact": 20.99999999999727,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999974386169
+        },
+        {
+          "start": 6000,
+          "contrast": -64.2181043641358,
+          "quantizationBound": 129.45495255029925,
+          "injectedExact": 21.000000000002842,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.000000006938244
+        },
+        {
+          "start": 7200,
+          "contrast": 64.98837504888593,
+          "quantizationBound": 128.98285275288634,
+          "injectedExact": 21.000000000000455,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.000000342580755
+        },
+        {
+          "start": 8400,
+          "contrast": 64.59081348087761,
+          "quantizationBound": 128.5852943616053,
+          "injectedExact": 21.000000000001762,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.000000381785235
+        },
+        {
+          "start": 9600,
+          "contrast": 0.3975577810288087,
+          "quantizationBound": 128.22500651284776,
+          "injectedExact": 20.99999999999966,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000039633869
+        },
+        {
+          "start": 10800,
+          "contrast": -63.62176684260038,
+          "quantizationBound": 127.86471934277326,
+          "injectedExact": 21.00000000000489,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.000000164234535
+        },
+        {
+          "start": 12000,
+          "contrast": -63.621766382548344,
+          "quantizationBound": 127.56655124608875,
+          "injectedExact": 21.00000000000142,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000059738417
+        },
+        {
+          "start": 13200,
+          "contrast": 127.46715992796686,
+          "quantizationBound": 127.25595788797585,
+          "injectedExact": 20.999999999993918,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000044196168
+        },
+        {
+          "start": 14400,
+          "contrast": 63.64661627947362,
+          "quantizationBound": 126.99506029303592,
+          "injectedExact": 21.00000000000557,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999984531678
+        },
+        {
+          "start": 15600,
+          "contrast": 63.52238016996978,
+          "quantizationBound": 126.74658782146378,
+          "injectedExact": 20.99999999999642,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000089430941
+        },
+        {
+          "start": 16800,
+          "contrast": 63.39814075736581,
+          "quantizationBound": 126.49811204321553,
+          "injectedExact": 20.999999999996305,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000007278974
+        },
+        {
+          "start": 18000,
+          "contrast": 0.09939025231000187,
+          "quantizationBound": 126.28690951160434,
+          "injectedExact": 21.00000000000597,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.000000235077664
+        },
+        {
+          "start": 19200,
+          "contrast": 63.174515303368935,
+          "quantizationBound": 126.05085953376712,
+          "injectedExact": 21.000000000003354,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.999999844820366
+        },
+        {
+          "start": 20400,
+          "contrast": 0.0993989952936829,
+          "quantizationBound": 125.83965588397038,
+          "injectedExact": 20.999999999998437,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999989226562
+        },
+        {
+          "start": 21600,
+          "contrast": -62.7769459775746,
+          "quantizationBound": 125.67815810148184,
+          "injectedExact": 21.000000000004405,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999768252323
+        },
+        {
+          "start": 22800,
+          "contrast": 0.09938839414689937,
+          "quantizationBound": 125.49179304722927,
+          "injectedExact": 20.999999999999147,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.000000488597564
+        },
+        {
+          "start": 24000,
+          "contrast": 0.09938881465066629,
+          "quantizationBound": 125.29301370231266,
+          "injectedExact": 20.99999999999713,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000055131176
+        },
+        {
+          "start": 25200,
+          "contrast": -187.65998643003695,
+          "quantizationBound": 125.15635292627155,
+          "injectedExact": 20.999999999999005,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.9999999510669
+        },
+        {
+          "start": 26400,
+          "contrast": 0.024847505703547768,
+          "quantizationBound": 124.99484432883273,
+          "injectedExact": 20.999999999997215,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000019242148
+        }
+      ]
+    },
+    {
+      "D": 300,
+      "order": "AABB",
+      "method": "OLS",
+      "count": 23,
+      "medianAbs": 22.19036595518074,
+      "maxAbs": 857.2735039711484,
+      "above21": 12,
+      "maxQuantizationBound": 394.74505778847896,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 857.2735039711484,
+          "quantizationBound": 394.74505778847896,
+          "injectedExact": 21.000000000007617,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.124613045489
+        },
+        {
+          "start": 1200,
+          "contrast": 55.072760534181405,
+          "quantizationBound": 391.6844120998483,
+          "injectedExact": 20.999999999999865,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.1245952103544
+        },
+        {
+          "start": 2400,
+          "contrast": 22.19036595518074,
+          "quantizationBound": 389.459569326093,
+          "injectedExact": 20.999999999997083,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459628132842
+        },
+        {
+          "start": 3600,
+          "contrast": 35.510363216242666,
+          "quantizationBound": 387.5817244359606,
+          "injectedExact": 20.99999999999705,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.1245964584898
+        },
+        {
+          "start": 4800,
+          "contrast": 34.79480205500094,
+          "quantizationBound": 385.93228539725294,
+          "injectedExact": 21.00000000000071,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459547656263
+        },
+        {
+          "start": 6000,
+          "contrast": 29.673165407251624,
+          "quantizationBound": 384.464267203285,
+          "injectedExact": 20.999999999998444,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459565540195
+        },
+        {
+          "start": 7200,
+          "contrast": 13.002933307972956,
+          "quantizationBound": 383.15199709679695,
+          "injectedExact": 20.99999999999795,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459525630632
+        },
+        {
+          "start": 8400,
+          "contrast": 13.570785062732995,
+          "quantizationBound": 381.9512190083034,
+          "injectedExact": 20.99999999999858,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459687683494
+        },
+        {
+          "start": 9600,
+          "contrast": 26.383848335749583,
+          "quantizationBound": 380.84317579992035,
+          "injectedExact": 20.99999999999924,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459675063155
+        },
+        {
+          "start": 10800,
+          "contrast": 2.652363043998987,
+          "quantizationBound": 379.8333037718241,
+          "injectedExact": 21.000000000001442,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459574397312
+        },
+        {
+          "start": 12000,
+          "contrast": 18.945667519845827,
+          "quantizationBound": 378.89517274068146,
+          "injectedExact": 20.999999999998856,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.1245964401496
+        },
+        {
+          "start": 13200,
+          "contrast": 58.063116270496415,
+          "quantizationBound": 378.01768034661274,
+          "injectedExact": 21.000000000002608,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.1245967180022
+        },
+        {
+          "start": 14400,
+          "contrast": 2.315814549886518,
+          "quantizationBound": 377.23702680529397,
+          "injectedExact": 20.999999999999133,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459525843195
+        },
+        {
+          "start": 15600,
+          "contrast": 2.0392983991570537,
+          "quantizationBound": 376.4753986675706,
+          "injectedExact": 21.000000000001222,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459502842248
+        },
+        {
+          "start": 16800,
+          "contrast": -11.075875443340799,
+          "quantizationBound": 375.75438256735737,
+          "injectedExact": 20.999999999999794,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459572860803
+        },
+        {
+          "start": 18000,
+          "contrast": -0.7475554373729052,
+          "quantizationBound": 375.0872889705337,
+          "injectedExact": 21.000000000000245,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459515580096
+        },
+        {
+          "start": 19200,
+          "contrast": 26.463810331412688,
+          "quantizationBound": 374.44149796957214,
+          "injectedExact": 20.999999999999716,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459492017564
+        },
+        {
+          "start": 20400,
+          "contrast": 5.156341726285204,
+          "quantizationBound": 373.8325887404369,
+          "injectedExact": 21.0000000000014,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459504497497
+        },
+        {
+          "start": 21600,
+          "contrast": 11.963819989528242,
+          "quantizationBound": 373.2698193851941,
+          "injectedExact": 21.00000000000051,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.1245778556804
+        },
+        {
+          "start": 22800,
+          "contrast": 18.86458526575286,
+          "quantizationBound": 372.7198632332403,
+          "injectedExact": 20.999999999999414,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459550726547
+        },
+        {
+          "start": 24000,
+          "contrast": 39.39506565968652,
+          "quantizationBound": 372.18377431129676,
+          "injectedExact": 20.99999999999892,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.1245960686625
+        },
+        {
+          "start": 25200,
+          "contrast": -28.344659943242792,
+          "quantizationBound": 371.68808409553156,
+          "injectedExact": 20.99999999999978,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459549602505
+        },
+        {
+          "start": 26400,
+          "contrast": -23.269558789091647,
+          "quantizationBound": 371.2016549969438,
+          "injectedExact": 20.999999999998426,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 187.12459616874594
+        }
+      ]
+    },
+    {
+      "D": 300,
+      "order": "ABBA",
+      "method": "endpoint",
+      "count": 23,
+      "medianAbs": 63.49753141368109,
+      "maxAbs": 1138.768527968044,
+      "above21": 17,
+      "maxQuantizationBound": 199.5059743234723,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 1138.768527968044,
+          "quantizationBound": 199.5059743234723,
+          "injectedExact": 21.000000000001364,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000547177882
+        },
+        {
+          "start": 1200,
+          "contrast": 66.13135237355618,
+          "quantizationBound": 197.79151434003404,
+          "injectedExact": 21.00000000000614,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000037289322
+        },
+        {
+          "start": 2400,
+          "contrast": 0.1739315066782865,
+          "quantizationBound": 196.6361092982541,
+          "injectedExact": 21.000000000005343,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000056719789
+        },
+        {
+          "start": 3600,
+          "contrast": -65.08775951045982,
+          "quantizationBound": 195.7043328120409,
+          "injectedExact": 20.99999999999875,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999935438649
+        },
+        {
+          "start": 4800,
+          "contrast": -64.81444153761129,
+          "quantizationBound": 194.8843677984121,
+          "injectedExact": 21.00000000000091,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.9999995799197
+        },
+        {
+          "start": 6000,
+          "contrast": -64.7150520855563,
+          "quantizationBound": 194.1637931840707,
+          "injectedExact": 20.999999999998522,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.999999947511554
+        },
+        {
+          "start": 7200,
+          "contrast": -64.49142310973093,
+          "quantizationBound": 193.4929144137626,
+          "injectedExact": 21.000000000002956,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000017367762
+        },
+        {
+          "start": 8400,
+          "contrast": -64.19325370500928,
+          "quantizationBound": 192.87172950586756,
+          "injectedExact": 20.999999999997385,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999977090035
+        },
+        {
+          "start": 9600,
+          "contrast": -5.050982281318284e-7,
+          "quantizationBound": 192.33750917794862,
+          "injectedExact": 20.999999999994657,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000038730914
+        },
+        {
+          "start": 10800,
+          "contrast": 63.77085273836781,
+          "quantizationBound": 191.82813809775269,
+          "injectedExact": 21.000000000004206,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000010941787
+        },
+        {
+          "start": 12000,
+          "contrast": -63.77084808242631,
+          "quantizationBound": 191.33119020246514,
+          "injectedExact": 21.000000000002785,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999986148893
+        },
+        {
+          "start": 13200,
+          "contrast": 127.26838159425688,
+          "quantizationBound": 190.92120744548137,
+          "injectedExact": 20.999999999999943,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000005024754
+        },
+        {
+          "start": 14400,
+          "contrast": -63.49753141368109,
+          "quantizationBound": 190.51122559131232,
+          "injectedExact": 20.999999999995794,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000006754823
+        },
+        {
+          "start": 15600,
+          "contrast": -63.37329595027978,
+          "quantizationBound": 190.13851528245021,
+          "injectedExact": 20.999999999998124,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000132497847
+        },
+        {
+          "start": 16800,
+          "contrast": -63.249056059259885,
+          "quantizationBound": 189.7658034424414,
+          "injectedExact": 21.00000000000381,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.000000114329794
+        },
+        {
+          "start": 18000,
+          "contrast": -0.0000013602861770323216,
+          "quantizationBound": 189.4303629561028,
+          "injectedExact": 20.99999999999747,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999996558246
+        },
+        {
+          "start": 19200,
+          "contrast": 63.075125853313125,
+          "quantizationBound": 189.07007677838368,
+          "injectedExact": 21.0000000000029,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999937226698
+        },
+        {
+          "start": 20400,
+          "contrast": -0.000009052431352074564,
+          "quantizationBound": 188.75947481351707,
+          "injectedExact": 20.999999999998465,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999690503287
+        },
+        {
+          "start": 21600,
+          "contrast": 62.82666190618389,
+          "quantizationBound": 188.4985965137431,
+          "injectedExact": 21.000000000004633,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.99999428163103
+        },
+        {
+          "start": 22800,
+          "contrast": 125.50421436943446,
+          "quantizationBound": 188.21284085476938,
+          "injectedExact": 20.999999999999034,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000088134688
+        },
+        {
+          "start": 24000,
+          "contrast": -1.9855104937960277e-7,
+          "quantizationBound": 187.93951993858437,
+          "injectedExact": 20.99999999999497,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000004106066
+        },
+        {
+          "start": 25200,
+          "contrast": -62.60302379293583,
+          "quantizationBound": 187.7034697946118,
+          "injectedExact": 20.999999999995254,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 62.999999675335715
+        },
+        {
+          "start": 26400,
+          "contrast": 0.024847505703547768,
+          "quantizationBound": 187.46741889128583,
+          "injectedExact": 20.999999999998067,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 63.00000002913489
+        }
+      ]
+    },
+    {
+      "D": 300,
+      "order": "ABBA",
+      "method": "OLS",
+      "count": 23,
+      "medianAbs": 10.707338861837442,
+      "maxAbs": 569.6856031796801,
+      "above21": 5,
+      "maxQuantizationBound": 396.06083391441615,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 569.6856031796801,
+          "quantizationBound": 396.06083391441615,
+          "injectedExact": 21.000000000002956,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.165580257875
+        },
+        {
+          "start": 1200,
+          "contrast": 3.566405417147074,
+          "quantizationBound": 392.9898558910877,
+          "injectedExact": 21.000000000000448,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556301465083
+        },
+        {
+          "start": 2400,
+          "contrast": 1.054626081639384,
+          "quantizationBound": 390.7566488564388,
+          "injectedExact": 21.00000000000272,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.1655635751228
+        },
+        {
+          "start": 3600,
+          "contrast": 4.562836813425344,
+          "quantizationBound": 388.87289970836133,
+          "injectedExact": 20.99999999999784,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.1655617765556
+        },
+        {
+          "start": 4800,
+          "contrast": 20.098223808928466,
+          "quantizationBound": 387.2185405394901,
+          "injectedExact": 21.0000000000039,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556284131832
+        },
+        {
+          "start": 6000,
+          "contrast": -16.20115238723043,
+          "quantizationBound": 385.74560218026295,
+          "injectedExact": 20.99999999999865,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556294524739
+        },
+        {
+          "start": 7200,
+          "contrast": 0.6156343748536255,
+          "quantizationBound": 384.4293959576805,
+          "injectedExact": 20.999999999999815,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556254328671
+        },
+        {
+          "start": 8400,
+          "contrast": -27.51467299022699,
+          "quantizationBound": 383.2241896885724,
+          "injectedExact": 20.999999999997698,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.1655623538952
+        },
+        {
+          "start": 9600,
+          "contrast": 8.966078491307018,
+          "quantizationBound": 382.1127023984745,
+          "injectedExact": 21.000000000001158,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556387906421
+        },
+        {
+          "start": 10800,
+          "contrast": -7.0992249424299825,
+          "quantizationBound": 381.09987822954196,
+          "injectedExact": 21.000000000002224,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556274968454
+        },
+        {
+          "start": 12000,
+          "contrast": 22.317523420891717,
+          "quantizationBound": 380.15781104165893,
+          "injectedExact": 20.999999999999517,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556258866058
+        },
+        {
+          "start": 13200,
+          "contrast": 5.894086503073905,
+          "quantizationBound": 379.27835062916137,
+          "injectedExact": 20.999999999999975,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556348213399
+        },
+        {
+          "start": 14400,
+          "contrast": 3.6248443811110063,
+          "quantizationBound": 378.49474497739243,
+          "injectedExact": 21.000000000000156,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556322511839
+        },
+        {
+          "start": 15600,
+          "contrast": -15.507185517836948,
+          "quantizationBound": 377.73065672770554,
+          "injectedExact": 20.99999999999939,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556404585829
+        },
+        {
+          "start": 16800,
+          "contrast": 16.627901574870776,
+          "quantizationBound": 377.0071805834682,
+          "injectedExact": 20.99999999999835,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556282581304
+        },
+        {
+          "start": 18000,
+          "contrast": 14.547333033887517,
+          "quantizationBound": 376.33762687058015,
+          "injectedExact": 21.00000000000032,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556286903344
+        },
+        {
+          "start": 19200,
+          "contrast": 21.943919975057895,
+          "quantizationBound": 375.6893758079405,
+          "injectedExact": 20.99999999999961,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556176138734
+        },
+        {
+          "start": 20400,
+          "contrast": -4.648544060956537,
+          "quantizationBound": 375.07849850345525,
+          "injectedExact": 20.999999999998444,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556281644638
+        },
+        {
+          "start": 21600,
+          "contrast": 1.9511704148615618,
+          "quantizationBound": 374.5137611054037,
+          "injectedExact": 20.99999999999918,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16554459560754
+        },
+        {
+          "start": 22800,
+          "contrast": 19.966773859080966,
+          "quantizationBound": 373.9618368628778,
+          "injectedExact": 21.000000000000988,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556412133299
+        },
+        {
+          "start": 24000,
+          "contrast": -45.51916643323277,
+          "quantizationBound": 373.42427191039565,
+          "injectedExact": 20.99999999999983,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556262375073
+        },
+        {
+          "start": 25200,
+          "contrast": 3.9869205557115324,
+          "quantizationBound": 372.9266135625949,
+          "injectedExact": 21.00000000000109,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556226264277
+        },
+        {
+          "start": 26400,
+          "contrast": 10.707338861837442,
+          "quantizationBound": 372.4387084327527,
+          "injectedExact": 20.99999999999841,
+          "injectedRequantized": 0,
+          "quantizationActualBound": 125.16556316042302
+        }
+      ]
+    },
+    {
+      "D": 900,
+      "order": "AABB",
+      "method": "endpoint",
+      "count": 7,
+      "medianAbs": 21.58824964422905,
+      "maxAbs": 627.612151141451,
+      "above21": 5,
+      "maxQuantizationBound": 44.066863334107055,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 627.612151141451,
+          "quantizationBound": 44.066863334107055,
+          "injectedExact": 21.000000000001137,
+          "injectedRequantized": 22.151456777601425,
+          "quantizationActualBound": 2.725512420721751
+        },
+        {
+          "start": 3600,
+          "contrast": 66.95960161636299,
+          "quantizationBound": 43.31730017126652,
+          "injectedExact": 20.999999999998522,
+          "injectedRequantized": 21.762180936623395,
+          "quantizationActualBound": 1.8227246456226056
+        },
+        {
+          "start": 7200,
+          "contrast": 44.05443918897288,
+          "quantizationBound": 42.86590575383684,
+          "injectedExact": 20.999999999999886,
+          "injectedRequantized": 21.513706919526726,
+          "quantizationActualBound": 1.1766921727172497
+        },
+        {
+          "start": 10800,
+          "contrast": 0.6708799025224721,
+          "quantizationBound": 42.526324605410345,
+          "injectedExact": 21.000000000001535,
+          "injectedRequantized": 21.331492660498498,
+          "quantizationActualBound": 0.6963091194626463
+        },
+        {
+          "start": 14400,
+          "contrast": 21.58824964422905,
+          "quantizationBound": 42.248861997828044,
+          "injectedExact": 21.00000000000125,
+          "injectedRequantized": 21.174125798058697,
+          "quantizationActualBound": 0.29046838614670156
+        },
+        {
+          "start": 18000,
+          "contrast": 21.356343136612566,
+          "quantizationBound": 42.01695292861841,
+          "injectedExact": 20.999999999999716,
+          "injectedRequantized": 21.04988875844259,
+          "quantizationActualBound": 0.04988882251615611
+        },
+        {
+          "start": 21600,
+          "contrast": -20.660610411457185,
+          "quantizationBound": 41.82645702670939,
+          "injectedExact": 20.999999999999545,
+          "injectedRequantized": 20.958782533883266,
+          "quantizationActualBound": 0.32243306767916724
+        }
+      ]
+    },
+    {
+      "D": 900,
+      "order": "AABB",
+      "method": "OLS",
+      "count": 7,
+      "medianAbs": 25.36329977869857,
+      "maxAbs": 370.59801791266574,
+      "above21": 4,
+      "maxQuantizationBound": 131.53287562397546,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 370.59801791266574,
+          "quantizationBound": 131.53287562397546,
+          "injectedExact": 20.999999999998693,
+          "injectedRequantized": 6.609851829598767,
+          "quantizationActualBound": 39.48307638865236
+        },
+        {
+          "start": 3600,
+          "contrast": 63.38458556821561,
+          "quantizationBound": 129.5226663730369,
+          "injectedExact": 20.999999999997,
+          "injectedRequantized": 4.375874973875867,
+          "quantizationActualBound": 36.81030537392542
+        },
+        {
+          "start": 7200,
+          "contrast": 34.230036696928856,
+          "quantizationBound": 128.17573283537413,
+          "injectedExact": 21.000000000002203,
+          "injectedRequantized": 2.9709906836240094,
+          "quantizationActualBound": 34.90876918532982
+        },
+        {
+          "start": 10800,
+          "contrast": 25.36329977869857,
+          "quantizationBound": 127.14733040423219,
+          "injectedExact": 20.99999999999872,
+          "injectedRequantized": 1.8453688772642423,
+          "quantizationActualBound": 33.434673693419974
+        },
+        {
+          "start": 14400,
+          "contrast": 14.67776308717049,
+          "quantizationBound": 126.33265121976856,
+          "injectedExact": 20.999999999998806,
+          "injectedRequantized": 1.0050491320849826,
+          "quantizationActualBound": 32.25228930870858
+        },
+        {
+          "start": 18000,
+          "contrast": 15.309752686831587,
+          "quantizationBound": 125.65012353668214,
+          "injectedExact": 21.00000000000042,
+          "injectedRequantized": 0.3016054770651948,
+          "quantizationActualBound": 31.508349860557217
+        },
+        {
+          "start": 21600,
+          "contrast": 11.697742351468076,
+          "quantizationBound": 125.06899825924307,
+          "injectedExact": 20.999999999998533,
+          "injectedRequantized": 0.4348437125336826,
+          "quantizationActualBound": 31.774580944662198
+        }
+      ]
+    },
+    {
+      "D": 900,
+      "order": "ABBA",
+      "method": "endpoint",
+      "count": 7,
+      "medianAbs": 21.911265359846766,
+      "maxAbs": 447.3856807471825,
+      "above21": 6,
+      "maxQuantizationBound": 66.0588817403576,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 447.3856807471825,
+          "quantizationBound": 66.0588817403576,
+          "injectedExact": 20.99999999999841,
+          "injectedRequantized": 21.787028331325246,
+          "quantizationActualBound": 42.78702920786149
+        },
+        {
+          "start": 3600,
+          "contrast": 21.911265359846766,
+          "quantizationBound": 64.97802085705447,
+          "injectedExact": 21.000000000001705,
+          "injectedRequantized": 21.53027183480401,
+          "quantizationActualBound": 42.53027186942807
+        },
+        {
+          "start": 7200,
+          "contrast": 42.96115375847182,
+          "quantizationBound": 64.30299980270712,
+          "injectedExact": 20.99999999999983,
+          "injectedRequantized": 21.331492667964994,
+          "quantizationActualBound": 42.33149272843995
+        },
+        {
+          "start": 10800,
+          "contrast": -42.522183857729544,
+          "quantizationBound": 63.78948679541765,
+          "injectedExact": 20.999999999999943,
+          "injectedRequantized": 21.182408190111346,
+          "quantizationActualBound": 42.18240825565481
+        },
+        {
+          "start": 14400,
+          "contrast": 21.12443129345195,
+          "quantizationBound": 63.37950484662805,
+          "injectedExact": 20.999999999999375,
+          "injectedRequantized": 21.05817123837261,
+          "quantizationActualBound": 42.058171210419474
+        },
+        {
+          "start": 18000,
+          "contrast": -21.00847921694094,
+          "quantizationBound": 63.03164022057785,
+          "injectedExact": 20.99999999999841,
+          "injectedRequantized": -21.00019396926757,
+          "quantizationActualBound": 42.00019396926592
+        },
+        {
+          "start": 21600,
+          "contrast": -20.958780232058473,
+          "quantizationBound": 62.741755872405534,
+          "injectedExact": 21.000000000001222,
+          "injectedRequantized": 20.95878253430533,
+          "quantizationActualBound": 41.7769572667486
+        }
+      ]
+    },
+    {
+      "D": 900,
+      "order": "ABBA",
+      "method": "OLS",
+      "count": 7,
+      "medianAbs": 5.64718085666458,
+      "maxAbs": 210.41868372096403,
+      "above21": 1,
+      "maxQuantizationBound": 131.67900163842125,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 210.41868372096403,
+          "quantizationBound": 131.67900163842125,
+          "injectedExact": 21.00000000000037,
+          "injectedRequantized": 5.212088965561975,
+          "quantizationActualBound": 96.6428526470249
+        },
+        {
+          "start": 3600,
+          "contrast": 7.0476965871130375,
+          "quantizationBound": 129.66659107365112,
+          "injectedExact": 20.999999999999634,
+          "injectedRequantized": 3.431824872911582,
+          "quantizationActualBound": 95.87563064088133
+        },
+        {
+          "start": 7200,
+          "contrast": 4.55157245973587,
+          "quantizationBound": 128.3181716478691,
+          "injectedExact": 20.999999999997844,
+          "injectedRequantized": 2.3281302625702365,
+          "quantizationActualBound": 95.30125378291513
+        },
+        {
+          "start": 10800,
+          "contrast": -10.318595156494519,
+          "quantizationBound": 127.28861352675835,
+          "injectedExact": 20.99999999999973,
+          "injectedRequantized": 1.363417524365925,
+          "quantizationActualBound": 94.8468265762796
+        },
+        {
+          "start": 14400,
+          "contrast": 0.10103600819181935,
+          "quantizationBound": 126.47305381745849,
+          "injectedExact": 21.000000000000252,
+          "injectedRequantized": 0.6690867634080306,
+          "quantizationActualBound": 94.47415981387707
+        },
+        {
+          "start": 18000,
+          "contrast": 0.846959241648177,
+          "quantizationBound": 125.78975567294667,
+          "injectedExact": 21.000000000000803,
+          "injectedRequantized": -26.921305803561708,
+          "quantizationActualBound": 94.12982244597374
+        },
+        {
+          "start": 21600,
+          "contrast": -5.64718085666458,
+          "quantizationBound": 125.20797000107845,
+          "injectedExact": 21.00000000000131,
+          "injectedRequantized": 0.4416225385569543,
+          "quantizationActualBound": 93.33810867508674
+        }
+      ]
+    },
+    {
+      "D": 1800,
+      "order": "AABB",
+      "method": "endpoint",
+      "count": 3,
+      "medianAbs": 65.87045679933061,
+      "maxAbs": 459.44290203648075,
+      "above21": 3,
+      "maxQuantizationBound": 21.878135438342312,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 459.44290203648075,
+          "quantizationBound": 21.878135438342312,
+          "injectedExact": 21.00000000000091,
+          "injectedRequantized": 22.03964327849144,
+          "quantizationActualBound": 2.0919040270356755
+        },
+        {
+          "start": 7200,
+          "contrast": 65.87045679933061,
+          "quantizationBound": 21.350128195088534,
+          "injectedExact": 20.99999999999949,
+          "injectedRequantized": 21.47643580925501,
+          "quantizationActualBound": 0.8329698359362541
+        },
+        {
+          "start": 14400,
+          "contrast": 21.87813690258804,
+          "quantizationBound": 21.068524352839315,
+          "injectedExact": 20.999999999999375,
+          "injectedRequantized": 21.16170207288036,
+          "quantizationActualBound": 0.16170207288098676
+        }
+      ]
+    },
+    {
+      "D": 1800,
+      "order": "AABB",
+      "method": "OLS",
+      "count": 3,
+      "medianAbs": 57.49043308773978,
+      "maxAbs": 284.0166058493472,
+      "above21": 3,
+      "maxQuantizationBound": 65.37668038798,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 284.0166058493472,
+          "quantizationBound": 65.37668038798,
+          "injectedExact": 21.000000000004263,
+          "injectedRequantized": 32.72730888675278,
+          "quantizationActualBound": 15.760158451303868
+        },
+        {
+          "start": 7200,
+          "contrast": 57.49043308773978,
+          "quantizationBound": 63.93760600514376,
+          "injectedExact": 20.999999999999964,
+          "injectedRequantized": 32.12028387101831,
+          "quantizationActualBound": 12.554913964506287
+        },
+        {
+          "start": 14400,
+          "contrast": 26.02540815498623,
+          "quantizationBound": 63.10092141343501,
+          "injectedExact": 20.999999999999865,
+          "injectedRequantized": 31.69680400014999,
+          "quantizationActualBound": 10.755857325436423
+        }
+      ]
+    },
+    {
+      "D": 1800,
+      "order": "ABBA",
+      "method": "endpoint",
+      "count": 3,
+      "medianAbs": 21.69177966305574,
+      "maxAbs": 280.3262797651437,
+      "above21": 2,
+      "maxQuantizationBound": 32.795461416443544,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 280.3262797651437,
+          "quantizationBound": 32.795461416443544,
+          "injectedExact": 21.000000000000227,
+          "injectedRequantized": 21.84914653535634,
+          "quantizationActualBound": 2.1415983127615683
+        },
+        {
+          "start": 7200,
+          "contrast": 21.69177966305574,
+          "quantizationBound": 32.027262893695614,
+          "injectedExact": 21.000000000000398,
+          "injectedRequantized": 21.343916320725157,
+          "quantizationActualBound": 0.8578171749829692
+        },
+        {
+          "start": 14400,
+          "contrast": 0.11595325428913839,
+          "quantizationBound": 31.600715646921937,
+          "injectedExact": 20.999999999999716,
+          "injectedRequantized": 21.062312243931615,
+          "quantizationActualBound": 0.16998484828872737
+        }
+      ]
+    },
+    {
+      "D": 1800,
+      "order": "ABBA",
+      "method": "OLS",
+      "count": 3,
+      "medianAbs": 5.1027171292273765,
+      "maxAbs": 124.96840421119963,
+      "above21": 1,
+      "maxQuantizationBound": 65.41301090206487,
+      "groups": [
+        {
+          "start": 0,
+          "contrast": 124.96840421119963,
+          "quantizationBound": 65.41301090206487,
+          "injectedExact": 20.99999999999899,
+          "injectedRequantized": 32.58710671263371,
+          "quantizationActualBound": 14.029035504478555
+        },
+        {
+          "start": 7200,
+          "contrast": 5.1027171292273765,
+          "quantizationBound": 63.97313721359103,
+          "injectedExact": 21.00000000000111,
+          "injectedRequantized": 31.980826496073792,
+          "quantizationActualBound": 11.934400326690533
+        },
+        {
+          "start": 14400,
+          "contrast": 2.065524222444158,
+          "quantizationBound": 63.13597028207169,
+          "injectedExact": 20.99999999999902,
+          "injectedRequantized": 31.575646308307856,
+          "quantizationActualBound": 10.701057194175474
+        }
+      ]
+    }
+  ],
+  "maxInjectionError": 7.617018127348274e-12,
+  "maxLinearError": 6.505240790488642e-12,
+  "maxQuantError": 47.92130580356251,
+  "runtime": "ECMAScript isolate; version unavailable"
+}
