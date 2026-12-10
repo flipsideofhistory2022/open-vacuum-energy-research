@@ -1,0 +1,11 @@
+I_spin=0.00500000000 kg m2 I_trans=0.00333333333 kg m2 spin E=2741.556778080 J (0.761543549 Wh) L=5.235987756 N m s; 1W initial shaft torque=9.549296586e-4 N m
+vertical axis latitude=0 deg: Earth projection=0.000000000 deg/h; transverse support torque=3.818142486e-4 Nm; signed axial frame speed offset=0.000000000e+0 RPM; kinetic cross term=0.000000000e+0 J; axial support power=0
+vertical axis latitude=45 deg: Earth projection=10.635640384 deg/h; transverse support torque=2.699834487e-4 Nm; signed axial frame speed offset=4.923907585e-4 RPM; kinetic cross term=2.699834443e-4 J; axial support power=0
+vertical axis latitude=64.15 deg: Earth projection=13.536036935 deg/h; transverse support torque=1.664773577e-4 Nm; signed axial frame speed offset=6.266683766e-4 RPM; kinetic cross term=3.436093871e-4 J; axial support power=0
+vertical axis latitude=90 deg: Earth projection=15.041066876 deg/h; transverse support torque=2.337938041e-20 Nm; signed axial frame speed offset=6.963456887e-4 RPM; kinetic cross term=3.818142486e-4 J; axial support power=0
+gravity-gradient max reorientation torque=3.853496503e-9 Nm; max orientation potential difference same number in J; axial spin torque=0 for axisymmetric rotor
+static 65uT field and assumed dipole 10Am2: max dipole torque=6.500000000e-4 Nm; maximum single orientation energy drop=1.300000000e-3 J; closed cycle work=0
+hypothetical uniform B(t) sinusoid amplitude=100.0 nT period=86400s external variation upper bound=46.296296296 pW (not attained output)
+hypothetical uniform B(t) sinusoid amplitude=1000.0 nT period=3600s external variation upper bound=11111.111111111 pW (not attained output)
+hypothetical uniform B(t) sinusoid amplitude=1000.0 nT period=60s external variation upper bound=666666.666666667 pW (not attained output)
+PASS 2000 periodic static torque null and partial-work quadratures; max full-turn residual=1.368805e-18 J
