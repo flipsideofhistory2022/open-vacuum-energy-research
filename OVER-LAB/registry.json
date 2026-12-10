@@ -59,7 +59,7 @@
       "id": "MAXWELL-003",
       "objective": "Channel-resolved finite-time entropy and marked transport trajectories",
       "local_status": "not_run",
-      "github_actions_status": "queued",
+      "github_actions_status": "success",
       "github_run_id": 48642943661,
       "github_run_commit": "547ec78ed9348f32779f338330ee45a678a35a06",
       "independent_verification": "pending_Codex_II",
@@ -75,7 +75,18 @@
           "cause": "ZeroDivisionError at stall efficiency; roundoff in output sign with exactly zero aggregate photon heat; corrected with resolved positive-power and input thresholds",
           "correction_commit": "016bb3c6ee0a7ce8594edb8f0808d0f0f10cd722"
         }
-      ]
+      ],
+      "github_job_id": 149497173932,
+      "github_workflow_id": 448835337,
+      "github_run_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48642943661",
+      "github_actions_result": "results/MAXWELL-003-actions.json",
+      "github_python": "3.12.3",
+      "github_elapsed_s": 0.8106105049999996,
+      "github_artifact_id": 16453139175,
+      "github_artifact_digest": "sha256:bb57fd593c5587a3a7e564f8587035b6a47e812844f51ee1e8b19c91cee4b1bf",
+      "github_artifact_expiry": "2026-12-17T20:42:14Z",
+      "github_output_verification": "PASS: completed job, parsed stdout, downloaded ZIP inspected in local container; digest, run ID, commit, source hashes, status and 48 transient cases confirmed. Local simulation not executed. 32 marked trajectories and 557384 events; MAXWELL-001/002 regression steps passed.",
+      "result_publication_commit": "748a8ab4613bce1078d0cd58c3d9747c2e2ada3a"
     }
   ]
 }
