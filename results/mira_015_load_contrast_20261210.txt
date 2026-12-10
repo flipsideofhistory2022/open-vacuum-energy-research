@@ -1,0 +1,4 @@
+load contrast: 1.85791 to 2.23729 uV
+guaranteed separation requires difference error < 0.92896 uV
+separate 2 uV caps: null [-4,4], source [-2.14209,6.23729] uV
+load-line, equal-load, common-offset, overlap and two-dwell energy checks passed
