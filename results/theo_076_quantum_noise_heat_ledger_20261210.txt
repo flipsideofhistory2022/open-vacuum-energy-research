@@ -1,0 +1,10 @@
+Two-terminal coherent heat-engine illustrative Th=350 K Tc=300 K V=0.01 V, Carnot=0.1428571428571429
+F=0.5: efficiency upper 1.6877862%, heat lower 59.2492096 pW, one-sided current noise amplitude 4.0027199 fA/sqrtHz, sigma lower 2.488057600e-14 W/K
+F=1: efficiency upper 2.5707352%, heat lower 38.8993777 pW, one-sided current noise amplitude 5.6607007 fA/sqrtHz, sigma lower 1.519017986e-14 W/K
+F=5: efficiency upper 7.0466446%, heat lower 14.1911514 pW, one-sided current noise amplitude 12.6577116 fA/sqrtHz, sigma lower 3.424357794e-15 W/K
+F=10: efficiency upper 9.4221625%, heat lower 10.6132748 pW, one-sided current noise amplitude 17.9007074 fA/sqrtHz, sigma lower 1.720607058e-15 W/K
+F=50: efficiency upper 12.9469820%, heat lower 7.7238077 pW, one-sided current noise amplitude 40.0271987 fA/sqrtHz, sigma lower 3.446703551e-16 W/K
+10meV band 75-85meV, tau=1: P=12.5634664 pW Qh=101.2500799 pW eta=12.4083521% F=37.1657179 eta noise cap=12.5412219%; doubled-grid power change 2.1906e-9 pW
+10meV band 75-85meV, tau=0.5: P=6.2817332 pW Qh=50.6250399 pW eta=12.4083521% F=37.1674081 eta noise cap=12.5412915%; doubled-grid power change 1.0953e-9 pW
+10meV band 75-85meV, tau=0.1: P=1.2563466 pW Qh=10.1250080 pW eta=12.4083521% F=37.1687602 eta noise cap=12.5413472%; doubled-grid power change 2.1907e-10 pW
+PASS 2000 deterministic coherent-band transport checks plus three doubled-grid comparisons
