@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "dT_K": 16,
+      "reported_Q_mC_cm2": 2.7,
+      "reported_E_uJ_cm2": 0.36,
+      "conditional_zero_start_linear_C_energy_uJ_cm2": 14.580000000000002,
+      "conditional_E_ratio": 0.024691358024691357,
+      "conditional_C_implied_F_cm2": 10.125,
+      "conditional_endpoint_mV": 10.8,
+      "reported_E_over_Q_mV": 0.1333333333333333
+    },
+    {
+      "dT_K": 46,
+      "reported_Q_mC_cm2": 8.7,
+      "reported_E_uJ_cm2": 216.72,
+      "conditional_zero_start_linear_C_energy_uJ_cm2": 151.37999999999997,
+      "conditional_E_ratio": 1.4316290130796672,
+      "conditional_C_implied_F_cm2": 0.17462624584717606,
+      "conditional_endpoint_mV": 34.8,
+      "reported_E_over_Q_mV": 24.910344827586208
+    }
+  ],
+  "conditional_Fig6_alpha": 0.8,
+  "conditional_Fig6_Eload_over_Eproxy": 1.25,
+  "identity_max_abs_error_J": 6.591949208711867e-17,
+  "comparator_energy_ratio": 276.9230769230769,
+  "thermopower_ratio": 6.421052631578947,
+  "thermopower_squared_ratio": 41.22991689750692,
+  "illustrative_Carnot_percent": 1.4390842191332789,
+  "reported_6p48_to_Carnot_ratio": 4.502863636363636,
+  "if_6p48_percent_of_Carnot_absolute_percent": 0.09325265739983647,
+  "conditional_Carnot_required_hot_heat_mJ_cm2_for_216p72uJ_at_46K_Tc294p15": 1.6025501739130434,
+  "reported_charge_recovery_46K": 0.7131147540983607
+}
