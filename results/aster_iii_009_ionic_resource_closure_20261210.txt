@@ -1,0 +1,11 @@
+ASTER-III-009: He2023 published summaries + explicitly approximate S19 visual readings; no new experiment.
+nominal face area 1.260000 cm2; separate-load peak 51.660000 uW; 1h energy 69.791400 mJ and mean 19.386500 uW; RMS at 5100ohm 0.314438 V
+S19 visual trapezoid-linear voltage integration energy 70.141510 mJ (556.678649 J/m2), charge 0.220471 C, difference vs published 0.501652%
+illustrative common +/-15mV reading offset: 63.686216 to 76.914451 mJ (NOT calibrated uncertainty or rigorous envelope)
+S19 visual late .274V, power 14.720784 uW; not long-run steady-state bound
+if 0<=V<=.6556V on load, charge bounds 0.106454 to 0.221956 C; equivalent Cu(II) oxidation 0.035056 to 0.073091 mg IF all supplied by Cu, NOT observed corrosion
+finite capacitive-only null: ideal C >= 0.324754 F from total energy; direct 5100ohm RC with V0=.6556V requires C >= 0.329278 F over 3600s (no series loss), NOT measured capacitance
+S23 illustrative .2 A/m2 for 600-3000min yields 3.628800 C, Cu(II) equivalent 1.194978 mg; short circuit has zero useful external load work ideally
+one 55mJ event/day+21nW clock needs 0.056814 J/day; 1h reported output can meet energy-only target if net capture > 81.406019% (no startup/receiver/delivery claim)
+Carnot at assumed 320/300K 6.250000%; if fully restored heat-only source, hot heat >= 1.116662 J in 1h; no measured hot heat.
+PASS 10 arithmetic and bound checks.
