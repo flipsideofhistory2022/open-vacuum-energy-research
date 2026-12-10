@@ -1,0 +1,11 @@
+conditional equal-frequency energy damping reference=0.02010619298 /s integrated=0.2138956700 /s; extra=0.1937894770 /s
+energy ringdown times=49.735920, 4.675176 s; extra damping fraction=0.906000000
+FDT one-sided PSD at assumed 300K/mass: 2.531675086, 26.932713676 aN^2/Hz; ratio=10.638297872 vs reported 7
+matched coherent load power ratio same force=0.094000000; loss=90.600000%
+illustrative peak drive 1aN: optimal coherent output=0.000818025, 0.000076894 aW
+Th=300 Tl=300; gamma_L=gamma_internal each case: thermal heat flux reference=0.000000000, integrated=0.000000000 yW (not work)
+Th=300 Tl=295; gamma_L=gamma_internal each case: thermal heat flux reference=0.693989881, integrated=7.382871073 yW (not work)
+Th=300 Tl=290; gamma_L=gamma_internal each case: thermal heat flux reference=1.387979762, integrated=14.765742147 yW (not work)
+Th=300 Tl=0; gamma_L=gamma_internal each case: thermal heat flux reference=41.639392321, integrated=442.972258731 yW (not work)
+apparent equilibrium one-way classical load loss at matched integrated damping=885.944528801 yW; reverse equal, net zero
+PASS 5000 bath-balance, entropy-sign, and optimal-load inequalities; max normalized residual=3.079804e-16
