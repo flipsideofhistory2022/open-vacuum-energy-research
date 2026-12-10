@@ -1,0 +1,21 @@
+{
+  "device_area_cm2": 0.2,
+  "reported_dc_density_derived_device_uW": 0.25000000000000006,
+  "conditional_dc_to_peak_ac_ratio": 0.31250000000000006,
+  "conditional_2V_dc_current_nA": 125.00000000000001,
+  "conditional_2V_dc_load_Mohm": 15.999999999999998,
+  "conditional_day_DC_mJ": 21.600000000000005,
+  "conditional_3day_DC_mJ": 64.80000000000001,
+  "conditional_AC_to_model_heat_fraction_7mm": 0.000004444444444444444,
+  "conditional_AC_to_model_heat_fraction_3mm": 7.499999999999999e-7,
+  "conditional_AC_heat_ratio_gain_7mm_vs_3mm": 5.9259259259259265,
+  "conditional_DC_to_model_heat_fraction_7mm": 0.0000013888888888888892,
+  "illustrative_Carnot_at_100C_22C": 0.20903122068873103,
+  "conditional_DC_fraction_of_Carnot": 0.000006644408831908835,
+  "temperature_operation_width_K": {
+    "three_mm": 105,
+    "five_mm": 85,
+    "seven_mm": 55
+  },
+  "prior_9mW_at_1p4Lmin_ideal_total_flow_pressure_budget_Pa": 385.7142857142857
+}
