@@ -1,0 +1,12 @@
+config2 inferred current A=3.304 affine terminal W=3.0127193600000006 inferred voltage V=0.9118400000000002
+config3 conditional half-OCV terminal W=3.22396, difference_W=0.2112406399999993, relative_percent=7.011626864574572
+config3 current sum A=3.572, weighted voltage at half OCV=0.9025643896976483, weighted voltage for .56W gain=1.0002013885778278
+table A2 vs B1 OCV 2.5M .5cm/s: 1.40 vs 1.44 V; fixed .35ohm affine peaks=1.4,1.481142857142857
+{"load_over_internal":0.001,"physical_normalized":0.0009980029960049944,"printed_normalized":0.9990009990009991,"factor":1001}
+{"load_over_internal":0.01,"physical_normalized":0.009802960494069209,"printed_normalized":0.9900990099009901,"factor":101}
+{"load_over_internal":0.1,"physical_normalized":0.08264462809917354,"printed_normalized":0.9090909090909091,"factor":11}
+{"load_over_internal":0.5,"physical_normalized":0.2222222222222222,"printed_normalized":0.6666666666666666,"factor":3}
+{"load_over_internal":1,"physical_normalized":0.25,"printed_normalized":0.5,"factor":2}
+{"load_over_internal":2,"physical_normalized":0.2222222222222222,"printed_normalized":0.3333333333333333,"factor":1.5}
+{"load_over_internal":10,"physical_normalized":0.08264462809917356,"printed_normalized":0.09090909090909091,"factor":1.1}
+10000 seeded resistor-power, printed-form ratio and maximum checks passed.
