@@ -1,0 +1,4 @@
+fast: output/input=81.954887%, difference=48 uW; conditional daily energy=18.835200 J, event demand=17.880000 J, residual=0.955200 J, other average load ceiling=11.055556 uW; floor event bound=12
+slow: output/input=91.954023%, difference=7 uW; conditional daily energy=6.912000 J, event demand=5.960000 J, residual=0.952000 J, other average load ceiling=11.018519 uW; floor event bound=4
+mean input ratio=3.057471264367816; output ratio=2.725; extra capture=179 uW, extra input-output difference=41 uW, output difference=138 uW
+Three arithmetic ledger checks passed; daily extrapolation conditional, no daily service observed.
