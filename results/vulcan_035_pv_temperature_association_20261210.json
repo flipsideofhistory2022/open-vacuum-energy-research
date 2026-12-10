@@ -1,0 +1,131 @@
+{
+  "rawRows": 4065,
+  "raw": {
+    "n": 4065,
+    "tempMin": 0,
+    "tempMax": 45,
+    "meanPowerW": 2.4296457564575706,
+    "tempSlopeWperK": 0.2716760136688586,
+    "xx": 536391.7407134089,
+    "xy": 145724.76988191894
+  },
+  "daylightSubset": {
+    "n": 1220,
+    "tempMin": 0,
+    "tempMax": 45,
+    "meanPowerW": 7.324663934426231,
+    "tempSlopeWperK": 0.18896336517019233,
+    "xx": 45020.84918032779,
+    "xy": 8507.291163934433
+  },
+  "bands": [
+    {
+      "lo": 10000,
+      "hi": 20000,
+      "n": 341,
+      "tempMin": 13,
+      "tempMax": 39,
+      "meanPowerW": 5.046832844574779,
+      "tempSlopeWperK": 0.04360175456622228,
+      "xx": 8790.803519061574,
+      "xy": 383.2944574780058
+    },
+    {
+      "lo": 20000,
+      "hi": 30000,
+      "n": 435,
+      "tempMin": 0,
+      "tempMax": 45,
+      "meanPowerW": 7.511747126436785,
+      "tempSlopeWperK": 0.011628935485866276,
+      "xx": 8250.744827586204,
+      "xy": 95.94737931034484
+    },
+    {
+      "lo": 30000,
+      "hi": 40000,
+      "n": 327,
+      "tempMin": 26,
+      "tempMax": 44,
+      "meanPowerW": 8.735045871559633,
+      "tempSlopeWperK": -0.015504931605533586,
+      "xx": 3548.850152905202,
+      "xy": -55.024678899082566
+    },
+    {
+      "lo": 40000,
+      "hi": 50000,
+      "n": 111,
+      "tempMin": 28,
+      "tempMax": 45,
+      "meanPowerW": 9.245315315315315,
+      "tempSlopeWperK": -0.06024160441483273,
+      "xx": 803.1891891891894,
+      "xy": -48.38540540540539
+    },
+    {
+      "lo": 50000,
+      "hi": 60000,
+      "n": 6,
+      "tempMin": 29,
+      "tempMax": 33,
+      "meanPowerW": 10.82,
+      "tempSlopeWperK": -0.12830769230769232,
+      "xx": 10.833333333333334,
+      "xy": -1.3900000000000001
+    },
+    {
+      "lo": 60000,
+      "hi": 70000
+    },
+    {
+      "lo": 70000,
+      "hi": 80000
+    }
+  ],
+  "within": [
+    {
+      "width": 10000,
+      "byDay": false,
+      "groups": 5,
+      "rows": 1220,
+      "slopeWperK": 0.017493664140584852
+    },
+    {
+      "width": 10000,
+      "byDay": true,
+      "groups": 57,
+      "rows": 1219,
+      "slopeWperK": 0.03278195083014413
+    },
+    {
+      "width": 5000,
+      "byDay": false,
+      "groups": 9,
+      "rows": 1219,
+      "slopeWperK": -0.009109977817519812
+    },
+    {
+      "width": 5000,
+      "byDay": true,
+      "groups": 99,
+      "rows": 1217,
+      "slopeWperK": -0.005086861835644634
+    },
+    {
+      "width": 2000,
+      "byDay": false,
+      "groups": 21,
+      "rows": 1219,
+      "slopeWperK": -0.025178610341059043
+    },
+    {
+      "width": 2000,
+      "byDay": true,
+      "groups": 212,
+      "rows": 1195,
+      "slopeWperK": -0.027079972933283757
+    }
+  ],
+  "limits": "Structure temperature; lux not irradiance; observational conditional associations; serially correlated rows; no uncertainty or causal coefficient."
+}
