@@ -1,0 +1,4 @@
+// Sampedro et al. 2024 and 2026, institutional abstracts only.
+// Cross-study transfer of membrane area and pressure interpretation explicitly conditional.
+function calc(){const A=20.125,Q=.5,qs=Q/3600,peak24=.95*A,peak26=.88*A,dp=50000;const scenarios=[1,2].map(n=>({interpretation:n===1?"sum of feed pressure drops":"each of two feed pressure drops",hydraulicW:n*dp*qs,remainingAt75pct_W:peak26-n*dp*qs/.75,minPumpEfficiency:n*dp*qs/peak26}));return {peak24W:peak24,conditional24YieldWhPerDiluteM3:peak24/Q,conditional24YieldWhPerCombinedM3:peak24/(2*Q),conditional26PeakW:peak26,conditional26WhPerDiluteM3:peak26/Q,conditional26WhPerCombinedM3:peak26/(2*Q),scenarios,maxSumPressurePaAt75pct:peak26*.75/qs,tertiaryComparator:[140,308].map(uf=>({UF_projected_Wh_m3:uf,optimisticOffsetFraction:38.2/uf,residualBeforeREDAux_Wh_m3:uf-38.2})),projectPartnerYield_Wh_m3:44,partnerYieldDenominatorUnspecified:true}}
+console.log(JSON.stringify(calc(),null,2));
