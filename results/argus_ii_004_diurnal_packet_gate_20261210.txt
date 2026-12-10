@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "V": 16.55,
+      "stored_mJ": 150.64637500000003,
+      "usable_mJ": 148.61885500000002,
+      "usable_mC": 16.093000000000004,
+      "conditional_packets": 3,
+      "remaining_after_three_mC": 3.0130000000000017,
+      "conditional_daily_extra_input_drain_nA": 34.872685185185205,
+      "conditional_daily_mean_uW": 1.743592303240741
+    },
+    {
+      "V": 15.6,
+      "stored_mJ": 133.848,
+      "usable_mJ": 131.82048000000003,
+      "usable_mC": 15.048,
+      "conditional_packets": 3,
+      "remaining_after_three_mC": 1.9679999999999993,
+      "conditional_daily_extra_input_drain_nA": 22.777777777777768,
+      "conditional_daily_mean_uW": 1.549166666666667
+    }
+  ],
+  "outdoor_lab_energy_ratio": 0.8884913427223191,
+  "charge_mC_at_27p6mA_100ms": 2.7600000000000002,
+  "ms_for_4p36mC_at_27p6mA": 157.97101449275362,
+  "output_mJ_if_4p36mC_at_3p3V": 14.388
+}
