@@ -1,0 +1,26 @@
+{
+  "zhao_peak_W_m2": 3.6999999999999997,
+  "zhao_reported_current_density_A_m2": 11.999999999999998,
+  "zhao_voltage_times_current_density_W_m2": 8.999999999999998,
+  "conditional_endpoint_fill_factor": 0.41111111111111115,
+  "peak_to_1000W_m2_irradiance_ratio": 0.0036999999999999997,
+  "fang_ambient_reported_W_m2": 0.02,
+  "fang_illuminated_if_mW_m2": 0.05,
+  "fang_illuminated_if_mW_cm2": 500,
+  "unit_ambiguity_factor": 10000,
+  "conditional_evaporation_kg_m2_h": [
+    0.4437551020408163,
+    0.5995102040816327
+  ],
+  "conditional_400min_water_kg_m2": [
+    2.9583673469387755,
+    3.996734693877551
+  ],
+  "reference_cooling_water_kg_m2_h": 0.433469387755102,
+  "illustrative_baseline_PV_W_m2": 200,
+  "illustrative_gain_lab_W_m2": 30,
+  "illustrative_gain_field_W_m2": 10,
+  "illustrative_lab_gain_to_MHD_if_low_units_equal_areas": 600,
+  "illustrative_field_gain_to_MHD_if_low_units_equal_areas": 200,
+  "conditional_peak_area_m2_per_W": 0.2702702702702703
+}
