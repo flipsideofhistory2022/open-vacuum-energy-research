@@ -1,0 +1,7 @@
+Five-hour service ceiling: 48.967%
+Duration implied by exactly 53%: 4.6195 h
+Rounding 53% to nearest percent implies 274.58 to 279.81 min
+Illustrative concentrated schedule: 15/31 ten-minute bins served
+Illustrative distributed schedule: 31/31 ten-minute bins served
+Measured-profile reconstruction: 77.07 uJ active, 88.70 uJ asleep per enabled second
+Nominal 8814 active bursts alone: 0.6793 J
