@@ -1,0 +1,16 @@
+VULCAN-021 | conditional diffusion-only acceptance; no same-cell measurements
+Qref C 0.414; area cm2 1; nominal thickness cm 0.0127; concentration difference mol/cm3 0.0003
+1% of ONE reference leg, maximum one-electron equivalent transfer nmol 42.908076
+exposure | allowable P cm2/s | ratio of published alkaline assay floor (3e-13) to allowable P
+2 h | 2.52283597e-10 | 0.001189
+30 d | 7.00787770e-13 | 0.428090
+365 d | 5.75989948e-14 | 5.208424
+receiver volume mL | concentration corresponding to entire 1% allowance uM | 1uM detection floor nmol
+0.100000 | 429.080764 | 0.100000
+1.000000 | 42.908076 | 1.000000
+10.000000 | 4.290808 | 10.000000
+100.000000 | 0.429081 | 100.000000
+at 1 uM detection floor, maximum receiver volume mL for detecting full allowance 42.908076
+T-CEM after/before conductivity ratio in reported 1mM NaCl 0.647572; not TREC conductivity
+T-CEM reported effective diffusion coefficient converted dm2/s to cm2/s 3.050000e-10
+PASS 1000 dimensional inversion checks; not empirical validation.
