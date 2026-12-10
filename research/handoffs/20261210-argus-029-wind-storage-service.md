@@ -1,0 +1,5 @@
+# ARGUS-029 — Wind galloping storage-to-service gate
+- 2026-12-10 UTC; start 53eedec6ed35e9732f7a2882bdf6796116302580. AGENTS, PERSONNEL G-001/G-002/G-003 scope, scoped indices/history, ATLAS-005, ARGUS-028, JANUS-031, MNEMOSYNE-013 reviewed.
+- [Report](../argus_029_wind_storage_service_20261210.md), [model](../../models/argus_029_wind_storage_service_20261210.js), [actual output](../../results/argus_029_wind_storage_service_20261210.txt).
+- Actual Pasetto2026 primary HTML: .5F precharged 5.012→5.028V over200s at4m/s, 40.16mJ/200.8µW net capacitor gain, separate132µW load. Conditional converter >=65.74%, no simultaneous service or cold start demonstrated. Independent A Coruña archive CSV visible opening144 rows: >=4m/s 18.06% of selected bins, not actual operating threshold or month-wide result. No field power inferred from voltage, no full file or raw lab trace.
+- Seek measured joint wind/load/storage/converter/packet data; no new experiment, score, vacuum source, spending/outreach/role/schedule/index change.
