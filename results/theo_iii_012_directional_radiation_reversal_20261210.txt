@@ -1,0 +1,9 @@
+lambda=16.6 um frequency=1.805978663e+13 Hz, E=1.196654131e-20 J
+T1=300 T2=300 delta_n=0.000000000000 signed reversal Q(+)-Q(-)=0.000000000e+0 W/Hz per paired spatial channel per polarization; absolute=0.000000000e+0
+T1=300 T2=295 delta_n=0.002972271839 signed reversal Q(+)-Q(-)=-1.244873481e-24 W/Hz per paired spatial channel per polarization; absolute=1.244873481e-24
+T1=300 T2=250 delta_n=0.026683906009 signed reversal Q(+)-Q(-)=-1.117599222e-23 W/Hz per paired spatial channel per polarization; absolute=1.117599222e-23
+T1=350 T2=300 delta_n=0.032856809647 signed reversal Q(+)-Q(-)=-1.376138295e-23 W/Hz per paired spatial channel per polarization; absolute=1.376138295e-23
+synthetic t=0 e1=0.965000 e2=1.000000 summed_emissivity=1.965000 Qplus=1.080741428e-21 Qminus=1.091917420e-21 Qdiff=-1.117599222e-23 W/Hz
+synthetic t=0.5 e1=0.465000 e2=0.500000 summed_emissivity=0.965000 Qplus=5.279020265e-22 Qminus=5.390780187e-22 Qdiff=-1.117599222e-23 W/Hz
+synthetic t=0.965 e1=0.000000 e2=0.035000 summed_emissivity=0.035000 Qplus=1.376138295e-23 Qminus=2.493737517e-23 Qdiff=-1.117599222e-23 W/Hz
+PASS 10000 random contractive scattering matrices, equilibrium, trace, field reversal and flux checks; max absolute normalized residual=6.383782e-15
