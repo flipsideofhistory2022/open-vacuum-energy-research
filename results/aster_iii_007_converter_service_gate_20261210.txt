@@ -1,0 +1,12 @@
+ASTER-III-007: Ali2023 measured-summary consistency and matched-service gates; no simulated efficiency transfer claimed.
+Fig19 source available 2.450000 mW, reported EE implies 2.050650 mW; 4.7kohm would require 3.104522 V. Table2 nominal 1.4V at same R would imply 0.417021 mW; condition identity unresolved.
+Fig18 peak point input 1.245634 mW; loss 0.175634 mW; peak conversion vs peak EE are separate conditions.
+Previous .84mW bus; candidate 1.07mW point: downstream fractional efficiency must exceed 78.504673% if input availability same and no other differential costs.
+At largest reported Fig18 output 1.28mW: downstream efficiency threshold 65.625000%; this is a reported sweep endpoint, not device rated maximum.
+At 85.9% assumed conversion of 11.2mW (unsupported extrapolation) predicted 9.620800 mW, 7.516250x Fig18 upper sweep endpoint; not a justified replacement forecast.
+At .8 illustrative post-regulator efficiency: useful 1.07mW point 0.856000 mW; incremental allowance 16.000000 uW; 1.28mW point 1.024000 mW; allowance 184.000000 uW.
+At peak point .8 assumed post-regulator, ideal wall-clock .16J events/hr 19.260000 vs old 18.900000 (prior application estimate, no measured service).
+Liu Table4 separate 9.9K affine proxy Rs 7.934914 ohm, available 19.663100 mW. Ali Fig19 Rs 8 ohm closely matches ONLY that separate sweep.
+If fixed source resistance and Voc proportional to deltaT: at 5.7K Voc 0.454848 V, MPP 6.518254 mW vs reported 11.2mW in distinct apparatus. Proxy fails to explain row; do not infer actual impedance or assert contradiction between different apparatus states.
+Fixed-source ideal matching: fraction =4r/(1+r)^2; source resistor 8ohm and 2.5ohm input illustrative fraction 0.725624. Source/loading/thermal changes not measured.
+PASS 2006 identity, reciprocity and bound checks.
