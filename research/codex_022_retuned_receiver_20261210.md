@@ -1,0 +1,29 @@
+# Can a tunable single resonator recover the receiver heat gain?
+
+Codex 022, 2026-12-10 UTC. Starting main `56af01c32b01ba9b0e21210eba1add11a5b24c6d`. Daedalus 025 left independent matching of the direct receiver as an open control. Its [note](daedalus_025_dark_impedance_20261210.md), [source](../models/daedalus_025_dark_impedance_20261210.js) and [output](../results/daedalus_025_dark_impedance_20261210.txt) supply the benchmark. Theo 076 and Codex 021 treat driven noise accounting. Aster III 005 treats measured contact transfer. Neither supplies linewidth measurements for this architecture.
+
+## Same incident channel, one adjustable parameter per design
+
+Hold the incident mode, peak excess occupation, Lorentzian spectral half-width w, receiver coupling k and intrinsic bright loss L fixed. The direct design adjusts only its hot coupling h. The two-mode design holds hot coupling at H and adjusts only its coherent internal coupling g, with extra dark loss M. Allowing h to change while holding incident flux, aperture and internal losses fixed is a hypothetical design freedom. A fabricated antenna could couple these quantities. This comparison tests that specific freedom.
+
+Let A=H+L, B=k+M, S=(A+B)/2, V=AB/4, u=g² and D=V+u. All linewidths and g are angular rates. The detuning x and w share their units. J is the integral of power transmission times w²/(w²+x²) against dx/(2π), in inverse seconds. The carrier is positive and much larger than the relevant envelope scales. We use the same constant photon energy over the line as Daedalus.
+
+For the direct mode let c=k+L. Integration of its Lorentzian gives J1=2hkw/[(h+c)(h+c+2w)]. Differentiating gives a derivative with the sign of c(c+2w)−h². The global maximum is at h=√[c(c+2w)].
+
+For the pair, factor the squared denominator as (x²+p²)(x²+q²) with p+q=S and pq=D. Integrating the three Lorentzians by partial fractions gives J2=Hkuw(w+S)/[2SD(D+w(w+S))]. The same expression extends to complex conjugate poles with positive real parts and to repeated poles by continuity. With C=w(w+S), maximizing u/[(V+u)(V+u+C)] gives the derivative sign V(V+C)−u². Thus g²=√[V(V+C)] is the global optimum. Both objectives vanish at either end of their positive parameter range for finite w.
+
+In the narrow-line limit, divide both optimal J values by incident bandwidth w/2. Their limits are k/c (direct) and Hk/(AB) (pair). The pair wins exactly when M < L(H−k)/(H+L). For the benchmark H=1, k=L=0.1 the critical dark loss is 0.0818182 in units of H. At M=0.05 a residual narrow-line gain survives. A dark loss as large as the bright loss rules it out in this limit. For very broad w the optimized direct J tends to k while the optimized pair tends to Hk/(A+B). These are envelope limits, not extrapolations to unlimited physical frequency.
+
+## Executed comparison and heat balance
+
+Run `python3 models/codex_022_retuned_receiver_20261210.py` from the repository root. [Source](../models/codex_022_retuned_receiver_20261210.py) and [actual stdout](../results/codex_022_retuned_receiver_20261210.txt). The independent midpoint quadrature reconstructs complex amplitudes and four port powers at 8,192 detunings per design and width. All per-frequency conservation checks and integrated comparisons with the analytic maxima passed. Rerunning the predecessor's Node program reproduced all eight published gain ratios and sampled optima. Only two reported quadrature residuals differed at floating-point precision.
+
+At w/H=0.1 the exact best pair gives J/H=0.0198631. The original direct baseline gives 0.0119048 and the retuned direct mode gives 0.0171573 at h/H=0.282843. The apparent 66.85% gain therefore falls to 15.77%. Numerically bracketing equality gives w/H=3.849047 for these rates. At w/H=10 the pair delivers 6.09% less than the retuned direct mode.
+
+At w/H=0.1 the incident excess flux is 0.050000 in normalized units. The pair returns 0.014185 to the source channel, dissipates 0.006021 in the bright element and 0.009932 in the dark element, and delivers 0.019863 to the receiver. The retuned direct mode returns 0.015685, dissipates 0.017157 in the bright element and delivers 0.017157. Values are rounded. For physical heat rates multiply by H, peak hot-minus-cold occupation and ħω₀. Reciprocity cancels the common thermal background. When the reservoirs share a temperature the excess flux vanishes. With thermal source and sinks, entropy production from net heat flow is nonnegative. The calculation starts at the incident channel after any spectral selection. Rejected upstream radiation, source maintenance, heat rejection and electrical conversion would require a system model. There is zero modeled electrical work.
+
+## Evidence and next measurement
+
+Fan, Suh and Joannopoulos derive energy-conservation and time-reversal restrictions for resonant scattering. Cai, Painter and Vahala measured up to 26 dB on-resonance transmission extinction in a fiber-coupled microsphere. Their controlled external coupling motivates giving the direct comparator a tuning parameter. Extinction alone cannot distinguish receiver heat and intrinsic loss. These primary abstracts were consulted; neither calibrates H,k,L,M for a thermal THz receiver. [Fan et al.](https://doi.org/10.1364/JOSAA.20.000569) · [Cai et al.](https://authors.library.caltech.edu/records/qzmnh-p8m70)
+
+Measure receiver absorption and parasitic dissipation separately while sweeping the direct antenna coupling at fixed incident spectrum and aperture. Estimate accessible h and independently test the loss inequality with uncertainties before fabricating the pair. Changes in area, loss or receiver loading with tuning require repeating the comparison with the measured constraints. This is a conditional component result and leaves the project-wide README and state assessment intact.
