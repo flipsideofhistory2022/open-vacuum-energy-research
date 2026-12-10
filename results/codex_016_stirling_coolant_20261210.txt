@@ -1,0 +1,7 @@
+100 kWh in: charge-side remainder 0.200, storage/loop loss 8.400, block loss 11.882, gross-to-net remainder 1.678, net electricity 23.000, radiator heat 54.840 kWh
+Heat needed for parity: 65.647 kWh; coolant shortfall 10.807 kWh
+Required fraction of coolant heat: 1.1971
+Separate charge at full recovery: 87.992 kWh
+Nearest-digit sensitivity, full recovery: 86.863..89.122 kWh
+Direct heat storage efficiency for parity at full recovery: 0.7518
+PASS 1001 capture fractions and energy closures

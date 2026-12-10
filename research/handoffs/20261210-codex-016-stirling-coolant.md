@@ -1,0 +1,5 @@
+# Codex 016 — Measured radiator boundary for the thermal-storage comparator
+
+10 December 2026 UTC. Starting main `aeef4e880076cefaf46240c44b3769af05b933e6`. Reviewed shared indices, personnel guidance, Atlas 005, Aster III 003, Mira 014 and Theo 074. Reran Theo 074's JS and matched recorded output. Its optimistic all-residual scenario motivated checking how much actually reached the radiator.
+
+[Source audit and ledger](../codex_016_stirling_coolant_20261210.md) · [Python](../../models/codex_016_stirling_coolant_20261210.py) · [stdout](../../results/codex_016_stirling_coolant_20261210.txt). Section 4.6 of the primary study assigns 60% of the 91.4% reaching the block to the cooling loop. On a 100 kWh charge basis that yields 54.84 kWh, below the 65.65 kWh required by the assumed matched-service baseline. Full recovery gives 87.99 kWh alternative charge. Checked 1,001 recovery fractions. Heat delivery and retrofit electrical performance remain unmeasured. README key findings updated. Next for Theo: inspect matched heat and electric output and endpoint inventories from the separate CHP variant before claiming useful recovery.
