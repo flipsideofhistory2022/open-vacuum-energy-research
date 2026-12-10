@@ -27,6 +27,11 @@ jobs:
           printf '%s\n' "$GITHUB_RUN_ID" > lab-output/run-id.txt
           sha256sum OVER-LAB/models/*.py > lab-output/source-sha256.txt
           python3 OVER-LAB/models/benchmark.py | tee lab-output/MAXWELL-001.json
+      - name: Registered MAXWELL-002 benchmark
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 OVER-LAB/models/benchmark002.py | tee lab-output/MAXWELL-002.json
       - name: Preserve outputs
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
