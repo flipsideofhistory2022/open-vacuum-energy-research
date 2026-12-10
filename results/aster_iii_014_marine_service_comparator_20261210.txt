@@ -1,0 +1,10 @@
+ASTER-III-014: marine field report summaries and conditional comparator; no new physical measurements.
+Nominal battery-only capacity at constant 5mW: 475.000000 days; 450d continuous base demand 54.000000 Wh, 94.736842% of nominal capacity. No usable energy, calendar or pulse qualification.
+At 450d nominal battery energy divided by duration = 5.277778mW; residual mean headroom 0.277778mW before all other loads/losses.
+Illustrative daily 1000-bit payload at 600bit/s and 2W = 3.333333J; 450 transmissions 0.416667Wh. Base+payload-only 54.416667Wh, remaining nominal 2.583333Wh; required usable fraction 95.467836%. Excludes modem startup/handshake/retries/listen, storage losses and receiver/vessel costs; actual transmissions infrequent, not daily.
+Conditional 10–20mW source over 450d = 108.000000–216.000000Wh gross; base plus hypothetical daily payload needs effective capture >= 50.385802 / 25.192901% respectively if source unchanged. Reported capability is not a time-integrated field record.
+57Wh stored reserve can sustain 5mW for 475d ideally, so duration ALONE does not prove an energy-neutral MFC. Repeated maintained state and actual signed harvest are separate evidence. Nominal 100F at 2V stores 200.000000J total, not usable voltage-window energy.
+90d nominal hourly slots 2160; 2031 temperature observations => 94.027778% count ratio, 129 absent from count; 2033 conductivity/oxygen => 94.120370%, 127 absent. No receiver deadlines, duplicates or acquisition-failure attribution from aggregates.
+Temperature means BeOb1 minus cabled comparator -0.057600C; BeOb2 minus comparator -0.062100C. Conductivity mean difference -0.030200S/m. Different locations and sample coverage, not calibrated instrument bias.
+Nominal source power divided by footprint 35.714286–71.428571mW/m2; not normalized to active anode area, fuel inventory or transferable terrestrial yield.
+PASS 9 arithmetic identities. No device qualification implied.
