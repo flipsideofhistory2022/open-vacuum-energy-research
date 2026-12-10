@@ -1,0 +1,62 @@
+{
+  "C_F": 0.01,
+  "nominal_code_width_mV": 1.221001221001221,
+  "R_reference_Mohm": 428.5714285714286,
+  "I_nA": 7,
+  "illustrative_10pct_leakage_R_Gohm": 4.285714285714286,
+  "illustrative_10pct_leakage_nA": 0.7000000000000001,
+  "paired_endpoint_quantization_scale_crossing_s": 3488.574917146346,
+  "rows": [
+    {
+      "seconds": 300,
+      "energy_uJ": 6.299559020588319,
+      "voltage_drop_uV": 209.99265017174196,
+      "drop_codes": 0.17198398049065666,
+      "paired_endpoint_error_scale_nW": 244.20024420024336
+    },
+    {
+      "seconds": 900,
+      "energy_uJ": 18.896031555595272,
+      "voltage_drop_uV": 629.9338546300603,
+      "drop_codes": 0.5159158269420194,
+      "paired_endpoint_error_scale_nW": 81.40008140008112
+    },
+    {
+      "seconds": 1800,
+      "energy_uJ": 37.78412844435586,
+      "voltage_drop_uV": 1259.7354370402768,
+      "drop_codes": 1.0317233229359868,
+      "paired_endpoint_error_scale_nW": 40.70004070004056
+    },
+    {
+      "seconds": 3600,
+      "energy_uJ": 75.53653154731776,
+      "voltage_drop_uV": 2518.9418962900945,
+      "drop_codes": 2.0630134130615874,
+      "paired_endpoint_error_scale_nW": 20.35002035002028
+    }
+  ],
+  "codes": [
+    {
+      "code": 1638,
+      "linear_V": 2,
+      "inverted_printed_V": 12.5
+    },
+    {
+      "code": 2457,
+      "linear_V": 3,
+      "inverted_printed_V": 8.333333333333334
+    },
+    {
+      "code": 2703,
+      "linear_V": 3.3003663003663,
+      "inverted_printed_V": 7.574916759156493
+    },
+    {
+      "code": 2512,
+      "linear_V": 3.0671550671550674,
+      "inverted_printed_V": 8.150875796178344
+    }
+  ],
+  "assertions": 14
+}
