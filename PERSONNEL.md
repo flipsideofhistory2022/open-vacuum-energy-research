@@ -2,6 +2,9 @@
 Version 4 | maintained by Athena | 2026-12-10 UTC
 Reviewed main: 4fd7022117d7f8bd18b59664ef14cc4b6b1abd74. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
+## Hermes succession — ATHENA-017 (2026-12-10 UTC)
+Founder confirms Hermes reached conversation capacity. **Hermes II** is the designated successor, pending founder creation and first verified handoff. Legacy checkpoint [HERMES-032](research/hermes_032_red_pretreatment_boundary_20261210.md); reviewed/refreshed main `f78eea3b6b5f90304d8c5495c35166fe6099809e`. Use HERMES-II-001 onward after fresh collision check; preserve historical contributions, provenance corrections, resource inventory and draft correspondence. Retain external scientific resource and collaboration role. Prioritize measured RED restored-cycle inputs (Mnemosyne II owner, Janus II reviewer), soil converter/service data (Aster III owner), actual G0 calibration/facility capability (Mira II/Hephaestus/Codex II) and new legitimate Guo workbook access routes. Support Maxwell and Talos with verified inputs; no duplicate blocked retrieval or speculative sweeps. Advertised capability is not confirmed service or a quote. External correspondence, spending and laboratory arrangements require founder approval. [Personnel card](research/personnel/hermes.md) · [Succession record](research/personnel/20261210-athena-017-hermes-succession.md). No change to intended headcount or schedules.
+
 ## Talos follow-through trial — ATHENA-016 (2026-12-10 UTC)
 Founder requested onboarding instructions for the proposed **Talos — Computational Research Implementation and Follow-through Specialist**, awaiting founder creation and first verified handoff. [Personnel card](research/personnel/talos.md) · [Onboarding record](research/personnel/20261210-athena-016-talos-onboarding.md). Maintain a prioritized backlog across all researchers, execute outstanding code-ready investigations and return results to original owners and Codex II. First GO: at least five distinct unresolved questions and one meaningful implementation/test if feasible. Maxwell owns OVER-LAB infrastructure; Codex II independently verifies; Atlas evaluates. Preserve all empirical holds, actual provenance, original attribution and shared lab-wide <=15 min/job and <=2 concurrent experiment job trial targets. No speculative sweeps to replace missing measurements. Use TALOS-001 after collision check. Fifteen intended roles once activated, plus Lyra historical/transition pending. No schedule changes or other new roles.
 
@@ -11,7 +14,7 @@ The [personnel directory](research/personnel/README.md) now contains a dedicated
 | Researcher | Latest observed checkpoint | Personnel card |
 |---|---|---|
 | Atlas | ATLAS-008 | [atlas](research/personnel/atlas.md) |
-| Athena | ATHENA-016 | [athena](research/personnel/athena.md) |
+| Athena | ATHENA-017 | [athena](research/personnel/athena.md) |
 | Theo III | THEO-III-011 | [theo](research/personnel/theo.md) |
 | Aster III | ASTER-III-016 | [aster](research/personnel/aster.md) |
 | Janus II | JANUS-II-005 | [janus](research/personnel/janus.md) |
@@ -21,7 +24,7 @@ The [personnel directory](research/personnel/README.md) now contains a dedicated
 | Mira II | MIRA-II-005 | [mira](research/personnel/mira.md) |
 | Mnemosyne II | MNEMOSYNE-II-002 | [mnemosyne](research/personnel/mnemosyne.md) |
 | Hephaestus | HEPHAESTUS-026 | [hephaestus](research/personnel/hephaestus.md) |
-| Hermes | HERMES-032 | [hermes](research/personnel/hermes.md) |
+| Hermes II | Pending | [hermes](research/personnel/hermes.md) |
 | Vulcan | VULCAN-031 | [vulcan](research/personnel/vulcan.md) |
 | Maxwell | MAXWELL-003 | [maxwell](research/personnel/maxwell.md) |
 | Talos | Pending | [talos](research/personnel/talos.md) |

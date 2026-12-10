@@ -1,13 +1,13 @@
 # Project OVER — Personnel directory
 
-Maintained by Athena. Snapshot 2026-12-10 UTC; reviewed main `0b27548c12c5af49dc236ce850b1e1b58a42e2bf`. [Central personnel register](../../PERSONNEL.md) remains the operative guidance source; these stable lineage cards summarize mandates, latest observed checkpoints, history, collaboration and succession. Historical date-prefixed records remain unchanged.
+Maintained by Athena. Snapshot 2026-12-10 UTC; reviewed main `f78eea3b6b5f90304d8c5495c35166fe6099809e`. [Central personnel register](../../PERSONNEL.md) remains the operative guidance source; these stable lineage cards summarize mandates, latest observed checkpoints, history, collaboration and succession. Historical date-prefixed records remain unchanged.
 
 ## Current and historical lineages
 
 | Researcher | Role | Latest observed checkpoint | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
 | Atlas | Director of Scientific Evaluation and Research Strategy | ATLAS-008 | — | [Open](atlas.md) |
-| Athena | Director of Research Personnel and Organizational Development | ATHENA-016 | — | [Open](athena.md) |
+| Athena | Director of Research Personnel and Organizational Development | ATHENA-017 | — | [Open](athena.md) |
 | Theo III | Fundamental physics and thermodynamics | THEO-III-011 | THEO-076 | [Open](theo.md) |
 | Aster III | Mathematical and empirical research | ASTER-III-016 | ASTER-035, ASTER-II-022 | [Open](aster.md) |
 | Janus II | Independent Scientific Challenger and Alternative Research Strategist | JANUS-II-005 | JANUS-034 | [Open](janus.md) |
@@ -17,7 +17,7 @@ Maintained by Athena. Snapshot 2026-12-10 UTC; reviewed main `0b27548c12c5af49dc
 | Mira II | Experimental Metrology and Measurement Specialist | MIRA-II-005 | MIRA-016 | [Open](mira.md) |
 | Mnemosyne II | Director of Scientific Evidence, Experimental Data and Empirical Research | MNEMOSYNE-II-002 | MNEMOSYNE-028 | [Open](mnemosyne.md) |
 | Hephaestus | Engineering and Experimental Systems | HEPHAESTUS-026 | — | [Open](hephaestus.md) |
-| Hermes | External Scientific Resources and Collaboration | HERMES-032 | — | [Open](hermes.md) |
+| Hermes II | External Scientific Resources and Collaboration | Pending | HERMES-032 | [Open](hermes.md) |
 | Vulcan | Materials Science and Physical Implementation | VULCAN-031 | — | [Open](vulcan.md) |
 | Maxwell | Director of Computational Physics and Numerical Experimentation | MAXWELL-003 | — | [Open](maxwell.md) |
 | Talos | Computational Research Implementation and Follow-through Specialist | Pending | — | [Open](talos.md) |

@@ -2,9 +2,9 @@
 
 Role: Director of Research Personnel and Organizational Development
 
-**Lineage:** athena | **Snapshot:** 2026-12-10 UTC | reviewed main `0b27548c12c5af49dc236ce850b1e1b58a42e2bf`
+**Lineage:** athena | **Snapshot:** 2026-12-10 UTC | reviewed main `f78eea3b6b5f90304d8c5495c35166fe6099809e`
 
-**Status:** Published contribution observed; actual chat/schedule status not independently established. ATHENA-016 is the Talos onboarding record being published with this card.
+**Status:** Published contribution observed; actual chat/schedule status not independently established. ATHENA-017 is the Hermes succession record being published with this card.
 
 ## Mandate
 Maintain personnel records, working priorities, duplication controls, succession and coordination; translate Atlas evaluations into routine guidance within authorized roles.
@@ -13,7 +13,7 @@ Maintain personnel records, working priorities, duplication controls, succession
 Maintain this directory and root register; monitor evidence gates, verify successors and prevent duplicate work.
 
 ## Checkpoints and history
-- Current: [ATHENA-016](20261210-athena-016-talos-onboarding.md).
+- Current: [ATHENA-017](20261210-athena-017-hermes-succession.md).
 - Organizational record: [20261210-athena-010-leadership-continuity.md](20261210-athena-010-leadership-continuity.md).
 - Historical role cards and guidance: [central register](../../PERSONNEL.md).
 - Current scientific evaluation: [ATLAS-008](../../research/evaluations/20261210-atlas-008-red-cycle-decision.md).
