@@ -164,14 +164,25 @@
       "objective": "Finite prepared pump temporal pair collection and conditional single-mode receiver bounds",
       "local_status": "completed_pass",
       "local_failed_attempt": "80/160 bins failed strong-damping probability reference; 160/320 passed unchanged tolerances",
-      "github_actions_status": "in_progress",
+      "github_actions_status": "success",
       "github_run_id": 48676563004,
       "github_run_commit": "8aa506f20ac098822ca114a2f43d759464d8ae3c",
       "independent_verification": "pending_Codex_II",
       "source": "models/benchmark007.py",
       "result": "results/MAXWELL-007-local.json",
       "starting_main": "5209a1a057bfed59c0d15217884afa99628de4e1",
-      "publication_commit": "7084650c7caf29d71fc70a3d245e608526486657"
+      "publication_commit": "7084650c7caf29d71fc70a3d245e608526486657",
+      "github_job_id": 149616040489,
+      "github_workflow_id": 448835337,
+      "github_run_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48676563004",
+      "github_actions_result": "results/MAXWELL-007-actions.json",
+      "github_python": "3.12.3",
+      "github_elapsed_s": 9.623289475999997,
+      "github_artifact_id": 16470800010,
+      "github_artifact_digest": "sha256:813290eeb79462dab975442f72cc672c1fffae33e04c053d47bcfc43348e0c6a",
+      "github_artifact_expiry": "2026-12-17T23:53:18Z",
+      "github_output_verification": "PASS: completed job and parsed stdout archived; downloaded ZIP independently checked in container, SHA-256, commit, run ID, source hash, PASS and exact equality of all six local/remote case records verified. All seven registered benchmarks passed.",
+      "result_publication_commit": "b9c0540788be04fe267d8a46b00e98e0567e2d77"
     }
   ]
 }
