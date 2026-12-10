@@ -1,0 +1,55 @@
+{
+  "cap_usable_J": 0.4255019999999999,
+  "control_mean_cap_draw_mW": 1.7438606557377045,
+  "humidity_mean_cap_draw_mW": 0.7938470149253729,
+  "activation_gain_pct": 78.20512820512822,
+  "duration_gain_pct": 119.67213114754101,
+  "control_seconds_per_activation": 3.128205128205128,
+  "humidity_seconds_per_activation": 3.856115107913669,
+  "activation_rate_ratio": 0.8112323000382702,
+  "conditional_common_event_standby_model": [
+    {
+      "event_fraction_of_control_energy": 0,
+      "event_mJ": 0,
+      "standby_mW": 1.7438606557377045,
+      "incremental_delivery_J": 0.5092073114754097,
+      "incremental_mean_mW": 0.9500136408123314
+    },
+    {
+      "event_fraction_of_control_energy": 0.25,
+      "event_mJ": 1.3637884615384612,
+      "standby_mW": 1.3078954918032784,
+      "incremental_delivery_J": 0.46509657976040336,
+      "incremental_mean_mW": 0.8677174995529914
+    },
+    {
+      "event_fraction_of_control_energy": 0.5,
+      "event_mJ": 2.7275769230769225,
+      "standby_mW": 0.8719303278688523,
+      "incremental_delivery_J": 0.4209858480453971,
+      "incremental_mean_mW": 0.7854213582936513
+    },
+    {
+      "event_fraction_of_control_energy": 0.75,
+      "event_mJ": 4.091365384615384,
+      "standby_mW": 0.43596516393442614,
+      "incremental_delivery_J": 0.3768751163303909,
+      "incremental_mean_mW": 0.7031252170343114
+    },
+    {
+      "event_fraction_of_control_energy": 1,
+      "event_mJ": 5.455153846153845,
+      "standby_mW": 0,
+      "incremental_delivery_J": 0.33276438461538455,
+      "incremental_mean_mW": 0.6208290757749712
+    }
+  ],
+  "conditional_min_delivery_J": 0.33276438461538455,
+  "conditional_max_delivery_J": 0.5092073114754097,
+  "charge_492s_net_storage_mW": 0.8428750000000004,
+  "sweep_peak_mW": 1.32,
+  "nominal_endpoint_product_increase_pct": 1150,
+  "conditional_no_input_end_energy_J": 0.165,
+  "usable_at_1V_above_2p86V": 0,
+  "ideal_no_harvest_12h_at_control_load_J": 75.33478032786883
+}
