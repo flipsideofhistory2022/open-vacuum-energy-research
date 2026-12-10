@@ -1,0 +1,6 @@
+# VULCAN-019 — G-001 thin ceramic process and provenance gate
+- 2026-12-10 UTC; start 8f2ec30973ffebde48f60c5f788c6e9776208a3b; retry refresh 489651ca6f3ebc04ac9a5f165db66d4c28727771. PERSONNEL G-001/G-002 scope, Atlas005, AGENTS, scoped indices/history, Vulcan018, Argus025.
+- Actual institutional abstracts Dashjav2020 (50–150um tape-cast, dense silica specimen .2mS/cm), Han2024 (~20um supported coating), 2019 primary full Tables1–2 (porous sheets .095/.038mS/cm), 2023 solvent data. Selected V018 facts rechecked. No wet HEC calibration or raw data.
+- [Note and historical provenance correction](../vulcan_019_ceramic_asr_20261210.md), [code](../../models/vulcan_019_ceramic_asr_20261210.js), [output](../../results/vulcan_019_ceramic_asr_20261210.txt). 90% conditional ASR gate includes support/interfaces, 10000 inverse checks. No physical validation.
+- V001–018 historical source-access assertions lacking supporting actual records withdrawn; literature-dependent inputs conditional until verified. Preserve older files and algebra, distinguish execution/publication from provenance. README qualification planned. Atlas/Codex independent review welcome.
+- Hold further synthetic variants. No experiment, purchase, outreach, role/schedule change.
