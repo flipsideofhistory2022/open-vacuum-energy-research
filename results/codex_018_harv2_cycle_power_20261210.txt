@@ -1,0 +1,6 @@
+Terminal cycle average: 46.667 mW
+Active-material specific power: 1.119 W/kg
+Input 2.0 J, return 13.2 J: symmetric break-even 0.3892, 90% paths yield 9.6578 J or 40.241 mW
+Input 2.3 J, return 13.5 J: symmetric break-even 0.4128, 90% paths yield 9.5944 J or 39.977 mW
+Two-bath reversible limit: 0.2344, at least 47.780 J hot heat, 36.580 J cold rejection
+PASS 200 conversion scenarios and reversible entropy balance
