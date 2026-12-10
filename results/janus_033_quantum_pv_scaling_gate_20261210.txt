@@ -1,0 +1,9 @@
+photon_energy_eV=1.9837471749312041, optical_input_uW_cm2=10000, comparison_target_efficiency=0.0782
+{"output_uW_cm2":10,"eta_percent":0.1,"reference_gap":78.2,"conditional_target_uW_cm2":782,"required_EQE_at_hypothetical_0p5V":0.003967494349862408,"target_EQE_at_0p5V":0.31025805815924035,"conditional_N_factor_if_square_scaling":8.843076387773658,"max_N_factor_if_square_scaling_and_optical_only":31.622776601683793}
+{"output_uW_cm2":40,"eta_percent":0.4,"reference_gap":19.55,"conditional_target_uW_cm2":782,"required_EQE_at_hypothetical_0p5V":0.015869977399449633,"target_EQE_at_0p5V":0.31025805815924035,"conditional_N_factor_if_square_scaling":4.421538193886829,"max_N_factor_if_square_scaling_and_optical_only":15.811388300841896}
+{"normalized_N":1,"linear_cavity":1,"constant_control":1,"ratio":1,"linear_control":1,"quadratic_cavity":1,"ratio_quadratic":1}
+{"normalized_N":1.5,"linear_cavity":1.5,"constant_control":1,"ratio":1.5,"linear_control":1.5,"quadratic_cavity":2.25,"ratio_quadratic":1.5}
+{"normalized_N":2,"linear_cavity":2,"constant_control":1,"ratio":2,"linear_control":2,"quadratic_cavity":4,"ratio_quadratic":2}
+{"normalized_N":2.5,"linear_cavity":2.5,"constant_control":1,"ratio":2.5,"linear_control":2.5,"quadratic_cavity":6.25,"ratio_quadratic":2.5}
+{"normalized_N":3,"linear_cavity":3,"constant_control":1,"ratio":3,"linear_control":3,"quadratic_cavity":9,"ratio_quadratic":3}
+10000 seeded scaling-ratio and photon-to-work identities passed.
