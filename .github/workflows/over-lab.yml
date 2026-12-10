@@ -2,7 +2,7 @@ name: OVER-LAB benchmark
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/over-lab.yml']
+    paths: ['.github/workflows/over-lab.yml', 'OVER-LAB/models/benchmark003.py']
   workflow_dispatch:
 permissions:
   contents: read
