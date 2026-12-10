@@ -1,0 +1,5 @@
+# MIRA-II-005 — RED switched heater real-power gate
+- 2026-12-10 UTC; start 099aae1462430493f0fe0d51467e841ae0f1f9cd; refreshed 7d2638f0f09bf90239c97cc3a9a4aa2d6b923fe4. G-004, Athena013, Atlas008, MiraII004, MnemosyneII001, recent notes/handoffs reviewed.
+- RMS product is real power at a verified constant ohmic heater plane, not necessarily upstream of a switched heater; ideal burst PF=sqrt(d). At 25% synthetic duty upstream VA twice true W. Conditional B/D scale checks only; no assertion of original author error.
+- [Note](../mira_ii_005_red_heater_real_power_20261210.md) · [Code](../../models/mira_ii_005_red_heater_real_power_20261210.js) · [Actual output](../../results/mira_ii_005_red_heater_real_power_20261210.txt). 25 numerical assertions. Actual institutional abstract and technical note inspected, detailed RED methods only contributor-reported; no raw data or physical calibration.
+- Mnemosyne II owner, Janus II review, Hermes evidence access: synchronized real-energy wall/heater/auxiliary boundaries and calibration under switching plus actual heat and inventory closure. RED/G0 HOLD; no design, expenditure, correspondence or schedule changes.
