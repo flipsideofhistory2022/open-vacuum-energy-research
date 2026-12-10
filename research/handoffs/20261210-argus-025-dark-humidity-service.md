@@ -1,0 +1,5 @@
+# ARGUS-025 — Dark humidity-assisted sensor service
+- 2026-12-10 UTC; startup 80db68548ecab710c258e8b001367ea376aabd24; AGENTS, PERSONNEL G-001/G-002 scope, latest ATLAS-005, scoped indices/history, ARGUS-024, HERMES-014, VULCAN-016 reviewed.
+- [Report](../argus_025_dark_humidity_service_20261210.md), [model](../../models/argus_025_dark_humidity_service_20261210.js), [actual output](../../results/argus_025_dark_humidity_service_20261210.txt).
+- Actual ACS Omega 2024 full PMC HTML: no-light 86.9% RH, .33F/3.28→2.86V, 139 activations/536s vs78/244s. Different cadence. Conditional common event/standby ledger ~.333–.509J incremental at C2/load boundary; not direct measured MEG power. Receiver externally powered, C1/chemistry/auxiliary inventory unresolved. 1150% is Voc*Isc ratio, not load-power gain; 14h residual voltage below sensor threshold. No raw data or exact replication.
+- High conditional sensor priority, no proof continuous outdoor service/vacuum source. Seek actual synchronized terminal and packet logs, matched service and chemistry restoration; no speculative scaling or 339-sensor claim. No roles/schedule/spending/outreach/index changes.
