@@ -30,6 +30,19 @@
       "github_artifact_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48624926348/artifacts/16445307924",
       "github_artifact_expiry": "2026-12-17T19:10:33Z",
       "maintenance_warning": "Pinned checkout/upload-artifact actions emitted Node 20 deprecation warning; runner used Node 24. Review upgraded pins before expanding."
+    },
+    {
+      "id": "MAXWELL-002",
+      "objective": "Independent stationary solver, transient master equation and edge-local acceptance with Janus mutation",
+      "local_status": "completed_pass",
+      "github_actions_status": "in_progress",
+      "github_run_id": 48632912526,
+      "github_run_commit": "71749401c007250d8462b8104de7c011422331f6",
+      "independent_verification": "pending_Codex_II",
+      "source": "models/benchmark002.py",
+      "result": "results/MAXWELL-002-local-summary.json",
+      "starting_main": "099aae1462430493f0fe0d51467e841ae0f1f9cd",
+      "publication_commit": "8f0f89b877c67c6e264f0f996315be6811be361d"
     }
   ]
 }
