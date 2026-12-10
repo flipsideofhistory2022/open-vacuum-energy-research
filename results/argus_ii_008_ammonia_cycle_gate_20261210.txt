@@ -1,0 +1,39 @@
+{
+  "points": [
+    {
+      "j_mA_cm2": 4,
+      "gross_W": 0.06,
+      "gross_Wh": 0.29,
+      "discharge_h": 4.833333333333333,
+      "conditional_pressure_each_Pa_at_eta_0p5": 4500
+    },
+    {
+      "j_mA_cm2": 12.5,
+      "gross_W": 0.1475,
+      "gross_Wh": 0.29,
+      "discharge_h": 1.966101694915254,
+      "conditional_pressure_each_Pa_at_eta_0p5": 11062.5
+    },
+    {
+      "j_mA_cm2": 25,
+      "gross_W": 0.2225,
+      "gross_Wh": 0.146,
+      "discharge_h": 0.6561797752808989,
+      "conditional_pressure_each_Pa_at_eta_0p5": 16687.5
+    }
+  ],
+  "conditional_equal_discharge_aux_W_for_equal_net_energy": 0.10993021632937892,
+  "conditional_net_Wh_at_crossover": 0.07386601535240753,
+  "conditional_equal_pressure_Pa_at_crossover": 8244.766224703419,
+  "fig5_gross_Wh": 0.43,
+  "estimated_reboiler_Wh": 19.200000000000003,
+  "estimated_reboiler_efficiency_percent": 2.239583333333333,
+  "ideal_Wh_per_L_limiting_electrolyte": 9.471610833333333,
+  "ideal_Wh_per_L_equal_combined_electrolyte": 4.7358054166666665,
+  "reported_2023_61p5kWh_volume_if_2p5WhL_total_m3": 24.6,
+  "reported_2023_61p5kWh_volume_if_2p5WhL_single_m3": 49.2,
+  "modeled_cooling_to_heating_duty_ratio": {
+    "subatmospheric": 1.2304250559284116,
+    "atmospheric": 0.7142857142857143
+  }
+}
