@@ -1,0 +1,11 @@
+JANUS-II-006 synthetic signed null, N=1000, first look=20; exact discrete recursion up to rounding.
+{"p":0.5,"test":"fixed","hit":0.04684364573774834,"remaining":0.953156354262252,"mean_hit_sum":66.086943782567,"mean_fail_sum":-3.2478967050869505,"mean_stopped_sum":8.881784197001252e-16,"mean_duration":1000.0000000000003}
+{"p":0.5,"test":"naive_repeated","hit":0.34590249168686593,"remaining":0.6540975083131338,"mean_hit_sum":19.043124270924253,"mean_fail_sum":-10.070462050532573,"mean_stopped_sum":2.6645352591003757e-15,"mean_duration":716.3164900191713}
+{"p":0.5,"test":"anytime_mixture","hit":0.030451298868885188,"remaining":0.9695487011311152,"mean_hit_sum":36.69201762201428,"mean_fail_sum":-1.1524120381027332,"mean_stopped_sum":-7.327471962526033e-15,"mean_duration":976.0764424282946}
+{"p":0.525,"test":"fixed","hit":0.46237343779199747,"remaining":0.5376265622080028,"mean_hit_sum":77.13457325913892,"mean_fail_sum":26.663530407947423,"mean_stopped_sum":50.000000000000064,"mean_duration":1000.0000000000002}
+{"p":0.525,"test":"naive_repeated","hit":0.7572943305461085,"remaining":0.24270566945389196,"mean_hit_sum":23.259179487333473,"mean_fail_sum":17.597151539884404,"mean_stopped_sum":21.88497320388121,"mean_duration":437.69946407762404}
+{"p":0.525,"test":"anytime_mixture","hit":0.21398653933385708,"remaining":0.7860134606661429,"mean_hit_sum":58.116905714676115,"mean_fail_sum":40.39710763912419,"mean_stopped_sum":44.18890590700628,"mean_duration":883.7781181401247}
+{"p":0.55,"test":"fixed","hit":0.9322307257604965,"remaining":0.06776927423950282,"mean_hit_sum":104.42728516175215,"mean_fail_sum":39.098488130436806,"mean_stopped_sum":100.00000000000006,"mean_duration":999.9999999999992}
+{"p":0.55,"test":"naive_repeated","hit":0.9801044798839205,"remaining":0.019895520116079736,"mean_hit_sum":20.07646058377042,"mean_fail_sum":31.292362981162093,"mean_stopped_sum":20.299606795537716,"mean_duration":202.99606795537704}
+{"p":0.55,"test":"anytime_mixture","hit":0.729103373812899,"remaining":0.27089662618710103,"mean_hit_sum":59.77604454939756,"mean_fail_sum":64.32527838846019,"mean_stopped_sum":61.00841664813582,"mean_duration":610.0841664813577}
+PASS 9 mass and stopped expectation cases; anytime null crossing <=.05.
