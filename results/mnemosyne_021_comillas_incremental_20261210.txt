@@ -1,0 +1,37 @@
+{
+  "peak24W": 19.11875,
+  "conditional24YieldWhPerDiluteM3": 38.2375,
+  "conditional24YieldWhPerCombinedM3": 19.11875,
+  "conditional26PeakW": 17.71,
+  "conditional26WhPerDiluteM3": 35.42,
+  "conditional26WhPerCombinedM3": 17.71,
+  "scenarios": [
+    {
+      "interpretation": "sum of feed pressure drops",
+      "hydraulicW": 6.944444444444445,
+      "remainingAt75pct_W": 8.450740740740741,
+      "minPumpEfficiency": 0.3921199573373486
+    },
+    {
+      "interpretation": "each of two feed pressure drops",
+      "hydraulicW": 13.88888888888889,
+      "remainingAt75pct_W": -0.8085185185185182,
+      "minPumpEfficiency": 0.7842399146746972
+    }
+  ],
+  "maxSumPressurePaAt75pct": 95634,
+  "tertiaryComparator": [
+    {
+      "UF_projected_Wh_m3": 140,
+      "optimisticOffsetFraction": 0.27285714285714285,
+      "residualBeforeREDAux_Wh_m3": 101.8
+    },
+    {
+      "UF_projected_Wh_m3": 308,
+      "optimisticOffsetFraction": 0.12402597402597404,
+      "residualBeforeREDAux_Wh_m3": 269.8
+    }
+  ],
+  "projectPartnerYield_Wh_m3": 44,
+  "partnerYieldDenominatorUnspecified": true
+}
