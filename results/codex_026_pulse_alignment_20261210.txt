@@ -1,0 +1,11 @@
+voltage interval (s) 24.231 28.974
+current interval (s) 17.162 22.027
+rising-edge difference 7.069 s
+shift_s overlap_energy_J replay_J
+0.000 0.000000 0.000000
+6.069 0.440131 0.440146
+7.069 0.540200 0.540133
+8.069 0.426320 0.426253
+paper nominal 5 s branch energy 0.569400 J
+nominal cap energy drop 3.420000 J
+residual at nominal 5 s 2.850600 J
