@@ -1,0 +1,12 @@
+// Node.js; dimensionless energies in units of single-qubit gap.
+function run(log){
+ const p=.25,q=.10,a=1-2*p+q,b=p-q,c=q,R=a*c/(b*b),beta=Math.log((1-p)/p);
+ const H=x=>-x.reduce((s,v)=>s+(v>0?v*Math.log(v):0),0);const I=2*H([p,1-p])-H([a,b,b,c]);const prep=I/beta;
+ log("p="+p+" q="+q+" a,b,c="+[a,b,c]+" R="+R.toFixed(9));log("I_nats="+I.toFixed(12)+" preparation_lower_gap_per_pair="+prep.toFixed(12));
+ function extrema(n,a,b,c){let max=-Infinity,at=-1;for(let k=0;k<2*n;k++){const l=k*Math.log(b/a)+n*Math.log(a)+Math.max(0,k-n)*Math.log(a*c/(b*b));const u=(k+1)*Math.log(b/a)+n*Math.log(a)+Math.floor((k+1)/2)*Math.log(a*c/(b*b));if(u-l>max){max=u-l;at=k;}}return [max,at];}
+ function ergotropy(n){let weights=[1],energies=[0];for(let i=0;i<n;i++){const w=[],e=[];for(let j=0;j<weights.length;j++){for(let s=0;s<4;s++){w.push(weights[j]*[12,3,3,2][s]);e.push(energies[j]+[0,1,1,2][s]);}}weights=w;energies=e;}let before=0;for(let i=0;i<weights.length;i++)before+=weights[i]*energies[i];weights.sort((x,y)=>y-x);energies.sort((x,y)=>x-y);let after=0;for(let i=0;i<weights.length;i++)after+=weights[i]*energies[i];if(weights.reduce((x,y)=>x+y,0)!==20**n)throw Error("normalization");if(before!==n*20**n/2)throw Error("initial energy");return(before-after)/20**n;}
+ for(let n=1;n<=8;n++){const [v,k]=extrema(n,a,b,c),w=ergotropy(n),expected=Math.log(b/a)+Math.floor((n+1)/2)*Math.log(R);if(Math.abs(v-expected)>1e-12||((w>0)!==(v>1e-12))||w>n*prep+1e-12)throw Error("activation or ledger");log("n="+n+" W_gap="+w.toFixed(12)+" W_per_pair="+(w/n).toFixed(12)+" prep_lower_total_gap="+(n*prep).toFixed(12)+" max_adjacent_ratio="+Math.exp(v).toFixed(9));}
+ for(const d of [.0001,.001,.005,.01,.025,.0375]){const c=p*p+d,b=p-c,a=1-2*p+c,R=a*c/(b*b);if(b<c)throw Error("passivity");let m=Math.floor(Math.log(a/b)/Math.log(R))+1;while((b/a)*R**m<=1)m++;while(m>1&&(b/a)*R**(m-1)>1)m--;const n=2*m-1;if(extrema(n,a,b,c)[0]<=0||(n>1&&extrema(n-1,a,b,c)[0]>1e-12))throw Error("threshold");log("delta="+d+" first_active_n="+n);}
+ let seed=42;const u=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);for(let i=0;i<5000;i++){const p=.05+.44*u(),c=p*p+(p/2-p*p)*u(),b=p-c,a=1-2*p+c,n=1+Math.floor(100*u()),R=a*c/(b*b);const [v]=extrema(n,a,b,c),expected=Math.log(b/a)+Math.floor((n+1)/2)*Math.log(R);if(Math.abs(v-expected)>2e-12)throw Error("random extrema");}log("PASS 8 exact integer-weight sorts; 6 activation thresholds; 5000 randomized extrema checks.");
+}
+run(console.log);
