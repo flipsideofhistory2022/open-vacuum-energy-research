@@ -1,0 +1,59 @@
+{
+  "panel_aperture_m2": 0.0324,
+  "latent_equivalent_J_per_reported_100g": 245000,
+  "scenarios": [
+    {
+      "panels_sharing_reported_water_loss": 1,
+      "water_kg_per_m2_aperture": 3.08641975308642,
+      "latent_kWh_per_m2": 2.100480109739369,
+      "night_replenishment_kg_m2_h_if_12h": 0.25720164609053503,
+      "minimum_dry_sorbent_kg_m2_if_equilibrium_90_to_40_RH_swing": 1.8371546149323927,
+      "minimum_dry_sorbent_g_per_panel": 59.52380952380952,
+      "minimum_evaporation_hours_if_peak_bounds_and_400W_m2": 5.251200274348422,
+      "minimum_evaporation_hours_if_peak_bounds_and_420W_m2": 5.00114311842707
+    },
+    {
+      "panels_sharing_reported_water_loss": 2,
+      "water_kg_per_m2_aperture": 1.54320987654321,
+      "latent_kWh_per_m2": 1.0502400548696844,
+      "night_replenishment_kg_m2_h_if_12h": 0.12860082304526751,
+      "minimum_dry_sorbent_kg_m2_if_equilibrium_90_to_40_RH_swing": 0.9185773074661964,
+      "minimum_dry_sorbent_g_per_panel": 29.76190476190476,
+      "minimum_evaporation_hours_if_peak_bounds_and_400W_m2": 2.625600137174211,
+      "minimum_evaporation_hours_if_peak_bounds_and_420W_m2": 2.500571559213535
+    }
+  ],
+  "lab_cooling": [
+    {
+      "irradiance_W_m2": 800,
+      "latent_equivalent_W_m2_aperture": 441.8,
+      "per_combined_two_face_area_W_m2": 220.9,
+      "water_g_per_30min_on_reported_lab_area": 0.851718269387755
+    },
+    {
+      "irradiance_W_m2": 1000,
+      "latent_equivalent_W_m2_aperture": 534.3,
+      "per_combined_two_face_area_W_m2": 267.15,
+      "water_g_per_30min_on_reported_lab_area": 1.0300431673469388
+    },
+    {
+      "irradiance_W_m2": 1200,
+      "latent_equivalent_W_m2_aperture": 655.3,
+      "per_combined_two_face_area_W_m2": 327.65,
+      "water_g_per_30min_on_reported_lab_area": 1.2633114122448978
+    }
+  ],
+  "optical_only_sensitivity": [
+    {
+      "transmittance": 0.925,
+      "required_fractional_pre_optical_power_gain": 0.08108108108108092,
+      "illustrative_net_gain_if_pre_optical_gain_9p03pct": 0.008527500000000021
+    },
+    {
+      "transmittance": 0.96,
+      "required_fractional_pre_optical_power_gain": 0.04166666666666674,
+      "illustrative_net_gain_if_pre_optical_gain_9p03pct": 0.04668800000000006
+    }
+  ],
+  "conditional_peak_to_average_ratio_lower_bound": 5
+}
