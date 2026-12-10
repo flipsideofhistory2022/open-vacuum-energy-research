@@ -54,6 +54,18 @@
       "github_artifact_expiry": "2026-12-17T19:50:44Z",
       "github_output_verification": "PASS: downloaded ZIP hash, commit and run identifier checked; all 48 case records, maxima, mutation, source hashes and PASS status exactly match local execution; job logs parsed and full remote JSON archived. MAXWELL-001 rerun also passed.",
       "result_publication_commit": "96b110f50aa0a9288284c408c3e1657d72c9a4e4"
+    },
+    {
+      "id": "MAXWELL-003",
+      "objective": "Channel-resolved finite-time entropy and marked transport trajectories",
+      "local_status": "not_run",
+      "github_actions_status": "queued",
+      "github_run_id": 48642772521,
+      "github_run_commit": "2746de4e55e76c5252ab89522c9f0febd5554b16",
+      "independent_verification": "pending_Codex_II",
+      "source": "models/benchmark003.py",
+      "starting_main": "106736151b11c6ea150537bf9d6954757bf01477",
+      "publication_commit": "467b5ca84a922ad1d288404d72189cc544a76721"
     }
   ]
 }
