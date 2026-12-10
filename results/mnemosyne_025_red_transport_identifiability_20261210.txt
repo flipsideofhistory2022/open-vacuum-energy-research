@@ -1,0 +1,53 @@
+{
+  "area": 179.4,
+  "N": 299,
+  "waterFlux": [
+    {
+      "j": 1.1e-8,
+      "conditionalLmin": 0.118404
+    },
+    {
+      "j": 2.3e-8,
+      "conditionalLmin": 0.24757200000000001
+    }
+  ],
+  "example": {
+    "qH": 22,
+    "qL": 32,
+    "cH": 0.5,
+    "cL": 0.02,
+    "n": 1,
+    "w": 0.118404,
+    "ho": 22.118404,
+    "lo": 31.881596,
+    "h": 0.4521121867563319,
+    "l": 0.05144033567202847,
+    "recovered": 0.11840400000000217,
+    "sensitivity_Lmin_per_M": 269.5472609511474,
+    "estimates": [
+      {
+        "assumedAbsErrorM": 0.0001,
+        "minLmin": 0.09144927390488874,
+        "maxLmin": 0.14535872609511616,
+        "signIdentified": true
+      },
+      {
+        "assumedAbsErrorM": 0.001,
+        "minLmin": -0.15114326095114544,
+        "maxLmin": 0.38795126095115007,
+        "signIdentified": false
+      }
+    ],
+    "conservativeConcentrationErrorForQuarterFlux_M": 0.00010975731121858984,
+    "currentEquivalentIfAllSaltElectrical_A": 5.378223641025642
+  },
+  "loss": {
+    "modelSeawaterIllustrativeConsumedFraction": 0.082,
+    "naturalROResidualFractionUpper": 0.71,
+    "naturalROEachConsumedFractionUpper": 0.2698,
+    "naturalROCombinedConsumedFractionUpper": 0.5396,
+    "naturalROMatchedOhmicScenarioResidual": 0.42000000000000004,
+    "naturalROMatchedOhmicScenarioEach": 0.15960000000000002,
+    "naturalROMatchedOhmicScenarioCombined": 0.31920000000000004
+  }
+}
