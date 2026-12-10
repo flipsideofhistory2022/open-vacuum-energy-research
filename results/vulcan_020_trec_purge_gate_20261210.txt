@@ -1,0 +1,12 @@
+VULCAN-020 | independently rechecked source values, conditional arithmetic
+reference charge per leg C 0.414000
+reference discharge current mA 0.300000
+nominal duration per discharge min 23.000000
+O2 allowance at illustrative 1% of one leg nmol 10.727019
+minimum purge standard L during two nominal discharges (excludes ramps) 2.300000
+rough Fig2D complete-cycle 60 min scenario: standard L 3.000000
+oxygen ppmv if ALL impurity oxygen in purge captured (not required gas purity): discharge-only and 60 min scenario 0.104537 | 0.080145
+conditional rectangular gross work upper scale J (Q*(49+57)mV) 0.043884
+break-even marginal purge supply energy J per standard m3, upper scale, discharge-only and 60min 19.080000 | 14.628000
+Fig3B broad graphical 800–950 mV*mAh/g, 5–6mg: illustrative electrical work mJ 14.400000 to 20.520000 (different cycles/sample, approximate)
+PASS 1000 gas-dose inverse arithmetic checks; no measurement, gas purity or capture model.
