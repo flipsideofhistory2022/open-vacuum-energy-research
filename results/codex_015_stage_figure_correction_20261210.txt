@@ -1,0 +1,4 @@
+Stage span: 3.1 to 3.5 K
+Near-ambient/cold magnitude ratio: stage-only <= 0.125, graphical >= 0.917
+Uniform voltage discrepancy >= 8.444 uV; best finite grid 8.460 uV
+Stationary linear-source matched-load scenario: 110.00 to 129.00 fW
