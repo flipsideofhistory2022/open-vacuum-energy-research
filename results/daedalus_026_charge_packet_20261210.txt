@@ -1,0 +1,34 @@
+illustrative_constant_C_F 0.000047 inductance_H 0.0022 initial_source_V 200 charge_eff 0.9 discharge_eff 0.9 flyback_eff 0.9 critical_R_ohm 19.3511779
+target_V 60 R 0 time_us 263.592725 commutation_A 18.9448962 loss_mJ 1.11022302e-13 bus_baseline_mJ 337.460000 split_bus_mJ 355.320000 gain_mJ 17.8600000 quadrature_residual_J 1.11022302e-16
+target_V 60 R 0.1 time_us 264.174652 commutation_A 18.8525899 loss_mJ 3.83783817 bus_baseline_mJ 337.460000 split_bus_mJ 351.865946 gain_mJ 14.4059456 quadrature_residual_J 3.40005801e-16
+target_V 60 R 0.5 time_us 266.531059 commutation_A 18.4849500 loss_mJ 18.9372879 bus_baseline_mJ 337.460000 split_bus_mJ 338.276441 gain_mJ 0.816440919 quadrature_residual_J 1.04777298e-15
+target_V 60 R 1 time_us 269.542654 commutation_A 18.0290426 loss_mJ 37.2489865 bus_baseline_mJ 337.460000 split_bus_mJ 321.795912 gain_mJ -15.6640878 quadrature_residual_J 1.44328993e-15
+target_V 60 R 2 time_us 275.796053 commutation_A 17.1298709 loss_mJ 72.0242737 bus_baseline_mJ 337.460000 split_bus_mJ 290.498154 gain_mJ -46.9618463 quadrature_residual_J 9.71445147e-17
+target_V 60 R 5 time_us 296.603627 commutation_A 14.5438264 loss_mJ 162.124825 bus_baseline_mJ 337.460000 split_bus_mJ 209.407657 gain_mJ -128.052343 quadrature_residual_J 2.43416398e-14
+target_V 60 R 10 time_us 339.709555 commutation_A 10.6847347 loss_mJ 269.220089 bus_baseline_mJ 337.460000 split_bus_mJ 113.021920 gain_mJ -224.438080 quadrature_residual_J 1.72473147e-13
+target_V 100 R 0 time_us 357.161920 commutation_A 20.6705764 loss_mJ -1.11022302e-13 bus_baseline_mJ 373.388889 split_bus_mJ 423.000000 gain_mJ 49.6111111 quadrature_residual_J 1.11022302e-16
+target_V 100 R 0.1 time_us 358.341710 commutation_A 20.5029162 loss_mJ 7.59347188 bus_baseline_mJ 373.388889 split_bus_mJ 416.165875 gain_mJ 42.7769864 quadrature_residual_J 2.35922393e-16
+target_V 100 R 0.5 time_us 363.158819 commutation_A 19.8349039 loss_mJ 37.2342452 bus_baseline_mJ 373.388889 split_bus_mJ 389.489179 gain_mJ 16.1002904 quadrature_residual_J 1.29757316e-15
+target_V 100 R 1 time_us 369.410733 commutation_A 19.0059915 loss_mJ 72.6495149 bus_baseline_mJ 373.388889 split_bus_mJ 357.615437 gain_mJ -15.7734523 quadrature_residual_J 5.10702591e-15
+target_V 100 R 2 time_us 382.753700 commutation_A 17.3697867 loss_mJ 138.119559 bus_baseline_mJ 373.388889 split_bus_mJ 298.692397 gain_mJ -74.6964924 quadrature_residual_J 2.08444373e-14
+target_V 100 R 5 time_us 431.229438 commutation_A 12.6629171 loss_mJ 293.615585 bus_baseline_mJ 373.388889 split_bus_mJ 158.745974 gain_mJ -214.642915 quadrature_residual_J 1.46938017e-13
+target_V 100 R 10 time_us 561.414615 commutation_A 5.77055897 loss_mJ 433.370714 bus_baseline_mJ 373.388889 split_bus_mJ 32.9663573 gain_mJ -340.422532 quadrature_residual_J 1.15307763e-12
+target_V 140 R 0 time_us 450.731114 commutation_A 18.9448962 loss_mJ -5.55111512e-14 bus_baseline_mJ 258.082222 split_bus_mJ 355.320000 gain_mJ 97.2377778 quadrature_residual_J 5.55111512e-17
+target_V 140 R 0.1 time_us 452.938652 commutation_A 18.6710139 loss_mJ 11.3325624 bus_baseline_mJ 258.082222 split_bus_mJ 345.120694 gain_mJ 87.0384716 quadrature_residual_J 2.32799890e-15
+target_V 140 R 0.5 time_us 462.104290 commutation_A 17.5727911 loss_mJ 55.1167158 bus_baseline_mJ 258.082222 split_bus_mJ 305.714956 gain_mJ 47.6327336 quadrature_residual_J 1.38916656e-14
+target_V 140 R 1 time_us 474.396507 commutation_A 16.1923965 loss_mJ 106.386927 bus_baseline_mJ 258.082222 split_bus_mJ 259.571766 gain_mJ 1.48954368 quadrature_residual_J 3.35842465e-14
+target_V 140 R 2 time_us 502.430780 commutation_A 13.3923322 loss_mJ 197.509981 bus_baseline_mJ 258.082222 split_bus_mJ 177.561017 gain_mJ -80.5212049 quadrature_residual_J 8.93174423e-14
+target_V 140 R 5 time_us 654.724787 commutation_A 3.58095536 loss_mJ 380.694435 bus_baseline_mJ 258.082222 split_bus_mJ 12.6950089 gain_mJ -245.387213 quadrature_residual_J 5.10036458e-13
+target_V 140 R 10 unreachable_max_V 115.012508
+target_V 180 R 0 time_us 568.006912 commutation_A 12.4023458 loss_mJ -1.66533454e-13 bus_baseline_mJ -8.46000000 split_bus_mJ 152.280000 gain_mJ 160.740000 quadrature_residual_J 1.66533454e-16
+target_V 180 R 0.1 time_us 573.208387 commutation_A 11.8659764 loss_mJ 14.3184637 bus_baseline_mJ -8.46000000 split_bus_mJ 139.393383 gain_mJ 147.853383 quadrature_residual_J 7.59461938e-15
+target_V 180 R 0.5 time_us 596.796139 commutation_A 9.56301435 loss_mJ 68.6036322 bus_baseline_mJ -8.46000000 split_bus_mJ 90.5367310 gain_mJ 98.9967310 quadrature_residual_J 3.70120601e-14
+target_V 180 R 1 time_us 637.396846 commutation_A 6.00664849 loss_mJ 129.512191 bus_baseline_mJ -8.46000000 split_bus_mJ 35.7190279 gain_mJ 44.1790279 quadrature_residual_J 6.48925358e-14
+target_V 180 R 2 unreachable_max_V 172.148707
+target_V 180 R 5 unreachable_max_V 143.159627
+target_V 180 R 10 unreachable_max_V 115.012508
+target_V 60 max_R_for_better_than_bus_ohm 0.524375339 zero_R_max_aux_mJ 17.8600000
+target_V 100 max_R_for_better_than_bus_ohm 0.749374085 zero_R_max_aux_mJ 49.6111111
+target_V 140 max_R_for_better_than_bus_ohm 1.01678778 zero_R_max_aux_mJ 97.2377778
+target_V 180 max_R_for_better_than_bus_ohm 1.37103676 zero_R_max_aux_mJ 160.740000
+random_ledger_checks 10000 max_quadrature_residual_J 1.85426119e-11
