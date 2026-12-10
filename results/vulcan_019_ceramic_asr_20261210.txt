@@ -1,0 +1,19 @@
+VULCAN-019 | dry-process data and conditional membrane screen; no wet HEC fit
+Baseline estimate ohm 0.868056
+Rload ohm | maximum total new separator ASR ohm cm2 | minimum sigma mS/cm for 20 um no support | minimum sigma for 50 um
+36.000000 | 16.487095 | 0.121307 | 0.303268
+3.400000 | 6.329811 | 0.315965 | 0.789913
+case | thickness um | sigma mS/cm | ASR ohm cm2 | 36 ohm ratio | 3.4 ohm ratio
+2019 LATPT1 | 255 | 0.095 | 268.421053 | 0.199219 | 0.007286
+2019 LATPT2 | 255 | 0.038 | 671.052632 | 0.058445 | 0.001267
+2020 dense LATP illustrative 50um | 50 | 0.2 | 25.000000 | 0.835262 | 0.304051
+2020 dense LATP illustrative 100um | 100 | 0.2 | 50.000000 | 0.680869 | 0.124821
+2024 supported layer illustrative sigma .2 | 20 | 0.2 | 10.000000 | 0.954523 | 0.690544
+2024 supported layer illustrative sigma .38 | 20 | 0.38 | 5.263158 | 0.997526 | 0.978930
+20um hypothetical coating | sigma mS/cm | remaining total support/interface ASR allowance 36ohm | 3.4ohm
+0.200000 | 6.487095 | -3.670189
+0.380000 | 11.223937 | 1.066653
+0.400000 | 11.487095 | 1.329811
+0.880000 | 14.214367 | 4.057084
+2023 solvent-treated conductivity retained fraction 0.516129 to 0.612903
+PASS 10000 ASR inversion checks; no physical validation.
