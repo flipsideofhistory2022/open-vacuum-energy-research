@@ -56,7 +56,9 @@ def main():
         assert max(abs(a-b) for a,b in zip(p,pm))<1e-12
         dc=ledger(c,E,p,p,p,KB); dm=ledger(m,E,p,p,p,KB)
         qh=G*dm['net_edges'][1]; ql=G*dm['net_edges'][2]
-        stationary.append(dict(load_eV=load,hot_heat_eV_s=qh,cold_parallel_heat_eV_s=ql,work_eV_s=dm['work_eV'],coarse_entropy_kB_s=dc['physical_entropy_kB'],marked_entropy_kB_s=dm['physical_entropy_kB'],efficiency_hot=dm['work_eV']/qh if dm['work_eV']>0 else None,efficiency_coarse=dc['work_eV']/(G*dc['net_edges'][1]) if dc['work_eV']>0 else None))
+        # Efficiency is undefined outside resolved positive-power engine operation.
+        engine=dm['work_eV']>1e-12 and qh>1e-12 and G*dc['net_edges'][1]>1e-12
+        stationary.append(dict(load_eV=load,hot_heat_eV_s=qh,cold_parallel_heat_eV_s=ql,work_eV_s=dm['work_eV'],coarse_entropy_kB_s=dc['physical_entropy_kB'],marked_entropy_kB_s=dm['physical_entropy_kB'],efficiency_hot=dm['work_eV']/qh if engine else None,efficiency_coarse=dc['work_eV']/(G*dc['net_edges'][1]) if engine else None))
         u=[m[1].a/c[1].a,m[2].a/c[1].a]; d=[m[1].b/c[1].b,m[2].b/c[1].b]
         for initial in (p,[.2,.5,.3],[.8,.1,.1]):
             for t in (.1,1.,10.,100.):
