@@ -1,0 +1,14 @@
+VULCAN-024 | conditional stoichiometric and thermodynamic scale; not measured vapor response
+30/80% RH at 298.15 K, water-only reversible potential per differential water mV 25.20003319
+100mV requires log-averaged reversible differential water/e 3.96824874
+aqueous reported hydration numbers | conditional water-only mass slope ug/mC | 100mV target/aqueous number (dimensionless; NOT transfer efficiency)
+2.20000000 | 0.41077348 | 1.80374943
+3.90000000 | 0.72818936 | 1.01749968
+3.83000000 | 0.71511929 | 1.03609628
+13.70000000 | 2.55799851 | 0.28965319
+565.00000000 | 105.49409922 | 0.00702345
+40.30000000 | 7.52462336 | 0.09846771
+perrhenate-only mass slope ug/mC 2.59317136
+inferred waters/e from rounded 3.00 and 3.31 ug/mC slopes 2.17887240 | 3.83915484
+565/3.83 aqueous hydration ratio 147.51958225; 565/40.3 14.01985112
+PASS 1000 mass-balance inverse checks; no physical validation.
