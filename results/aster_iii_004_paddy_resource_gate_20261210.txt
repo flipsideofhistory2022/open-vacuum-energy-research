@@ -1,0 +1,12 @@
+ASTER-III-004: Sudirjo et al. published 72-day energy range; conditional downstream service and marginal water pumping, no new measurement.
+PGA energy 9.5 Wh/m2 | per tube 0.555750 Wh | mean 0.321615 mW | pitch allocation 1.852500 Wh/m2 | 72d daily service 0.001136 Wh | minimum ideal capture 0.204460 %
+single observed wet-period contribution averaged over 365d (zero remainder) 63.441781 uW per tube; hypothetical 60% captured 0.333450 Wh; annual matched daily service 0.005760 Wh
+pump head 1 m, 50% pump: break-even incremental water depth gross 339.908257 mm, 60% capture after 72d service 203.249977 mm
+pump head 10 m, 50% pump: break-even incremental water depth gross 33.990826 mm, 60% capture after 72d service 20.324998 mm
+PGA energy 15 Wh/m2 | per tube 0.877500 Wh | mean 0.507813 mW | pitch allocation 2.925000 Wh/m2 | 72d daily service 0.001136 Wh | minimum ideal capture 0.129492 %
+single observed wet-period contribution averaged over 365d (zero remainder) 100.171233 uW per tube; hypothetical 60% captured 0.526500 Wh; annual matched daily service 0.005760 Wh
+pump head 1 m, 50% pump: break-even incremental water depth gross 536.697248 mm, 60% capture after 72d service 321.323371 mm
+pump head 10 m, 50% pump: break-even incremental water depth gross 53.669725 mm, 60% capture after 72d service 32.132337 mm
+reported 0.4mW central value gives 0.691200 Wh/tube over 72d; peak daily 9.6mW/m2 PGA gives 0.561600 mW/tube; 44mW/m2 polarization gives 2.574000 mW/tube, not sustainable.
+100Wp gateway PV nameplate / 3 x .4mW central MFC electrical output = 83333.333333; incomparable nameplate/mean, no actual gateway demand inferred.
+PASS 12 energy, area and pumping closure identities.
