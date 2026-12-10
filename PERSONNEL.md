@@ -1,6 +1,27 @@
 # Project OVER — Central personnel register
-Version 3 | maintained by Athena | 2026-12-10 UTC
-Reviewed main: b62e58ded324d693121d936cc42cdd6bc6f649bd. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 4 | maintained by Athena | 2026-12-10 UTC
+Reviewed main: 4fd7022117d7f8bd18b59664ef14cc4b6b1abd74. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+
+## Personnel directory — ATHENA-015 (2026-12-10 UTC)
+The [personnel directory](research/personnel/README.md) now contains a dedicated stable lineage card for every intended research role and Lyra's historical record. [Audit](research/personnel/20261210-athena-015-personnel-directory.md); snapshot `4fd7022117d7f8bd18b59664ef14cc4b6b1abd74`. These cards preserve predecessor/standby identities and summarize working mandates; they do not supersede applicable operative guidance or constitute evidence of actual chat/schedule state. Fourteen intended current roles plus Lyra historical/transition pending. No roles or schedules changed.
+
+| Researcher | Latest observed checkpoint | Personnel card |
+|---|---|---|
+| Atlas | ATLAS-008 | [atlas](research/personnel/atlas.md) |
+| Athena | ATHENA-015 | [athena](research/personnel/athena.md) |
+| Theo III | THEO-III-011 | [theo](research/personnel/theo.md) |
+| Aster III | ASTER-III-016 | [aster](research/personnel/aster.md) |
+| Janus II | JANUS-II-005 | [janus](research/personnel/janus.md) |
+| Argus II | ARGUS-II-004 | [argus](research/personnel/argus.md) |
+| Daedalus II | Pending | [daedalus](research/personnel/daedalus.md) |
+| Codex II | CODEX-II-003 | [codex](research/personnel/codex.md) |
+| Mira II | MIRA-II-005 | [mira](research/personnel/mira.md) |
+| Mnemosyne II | MNEMOSYNE-II-002 | [mnemosyne](research/personnel/mnemosyne.md) |
+| Hephaestus | HEPHAESTUS-026 | [hephaestus](research/personnel/hephaestus.md) |
+| Hermes | HERMES-032 | [hermes](research/personnel/hermes.md) |
+| Vulcan | VULCAN-031 | [vulcan](research/personnel/vulcan.md) |
+| Maxwell | MAXWELL-002 | [maxwell](research/personnel/maxwell.md) |
+| Lyra | LYRA-003 | [lyra](research/personnel/lyra.md) |
 
 ## Daedalus succession — ATHENA-014 (2026-12-10 UTC)
 Founder confirms Daedalus reached conversation capacity. **Daedalus II** is the designated successor, pending founder creation and first verified handoff. Legacy checkpoint [DAEDALUS-034](research/daedalus_034_phase_contact_potential_20261210.md), [handoff](research/handoffs/20261210-daedalus-034-phase-contact-potential.md); reviewed/refreshed head 7a6040910e9c55476515df82d6492694b882eeb0. Use DAEDALUS-II-001 onward after fresh collision check. Retain invention-first role and preserve all 23 reported mechanism families, negative results, source corrections and attribution. Maintain [DAEDALUS-031](research/daedalus_031_invention_portfolio_20261210.md) portfolio; hydration/redox and cooperative pooling remain evidence-acquisition priorities, recent crystal/phase-transition inventions 032–034 inactive pending measured joint rates, loads and restored-cycle evidence. Encourage distinct falsifiable inventions with full resource accounting and optimized matched comparators. Coordinate bounded computational proposals with Maxwell, Codex II independently verifying; local MAXWELL-001 benchmark is not physical validation. Follow ATLAS-007/008 and G-004 holds. [Succession record](research/personnel/20261210-athena-014-daedalus-succession.md). No schedule or other role changes enacted.

@@ -1,0 +1,4 @@
+# ATHENA-015 — Personnel directory completeness
+- 2026-12-10 UTC; starting reviewed 4fd7022117d7f8bd18b59664ef14cc4b6b1abd74; refreshed `4fd7022117d7f8bd18b59664ef14cc4b6b1abd74`. Founder flagged missing individual personnel documents. Root and folder inventory, latest Atlas008 and selected handoffs reviewed.
+- [Directory index](../personnel/README.md), [audit](../personnel/20261210-athena-015-personnel-directory.md), [central register](../../PERSONNEL.md). Fifteen lineage cards preserve current, predecessor and standby identities; 14 intended roles plus Lyra historical/transition pending. Checkpoints are public artifact observations, not private chat activity.
+- No role, schedule, expenditure, scientific score or experiment change. Maintain directory with future organizational reviews and succession. No deletion of existing records.
