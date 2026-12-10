@@ -1,0 +1,70 @@
+{
+  "cap_energy_mJ": 40.160000000000196,
+  "cap_mean_uW": 200.80000000000098,
+  "load_uW": 132,
+  "target_uW": 150,
+  "min_efficiency_no_other_cost_for_132uW": 0.6573705179282837,
+  "min_efficiency_no_other_cost_for_150uW": 0.7470119521912314,
+  "ideal_remaining_uW": 68.80000000000096,
+  "at_80pct_conversion_remaining_uW": 28.640000000000782,
+  "at_80pct_conversion_target_margin_uW": 10.640000000000807,
+  "endpoint_error_sensitivity_uW": [
+    {
+      "each_endpoint_error_mV": 0.5,
+      "min": 188.25000000000537,
+      "max": 213.34999999999215
+    },
+    {
+      "each_endpoint_error_mV": 1,
+      "min": 175.69999999999197,
+      "max": 225.90000000000998
+    },
+    {
+      "each_endpoint_error_mV": 2,
+      "min": 150.60000000000517,
+      "max": 250.9999999999968
+    }
+  ],
+  "air_kinetic_proxy_W": 0.1152,
+  "cap_power_to_nominal_area_kinetic_proxy": 0.001743055555555564,
+  "field": {
+    "rows": 144,
+    "mean_speed": 3.17701388888889,
+    "min_speed": 1.5,
+    "max_speed": 5.37,
+    "thresholds": [
+      {
+        "threshold_m_s": 2,
+        "count": 139,
+        "fraction": 0.9652777777777778,
+        "sample_bin_hours": 23.166666666666668,
+        "longest_below_sample_bin_hours": 0.3333333333333333,
+        "conditional_required_mean_when_above_if_zero_below_and_80pct_uW": 170.93525179856115
+      },
+      {
+        "threshold_m_s": 3,
+        "count": 71,
+        "fraction": 0.4930555555555556,
+        "sample_bin_hours": 11.833333333333334,
+        "longest_below_sample_bin_hours": 3.6666666666666665,
+        "conditional_required_mean_when_above_if_zero_below_and_80pct_uW": 334.6478873239436
+      },
+      {
+        "threshold_m_s": 4,
+        "count": 26,
+        "fraction": 0.18055555555555555,
+        "sample_bin_hours": 4.333333333333333,
+        "longest_below_sample_bin_hours": 9.5,
+        "conditional_required_mean_when_above_if_zero_below_and_80pct_uW": 913.8461538461538
+      },
+      {
+        "threshold_m_s": 5,
+        "count": 3,
+        "fraction": 0.020833333333333332,
+        "sample_bin_hours": 0.5,
+        "longest_below_sample_bin_hours": 14.833333333333334,
+        "conditional_required_mean_when_above_if_zero_below_and_80pct_uW": 7920
+      }
+    ]
+  }
+}
