@@ -1,0 +1,12 @@
+ASTER-III-006: Table 6 reported electrical powers; conditional energy/service and incremental resistance budgets.
+I_A | deltaT_K | TEG_mW | converter_mW | conversion_pct | converter_difference_mW | J_per_hour | event_equiv_per_hour | whole_events_per_hour | max_incremental_R_nOhm | face_density_W_m2 | fraction_gradient_pct
+136 | 3.4 | 1.24 | 0.21 | 16.935484 | 1.030000 | 0.756000 | 4.725000 | 4 | 11.353806 | 0.065625 | 16.425121
+169 | 3.9 | 2.5 | 0.34 | 13.600000 | 2.160000 | 1.224000 | 7.650000 | 7 | 11.904345 | 0.106250 | 14.942529
+194 | 4.5 | 4.47 | 0.48 | 10.738255 | 3.990000 | 1.728000 | 10.800000 | 10 | 12.753746 | 0.150000 | 14.195584
+226 | 5.1 | 7.34 | 0.66 | 8.991826 | 6.680000 | 2.376000 | 14.850000 | 14 | 12.921920 | 0.206250 | 13.527851
+254 | 5.7 | 11.2 | 0.84 | 7.500000 | 10.360000 | 3.024000 | 18.900000 | 18 | 13.020026 | 0.262500 | 13.043478
+Table4 V/I at MPP 7.938083 ohm vs printed 6 ohm; Voc/Isc 7.934914 ohm; reported product 20.156000 mW; quadratic vertex I 49.881457 mA P 19.822513 mW, versus table 50.39mA/20.25mW
+at highest row, local area proxy 3.08W, computed system percentage 0.027273%; one-metre conductor heat ratio 2.315964 ppm; neither measured module efficiency nor incremental grid saving.
+at highest row, constant output 1h 3.024000 J; minimum .16J event period 190.476190 s, no other overhead; additional 100uW continuous demand => 16.650000 event-equivalents/hour.
+idealized fixed terminal source .79V, resistance .79/.09956 ohm, max power 19.663100 mW; distinct 9.9K experiment, not comparable to 5.7K loaded converter row.
+PASS 24 arithmetic and ledger identities; no raw instrument data or calibrated uncertainty.
