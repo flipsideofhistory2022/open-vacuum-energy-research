@@ -1,0 +1,19 @@
+molar_volume_m3_mol 0.0003868424068 axial_strain 0.148 strain_volume_m3_mol 0.00005725267621 DS_J_mol_K 10.5 DH_J_mol 4700 T0_K 447.6190476 unloaded_completion_window_K 135 stress_shift_MPa_per_K 0.1833975404
+hot_C 195 cold_C 60 margin_each_K 0 hot_stress_MPa 0.000000000 cold_stress_MPa 0.000000000 one_way_J_mol 0.000000000 two_way_J_mol 0.000000000 ratio Infinity latent_only_eff_pct 0.000000000 Carnot_pct 28.83691125 entropy_J_mol_K 4.068242019
+hot_C 195 cold_C 60 margin_each_K 2 infeasible_zero_load
+hot_C 195 cold_C 60 margin_each_K 5 infeasible_zero_load
+hot_C 200 cold_C 50 margin_each_K 0 hot_stress_MPa 0.9169877022 cold_stress_MPa -1.833975404 one_way_J_mol 52.50000000 two_way_J_mol 157.5000000 ratio 3.000000000 latent_only_eff_pct 3.314045239 Carnot_pct 31.70241995 entropy_J_mol_K 4.175019366
+hot_C 200 cold_C 50 margin_each_K 2 hot_stress_MPa 0.5501926213 cold_stress_MPa -1.467180323 one_way_J_mol 31.50000000 two_way_J_mol 115.5000000 ratio 3.666666667 latent_only_eff_pct 2.441086336 Carnot_pct 31.70241995 entropy_J_mol_K 4.284388055
+hot_C 200 cold_C 50 margin_each_K 5 hot_stress_MPa 0.000000000 cold_stress_MPa -0.9169877022 one_way_J_mol 0.000000000 two_way_J_mol 52.50000000 ratio Infinity latent_only_eff_pct 1.117021277 Carnot_pct 31.70241995 entropy_J_mol_K 4.448441088
+hot_C 210 cold_C 45 margin_each_K 0 hot_stress_MPa 2.750963107 cold_stress_MPa -2.750963107 one_way_J_mol 157.5000000 two_way_J_mol 315.0000000 ratio 2.000000000 latent_only_eff_pct 6.484817293 Carnot_pct 34.15088482 entropy_J_mol_K 4.224042842
+hot_C 210 cold_C 45 margin_each_K 2 hot_stress_MPa 2.384168026 cold_stress_MPa -2.384168026 one_way_J_mol 136.5000000 two_way_J_mol 273.0000000 ratio 2.000000000 latent_only_eff_pct 5.644577690 Carnot_pct 34.15088482 entropy_J_mol_K 4.333514205
+hot_C 210 cold_C 45 margin_each_K 5 hot_stress_MPa 1.833975404 cold_stress_MPa -1.833975404 one_way_J_mol 105.0000000 two_way_J_mol 210.0000000 ratio 2.000000000 latent_only_eff_pct 4.370447451 Carnot_pct 34.15088482 entropy_J_mol_K 4.497721249
+hot_C 220 cold_C 40 margin_each_K 0 hot_stress_MPa 4.584938511 cold_stress_MPa -3.667950809 one_way_J_mol 262.5000000 two_way_J_mol 472.5000000 ratio 1.800000000 latent_only_eff_pct 9.521410579 Carnot_pct 36.50005069 entropy_J_mol_K 4.275315394
+hot_C 220 cold_C 40 margin_each_K 2 hot_stress_MPa 4.218143430 cold_stress_MPa -3.301155728 one_way_J_mol 241.5000000 two_way_J_mol 430.5000000 ratio 1.782608696 latent_only_eff_pct 8.711929576 Carnot_pct 36.50005069 entropy_J_mol_K 4.384959301
+hot_C 220 cold_C 40 margin_each_K 5 hot_stress_MPa 3.667950809 cold_stress_MPa -2.750963107 one_way_J_mol 210.0000000 two_way_J_mol 367.5000000 ratio 1.750000000 latent_only_eff_pct 7.484725051 Carnot_pct 36.50005069 entropy_J_mol_K 4.549425161
+symmetric_stress_cap_MPa_assumed 0.01 two_way_J_mol 1.145053524 one_way_J_mol 0.5725267621 ratio 2.000000000 latent_only_eff_pct 0.02435987356
+symmetric_stress_cap_MPa_assumed 0.1 two_way_J_mol 11.45053524 one_way_J_mol 5.725267621 ratio 2.000000000 latent_only_eff_pct 0.2433319965
+symmetric_stress_cap_MPa_assumed 1 two_way_J_mol 88.75267621 one_way_J_mol 31.50000000 ratio 2.817545276 latent_only_eff_pct 1.875783075
+symmetric_stress_cap_MPa_assumed 3 two_way_J_mol 115.5000000 one_way_J_mol 31.50000000 ratio 3.666666667 latent_only_eff_pct 2.441086336
+reported_force_range_uN 0.19 15 reported_stroke_range_um 4.3 89 separate_max_product_nJ 1.335000000 NOT_joint_measured_work
+random_thermo_checks 10000 max_energy_residual_J_mol 0.000000000
