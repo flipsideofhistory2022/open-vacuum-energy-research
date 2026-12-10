@@ -1,0 +1,95 @@
+{
+  "tab": [
+    {
+      "v": 0.5,
+      "E": 1.38,
+      "R": 0.27,
+      "J": 35.8,
+      "y": 585,
+      "I": 2.864,
+      "L": 0.2118435754189944,
+      "G": 2.2037735849056608,
+      "H": 0.0937735849056609,
+      "raw": 1.73764608,
+      "minimumPrintedGross": 3.9523199999999994,
+      "printedRequiredBlank": -0.3823105341700464,
+      "squaredRequiredBlank": 0.05398203673111479,
+      "rawMinusHydraulic": 1.643872495094339,
+      "rawMinusPumpAt75": 1.6126146334591187,
+      "reportedYieldWhPerSingleM3": 434.156378600823,
+      "reportedYieldWhPerCombinedM3": 217.0781893004115,
+      "terminalProxyYieldWhPerCombinedM3": 165.90685529414802,
+      "grossReadOffAllowanceW": 0.06037735849056604
+    },
+    {
+      "v": 1,
+      "E": 1.67,
+      "R": 0.28,
+      "J": 42,
+      "y": 567,
+      "I": 3.36,
+      "L": 0.2170238095238095,
+      "G": 2.7471698113207546,
+      "H": 0.26716981132075457,
+      "raw": 2.4501119999999994,
+      "minimumPrintedGross": 5.611199999999999,
+      "printedRequiredBlank": -0.5181664377289377,
+      "squaredRequiredBlank": 0.027640751829766608,
+      "rawMinusHydraulic": 2.182942188679245,
+      "rawMinusPumpAt75": 2.09388558490566,
+      "reportedYieldWhPerSingleM3": 255.14403292181072,
+      "reportedYieldWhPerCombinedM3": 127.57201646090536,
+      "terminalProxyYieldWhPerCombinedM3": 107.7101638325957,
+      "grossReadOffAllowanceW": 0.06037735849056604
+    },
+    {
+      "v": 2,
+      "E": 1.87,
+      "R": 0.29,
+      "J": 41.3,
+      "y": 538,
+      "I": 3.304,
+      "L": 0.27598062953995167,
+      "G": 3.6226415094339623,
+      "H": 0.8926415094339624,
+      "raw": 3.0127193600000006,
+      "minimumPrintedGross": 6.17848,
+      "printedRequiredBlank": -0.3993094746267152,
+      "squaredRequiredBlank": 0.04983978574186365,
+      "rawMinusHydraulic": 2.1200778505660383,
+      "rawMinusPumpAt75": 1.8225306807547175,
+      "reportedYieldWhPerSingleM3": 140.4320987654321,
+      "reportedYieldWhPerCombinedM3": 70.21604938271605,
+      "terminalProxyYieldWhPerCombinedM3": 46.87578911406167,
+      "grossReadOffAllowanceW": 0.06037735849056604
+    }
+  ],
+  "blank": 0.04382085810091502,
+  "fit": [
+    {
+      "v": 0.5,
+      "commonBlank": 0.04382085810091502,
+      "predictedSquaredGross": 2.102713971536213,
+      "predictedPrintedGross": 4.3477197065491,
+      "observedCorrectedGross": 2.2037735849056608
+    },
+    {
+      "v": 1,
+      "commonBlank": 0.04382085810091502,
+      "predictedSquaredGross": 2.946828530356911,
+      "predictedPrintedGross": 6.153755158133581,
+      "observedCorrectedGross": 2.7471698113207546
+    },
+    {
+      "v": 2,
+      "commonBlank": 0.04382085810091502,
+      "predictedSquaredGross": 3.539606589051043,
+      "predictedPrintedGross": 6.696992359949107,
+      "observedCorrectedGross": 3.6226415094339623
+    }
+  ],
+  "rinseHydraulicSinglePressure_W": 0.012499999999999999,
+  "rinseFlowLh": 9,
+  "segmentedReportedPartialW": 3.28,
+  "segmentedProxyGainW": 0.5599999999999998
+}
