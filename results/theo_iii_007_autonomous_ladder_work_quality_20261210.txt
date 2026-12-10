@@ -1,0 +1,10 @@
+A=0 L=20 eta_gap=0.142857143 mean_E=10.000000000 ergotropy_E=0.000000000 ratio=0.000000000 entropy=3.044522438 first_hit_rate_time=420.000000000
+A=0.001 L=20 eta_gap=0.142714428 mean_E=10.036666397 ergotropy_E=0.073332793 ratio=0.007306489 entropy=3.044504105 first_hit_rate_time=417.144674745
+  target90 L=10993 fraction=0.900005314 first_hit_rate_time=19987035.120149501 useful_E=8994.369286583
+A=0.01 L=20 eta_gap=0.141442716 mean_E=10.366396839 ergotropy_E=0.732793678 ratio=0.070689333 entropy=3.042691128 first_hit_rate_time=392.715047354
+  target90 L=1095 fraction=0.900070356 first_hit_rate_time=199101.841906467 useful_E=896.036438214
+A=0.1 L=20 eta_gap=0.129870130 mean_E=13.422103735 ergotropy_E=6.844207470 ratio=0.509920621 entropy=2.879329417 first_hit_rate_time=235.765892346
+  target90 L=105 fraction=0.900458039 first_hit_rate_time=1911.429864591 useful_E=85.988618436
+A=0.5 L=20 eta_gap=0.095238095 mean_E=18.459084199 ergotropy_E=16.918168398 ratio=0.916522630 entropy=1.703182493 first_hit_rate_time=75.366146949
+  target90 L=17 fraction=0.900439845 first_hit_rate_time=63.118177321 useful_E=13.921455136
+PASS 2000 independent sorting, edge balance and backward hitting-time checks; max error=7.105427e-14
