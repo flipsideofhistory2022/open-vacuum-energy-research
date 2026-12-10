@@ -1,0 +1,16 @@
+{
+  "cold_mJ": 175.14315,
+  "warm_mJ": 37.51774999999999,
+  "cold_net_storage_uW": 8.108479166666665,
+  "warm_net_storage_uW": 41.686388888888885,
+  "unity_gain_reference_uW": 1.3803842646028839,
+  "conditional_one_9p7dBi_port_uW": 12.88249551693133,
+  "warm_to_reference_ratio": 30.19911915678164,
+  "warm_to_one_port_ratio": 3.2358939177662354,
+  "warm_to_two_equal_ports_ratio": 1.6179469588831177,
+  "minimum_aggregate_gain_over_reference_dB": 14.799942757078755,
+  "conditional_96_cycles_daily_storage_throughput_J": 3.601704,
+  "prior_2p75uW_lossless_warm_min": 227.380303030303,
+  "prior_2p75uW_lossless_cold_h": 17.69122727272727,
+  "reported_night_13dB_relative_power": 0.05011872336272722
+}
