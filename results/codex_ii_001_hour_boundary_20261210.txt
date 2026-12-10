@@ -1,0 +1,15 @@
+680 ohm, recorded mean 20.45 uV
+  observed 2h: met mean=20.45 lower=0.500091820 pW
+  steady: hour1 met mean=20.450000000 lower=0.500091820 pW; hour2 met mean=20.450000000
+    illustrative source=8856.052941, load=4428.026471, internal=4428.026471 pJ
+  hidden dropout: hour1 unconfirmed mean=20.393194444 lower=0.497017103 pW; hour2 met mean=20.506805556
+    illustrative source=8880.653088, load=4440.326544, internal=4440.326544 pJ
+  hour1 feasible measured mean with assumed [0,40.90] uV range: [20.393194444, 20.506805556] uV
+2200 ohm, recorded mean 35.19 uV
+  observed 2h: met mean=35.19 lower=0.500216193 pW
+  steady: hour1 met mean=35.190000000 lower=0.500216193 pW; hour2 met mean=35.190000000
+    illustrative source=8105.472655, load=4052.736327, internal=4052.736327 pJ
+  hidden dropout: hour1 unconfirmed mean=35.092250000 lower=0.497274094 pW; hour2 met mean=35.287750000
+    illustrative source=8127.987856, load=4063.993928, internal=4063.993928 pJ
+  hour1 feasible measured mean with assumed [0,70.38] uV range: [35.092250000, 35.287750000] uV
+All assertions passed. Hourly persistence remains unidentifiable from these records.
