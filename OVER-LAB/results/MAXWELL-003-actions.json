@@ -1,0 +1,767 @@
+{
+  "experiment": "MAXWELL-003",
+  "python": "3.12.3",
+  "alpha": 0.3803780349321454,
+  "stationary": [
+    {
+      "load_eV": 0,
+      "hot_heat_eV_s": 0.006138282392031479,
+      "cold_parallel_heat_eV_s": -0.004775091056968834,
+      "work_eV_s": 0,
+      "coarse_entropy_kB_s": 0.026365297584791534,
+      "marked_entropy_kB_s": 0.15829290945227242,
+      "efficiency_hot": null,
+      "efficiency_coarse": null
+    },
+    {
+      "load_eV": 0.03,
+      "hot_heat_eV_s": 0.005925432116962896,
+      "cold_parallel_heat_eV_s": -0.005061089170590321,
+      "work_eV_s": 0.00021608573659314287,
+      "coarse_entropy_kB_s": 0.00835856948701219,
+      "marked_entropy_kB_s": 0.14444539580034804,
+      "efficiency_hot": 0.036467506897015715,
+      "efficiency_coarse": 0.2499999999999995
+    },
+    {
+      "load_eV": 0.06,
+      "hot_heat_eV_s": 0.00555663141907532,
+      "cold_parallel_heat_eV_s": -0.005556631419075318,
+      "work_eV_s": 1.0408340855860842e-19,
+      "coarse_entropy_kB_s": 0,
+      "marked_entropy_kB_s": 0.1432933999943009,
+      "efficiency_hot": null,
+      "efficiency_coarse": null
+    },
+    {
+      "load_eV": 0.09,
+      "hot_heat_eV_s": 0.005193068110871179,
+      "cold_parallel_heat_eV_s": -0.006045136403599622,
+      "work_eV_s": -0.0006390512195463338,
+      "coarse_entropy_kB_s": 0.008239868286471374,
+      "marked_entropy_kB_s": 0.15863750041285785,
+      "efficiency_hot": null,
+      "efficiency_coarse": null
+    }
+  ],
+  "transient_cases": [
+    {
+      "load_eV": 0,
+      "initial": [
+        0.09436119424559572,
+        0.8339974670931859,
+        0.07164133866121838
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.013192761186748093,
+      "kl_formula_kB": 0.013192761186748092,
+      "coarse_entropy_kB": 0.002636529758479154,
+      "marked_entropy_kB": 0.015829290945227247
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.09436119424559572,
+        0.8339974670931859,
+        0.07164133866121838
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.1319276118674809,
+      "kl_formula_kB": 0.13192761186748087,
+      "coarse_entropy_kB": 0.026365297584791492,
+      "marked_entropy_kB": 0.1582929094522724
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.09436119424559572,
+        0.8339974670931859,
+        0.07164133866121838
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.3192761186748094,
+      "kl_formula_kB": 1.3192761186748092,
+      "coarse_entropy_kB": 0.2636529758479146,
+      "marked_entropy_kB": 1.5829290945227241
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.09436119424559572,
+        0.8339974670931859,
+        0.07164133866121838
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 13.192761186748118,
+      "kl_formula_kB": 13.192761186748081,
+      "coarse_entropy_kB": 2.6365297584791385,
+      "marked_entropy_kB": 15.829290945227257
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.03406237016243299,
+      "kl_formula_kB": 0.034062370162433,
+      "coarse_entropy_kB": 0.07519799301162236,
+      "marked_entropy_kB": 0.10926036317405535
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.24931419005791022,
+      "kl_formula_kB": 0.24931419005791025,
+      "coarse_entropy_kB": 0.3525275550241834,
+      "marked_entropy_kB": 0.6018417450820936
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.4689781607967574,
+      "kl_formula_kB": 1.4689781607967554,
+      "coarse_entropy_kB": 0.6329869892945366,
+      "marked_entropy_kB": 2.101965150091294
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 13.342461805544843,
+      "kl_formula_kB": 13.342461805544868,
+      "coarse_entropy_kB": 3.005863987436821,
+      "marked_entropy_kB": 16.348325792981665
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.011172973913101736,
+      "kl_formula_kB": 0.011172973913101701,
+      "coarse_entropy_kB": 0.29446991398470834,
+      "marked_entropy_kB": 0.3056428878978101
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.10314417177403268,
+      "kl_formula_kB": 0.103144171774033,
+      "coarse_entropy_kB": 1.3553227435041117,
+      "marked_entropy_kB": 1.4584669152781444
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.2490077790081846,
+      "kl_formula_kB": 1.2490077790081835,
+      "coarse_entropy_kB": 1.8520537817864453,
+      "marked_entropy_kB": 3.10106156079463
+    },
+    {
+      "load_eV": 0,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 13.122485928943362,
+      "kl_formula_kB": 13.122485928943366,
+      "coarse_entropy_kB": 4.224931353536764,
+      "marked_entropy_kB": 17.347417282480126
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.08986295789906487,
+        0.8346797999747464,
+        0.0754572421261887
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.013608682631333581,
+      "kl_formula_kB": 0.01360868263133359,
+      "coarse_entropy_kB": 0.0008358569487012292,
+      "marked_entropy_kB": 0.014444539580034811
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.08986295789906487,
+        0.8346797999747464,
+        0.0754572421261887
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.13608682631333585,
+      "kl_formula_kB": 0.13608682631333588,
+      "coarse_entropy_kB": 0.008358569487012253,
+      "marked_entropy_kB": 0.1444453958003481
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.08986295789906487,
+        0.8346797999747464,
+        0.0754572421261887
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.3608682631333608,
+      "kl_formula_kB": 1.360868263133359,
+      "coarse_entropy_kB": 0.08358569487011996,
+      "marked_entropy_kB": 1.4444539580034808
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.08986295789906487,
+        0.8346797999747464,
+        0.0754572421261887
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 13.608682631333613,
+      "kl_formula_kB": 13.608682631333583,
+      "coarse_entropy_kB": 0.8358569487011898,
+      "marked_entropy_kB": 14.444539580034803
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.034137338780586224,
+      "kl_formula_kB": 0.0341373387805862,
+      "coarse_entropy_kB": 0.06750268504820808,
+      "marked_entropy_kB": 0.10164002382879431
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.2535476727225644,
+      "kl_formula_kB": 0.2535476727225643,
+      "coarse_entropy_kB": 0.30455772733073794,
+      "marked_entropy_kB": 0.5581054000533023
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.5141434276479164,
+      "kl_formula_kB": 1.5141434276479164,
+      "coarse_entropy_kB": 0.4147527892692534,
+      "marked_entropy_kB": 1.92889621691717
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 13.76195703169545,
+      "kl_formula_kB": 13.761957031695434,
+      "coarse_entropy_kB": 1.167024149384952,
+      "marked_entropy_kB": 14.928981181080403
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.011307544837321049,
+      "kl_formula_kB": 0.011307544837321066,
+      "coarse_entropy_kB": 0.2961732133494457,
+      "marked_entropy_kB": 0.30748075818676673
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.1104827971427913,
+      "kl_formula_kB": 0.11048279714279101,
+      "coarse_entropy_kB": 1.3490714258255936,
+      "marked_entropy_kB": 1.4595542229683849
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.304016270226846,
+      "kl_formula_kB": 1.304016270226846,
+      "coarse_entropy_kB": 1.67235867286022,
+      "marked_entropy_kB": 2.976374943087066
+    },
+    {
+      "load_eV": 0.03,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 13.551826162073173,
+      "kl_formula_kB": 13.55182616207319,
+      "coarse_entropy_kB": 2.4246303690020836,
+      "marked_entropy_kB": 15.976456531075256
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.08206896889280539,
+        0.8358620622143891,
+        0.08206896889280542
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.014329339999430077,
+      "kl_formula_kB": 0.014329339999430086,
+      "coarse_entropy_kB": 2.1801847892246099e-16,
+      "marked_entropy_kB": 0.014329339999430295
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.08206896889280539,
+        0.8358620622143891,
+        0.08206896889280542
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.14329339999430096,
+      "kl_formula_kB": 0.1432933999943009,
+      "coarse_entropy_kB": -1.2883603208225036e-16,
+      "marked_entropy_kB": 0.14329339999430082
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.08206896889280539,
+        0.8358620622143891,
+        0.08206896889280542
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.4329339999430104,
+      "kl_formula_kB": 1.4329339999430086,
+      "coarse_entropy_kB": -5.153441283290015e-16,
+      "marked_entropy_kB": 1.43293399994301
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.08206896889280539,
+        0.8358620622143891,
+        0.08206896889280542
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 14.329339999430186,
+      "kl_formula_kB": 14.32933999943012,
+      "coarse_entropy_kB": -2.5624696579492197e-14,
+      "marked_entropy_kB": 14.329339999430161
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.03426870902017595,
+      "kl_formula_kB": 0.03426870902017593,
+      "coarse_entropy_kB": 0.06272345591376581,
+      "marked_entropy_kB": 0.09699216493394176
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.260958286553028,
+      "kl_formula_kB": 0.26095828655302794,
+      "coarse_entropy_kB": 0.2787724695823416,
+      "marked_entropy_kB": 0.5397307561353696
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.5925370297217474,
+      "kl_formula_kB": 1.592537029721747,
+      "coarse_entropy_kB": 0.3100904749209392,
+      "marked_entropy_kB": 1.9026275046426866
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 14.488943148266866,
+      "kl_formula_kB": 14.488943148266795,
+      "coarse_entropy_kB": 0.3100904749526432,
+      "marked_entropy_kB": 14.79903362321951
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.011543358364734413,
+      "kl_formula_kB": 0.011543358364734404,
+      "coarse_entropy_kB": 0.30742777067528815,
+      "marked_entropy_kB": 0.31897112904002256
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.12332866453745872,
+      "kl_formula_kB": 0.12332866453745862,
+      "coarse_entropy_kB": 1.391039190773011,
+      "marked_entropy_kB": 1.5143678553104698
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.3994655870300297,
+      "kl_formula_kB": 1.399465587030029,
+      "coarse_entropy_kB": 1.6290730781366776,
+      "marked_entropy_kB": 3.0285386651667072
+    },
+    {
+      "load_eV": 0.06,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 14.295870492186923,
+      "kl_formula_kB": 14.295870492186868,
+      "coarse_entropy_kB": 1.6290730790910726,
+      "marked_entropy_kB": 15.924943571277996
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.0743856634016477,
+        0.8370275349845637,
+        0.0885868016137885
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.015039763212638656,
+      "kl_formula_kB": 0.015039763212638654,
+      "coarse_entropy_kB": 0.0008239868286471382,
+      "marked_entropy_kB": 0.015863750041285794
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.0743856634016477,
+        0.8370275349845637,
+        0.0885868016137885
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.15039763212638652,
+      "kl_formula_kB": 0.1503976321263865,
+      "coarse_entropy_kB": 0.008239868286471629,
+      "marked_entropy_kB": 0.15863750041285815
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.0743856634016477,
+        0.8370275349845637,
+        0.0885868016137885
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.5039763212638655,
+      "kl_formula_kB": 1.5039763212638648,
+      "coarse_entropy_kB": 0.08239868286471372,
+      "marked_entropy_kB": 1.5863750041285791
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.0743856634016477,
+        0.8370275349845637,
+        0.0885868016137885
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 15.039763212638636,
+      "kl_formula_kB": 15.039763212638642,
+      "coarse_entropy_kB": 0.8239868286471257,
+      "marked_entropy_kB": 15.863750041285762
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.034400077035635176,
+      "kl_formula_kB": 0.0344000770356352,
+      "coarse_entropy_kB": 0.06366248193792552,
+      "marked_entropy_kB": 0.0980625589735607
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.2683587591174257,
+      "kl_formula_kB": 0.2683587591174256,
+      "coarse_entropy_kB": 0.29144546892286105,
+      "marked_entropy_kB": 0.5598042280402867
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.6699871201188055,
+      "kl_formula_kB": 1.6699871201188041,
+      "coarse_entropy_kB": 0.4005922663512229,
+      "marked_entropy_kB": 2.0705793864700284
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 15.205774713116707,
+      "kl_formula_kB": 15.205774713116687,
+      "coarse_entropy_kB": 1.142180469839478,
+      "marked_entropy_kB": 16.347955182956184
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 0.1,
+      "hidden_entropy_kB": 0.011779167895274223,
+      "kl_formula_kB": 0.011779167895274197,
+      "coarse_entropy_kB": 0.32881434592562264,
+      "marked_entropy_kB": 0.34059351382089686
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 1,
+      "hidden_entropy_kB": 0.13615666339017274,
+      "kl_formula_kB": 0.13615666339017263,
+      "coarse_entropy_kB": 1.4969169395561854,
+      "marked_entropy_kB": 1.6330736029463582
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 10,
+      "hidden_entropy_kB": 1.4937298350882258,
+      "kl_formula_kB": 1.4937298350882258,
+      "coarse_entropy_kB": 1.8202400028626542,
+      "marked_entropy_kB": 3.31396983795088
+    },
+    {
+      "load_eV": 0.09,
+      "initial": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "duration_s": 100,
+      "hidden_entropy_kB": 15.029518024530878,
+      "kl_formula_kB": 15.029518024530907,
+      "coarse_entropy_kB": 2.561828544900551,
+      "marked_entropy_kB": 17.59134656943143
+    }
+  ],
+  "max_hidden_entropy_identity_error_kB": 7.105427357601002e-14,
+  "marked_runs": [
+    {
+      "duration_s": 20000,
+      "seeds": [
+        5100,
+        5101,
+        5102,
+        5103,
+        5104,
+        5105,
+        5106,
+        5107,
+        5108,
+        5109,
+        5110,
+        5111,
+        5112,
+        5113,
+        5114,
+        5115
+      ],
+      "means": [
+        0.000028124999999999996,
+        0.005628375,
+        -0.005625
+      ],
+      "standard_errors": [
+        0.00018780357369247973,
+        0.0000411137522612568,
+        0.000029969984984981223
+      ],
+      "targets": [
+        0,
+        0.00555663141907532,
+        -0.005556631419075318
+      ],
+      "events": 111979,
+      "observables": [
+        "electron_current_per_s",
+        "hot_heat_eV_s",
+        "parallel_cold_heat_eV_s"
+      ]
+    },
+    {
+      "duration_s": 80000,
+      "seeds": [
+        5100,
+        5101,
+        5102,
+        5103,
+        5104,
+        5105,
+        5106,
+        5107,
+        5108,
+        5109,
+        5110,
+        5111,
+        5112,
+        5113,
+        5114,
+        5115
+      ],
+      "means": [
+        -0.00012578125,
+        0.005569875,
+        -0.0055850625
+      ],
+      "standard_errors": [
+        0.0001188950252038712,
+        0.000022604134024554003,
+        0.00002054912178780396
+      ],
+      "targets": [
+        0,
+        0.00555663141907532,
+        -0.005556631419075318
+      ],
+      "events": 445405,
+      "observables": [
+        "electron_current_per_s",
+        "hot_heat_eV_s",
+        "parallel_cold_heat_eV_s"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "transport.py": "4a293adb03cc7a9da26acc5137053ac3436425de55120c934f3110bac4dfd059",
+    "ctmc.py": "6e0846e0d269e40f11e83d5a25a2c42ccc71a48669f25f5ad9ae724e25adcc7d",
+    "benchmark003.py": "50e4a35360ee57c613dff2074b563c430dc3671a710b9d9bce0a953c92a28cba"
+  },
+  "elapsed_s": 0.8106105049999996,
+  "status": "PASS"
+}
