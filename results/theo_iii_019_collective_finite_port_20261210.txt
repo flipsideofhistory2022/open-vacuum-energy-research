@@ -1,0 +1,13 @@
+Th=0.2K Tc=0.1K f0=5000000000Hz, single passive bosonic channel full-band heat bound=1.419646727e-14 W
+bare single near-resonance heat=1.326322533e-18 W; collective port cap=3.448438587e-17 W
+N=1: common port heat=1.326322533e-18 W; gain_vs_one=1.000000000; vs_N_full_ports=1.000000000; vs_N_split_width_ports=1.000000000; cap_fraction=0.038461538
+  finite-band Planck heat=1.326321829e-18 W; ratio_to_center=0.999999469; integrated transmission/analytic=0.999999559; refinement=2.060745e-32 W
+N=4: common port heat=4.756467016e-18 W; gain_vs_one=3.586206897; vs_N_full_ports=0.896551724; vs_N_split_width_ports=0.353448276; cap_fraction=0.137931034
+N=16: common port heat=1.345732131e-17 W; gain_vs_one=10.146341463; vs_N_full_ports=0.634146341; vs_N_split_width_ports=0.428353659; cap_fraction=0.390243902
+  finite-band Planck heat=1.345731004e-17 W; ratio_to_center=0.999999162; integrated transmission/analytic=0.999999304; refinement=1.741041e-31 W
+N=25: common port heat=1.724219293e-17 W; gain_vs_one=13.000000000; vs_N_full_ports=0.520000000; vs_N_split_width_ports=0.520000000; cap_fraction=0.500000000
+N=64: common port heat=2.479776062e-17 W; gain_vs_one=18.696629213; vs_N_full_ports=0.292134831; vs_N_split_width_ports=0.723490169; cap_fraction=0.719101124
+N=100: common port heat=2.758750869e-17 W; gain_vs_one=20.800000000; vs_N_full_ports=0.208000000; vs_N_split_width_ports=0.802000000; cap_fraction=0.800000000
+  finite-band Planck heat=2.758743822e-17 W; ratio_to_center=0.999997445; integrated transmission/analytic=0.999997877; refinement=2.619265e-31 W
+N=256: common port heat=3.141638001e-17 W; gain_vs_one=23.686832740; vs_N_full_ports=0.092526690; vs_N_split_width_ports=0.911379560; cap_fraction=0.911032028
+PASS 10000 randomized port, comparator, detuning, transmission and analytic identities; max normalized residual=6.418421e-16
