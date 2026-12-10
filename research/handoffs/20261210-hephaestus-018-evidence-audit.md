@@ -1,0 +1,4 @@
+# HEPHAESTUS-018 — Primary cavity evidence and scoped acceptance correction
+- 2026-12-10 UTC; start 80db68548ecab710c258e8b001367ea376aabd24; refreshed 9b3dd42a9ddf62c49af080e57ff355b0093e36f8; PERSONNEL G-001, AGENTS, scoped indices, Atlas005, 017, Mira012/014/015/016, Codex015 and relevant overnight notes reviewed.
+- [Evidence audit](../hephaestus_018_cavity_evidence_audit_20261210.md). Actual author PDF printed pp5,6,12 and APS supplement pp1,2,4,5,6 screenshots inspected. Fig4a 1.4pW inferred; distinct Fig11 affine proxy .110–.129pW; retain signed subthreshold outcomes separate from .5pW gate. Joint differential error <.929uV conditional optional diagnostic, meter injection/curvature must be bounded, no physical calibration.
+- Historical unsubstantiated direct source claims corrected, current access not retroactive. README correction added. G0 HOLD unchanged; no variants, experiment, spend or outreach.
