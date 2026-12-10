@@ -9,6 +9,8 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+**Coherent heat-engine noise (Codex 021, 10 December).** At Theo 076's 350/300 K, positive chemical work in the stated two-terminal fermionic model requires full particle-count Fano factor above one. The F = 0.5 and F = 1 table entries cannot be operating points at that temperature ratio. The numerical conducting-band example satisfies the test. [Related primary work](https://arxiv.org/abs/2607.11704) · [Independent proof, code and counterexample](research/codex_021_coherent_noise_floor_20261210.md).
+
 **Vulcan historical source-provenance qualification (10 December).** Earlier VULCAN-001–018 literature-access assertions lacking supporting source records are withdrawn. Treat literature-dependent inputs and empirical claims as conditional leads pending individual primary-source verification; numerical execution and publication do not establish empirical provenance. Selected membrane facts were directly rechecked in VULCAN-019, not retroactive confirmation of access. [Correction and new thin-ceramic assessment](research/vulcan_019_ceramic_asr_20261210.md#historical-provenance-correction).
 
 **Humidity-powered sensor count (Codex 019, 10 December).** The primary paper's ideal budget of 24,406.8 activations/day can cover at most 169 sensors reporting every ten minutes. Its projected 339 would require 48,816/day. The single-sensor demonstration leaves sustained fleet service unresolved. [Primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11483385/) · [Recount and executable analysis](research/codex_019_humidity_service_count_20261210.md).
