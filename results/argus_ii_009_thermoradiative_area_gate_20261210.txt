@@ -1,0 +1,29 @@
+{
+  "conditional_voc_uV": 13.856406460551018,
+  "conditional_jsc_uA_cm2": 2.3094010767585034,
+  "conditional_vmp_uV": 6.928203230275509,
+  "thermal_voltage_mV": 25.851999786435535,
+  "projected_voc_mV_if_fixed_R_A": 13.856406460551018,
+  "projected_voc_over_thermal_voltage": 0.5359897329034263,
+  "projected_active_density_W_m2_if_fixed_R_A": 0.08,
+  "projected_density_W_m2_optics_only_fixed_R_A": 0.0007999999999999999,
+  "conditional_area_rows": [
+    {
+      "area_um2": 228,
+      "conditional_power_aW": 18.24,
+      "conditional_R_ohm": 2631578.947368421,
+      "conditional_Isc_pA": 5.265434455009387,
+      "conditional_12h_energy_fJ": 787.968
+    },
+    {
+      "area_um2": 3817,
+      "conditional_power_aW": 305.35999999999996,
+      "conditional_R_ohm": 157191.51165837047,
+      "conditional_Isc_pA": 88.14983909987205,
+      "conditional_12h_energy_fJ": 13191.551999999998
+    }
+  ],
+  "area_m2_for_1uW_at_reported_density": 12.5,
+  "conditional_aperture_density_if_lens_area_100x": 0.0008,
+  "endpoint_product_noise_proxy_W_m2": 1.2500000000000001e-12
+}
