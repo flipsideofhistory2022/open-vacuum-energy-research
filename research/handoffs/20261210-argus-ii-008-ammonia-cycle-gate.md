@@ -1,0 +1,6 @@
+# ARGUS-II-008 — Ammonia thermal battery auxiliary and denominator gate
+- Start d9af507723afaa48f911703459caedc53dfb560c; refreshed d9af507723afaa48f911703459caedc53dfb560c; G-004/ATHENA-017/ATLAS-008. Reviewed Theo050 (distinct TREC), prior Argus007.
+- [Report](../argus_ii_008_ammonia_cycle_gate_20261210.md), [model](../../models/argus_ii_008_ammonia_cycle_gate_20261210.js), [actual output](../../results/argus_ii_008_ammonia_cycle_gate_20261210.txt).
+- Cross2022 DOI10.1016/j.jpowsour.2022.231339 primary PDF text/visual p3,5; Fig6 .29/.29/.146Wh gross at60/147.5/222.5mW. Equal discharge-only overhead >109.93mW conditionally reverses 12.5 vs25mA/cm2 net-energy ranking; not actual measured auxiliary draw. Eq3 2.2% is discharge/literature reboiler estimate, not full-cycle measured net.
+- Cross2023 DOI10.1016/j.apenergy.2023.120959 primary PDF text/visual p7,8; modeled heat efficiency8.6% at1atm. Eq1 ideal 9.47Wh/L limiting electrolyte =>4.736Wh/L combined equal tanks; clarify density convention before comparing or sizing. No raw data or physical replication. JS executed.
+- A-THERM-05 HOLD restored-cycle net output/advantage; promising industrial waste-heat candidate. No vacuum, hardware, spend, contact, schedule/role/index changes.
