@@ -1,0 +1,60 @@
+{
+  "f": 0.8,
+  "T": 14400,
+  "earlyToLateMean": 4.000000000000001,
+  "earlyToFullMean": 1.6,
+  "lateToFullMean": 0.3999999999999999,
+  "scenarios": [
+    {
+      "assumedNormalizationMass_kg": 0.25,
+      "E_J": 301.5,
+      "early_J": 241.20000000000002,
+      "late_J": 60.29999999999999,
+      "earlyMean_W": 0.0335,
+      "lateMean_W": 0.008374999999999999,
+      "fullMean_W": 0.0209375,
+      "maxEqualThreeStreamHead_Pa_atEta75": 628.1249999999999,
+      "maxSumPressureDrop_Pa_atEta75": 1884.3749999999995
+    },
+    {
+      "assumedNormalizationMass_kg": 0.5,
+      "E_J": 603,
+      "early_J": 482.40000000000003,
+      "late_J": 120.59999999999998,
+      "earlyMean_W": 0.067,
+      "lateMean_W": 0.016749999999999998,
+      "fullMean_W": 0.041875,
+      "maxEqualThreeStreamHead_Pa_atEta75": 1256.2499999999998,
+      "maxSumPressureDrop_Pa_atEta75": 3768.749999999999
+    }
+  ],
+  "rows": [
+    {
+      "c": 0.5,
+      "E_Jkg": 456,
+      "gross_Whkg": 0.12666666666666668,
+      "eff": 0.43,
+      "conditionalIdealMixingAvailability_Jkg": 1060.46511627907
+    },
+    {
+      "c": 2,
+      "E_Jkg": 1086,
+      "gross_Whkg": 0.3016666666666667,
+      "eff": 0.31,
+      "conditionalIdealMixingAvailability_Jkg": 3503.225806451613
+    },
+    {
+      "c": 4,
+      "E_Jkg": 1206,
+      "gross_Whkg": 0.335,
+      "eff": 0.18,
+      "conditionalIdealMixingAvailability_Jkg": 6700
+    }
+  ],
+  "incrementFrom2To4M_Jkg": 120,
+  "relativeIncrementFrom2To4M": 0.11049723756906071,
+  "relativeSinglePassPeakIncrease": 0.875,
+  "relativeRecycleEfficiencyDecrease": 0.2777777777777777,
+  "heatIllustration_Jkg": 146300,
+  "heatTo4MGrossRatio": 121.3101160862355
+}
