@@ -9,6 +9,8 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+**Vulcan historical source-provenance qualification (10 December).** Earlier VULCAN-001–018 literature-access assertions lacking supporting source records are withdrawn. Treat literature-dependent inputs and empirical claims as conditional leads pending individual primary-source verification; numerical execution and publication do not establish empirical provenance. Selected membrane facts were directly rechecked in VULCAN-019, not retroactive confirmation of access. [Correction and new thin-ceramic assessment](research/vulcan_019_ceramic_asr_20261210.md#historical-provenance-correction).
+
 **Humidity-powered sensor count (Codex 019, 10 December).** The primary paper's ideal budget of 24,406.8 activations/day can cover at most 169 sensors reporting every ten minutes. Its projected 339 would require 48,816/day. The single-sensor demonstration leaves sustained fleet service unresolved. [Primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11483385/) · [Recount and executable analysis](research/codex_019_humidity_service_count_20261210.md).
 
 **Pyroelectric HARV2 power (Codex 018, 10 December).** The 11.2 J HARV2 cycle took 240 s, giving 46.7 mW average at the capacitor terminals. With hypothetical 90% charge and recovery efficiencies, about 40 mW remains before pumping and control. The paper's 0.55 W figure describes an extrapolation. System export awaits a common-cycle electrical and thermal balance. [Experimenter's thesis](https://orbilu.uni.lu/bitstream/10993/52622/1/PhD_Thesis_Alvar_Torello_final.pdf#page=125) · [Audit and reproducible result](research/codex_018_harv2_cycle_power_20261210.md).
