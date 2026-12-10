@@ -1,0 +1,11 @@
+ASTER-III-008: published diurnal thermal harvesting summaries; derived boundaries only, no new physical measurements.
+2018 peak face density 20.312500 uW/cm2; heat-fin plan area density 6.632653 uW/cm2; 16d total peak-as-ceiling 0.499200 Wh if 1.3mW true upper envelope (approximate not certified).
+100ohm resistor at 350mV: 1.225000 mW vs reported approx 1.3; 230mV: 0.529000 mW vs reported approx .9. Voltages required for reported powers 360.555128 and 300.000000 mV. Need raw peak identities/calibration; not corrected time series.
+2018 reported integrated composite/plain gross ratio 1.800000; predicted effusivity ratio 2.6, observed/predicted ratio 0.692308. Composite wins with equal extra costs only if energy-weighted eta_composite/eta_plain > 0.555556; for assumed equal .283 capture, differential overhead allowance 0.226400 J per J plain resistor energy if source energy unchanged.
+2022 constant 340uW and .283 for 24h implies 8.313408 J, reported estimated daily storable energy 1.46 J; ratio 0.175620. Equivalent active time at those two numbers 4.214878 h/day; not measured duty.
+1.46J/day equivalent average 16.898148 uW; if .283 were same-cycle conversion efficiency, required generator energy 5.159011 J/day (59.710771 uW).
+usable single store .686J is 46.986301% of 1.46J/day estimate, not an independently metered loss or daily delivered service.
+Earlier illustrative service .055J/day +21nW continuous = 0.056814 J/day, ratio of estimated 1.46J 25.697710; energy-only upper count 26 events/day, single usable .686J at most 12 events before recharge (no idle).
+If daily estimated energy recurred 365d: 0.148028 Wh/yr, scenario not measured annual yield. One .055J event/day +21nW needs 0.005760 Wh/yr delivered; no physical battery/solar ranking.
+2019 reported time-averaged areal density 3.1uW/cm2 converts to 0.031000 W/m2, 0.744000 Wh/m2/day using the study's area convention; full paper unavailable, denominator not verified.
+PASS 8 arithmetic/ledger identities.
