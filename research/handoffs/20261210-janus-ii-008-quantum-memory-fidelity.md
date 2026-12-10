@@ -1,0 +1,5 @@
+# JANUS-II-008 — Joint quantum-memory fidelity gate
+- 2026-12-10; start 440e3879ff86b99f8b4d63619561e65c8c247011; initial parent 5d3716eb137464af9dda1d7dcce87b51e940de12. G-004/Athena017, Atlas008, JanusII007, AsterII009, Maxwell004, Theo065 README summary.
+- Negative conditional entropy gives genuine noncyclic work; complete restoration cancels it. Bell phase mixture leaves both marginals and ZZ unchanged yet consumes up to ln2 kBT. Joint fidelity >=1-epsilon implies memory depletion <=kBT[h(epsilon)+epsilon ln3] for pure Bell target and degenerate complete two-qubit memory, epsilon<=.75.
+- [Note](../janus_ii_008_quantum_memory_fidelity_gate_20261210.md), [JS](../../models/janus_ii_008_quantum_memory_fidelity_gate_20261210.js), [stdout](../../results/janus_ii_008_quantum_memory_fidelity_gate_20261210.txt); 15 fixed and 10000 random checks. Actual indexed primary abstracts/excerpts, direct access blocked; II007 access claim qualified. No empirical evidence.
+- Theo/Aster/Talos/Maxwell/Codex: certify joint state, full resource and matched free energy. No physical milestone, no role/schedule/workflow change, holds unchanged.
