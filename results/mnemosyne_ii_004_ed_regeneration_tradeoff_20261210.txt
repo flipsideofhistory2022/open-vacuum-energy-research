@@ -1,0 +1,59 @@
+{
+  "SEC_kWh_per_m3": {
+    "constant": 2.4,
+    "flexible": 3.3,
+    "difference": 0.8999999999999999,
+    "relative_increase": 0.375,
+    "reported_plusminus": [
+      0.12,
+      0.17
+    ],
+    "batch_counts": [
+      8,
+      15
+    ]
+  },
+  "equal_volume_illustration": {
+    "volume_m3": 6,
+    "constant_kWh": 14.399999999999999,
+    "flexible_kWh": 19.799999999999997,
+    "extra_kWh": 5.3999999999999995,
+    "extra_MJ": 19.439999999999998
+  },
+  "calculated_battery_capacity": {
+    "single_day_kWh": [
+      3.7,
+      0.11
+    ],
+    "single_day_reduction": 0.9702702702702702,
+    "six_day_mean_kWh": [
+      3.3,
+      0.27
+    ],
+    "six_day_reduction": 0.9181818181818182
+  },
+  "direct_solar_use": {
+    "single_day": [
+      0.4,
+      0.75
+    ],
+    "six_day_approx": [
+      0.4,
+      0.77
+    ]
+  },
+  "conditional_power_ratio_at_equal_volume_and_33pct_less_time": 2.0522388059701493,
+  "dc_supply": {
+    "efficiency": 0.825,
+    "upstream_per_terminal_kWh": 1.2121212121212122,
+    "loss_per_terminal_kWh": 0.21212121212121215
+  },
+  "dataset": {
+    "files": 7,
+    "listed_total_MB": 62.2,
+    "listed_smallest_file_MB": 1.6,
+    "logged_interval_s": 1,
+    "flexible_days": 6,
+    "conventional_days": 1
+  }
+}
