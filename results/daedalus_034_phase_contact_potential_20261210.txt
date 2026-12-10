@@ -1,0 +1,16 @@
+electrode_area_m2_each 0.0001 assumed_film_m 1e-7 assumed_density_kg_m3 4570 separate_powder_latent_J_kg 30000 latent_heat_proxy_J 0.002742000000 opposite_shifts_V 0.18 0.15 simultaneous_gain 1.983606557
+vacuum_equivalent_gap_m 0.000001 C_F 8.854187813e-10 pair_J_cycle 9.642210528e-11 two_reference_J_cycle 4.860949109e-11 latent_only_efficiency_pct 0.000003516488158 illustrative_1Hz_W 9.642210528e-11
+vacuum_equivalent_gap_m 1e-7 C_F 8.854187813e-9 pair_J_cycle 9.642210528e-10 two_reference_J_cycle 4.860949109e-10 latent_only_efficiency_pct 0.00003516488158 illustrative_1Hz_W 9.642210528e-10
+vacuum_equivalent_gap_m 1e-8 C_F 8.854187813e-8 pair_J_cycle 9.642210528e-9 two_reference_J_cycle 4.860949109e-9 latent_only_efficiency_pct 0.0003516488158 illustrative_1Hz_W 9.642210528e-9
+vacuum_equivalent_gap_m 1e-9 C_F 8.854187813e-7 pair_J_cycle 9.642210528e-8 two_reference_J_cycle 4.860949109e-8 latent_only_efficiency_pct 0.003516488158 illustrative_1Hz_W 9.642210528e-8
+target_fraction 0.0001 required_C_F 0.000002517906336 required_C_per_m2_F 0.02517906336 equivalent_vacuum_gap_m 3.516488158e-10
+target_fraction 0.001 required_C_F 0.00002517906336 required_C_per_m2_F 0.2517906336 equivalent_vacuum_gap_m 3.516488158e-11
+target_fraction 0.01 required_C_F 0.0002517906336 required_C_per_m2_F 2.517906336 equivalent_vacuum_gap_m 3.516488158e-12
+step_delay_over_RC 0 isolated_stroke_pair_to_reference 1.983606557
+step_delay_over_RC 0.1 isolated_stroke_pair_to_reference 1.890004018
+step_delay_over_RC 0.5 isolated_stroke_pair_to_reference 1.596587534
+step_delay_over_RC 1 isolated_stroke_pair_to_reference 1.361848631
+step_delay_over_RC 2 isolated_stroke_pair_to_reference 1.133116672
+step_delay_over_RC 5 isolated_stroke_pair_to_reference 1.006627489
+step_delay_over_RC 10 isolated_stroke_pair_to_reference 1.000044656
+random_step_energy_checks 10000 maximum_abs_residual_normalized_J 6.661338148e-16
