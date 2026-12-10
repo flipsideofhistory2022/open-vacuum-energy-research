@@ -1,0 +1,16 @@
+{
+  "endpoint_product_nW": 32,
+  "endpoint_affine_max_nW": 8,
+  "endpoint_affine_resistance_Mohm": 0.8,
+  "printed_efficiency_numerator_nW": 16,
+  "printed_to_affine_ratio": 2,
+  "reported_peak_nW": 8.24,
+  "inferred_loaded_mV": 75.9473501841901,
+  "inferred_loaded_nA": 108.49621454884301,
+  "conditional_matched_voc_mV": 151.8947003683802,
+  "conditional_24_cell_matched_nW": 197.76,
+  "conditional_single_160h_mJ": 4.746239999999999,
+  "conditional_array_daily_mJ": 17.086464,
+  "latent_throughput_W_m2": 0.40833333333333327,
+  "conditional_min_area_deltaT_cm2_K": 0.06013518367346939
+}

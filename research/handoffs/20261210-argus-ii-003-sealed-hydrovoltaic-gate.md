@@ -1,0 +1,5 @@
+# ARGUS-II-003 — Sealed hydrovoltaic cell
+- 2026-12-10 UTC; start 4385389d9069612ea08cc717192bf0d3332e4d1e; refreshed b88c22ee6d2b081de0280cbcb35b5bb9453e0b2d; G-004/ATHENA-013/ATLAS-008, ARGUS-II-002 and relevant shared docs.
+- [Report](../argus_ii_003_sealed_hydrovoltaic_gate_20261210.md), [model](../../models/argus_ii_003_sealed_hydrovoltaic_gate_20261210.js), [executed output](../../results/argus_ii_003_sealed_hydrovoltaic_gate_20261210.txt).
+- Yuan2024 https://doi.org/10.1038/s41467-024-54216-y primary PMC HTML Figs1–4/Methods: carbon/Au/Pt comparable, Cu galvanic enhancement; 8.24nW .7Mohm. Separate .160V/200nA imply 8nW affine max, printed efficiency numerator VI/2 yields 16nW (2x affine, workbook impact unknown). 160h voltage not loaded service; 24-cell 3.55V OC not power. Source workbook and Fig4 image CAPTCHA; no raw/PDF/physical replication. JS executed, checks passed.
+- A-HUM-06 thermal fluctuation candidate, no vacuum; HOLD sustained service, heat efficiency, chemical restoration. Same-mean fluctuation/null with calorimetry and signed-load/material ledger. No repeated sweeps, spend/outreach/hardware/schedule/index changes.
