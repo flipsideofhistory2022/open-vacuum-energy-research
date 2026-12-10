@@ -1,0 +1,36 @@
+[
+  {
+    "test": "B",
+    "area_m2": 2.2,
+    "flow_m3h": 0.013800000000000002,
+    "gross_peak_proxy_W": 1.9800000000000002,
+    "heater_proxy_W": 1283.4,
+    "gross_heat_ratio_pct": 0.15427769985974757,
+    "reported_exergy_pct": 0.8,
+    "implied_carnot": 0.19284712482468444,
+    "implied_hot_C": 96.23479582971328,
+    "exergy_if_100C_hot_pct": 0.7675829827021976,
+    "exergy_if_reboiler_hot_pct": 1.0221625340707612,
+    "heater_to_gross": 648.1818181818181,
+    "gross_55h_Wh": 108.9,
+    "heater_55h_kWh": 70.587,
+    "heater_only_balance_W": -1281.42
+  },
+  {
+    "test": "D",
+    "area_m2": 2.2,
+    "flow_m3h": 0.013800000000000002,
+    "gross_peak_proxy_W": 3.3000000000000003,
+    "heater_proxy_W": 1518.0000000000002,
+    "gross_heat_ratio_pct": 0.21739130434782608,
+    "reported_exergy_pct": 1.0999999999999999,
+    "implied_carnot": 0.19762845849802374,
+    "implied_hot_C": 98.43596059113298,
+    "exergy_if_100C_hot_pct": 1.0815942028985508,
+    "exergy_if_reboiler_hot_pct": 1.30672268907563,
+    "heater_to_gross": 460.00000000000006,
+    "gross_55h_Wh": 181.50000000000003,
+    "heater_55h_kWh": 83.49000000000001,
+    "heater_only_balance_W": -1514.7000000000003
+  }
+]
