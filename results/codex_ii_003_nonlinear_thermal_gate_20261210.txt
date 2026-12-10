@@ -1,0 +1,7 @@
+conditional T0=75 mK, matched-mean DC T=140 mK, quasistatic T^5, v proportional to delta T
+AC mean delta T=56.433562879 mK; 2f RMS delta T=25.440139020 mK
+matched DC/P2=6.528114345; AC total/P2=6.024817449; AC mean component/P2=4.920803007; higher harmonics/P2=0.104014442
+conditional P2=.13 fW RMS: DC=0.848654865 fW, AC total=0.783226268 fW, AC mean component=0.639704391 fW
+linear quasistatic DC=.260000000 fW, AC total=.390000000 fW; DC relative difference=226.405717%; AC relative difference=100.827248%
+weak-heating DC/P2=2.000106665, AC total/P2=3.000053333
+PASS convergence 32768 to 65536; max absolute difference=0; Jensen inequality and weak-heating limit
