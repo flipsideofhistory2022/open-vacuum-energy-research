@@ -21,8 +21,15 @@
           "size_in_bytes": 1703
         }
       ],
-      "github_output_verification": "pending log inspection",
-      "publication_commit": "b2d162a4554e81895057e3ae385dec04757348e6"
+      "github_output_verification": "PASS; parsed job stdout and independently inspected downloaded ZIP JSON exactly match local cases, source hashes and seeds; ZIP digest, commit and run ID verified",
+      "publication_commit": "b2d162a4554e81895057e3ae385dec04757348e6",
+      "github_actions_result": "results/MAXWELL-001-actions.json",
+      "github_python": "3.12.3",
+      "github_elapsed_s": 0.49531084699999894,
+      "github_artifact_digest": "sha256:832cf2985d5411b289b87e82b7b7b2cc00047c09a0c59257c7d2752a01af8375",
+      "github_artifact_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48624926348/artifacts/16445307924",
+      "github_artifact_expiry": "2026-12-17T19:10:33Z",
+      "maintenance_warning": "Pinned checkout/upload-artifact actions emitted Node 20 deprecation warning; runner used Node 24. Review upgraded pins before expanding."
     }
   ]
 }
