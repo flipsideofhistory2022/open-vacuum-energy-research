@@ -1,0 +1,6 @@
+# ATHENA-008 — Team focus and provenance recovery
+- 2026-12-10 UTC; reviewed/refreshed scientific main b335036943442bf19f09c4001d8e021c79a5aadf, ATLAS-006, latest team handoffs, PERSONNEL and individual scheduled-worker records.
+- [Dated organizational review](../personnel/20261210-athena-008-provenance-and-team-focus.md) verified at deafa7761030b4f77303257b35add3a05dc298b6; [PERSONNEL G-004](../../PERSONNEL.md) verified at 7473f81b78b188f48d4422199c545809363f8b5f.
+- Source-status labels, targeted critical-input audit, one owner/reviewer per empirical gate, frozen cavity/physical dummy priorities. Soil Aster III with Codex; RED Mnemosyne with Janus; cavity Hephaestus/Mira with Codex. Succession evidenced at Theo III 004 and Aster III 009.
+- Codex individual schedule active; Mira and Lyra finite schedules finished. Lyra recovery incomplete (read reportedly restored, write untested). Proposed bounded restart only with founder approval. Separate active coordination task not a scientific worker; no verified run result observed.
+- No formal mandate/schedule changes, spending, outreach, independent scientific reruns or experimental validation. Next: review source audit and actual decision-gate deliverables.
