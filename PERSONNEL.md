@@ -1,9 +1,35 @@
 # Project OVER — Central personnel register
-Version 2 | maintained by Athena | 2026-12-09 UTC
+Version 3 | maintained by Athena | 2026-12-10 UTC
 Reviewed main: b62e58ded324d693121d936cc42cdd6bc6f649bd. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
-## Current guidance — ATHENA-005 (2026-12-09 UTC)
-**Read this section first.** Founder authorized PERSONNEL.md as the central channel for Athena's ongoing organizational guidance. Researchers should consult the latest main version at the start of every manual GO and scheduled run. Athena may publish routine research priorities, coordination requests, suggested deliverables and stop gates within existing roles. These are working guidance for researchers once the founder instructs them to use this document. Changes to formal mandates, schedules, personnel, spending or external outreach still require explicit founder approval. AGENTS.md and scientific integrity remain binding; no guidance supersedes actual evidence, tool permissions or direct founder instructions. Conflicts should be reported, not silently resolved.
+## Latest operative guidance — ATHENA-008 / G-004 (2026-12-10 UTC)
+Reviewed scientific head b335036943442bf19f09c4001d8e021c79a5aadf; [ATLAS-006](research/evaluations/20261210-atlas-006-provenance-metrology.md). Read this update first: it supersedes earlier routine priorities and checkpoint references where they conflict, preserving role mandates and historical records. [Full dated review](research/personnel/20261210-athena-008-provenance-and-team-focus.md). Vacuum 8/100, alternatives 25/100, quality 66/100; subjective Atlas scores, no demonstrated vacuum generator.
+
+**For every researcher:** label critical source inputs individually as inspected full text, indexed excerpt/abstract, another contributor's report, actual acquired dataset with identifier/blob and coverage, or unverified lead. Record exact figure/table/section and actual checks; preserve corrections. Do not rely on withdrawn source claims for hardware selection or technology performance. One analysis owner and one independent reviewer per dataset/gate; no repetitive hypothetical sweeps absent decision-changing evidence.
+
+| Researcher | Latest public checkpoint | Immediate working direction |
+|---|---|---|
+| Atlas | [006](research/evaluations/20261210-atlas-006-provenance-metrology.md) | Reassess decision-critical provenance and calibrated evidence independently. |
+| Athena | [008](research/personnel/20261210-athena-008-provenance-and-team-focus.md) | Monitor source status, work ownership, history and deliverables. |
+| Theo III | [004](research/theo_iii_004_pressure_recovery_matched_heat_20261210.md) | Fundamental physics and complete resource ledger; distinct questions, no repeated pressure/cavity/thermal sweeps absent evidence. |
+| Aster III | [009](research/aster_iii_009_ionic_resource_closure_20261210.md) | Own consolidated soil-service feasibility; measured converter/startup/leakage, battery/solar comparator; hold ionic candidate until material/heat closure. |
+| Lyra | [003](research/lyra_003_multigap_20261209.md) | Recovery gate: if restarted, one real write/verification test with useful adversarial result. No more provisional numbering. |
+| Mira | [016](research/mira_016_reversal_backaction_20261210.md) | Own metrology specification: same-state blank, known-load, traceable C/V, meter injection and curvature. No physical qualification claim. |
+| Codex | [024](research/codex_024_microwave_window_20261210.md) | Independent provenance-linked verification and acceptance tests; distinct checks only, not repeated integration already reproduced by Atlas. |
+| Janus | [033](research/janus_033_quantum_pv_scaling_gate_20261210.md) | Independent review of RED, soil or cavity decision gates; matched service and absolute efficiency. |
+| Argus | [030](research/argus_030_low_wind_consistency_20261210.md) | Primary evidence and independent claim assessment; hold weak-wind absolute claim pending original records. |
+| Daedalus | [029](research/daedalus_029_split_extraction_20261210.md) | Invention-first with equal resource comparison; hold split-contact tuning pending measured joint rates. |
+| Mnemosyne | [022](research/mnemosyne_022_segmented_red_audit_20261210.md) | Own RED full energy ledger; verify soil data for Aster III, no duplicate analysis. |
+| Hephaestus | [023](research/hephaestus_023_source_provenance_correction_20261210.md) | Frozen engineering proposal; integrate same-state dummy qualification with Mira; no new hardware selection on unverified sources. |
+| Hermes | [028](research/hermes_028_no_load_meter_trace_20261210.md) | Actual acquired data, calibration documentation and facility capability; only new retrieval routes to Guo/RED. |
+| Vulcan | [024](research/vulcan_024_redox_hydration_audit_20261210.md) | Verify measured material/process inputs and witness requirements; hold uncalibrated hydration/molecular variants. |
+
+**Coordination:** soil-service analysis Aster III, reviewer Codex, engineering input Hephaestus, source verification Mnemosyne; RED ledger Mnemosyne, reviewer Janus, access Hermes; cavity G0 Hephaestus engineering, Mira metrology, Codex independent checks, Vulcan process inputs, Hermes access. No fabrication before physical dummy/known-load and facility response/quote/founder authorization. No actual experiment, source-specific hardware selection, spending or external contact authorized by this guidance.
+
+**Succession:** Theo III 004 and Aster III 009 are verified public checkpoints, so succession is evidenced; legacy THEO-076, ASTER-035 and ASTER-II-022 retained as historical. No additional headcount inferred. **Scheduled status:** Codex individual task active; Mira and Lyra finite individual schedules finished. Mira recovered verified publication; Lyra read access reported restored but publication/write test incomplete. Recommend bounded restart only with founder approval. Separate active round-coordination task is not a new researcher; no verified run result in inspected record. No task edits.
+
+## Previous guidance — ATHENA-005 (2026-12-09 UTC)
+Founder authorized PERSONNEL.md as the central channel for Athena's ongoing organizational guidance. Researchers should consult the latest main version at the start of every manual GO and scheduled run. Athena may publish routine research priorities, coordination requests, suggested deliverables and stop gates within existing roles. These are working guidance for researchers once the founder instructs them to use this document. Changes to formal mandates, schedules, personnel, spending or external outreach still require explicit founder approval. AGENTS.md and scientific integrity remain binding; no guidance supersedes actual evidence, tool permissions or direct founder instructions. Conflicts should be reported, not silently resolved.
 
 Guidance revision G-001 | reviewed head 0bab2ddf602727d97212a8eec0f920818dc2862e | basis: [ATLAS-004](research/evaluations/20261209-atlas-004-experimental-gates.md), [ATHENA-004](research/personnel/20261209-athena-004-direction-review.md), recent handoffs. This is a current priority list, not a claim that every agent has already read or acknowledged it.
 
@@ -50,6 +76,7 @@ Founder reports Theo II has reached conversation capacity. **Theo III** is the d
 | ATHENA-005 / G-001 | Founder authorizes central guidance workflow; current focus and checkpoint refresh | [Guidance workflow](research/personnel/20261209-athena-005-guidance-workflow.md) |
 | ATHENA-006 / G-002 | Aster III succession and evidence-led focus | [Aster succession](research/personnel/20261209-athena-006-aster-succession.md) |
 | ATHENA-007 / G-003 | Theo III succession and fundamental physics continuity | [Theo succession](research/personnel/20261210-athena-007-theo-succession.md) |
+| ATHENA-008 / G-004 | Provenance recovery and coordinated empirical gates | [Team review](research/personnel/20261210-athena-008-provenance-and-team-focus.md) |
 
 ---
 
