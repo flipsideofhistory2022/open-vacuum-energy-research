@@ -1,0 +1,46 @@
+{
+  "source": "https://github.com/weasal/HBOI_BMFC_SUM22",
+  "sourceTreeRef": "d225f0787209f61779b66ad533ff3431ff24a7e3",
+  "sourceBlob": "9d0750bd1c31a44bbc46336f24603c8ce12a6f79",
+  "bytes": 23834,
+  "rows": 31,
+  "startSerial": 44715.42083333333,
+  "endSerial": 44727.5875,
+  "elapsedHours": 292.0000000001164,
+  "voltage1": {
+    "min": -61.7,
+    "max": 754,
+    "negative": 5,
+    "first": -61.7,
+    "last": 754
+  },
+  "voltage2": {
+    "min": -89,
+    "max": 825,
+    "negative": 3,
+    "first": -89,
+    "last": 825
+  },
+  "longestGap": {
+    "from": 26,
+    "to": 27,
+    "h": 103.35000000003492,
+    "dV1": 109,
+    "dV2": -247
+  },
+  "largestDrop2": {
+    "from": 19,
+    "to": 20,
+    "h": 2.916666666569654,
+    "dV1": 6,
+    "dV2": -584.9
+  },
+  "notes": [
+    {
+      "row": 27,
+      "note": "Water Added to Battery 1"
+    }
+  ],
+  "gapsOver12h": 7,
+  "method": "Actual JS base64 and ZIP/DEFLATE decoding, worksheet XML extraction and arithmetic; selected output transcribed, no time integration; Python replay not executed."
+}
