@@ -4,11 +4,25 @@
       "id": "MAXWELL-001",
       "objective": "Detailed-balance photon-assisted three-state transport, local exact-event simulation versus stationary solution",
       "local_status": "completed_pass",
-      "github_actions_status": "not_yet_verified",
+      "github_actions_status": "success",
       "independent_verification": "pending_Codex_II",
       "source": "models/benchmark.py",
       "result": "results/MAXWELL-001-local.json",
-      "starting_main": "d5c60247e99dfc7676c680e2c1ee1be45180d0ba"
+      "starting_main": "d5c60247e99dfc7676c680e2c1ee1be45180d0ba",
+      "github_workflow_id": 448835337,
+      "github_run_id": 48624926348,
+      "github_job_id": 149432929394,
+      "github_run_commit": "5b6ee6a8d81238e8e6e28d950c00e93b92670617",
+      "github_run_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48624926348",
+      "github_artifacts": [
+        {
+          "id": 16445307924,
+          "name": "over-lab-48624926348-1",
+          "size_in_bytes": 1703
+        }
+      ],
+      "github_output_verification": "pending log inspection",
+      "publication_commit": "b2d162a4554e81895057e3ae385dec04757348e6"
     }
   ]
 }
