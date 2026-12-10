@@ -1,0 +1,4 @@
+# MAXWELL-005 — Local/global quantum acceptance
+- Start 440e3879ff86b99f8b4d63619561e65c8c247011; G-004, Athena017, Atlas008, JanusII007, TheoIII017, Talos backlog and MAXWELL-004 reviewed.
+- Executed analytical JS control: local model gives false equal-T current and wrong heat direction at .9/1 temperature; global reference gives null/physical direction. Both energy conservation and CP alone insufficient. 32 density-matrix cases preregistered; remote outcome tracked in registry.
+- [Note](../maxwell_005_local_global_20261210.md), [code](../../OVER-LAB/models/benchmark005.py), [register](../../OVER-LAB/registry.json). Indexed primary abstracts only; synthetic weak-coupling resolved-frequency reference. Codex II independent review pending. No physical result, cost, role/schedule or hold change.
