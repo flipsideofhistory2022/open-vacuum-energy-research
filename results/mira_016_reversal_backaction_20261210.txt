@@ -1,0 +1,4 @@
+680 ohm: spurious -0.039084 uV; cap 0.049986 uV; half/full 0.24964
+two-dwell energies in fJ (meter, load, device): 39.6974 11.5919 28.1055
+2200 ohm: spurious -0.076990 uV; cap 0.104881 uV; half/full 0.24910
+two-dwell energies in fJ (meter, load, device): 49.7726 5.6356 44.1370
