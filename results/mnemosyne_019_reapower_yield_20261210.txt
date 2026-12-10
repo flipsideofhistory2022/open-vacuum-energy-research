@@ -1,0 +1,132 @@
+{
+  "table": [
+    {
+      "x": 309,
+      "gY": 335,
+      "nY": 354,
+      "grossW": 19.813084112149525,
+      "partialW": 7.9750778816199395,
+      "hydraulicW": 8.87850467289719
+    },
+    {
+      "x": 325,
+      "gY": 303,
+      "nY": 324,
+      "grossW": 39.75077881619936,
+      "partialW": 26.666666666666654,
+      "hydraulicW": 9.813084112149529
+    },
+    {
+      "x": 335,
+      "gY": 287,
+      "nY": 323,
+      "grossW": 49.71962616822427,
+      "partialW": 27.28971962616821,
+      "hydraulicW": 16.822429906542048
+    },
+    {
+      "x": 357,
+      "gY": 303,
+      "nY": 327,
+      "grossW": 39.75077881619936,
+      "partialW": 24.797507788161983,
+      "hydraulicW": 11.21495327102803
+    },
+    {
+      "x": 403,
+      "gY": 308,
+      "nY": 329,
+      "grossW": 36.63551401869157,
+      "partialW": 23.55140186915887,
+      "hydraulicW": 9.813084112149529
+    },
+    {
+      "x": 425,
+      "gY": 304,
+      "nY": 350,
+      "grossW": 39.1277258566978,
+      "partialW": 10.467289719626168,
+      "hydraulicW": 21.495327102803728
+    },
+    {
+      "x": 497,
+      "gY": 310,
+      "nY": 341,
+      "grossW": 35.38940809968845,
+      "partialW": 16.074766355140184,
+      "hydraulicW": 14.485981308411201
+    },
+    {
+      "x": 526,
+      "gY": 307,
+      "nY": 332,
+      "grossW": 37.25856697819313,
+      "partialW": 21.682242990654196,
+      "hydraulicW": 11.682242990654201
+    },
+    {
+      "x": 542,
+      "gY": 318,
+      "nY": 347,
+      "grossW": 30.404984423675998,
+      "partialW": 12.33644859813084,
+      "hydraulicW": 13.55140186915887
+    }
+  ],
+  "meanGrossW": 36.42782969885772,
+  "meanPartialW": 18.982346832814116,
+  "meanHydraulicW": 13.084112149532702,
+  "breakEvenPumpEfficiency": 0.35917901938426444,
+  "eta": [
+    {
+      "eta": 0.75,
+      "remainingW": 18.98234683281412
+    },
+    {
+      "eta": 0.6,
+      "remainingW": 14.620976116303218
+    },
+    {
+      "eta": 0.5,
+      "remainingW": 10.259605399792317
+    },
+    {
+      "eta": 0.4,
+      "remainingW": 3.7175493250259706
+    },
+    {
+      "eta": 0.3,
+      "remainingW": -7.185877466251284
+    }
+  ],
+  "yieldWh": [
+    {
+      "publishedWhPerAverageFeedM3": 30,
+      "totalFeedWhPerM3": 15,
+      "addedHead_m_at75pct": 4.129850662560609
+    },
+    {
+      "publishedWhPerAverageFeedM3": 60,
+      "totalFeedWhPerM3": 30,
+      "addedHead_m_at75pct": 8.259701325121219
+    },
+    {
+      "publishedWhPerAverageFeedM3": 100,
+      "totalFeedWhPerM3": 50,
+      "addedHead_m_at75pct": 13.766168875202032
+    }
+  ],
+  "negativeTestGrossW": 43,
+  "negativeTestPartialW": -7,
+  "negativeTestHydraulicW": 37.5,
+  "negativeTestIdealPumpMarginW": 5.5,
+  "exampleFig4HydraulicW": 13.551666666666666,
+  "pairGrossW": 233,
+  "pairFlow_m3h": 3.84,
+  "pairGrossWhPerTotalM3": 60.677083333333336,
+  "pairGrossPerCellPairAreaW_m2": 1.203512396694215,
+  "pairGrossPerTwoMembraneAreaW_m2": 0.6017561983471075,
+  "sumSeparate36LminW": 286,
+  "pairVsSeparate36Ratio": 0.8146853146853147,
+  "combinedCapacityNaturalToArtificial": 0.4714285714285714
+}
