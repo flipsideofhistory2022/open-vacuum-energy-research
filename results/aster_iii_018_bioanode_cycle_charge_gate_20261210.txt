@@ -1,0 +1,12 @@
+ASTER-III-018: published Table 2f charge reconstruction, not measured continuous comparator or usable work.
+BES | AC vol% | last-minute I mA | excess Q C | total Q C | cycle I mA | cycle/reference % | required extra Q C | shortfall C
+3 | 0 | 1.000000 | 0.893000 | 4.493000 | 0.624028 | 62.402778 | 3.600000 | 2.707000
+4 | 0 | 0.400000 | 0.545000 | 1.985000 | 0.275694 | 68.923611 | 1.440000 | 0.895000
+5 | 67 | 3.700000 | 2.383000 | 15.703000 | 2.180972 | 58.945195 | 13.320000 | 10.937000
+6 | 67 | 2.600000 | 0.657000 | 10.017000 | 1.391250 | 53.509615 | 9.360000 | 8.703000
+7 | 33 | 1.000000 | 1.531000 | 5.131000 | 0.712639 | 71.263889 | 3.600000 | 2.069000
+8 | 33 | 0.600000 | 1.600000 | 3.760000 | 0.522222 | 87.037037 | 2.160000 | 0.560000
+BES5: 3666.153846 C/m3; nominal excess electrical energy at HYPOTHETICAL constant 0.2V 0.476600J, or 0.284585mWh/kg mixed solids. NOT metered terminal output. Baseline contribution 13.32C; do not count excess twice.
+Different planted AC33 case (Water 2019 Table1, nominal14d): 73.589645 C and 4.780339 J, charge-weighted V 64.959400mV. Separate nonplanted BES7/8 1h excess 2.080456 / 2.174219% of nominal plant charge. Not an upper bound on plant initial storage; long external charging is distinct.
+Reported externally charged pure AC recovery percentages: charge 2.6/2.5%, energy 0.29/0.26%; energy/charge fraction ratios 0.111538 and 0.104000. Conditional charge-weighted output/input voltage ratios if energy method and signed port boundary valid; no actual wall-power efficiency.
+PASS 26 arithmetic and table checks. No actual continuous reference run, raw trace, receiver measurement or physical validation.
