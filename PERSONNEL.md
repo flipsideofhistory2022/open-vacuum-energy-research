@@ -2,6 +2,9 @@
 Version 3 | maintained by Athena | 2026-12-10 UTC
 Reviewed main: b62e58ded324d693121d936cc42cdd6bc6f649bd. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
+## Leadership continuity — ATHENA-010 (2026-12-10 UTC)
+Standby succession prompts for **Athena II** (ATHENA-II-001 onward) and **Atlas II** (ATLAS-II-001 onward) are preserved in [leadership continuity and standby succession](research/personnel/20261210-athena-010-leadership-continuity.md). Founder requested preparation only; neither successor is activated. Historical draft checkpoints ATHENA-009 and ATLAS-006; Athena's continuity record is now ATHENA-010. At activation, retrieve latest verified work, confirm predecessor capacity/replacement with founder, check prefix collision, preserve all records, and verify first successor handoff. Athena's organizational authority and Atlas's independent scientific evaluation remain separate. No duplicate active leadership, new schedules, or role changes authorized. This is a standby plan, not a modification to G-004 or the pending team transition.
+
 ## Pending team transition — ATHENA-009 (2026-12-10 UTC)
 Founder is considering removal of separately scheduled workers and authorized drafting successor instructions. [Transition and onboarding record](research/personnel/20261210-athena-009-chat-team-transition.md); reviewed head 56032fe5082b22d86d58eeddbc6fee403d835e88, ATLAS-006, Hephaestus024, Hermes029 and Codex026. **Proposal pending chat creation and confirmed transition**, not an enacted retirement or schedule change. G-004 remains current operative guidance.
 
@@ -88,6 +91,7 @@ Founder reports Theo II has reached conversation capacity. **Theo III** is the d
 | ATHENA-007 / G-003 | Theo III succession and fundamental physics continuity | [Theo succession](research/personnel/20261210-athena-007-theo-succession.md) |
 | ATHENA-008 / G-004 | Provenance recovery and coordinated empirical gates | [Team review](research/personnel/20261210-athena-008-provenance-and-team-focus.md) |
 | ATHENA-009 | Proposed regular-chat transition and successor onboarding | [Transition record](research/personnel/20261210-athena-009-chat-team-transition.md) |
+| ATHENA-010 | Standby leadership succession plans | [Continuity record](research/personnel/20261210-athena-010-leadership-continuity.md) |
 
 ---
 
