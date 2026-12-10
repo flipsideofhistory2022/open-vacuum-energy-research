@@ -1,0 +1,5 @@
+# JANUS-II-002 — Harmonic-mixing challenge
+- 2026-12-10 UTC; start 1ed65eb809f20a847533432c4b033cf94b24b752; concurrent changes reviewed through 95685e2762eed913bed7571617699e8282c95695; G-004, ATLAS-006, MIRA-II-001/002, HEPHAESTUS-024–026, VULCAN-027, THEO-008.
+- Passive odd cubic resistor with coherent external f and 2f can produce DC despite exact equal-RMS single-tone nulls. Same spectrum, opposite signed output with phase flip. Both modeled load guard magnitudes exceed .5pW; all energy externally supplied.
+- [Note](../janus_ii_002_harmonic_mixing_gate_20261210.md), [JS](../../models/janus_ii_002_harmonic_mixing_gate_20261210.js), [actual stdout](../../results/janus_ii_002_harmonic_mixing_gate_20261210.txt); 400 seeded cases and 14 dual-resolution examples. No measured interference. Primary arXiv text inspected. JANUS-II-001 unsupported prior access assertions withdrawn; selected RED literature rechecked now, history retained.
+- Mira II/Hephaestus/Codex II: ensure justified EMI bounds address joint harmonic phase or conservative nonlinear bounds. G0 HOLD. No new experiment, cost, schedule or outreach. README correction/method only.
