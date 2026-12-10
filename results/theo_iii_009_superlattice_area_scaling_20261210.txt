@@ -1,0 +1,14 @@
+footprint=0.224000 cm2; reconstructed P=24.864000 nW; Vload=0.610705 mV; Iload=40.713634 uA; matched Voc=1.221409 mV
+conditional matched effective slope=218.108754 uV/K; separate-fit prediction=116.392436 nW; ratio=4.681163
+point normalized coefficient=0.003539541 uW/cm2/K2; Carnot at assumed Tc300K=1.832461%; minimum heat per device=1.356864 uW
+conditional independent-replica area at 60% conversion for 58.5nW=0.878378 cm2; whole replicas=4; ideal 20mV loaded series count=33
+N=1 full replicas P=24.864000 nW area=0.224000 cm2; fixed-active-area P=24.864000 nW Vmatched=0.610705 mV Rmatched=15 ohm
+N=10 full replicas P=248.640000 nW area=2.240000 cm2; fixed-active-area P=24.864000 nW Vmatched=6.107045 mV Rmatched=1500 ohm
+N=100 full replicas P=2486.400000 nW area=22.400000 cm2; fixed-active-area P=24.864000 nW Vmatched=61.070451 mV Rmatched=150000 ohm
+N=500 full replicas P=12432.000000 nW area=112.000000 cm2; fixed-active-area P=24.864000 nW Vmatched=305.352256 mV Rmatched=3750000 ohm
+N=500 fixed fill contact_fraction=0 conditional gain=1.000000
+N=500 fixed fill contact_fraction=0.5 conditional gain=1.996008
+N=500 fixed fill contact_fraction=0.9 conditional gain=9.823183
+N=500 fixed fill contact_fraction=0.99 conditional gain=83.472454
+N=500 fixed fill contact_fraction=1 conditional gain=500.000000
+PASS 2000 series scaling checks; max relative discrepancy=6.293383e-16
