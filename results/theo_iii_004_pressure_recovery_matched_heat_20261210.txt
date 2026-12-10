@@ -1,0 +1,14 @@
+Published modeled case: W=32.600000 kWh/t, Q0=20.972222, Q1=55.250000, deltaQ=34.277778 kWhth/t
+W/deltaQ=0.951053485 (conditional effective electrical/extra heat ratio; not measured machine efficiency); COP inferred full-source=3.212209302
+f=0.00 incremental net=-1.677777778 kWh/t; at 10 t/h=-16.777778 kW
+f=0.25 incremental net=4.223893917 kWh/t; at 10 t/h=42.238939 kW
+f=0.50 incremental net=10.125565611 kWh/t; at 10 t/h=101.255656 kW
+f=0.75 incremental net=16.027237305 kWh/t; at 10 t/h=160.272373 kW
+f=1.00 incremental net=21.928908999 kWh/t; at 10 t/h=219.289090 kW
+shared fraction incremental break-even=7.107214%; absolute internal balance threshold=59.526938%
+full source: new absolute net=15.400000 kWh/t; baseline grid draw=6.528909 kWh/t; incremental=21.928909 kWh/t
+extra auxiliary=0 kWh/t; break-even heat pump fraction=7.107214%; full-source increment=21.928909 kWh/t
+extra auxiliary=1 kWh/t; break-even heat pump fraction=11.343302%; full-source increment=20.928909 kWh/t
+extra auxiliary=5 kWh/t; break-even heat pump fraction=28.287654%; full-source increment=16.928909 kWh/t
+extra auxiliary=10 kWh/t; break-even heat pump fraction=49.468093%; full-source increment=11.928909 kWh/t
+PASS 10000 deterministic matched-endpoint ledger and crossover checks.
