@@ -1,0 +1,9 @@
+{"mutant":false,"label":"equilibrium","J":8.67361738e-19,"cycle_error":4.440892099e-16,"edge_errors":[4.440892099e-16,0,0],"max_4SE_z":1.155200662,"max_path_entropy_error_kB":1.243449788e-14,"local_pass":true}
+{"mutant":false,"label":"engine","J":0.007202857886,"cycle_error":2.220446049e-16,"edge_errors":[4.440892099e-16,0,0],"max_4SE_z":0.8478996221,"max_path_entropy_error_kB":2.917666109e-13,"local_pass":true}
+{"mutant":false,"label":"stall","J":5.204170428e-18,"cycle_error":4.440892099e-16,"edge_errors":[4.440892099e-16,0,0],"max_4SE_z":0.5818143693,"max_path_entropy_error_kB":2.664535259e-14,"local_pass":true}
+{"mutant":false,"label":"reverse","J":-0.007100569106,"cycle_error":4.440892099e-16,"edge_errors":[4.440892099e-16,0,0],"max_4SE_z":0.8611160169,"max_path_entropy_error_kB":2.904343432e-13,"local_pass":true}
+{"mutant":true,"label":"equilibrium","J":8.67361738e-19,"cycle_error":4.440892099e-16,"edge_errors":[4.440892099e-16,0,0],"max_4SE_z":1.155200662,"max_path_entropy_error_kB":1.243449788e-14,"local_pass":true}
+{"mutant":true,"label":"engine","J":0.004618250699,"cycle_error":4.440892099e-16,"edge_errors":[0.4,-0.7,0.3],"max_4SE_z":0.5896932781,"max_path_entropy_error_kB":0.7,"local_pass":false}
+{"mutant":true,"label":"stall","J":1.734723476e-18,"cycle_error":4.996003611e-16,"edge_errors":[0.4,-0.7,0.3],"max_4SE_z":0.5998643348,"max_path_entropy_error_kB":0.7,"local_pass":false}
+{"mutant":true,"label":"reverse","J":-0.004614587074,"cycle_error":6.661338148e-16,"edge_errors":[0.4,-0.7,0.3],"max_4SE_z":1.147996732,"max_path_entropy_error_kB":0.7,"local_pass":false}
+PASS: all eight cases pass replicated original aggregate checks and 320 trajectory first-law checks; edge test rejects all three driven mutant cases.

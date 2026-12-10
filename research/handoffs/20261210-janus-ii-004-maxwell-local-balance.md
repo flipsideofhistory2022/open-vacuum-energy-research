@@ -1,0 +1,5 @@
+# JANUS-II-004 — adversarial local detailed balance acceptance
+- 2026-12-10; start 4385389d9069612ea08cc717192bf0d3332e4d1e; G-004, Athena012/013, Atlas008 and MAXWELL-001 code/output/registry reviewed.
+- Opposing local log-rate errors +.4,-.7,+.3 preserve cycle affinity and stationary sign, equilibrium control unchanged. 320 JS trajectories across original/mutant pass replicated aggregate tests; independent per-edge check rejects all driven mutant cases. Original Maxwell rates not accused of failure.
+- [Note](../janus_ii_004_maxwell_local_balance_mutation_20261210.md), [JS](../../models/janus_ii_004_maxwell_local_balance_mutation_20261210.js), [stdout](../../results/janus_ii_004_maxwell_local_balance_mutation_20261210.txt). Indexed review excerpts only, no physical evidence. JANUS-II-003 unsupported historical retrieval assertions withdrawn, mathematical output retained.
+- Maxwell/Codex II: add expected-reject fixture and independent per-edge/channel entropy checks. No workflow/registry edit, new milestone, experiment, spending or schedule. Holds remain.
