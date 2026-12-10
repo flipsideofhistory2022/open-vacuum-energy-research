@@ -1,0 +1,126 @@
+{
+  "inputs": {
+    "stall_torque_Nm": 1.26e-18,
+    "knee_Hz": 127,
+    "knee_fraction": 0.91,
+    "zero_torque_Hz": 272,
+    "assumed_full_PMF_V": 0.15
+  },
+  "single": {
+    "optimum_Hz": 136,
+    "torque_Nm": 1.0754317241379311e-18,
+    "shaft_W": 9.189706058850433e-16,
+    "min_protons_per_turn": 281.16487136246093,
+    "min_protons_per_s": 38238.42250529469
+  },
+  "cases": [
+    {
+      "q": [
+        1,
+        1
+      ],
+      "individual_W": 1.8379412117700866e-15,
+      "direct_W": 1.8379412117700866e-15,
+      "direct_Hz": 136,
+      "geared_ideal_W": 1.8379412117700866e-15,
+      "geared_Hz": 136,
+      "direct_ratio": 1,
+      "min_shared_overhead_saving_W": 0,
+      "per_avoided_converter_overhead_W": 0
+    },
+    {
+      "q": [
+        1,
+        0.75
+      ],
+      "individual_W": 1.43589157169538e-15,
+      "direct_W": 1.4008140820892575e-15,
+      "direct_Hz": 127,
+      "geared_ideal_W": 1.4358915716953803e-15,
+      "geared_Hz": 136,
+      "direct_ratio": 0.9755709342560553,
+      "min_shared_overhead_saving_W": 3.507748960612246e-17,
+      "per_avoided_converter_overhead_W": 3.507748960612246e-17
+    },
+    {
+      "q": [
+        1,
+        0.5
+      ],
+      "individual_W": 1.1487132573563041e-15,
+      "direct_W": 9.717358947826383e-16,
+      "direct_Hz": 127,
+      "geared_ideal_W": 1.1487132573563041e-15,
+      "geared_Hz": 136,
+      "direct_ratio": 0.8459342560553633,
+      "min_shared_overhead_saving_W": 1.7697736257366593e-16,
+      "per_avoided_converter_overhead_W": 1.7697736257366593e-16
+    },
+    {
+      "q": [
+        1,
+        0.25
+      ],
+      "individual_W": 9.764062687528585e-16,
+      "direct_W": 9.189706058850433e-16,
+      "direct_Hz": 136,
+      "geared_ideal_W": 9.764062687528585e-16,
+      "geared_Hz": 136,
+      "direct_ratio": 0.9411764705882353,
+      "min_shared_overhead_saving_W": 5.743566286781525e-17,
+      "per_avoided_converter_overhead_W": 5.743566286781525e-17
+    },
+    {
+      "q": [
+        1,
+        0.1
+      ],
+      "individual_W": 9.281603119438937e-16,
+      "direct_W": 9.189706058850433e-16,
+      "direct_Hz": 136,
+      "geared_ideal_W": 9.281603119438937e-16,
+      "geared_Hz": 136,
+      "direct_ratio": 0.9900990099009901,
+      "min_shared_overhead_saving_W": 9.189706058850453e-18,
+      "per_avoided_converter_overhead_W": 9.189706058850453e-18
+    },
+    {
+      "q": [
+        1,
+        0.75,
+        0.5,
+        0.25
+      ],
+      "individual_W": 1.723069886034456e-15,
+      "direct_W": 1.4658006549427657e-15,
+      "direct_Hz": 118.16372496826254,
+      "geared_ideal_W": 1.7230698860344562e-15,
+      "geared_Hz": 136,
+      "direct_ratio": 0.8506913543223832,
+      "min_shared_overhead_saving_W": 2.5726923109169024e-16,
+      "per_avoided_converter_overhead_W": 8.575641036389675e-17
+    },
+    {
+      "q": [
+        0,
+        0
+      ],
+      "individual_W": 0,
+      "direct_W": 0,
+      "direct_Hz": 0,
+      "geared_ideal_W": 0,
+      "geared_Hz": 0,
+      "direct_ratio": 0,
+      "min_shared_overhead_saving_W": 0,
+      "per_avoided_converter_overhead_W": 0
+    }
+  ],
+  "checks": {
+    "seeded_cases": 1000,
+    "grid_comparisons": 501000,
+    "max_grid_excess_normalized": 5.684341886080802e-14,
+    "max_shared_minus_independent_normalized": 0,
+    "max_ideal_gear_residual_normalized": 2.2737367544323206e-13,
+    "status": "PASS"
+  }
+}
