@@ -1,0 +1,37 @@
+name: OVER-LAB benchmark
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/over-lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: over-lab-benchmark
+  cancel-in-progress: false
+jobs:
+  transport:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Registered MAXWELL-001 benchmark
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p lab-output
+          python3 --version
+          printf '%s\n' "$GITHUB_SHA" > lab-output/commit.txt
+          printf '%s\n' "$GITHUB_RUN_ID" > lab-output/run-id.txt
+          sha256sum OVER-LAB/models/*.py > lab-output/source-sha256.txt
+          python3 OVER-LAB/models/benchmark.py | tee lab-output/MAXWELL-001.json
+      - name: Preserve outputs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: over-lab-${{ github.run_id }}-${{ github.run_attempt }}
+          path: lab-output/
+          retention-days: 7
+          if-no-files-found: error
