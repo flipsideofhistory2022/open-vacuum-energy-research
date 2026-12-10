@@ -1,0 +1,13 @@
+VULCAN-023 | conditional ideal stoichiometric closure audit; not a measured loss or activity model
+corrected conditioning charge C 6.760000
+electron amount umol 70.062463
+implied compartment volume mL if 0.35 mol/L electron equivalent applies 0.200178
+reported ratio-derived electron equivalent M | ferri/ferrocyanide | triiodide/iodide
+0.30453461 | 0.36449704
+fraction of reported 0.35 M | 0.87009887 | 1.04142012
+conditional ratio-derived charge C at equal inferred volumes | 5.88186839 | 7.04000000
+ratio predicted by 0.35 M under fixed volume exclusive reactions | 15.00000000 | 0.24324324
+ratio-derived electron-equivalent discrepancy M 0.05996244
+volume required mL if each ratio exact and all 6.76 C Faradaic | 0.23006404 | 0.19221682
+illustrative one-day mean W/m2 for 3280 J/m2 one pair of 2h legs and full restoration 0.03796296
+PASS 1000 forward/inverse stoichiometric checks; no empirical validation.
