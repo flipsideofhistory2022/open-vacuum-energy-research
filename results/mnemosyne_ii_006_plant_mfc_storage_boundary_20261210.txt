@@ -1,0 +1,67 @@
+{
+  "plant_growth_area_m2": 0.0038,
+  "load_ohm": 1000,
+  "nominal_feed_m3_s": 4e-9,
+  "rows": [
+    {
+      "name": "MS100",
+      "mean_current_uA": 34.238,
+      "mean_load_voltage_mV": 34.238,
+      "mean_gross_load_uW": 1.406,
+      "mean_from_squared_mean_current_uW": 1.172240644,
+      "max_gross_load_uW": 3.458,
+      "max_from_current_density_uW": 3.464735044,
+      "hypothetical_potentiostatic_peak_mW": 0.0304,
+      "peak_proxy_to_mean_ratio": 21.62162162162162,
+      "illustrative_14day_gross_J": 1.7006976,
+      "conditional_ideal_feed_only_break_even_Pa": 351.49999999999994
+    },
+    {
+      "name": "AC33",
+      "mean_current_uA": 60.83800000000001,
+      "mean_load_voltage_mV": 60.83800000000001,
+      "mean_gross_load_uW": 3.9520000000000004,
+      "mean_from_squared_mean_current_uW": 3.701262244000001,
+      "max_gross_load_uW": 7.3340000000000005,
+      "max_from_current_density_uW": 7.329756996000001,
+      "hypothetical_potentiostatic_peak_mW": 0.5624,
+      "peak_proxy_to_mean_ratio": 142.3076923076923,
+      "illustrative_14day_gross_J": 4.7803392,
+      "conditional_ideal_feed_only_break_even_Pa": 988
+    },
+    {
+      "name": "AC67",
+      "mean_current_uA": 20.748,
+      "mean_load_voltage_mV": 20.748,
+      "mean_gross_load_uW": 0.456,
+      "mean_from_squared_mean_current_uW": 0.43047950400000007,
+      "max_gross_load_uW": 1.026,
+      "max_from_current_density_uW": 1.0237440160000002,
+      "hypothetical_potentiostatic_peak_mW": 8.5462,
+      "peak_proxy_to_mean_ratio": 18741.666666666668,
+      "illustrative_14day_gross_J": 0.5515776,
+      "conditional_ideal_feed_only_break_even_Pa": 114
+    },
+    {
+      "name": "AC100",
+      "mean_current_uA": 0.76,
+      "mean_load_voltage_mV": 0.76,
+      "mean_gross_load_uW": 0,
+      "mean_from_squared_mean_current_uW": 0.0005776,
+      "max_gross_load_uW": 0,
+      "max_from_current_density_uW": 0.036048016,
+      "hypothetical_potentiostatic_peak_mW": 13.509,
+      "peak_proxy_to_mean_ratio": null,
+      "illustrative_14day_gross_J": 0,
+      "conditional_ideal_feed_only_break_even_Pa": 0
+    }
+  ],
+  "illustrative_feed_L_over_14days": 4.838400000000001,
+  "AC33_implied_RMS_load_mV": 62.864934582006846,
+  "AC33_implied_current_std_uA": 15.83470100759721,
+  "rounding_note": "0.00 density entries rounded; do not treat as exact zero or infer a ratio.",
+  "checks": {
+    "AC33_max_power_relative_delta": -0.0005785388601035202,
+    "rank_reversal": true
+  }
+}
