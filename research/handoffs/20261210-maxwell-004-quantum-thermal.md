@@ -1,0 +1,4 @@
+# MAXWELL-004 — Quantum open-system laboratory benchmark
+- Start 3761c1c20e354ce6761003c31bd78a5ca15143bf; G-004, Athena016, Atlas008, JanusII006, Talos004/backlog, TheoIII016, previous lab reviewed.
+- New reusable dense GKSL/RK4 reference with closed-form thermal qubit comparison; finite-T entropy and ideal pulse/thermal/extraction/reset ledger; expected-reject non-CP coherence fixture. Preregistered 48 transient and 27 cycle cases; remote execution pending at initial commit.
+- [Note](../maxwell_004_quantum_thermal_benchmark_20261210.md), [quantum solver](../../OVER-LAB/models/quantum.py), [benchmark](../../OVER-LAB/models/benchmark004.py), [registry](../../OVER-LAB/registry.json). Codex independent review pending; Talos may reuse solver. No physical result, paid resources, schedule or empirical-hold change.
