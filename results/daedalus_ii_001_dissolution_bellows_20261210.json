@@ -1,0 +1,136 @@
+{
+  "inputs": {
+    "T_K": 298.15,
+    "rho_assumed_kg_m3": 1000,
+    "p0_Pa": 100000,
+    "V_m3": 0.001,
+    "pressure_peak_Pa": 1000,
+    "period_s": 86400
+  },
+  "threshold_mol_kg_bar": 0.04033954554584696,
+  "baseline": {
+    "W_J": 0.015707963267948967,
+    "mean_ideal_load_uW": 0.18180513041607602
+  },
+  "rows": [
+    {
+      "H_mol_kg_bar": 0.034,
+      "alpha": 0.842845390049278,
+      "omega_tau": 0,
+      "W_load_J": 0.014473673847701573,
+      "mean_ideal_load_uW": 0.16751937323728675,
+      "ratio": 0.921422695024639,
+      "W_internal_J": 0
+    },
+    {
+      "H_mol_kg_bar": 0.034,
+      "alpha": 0.842845390049278,
+      "omega_tau": 0.1,
+      "W_load_J": 0.013796105671204806,
+      "mean_ideal_load_uW": 0.15967714897227786,
+      "ratio": 0.8782873651961501,
+      "W_internal_J": 0.0006269261342134811
+    },
+    {
+      "H_mol_kg_bar": 0.034,
+      "alpha": 0.842845390049278,
+      "omega_tau": 1,
+      "W_load_J": 0.009066885421130247,
+      "mean_ideal_load_uW": 0.10494080348530378,
+      "ratio": 0.577215853288288,
+      "W_internal_J": 0.0025772603645521207
+    },
+    {
+      "H_mol_kg_bar": 0.034,
+      "alpha": 0.842845390049278,
+      "omega_tau": 10,
+      "W_load_J": 0.00734112085867283,
+      "mean_ideal_load_uW": 0.08496667660500962,
+      "ratio": 0.46735026899712,
+      "W_internal_J": 0.0006054768847857832
+    },
+    {
+      "H_mol_kg_bar": 0.035,
+      "alpha": 0.867634960344845,
+      "omega_tau": 0,
+      "W_load_J": 0.014668370677517079,
+      "mean_ideal_load_uW": 0.1697728087675588,
+      "ratio": 0.9338174801724227,
+      "W_internal_J": 0
+    },
+    {
+      "H_mol_kg_bar": 0.035,
+      "alpha": 0.867634960344845,
+      "omega_tau": 0.1,
+      "W_load_J": 0.013971558992154859,
+      "mean_ideal_load_uW": 0.16170785870549603,
+      "ratio": 0.889457070520586,
+      "W_internal_J": 0.0006449225706343677
+    },
+    {
+      "H_mol_kg_bar": 0.035,
+      "alpha": 0.867634960344845,
+      "omega_tau": 1,
+      "W_load_J": 0.00912326979286525,
+      "mean_ideal_load_uW": 0.10559340038038485,
+      "ratio": 0.5808053938781906,
+      "W_internal_J": 0.002642063305688555
+    },
+    {
+      "H_mol_kg_bar": 0.035,
+      "alpha": 0.867634960344845,
+      "omega_tau": 10,
+      "W_load_J": 0.007328218588565507,
+      "mean_ideal_load_uW": 0.08481734477506374,
+      "ratio": 0.4665288849712451,
+      "W_internal_J": 0.0006219130181749745
+    },
+    {
+      "H_mol_kg_bar": 0.045,
+      "alpha": 1.115530663300515,
+      "omega_tau": 0,
+      "W_load_J": 0.016615338975672102,
+      "mean_ideal_load_uW": 0.19230716407027898,
+      "ratio": 1.0577653316502575,
+      "W_internal_J": 0
+    },
+    {
+      "H_mol_kg_bar": 0.045,
+      "alpha": 1.115530663300515,
+      "omega_tau": 0.1,
+      "W_load_J": 0.01572707913481274,
+      "mean_ideal_load_uW": 0.18202637887514744,
+      "ratio": 1.0012169538811424,
+      "W_internal_J": 0.0008242613197584652
+    },
+    {
+      "H_mol_kg_bar": 0.045,
+      "alpha": 1.115530663300515,
+      "omega_tau": 1,
+      "W_load_J": 0.009719019134533663,
+      "mean_ideal_load_uW": 0.1124886473904359,
+      "ratio": 0.6187319749062987,
+      "W_internal_J": 0.0032762591769011674
+    },
+    {
+      "H_mol_kg_bar": 0.045,
+      "alpha": 1.115530663300515,
+      "omega_tau": 10,
+      "W_load_J": 0.007205482547922099,
+      "mean_ideal_load_uW": 0.08339678874909838,
+      "ratio": 0.45871526594567463,
+      "W_internal_J": 0.0007824862765145405
+    }
+  ],
+  "checks": {
+    "cases": 1000,
+    "load_grid_points": 61000,
+    "quadrature_points_per_case": 256,
+    "max_ledger_residual_J": 3.686287386450715e-17,
+    "max_quadrature_residual_J": 2.7755575615628914e-17,
+    "max_grid_excess_J": 0,
+    "max_bound_excess_J": 0,
+    "constant_pressure_control_J": 0,
+    "status": "PASS"
+  }
+}
