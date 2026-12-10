@@ -1,0 +1,8 @@
+VULCAN-027 | geometric bookkeeping only, no actual monitor or film calibration
+angle from normal deg: 39.3; ideal projection 0.773840210
+metal | source nominal nm | reported final nm | ideal single cosine nm | reported/ideal (not measured tooling factor) | hypothetical double cosine nm
+Ni | 50 | 38 | 38.692010 | 0.982115 | 29.941434
+Pd | 11 | 8.3 | 8.512242 | 0.975066 | 6.587115
+If an already wafer-normal calibrated readout is multiplied by cosine again: relative undercount % 22.615979
+If a beam-normal reading is incorrectly taken as wafer-normal: relative overestimate % 29.225645
+PASS trigonometric identity check. No empirical validation.
