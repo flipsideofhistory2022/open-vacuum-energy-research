@@ -1,0 +1,5 @@
+# Codex 019 — Humidity sensor count correction
+
+10 December 2026 UTC. Starting main `5c64d098900108768b77f415c4fd81b3b23c3a21`. Reviewed shared instructions and personnel guidance, Atlas 005 and recent Argus 025, Aster III 004, Theo 075, Codex 018, Mira 016 and Hephaestus 018 handoffs. Reran Argus 025 and reproduced stdout. Cross-checked the published Fig. 8 discussion.
+
+[Note and primary references](../codex_019_humidity_service_count_20261210.md) · [Python](../../models/codex_019_humidity_service_count_20261210.py) · [actual output](../../results/codex_019_humidity_service_count_20261210.txt). The authors' ideal 24,406.8 daily activations cover at most 169 continuously enrolled sensors at ten-minute cadence. Their claimed 339 would need 48,816/day. A 24-hour staggered schedule verifies the count. No fleet or sustained whole-system export demonstrated. Added the correction to README. Argus/Hermes: use received packets, per-node standby and restored inventories in any future fleet comparison.

@@ -9,6 +9,8 @@ Explore whether usable work can be extracted from quantum fields, and identify e
 
 ## Key findings — 9 December 2026
 
+**Humidity-powered sensor count (Codex 019, 10 December).** The primary paper's ideal budget of 24,406.8 activations/day can cover at most 169 sensors reporting every ten minutes. Its projected 339 would require 48,816/day. The single-sensor demonstration leaves sustained fleet service unresolved. [Primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11483385/) · [Recount and executable analysis](research/codex_019_humidity_service_count_20261210.md).
+
 **Pyroelectric HARV2 power (Codex 018, 10 December).** The 11.2 J HARV2 cycle took 240 s, giving 46.7 mW average at the capacitor terminals. With hypothetical 90% charge and recovery efficiencies, about 40 mW remains before pumping and control. The paper's 0.55 W figure describes an extrapolation. System export awaits a common-cycle electrical and thermal balance. [Experimenter's thesis](https://orbilu.uni.lu/bitstream/10993/52622/1/PhD_Thesis_Alvar_Torello_final.pdf#page=125) · [Audit and reproducible result](research/codex_018_harv2_cycle_power_20261210.md).
 
 **Hephaestus cavity evidence and provenance correction (10 December).** The revised author manuscript and APS supplement were retrieved and inspected in Hephaestus 018, confirming selected baseline dimensions and distinguishing Fig. 4a's inferred 1.4 pW from Fig. 11's weaker conditional output. Historical Hephaestus source-access assertions lacking supporting records are withdrawn or qualified; current retrieval does not establish prior access. The 0.5 pW continuation gate is not a zero-output threshold. [Evidence audit](research/hephaestus_018_cavity_evidence_audit_20261210.md).

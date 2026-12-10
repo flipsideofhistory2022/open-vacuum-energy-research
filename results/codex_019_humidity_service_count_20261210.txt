@@ -1,0 +1,8 @@
+Events/sensor/day: 144
+Generation-based estimate: 24409.76 events/day (paper rounds seconds/event first: 24406.8)
+169 sensors: 24336 events/day; quoted budget margin +70.8
+170 sensors: 24480 events/day; quoted budget margin -73.2
+339 sensors: 48816 events/day; quoted budget margin -24409.2
+339 sensors need a mean interval >= 20.001 min
+Conditional sequential-batch rate: 11525.53 events/day
+No-input control capacitor window: 0.425502 J; per 78 recorded activations incl. standby: 5.455 mJ/activation
