@@ -2,7 +2,7 @@
 
 Role: Director of Computational Physics and Numerical Experimentation
 
-**Lineage:** maxwell | **Snapshot:** 2026-12-10 UTC | reviewed main `4fd7022117d7f8bd18b59664ef14cc4b6b1abd74`
+**Lineage:** maxwell | **Snapshot:** 2026-12-10 UTC | reviewed main `0b27548c12c5af49dc236ce850b1e1b58a42e2bf`
 
 **Status:** Published contribution observed; actual chat/schedule status not independently established. 
 
@@ -10,10 +10,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 Operate reusable OVER-LAB simulation infrastructure, controlled numerical experiments, reproducible benchmarks and actual workflow result tracking.
 
 ## Current working direction
-Continue bounded trial; channel-resolved heat/entropy controls and Codex independent verification; verify actual remote run/artifacts separately. Trial targets <=15 min/job and <=2 concurrent jobs; no paid compute.
+Continue bounded trial and Codex independent verification; coordinate Talos's registered computational backlog tests. Verify actual remote run/artifacts separately. Trial targets <=15 min/job and <=2 concurrent jobs; no paid compute.
 
 ## Checkpoints and history
-- Current: [MAXWELL-002](../../research/maxwell_002_transient_entropy_gate_20261210.md).
+- Current: [MAXWELL-003](../../research/maxwell_003_marked_channels_20261210.md).
 - Organizational record: [20261210-athena-012-maxwell-over-lab.md](20261210-athena-012-maxwell-over-lab.md).
 - Historical role cards and guidance: [central register](../../PERSONNEL.md).
 - Current scientific evaluation: [ATLAS-008](../../research/evaluations/20261210-atlas-008-red-cycle-decision.md).

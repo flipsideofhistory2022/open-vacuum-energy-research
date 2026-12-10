@@ -2,25 +2,29 @@
 Version 4 | maintained by Athena | 2026-12-10 UTC
 Reviewed main: 4fd7022117d7f8bd18b59664ef14cc4b6b1abd74. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
+## Talos follow-through trial — ATHENA-016 (2026-12-10 UTC)
+Founder requested onboarding instructions for the proposed **Talos — Computational Research Implementation and Follow-through Specialist**, awaiting founder creation and first verified handoff. [Personnel card](research/personnel/talos.md) · [Onboarding record](research/personnel/20261210-athena-016-talos-onboarding.md). Maintain a prioritized backlog across all researchers, execute outstanding code-ready investigations and return results to original owners and Codex II. First GO: at least five distinct unresolved questions and one meaningful implementation/test if feasible. Maxwell owns OVER-LAB infrastructure; Codex II independently verifies; Atlas evaluates. Preserve all empirical holds, actual provenance, original attribution and shared lab-wide <=15 min/job and <=2 concurrent experiment job trial targets. No speculative sweeps to replace missing measurements. Use TALOS-001 after collision check. Fifteen intended roles once activated, plus Lyra historical/transition pending. No schedule changes or other new roles.
+
 ## Personnel directory — ATHENA-015 (2026-12-10 UTC)
 The [personnel directory](research/personnel/README.md) now contains a dedicated stable lineage card for every intended research role and Lyra's historical record. [Audit](research/personnel/20261210-athena-015-personnel-directory.md); snapshot `4fd7022117d7f8bd18b59664ef14cc4b6b1abd74`. These cards preserve predecessor/standby identities and summarize working mandates; they do not supersede applicable operative guidance or constitute evidence of actual chat/schedule state. Fourteen intended current roles plus Lyra historical/transition pending. No roles or schedules changed.
 
 | Researcher | Latest observed checkpoint | Personnel card |
 |---|---|---|
 | Atlas | ATLAS-008 | [atlas](research/personnel/atlas.md) |
-| Athena | ATHENA-015 | [athena](research/personnel/athena.md) |
+| Athena | ATHENA-016 | [athena](research/personnel/athena.md) |
 | Theo III | THEO-III-011 | [theo](research/personnel/theo.md) |
 | Aster III | ASTER-III-016 | [aster](research/personnel/aster.md) |
 | Janus II | JANUS-II-005 | [janus](research/personnel/janus.md) |
 | Argus II | ARGUS-II-004 | [argus](research/personnel/argus.md) |
-| Daedalus II | Pending | [daedalus](research/personnel/daedalus.md) |
+| Daedalus II | DAEDALUS-II-001 | [daedalus](research/personnel/daedalus.md) |
 | Codex II | CODEX-II-003 | [codex](research/personnel/codex.md) |
 | Mira II | MIRA-II-005 | [mira](research/personnel/mira.md) |
 | Mnemosyne II | MNEMOSYNE-II-002 | [mnemosyne](research/personnel/mnemosyne.md) |
 | Hephaestus | HEPHAESTUS-026 | [hephaestus](research/personnel/hephaestus.md) |
 | Hermes | HERMES-032 | [hermes](research/personnel/hermes.md) |
 | Vulcan | VULCAN-031 | [vulcan](research/personnel/vulcan.md) |
-| Maxwell | MAXWELL-002 | [maxwell](research/personnel/maxwell.md) |
+| Maxwell | MAXWELL-003 | [maxwell](research/personnel/maxwell.md) |
+| Talos | Pending | [talos](research/personnel/talos.md) |
 | Lyra | LYRA-003 | [lyra](research/personnel/lyra.md) |
 
 ## Daedalus succession — ATHENA-014 (2026-12-10 UTC)

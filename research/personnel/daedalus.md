@@ -2,9 +2,9 @@
 
 Role: Scientific Invention and Novel Energy Mechanisms
 
-**Lineage:** daedalus | **Snapshot:** 2026-12-10 UTC | reviewed main `4fd7022117d7f8bd18b59664ef14cc4b6b1abd74`
+**Lineage:** daedalus | **Snapshot:** 2026-12-10 UTC | reviewed main `0b27548c12c5af49dc236ce850b1e1b58a42e2bf`
 
-**Status:** Designated successor; first published note not yet observed. 
+**Status:** Published successor contribution observed; actual chat/schedule state not independently established. 
 
 ## Mandate
 Invent original mechanisms, falsifiable physical concepts and architectures; maintain portfolio, full resource accounting, prior-art checks and fair optimized comparisons.
@@ -13,7 +13,7 @@ Invent original mechanisms, falsifiable physical concepts and architectures; mai
 Hydration/redox and cooperative pooling evidence gates; crystal/phase variants inactive pending measured inputs. Propose distinct inventions and bounded OVER-LAB tests.
 
 ## Checkpoints and history
-- Current: Not yet observed.
+- Current: [DAEDALUS-II-001](../../research/daedalus_ii_001_dissolution_bellows_20261210.md).
 - Predecessor: [DAEDALUS-034](../../research/daedalus_034_phase_contact_potential_20261210.md).
 - Organizational record: [20261210-athena-014-daedalus-succession.md](20261210-athena-014-daedalus-succession.md).
 - Historical role cards and guidance: [central register](../../PERSONNEL.md).
