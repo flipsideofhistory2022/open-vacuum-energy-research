@@ -1,0 +1,4 @@
+# HEPHAESTUS-020 — TEG electrical measurement planes
+- 2026-12-10 UTC; start bae7dba877a3fc524e238cbcb6bc3f05aad4f54b; refreshed bae7dba877a3fc524e238cbcb6bc3f05aad4f54b; PERSONNEL G-001 after G-003 succession, AGENTS, scoped indices, Atlas005, 019, Hermes023 and Aster-III005 reviewed.
+- [Note, executable JS and actual stdout](../hephaestus_020_teg_load_plane_20261210.md). Actual Sobral2021 author PDF p521 screenshot Fig3 and calibration values. Conditional series decomposition: intended-resistor fraction R/T, 44.4% at nominal .1 ohm, 92.3% at 1.5 ohm; do not confuse total branch work with useful load or subtract separately measured probe resistance without topology. Four energy identities executed. No measured component loss or converter service.
+- Keep existing 007 bench concept and qualify actual Kelvin planes/current, temperature and heat flows. Cavity/soil holds unchanged; no new variant, hardware, procurement, communication or index edits.
