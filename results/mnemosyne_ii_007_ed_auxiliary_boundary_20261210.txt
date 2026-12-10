@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "well": 1,
+      "E": 8.35,
+      "V": 5.29,
+      "SEC": 1.58,
+      "stack": 0.08,
+      "pump": 0.42,
+      "aux": 0.5,
+      "ratio_of_means_kWh_m3": 1.5784499054820416,
+      "reported_minus_ratio": 0.0015500945179585113,
+      "reported_over_ratio": 1.0009820359281438,
+      "conditional_cov_V_SEC_kWh": -0.00820000000000043,
+      "share_sum": 1,
+      "nonstack_complement": 0.92,
+      "stack_to_total_factor": 12.5,
+      "illustrative_pump_input_kWh": 3.5069999999999997,
+      "illustrative_hydraulic_kWh": 0.3507,
+      "illustrative_pump_loss_kWh": 3.1563,
+      "illustrative_missing_if_only_hydraulic_and_stack_kWh": 7.3313
+    },
+    {
+      "well": 3,
+      "E": 6.54,
+      "V": 2.18,
+      "SEC": 3.65,
+      "stack": 0.19,
+      "pump": 0.37,
+      "aux": 0.45,
+      "ratio_of_means_kWh_m3": 3,
+      "reported_minus_ratio": 0.6499999999999999,
+      "reported_over_ratio": 1.2166666666666666,
+      "conditional_cov_V_SEC_kWh": -1.4170000000000007,
+      "share_sum": 1.01,
+      "nonstack_complement": 0.81,
+      "stack_to_total_factor": 5.2631578947368425,
+      "illustrative_pump_input_kWh": 2.4198,
+      "illustrative_hydraulic_kWh": 0.24198,
+      "illustrative_pump_loss_kWh": 2.17782,
+      "illustrative_missing_if_only_hydraulic_and_stack_kWh": 5.05542
+    }
+  ],
+  "storage": {
+    "conservative_kWh": 0.0375,
+    "simulated_kWh": 0.006,
+    "worst_reported_overshoot_kWh": 0.408,
+    "overshoot_over_conservative": 10.736842105263158,
+    "overshoot_over_simulated": 68,
+    "drill_battery_kWh": 0.12
+  },
+  "synthetic": {
+    "meanV": 2,
+    "meanSEC": 3.5,
+    "meanE": 5.5,
+    "ratioOfMeans": 2.75,
+    "cov": -1.5
+  },
+  "checks": "2 passed; conditional products of aggregate means, not original traces"
+}
