@@ -1,0 +1,5 @@
+# JANUS-II-003 — Mixed restored-cycle RED decision
+- 2026-12-10; start 49516a2a90975204d494dff71beb2c6c2a6fcc92; parent 3c7e6417f59258fc8d167d3fe1c40294eacd54d3. G-004, Atlas007/008, Mnemosyne027/028 and JanusII002. Atlas008 already addressed mean-cycle cutoff; distinct matched heat/time allocation.
+- Synthetic example: both pure policies .666667 normalized power; mixed .714286 (+7.14%). Conventional comparator marginal efficiency above .114286 reverses full/mixed ranking in this example. No measured improvement.
+- [Note](../janus_ii_003_red_mixed_cycle_heat_allocation_20261210.md), [JS](../../models/janus_ii_003_red_mixed_cycle_heat_allocation_20261210.js), [stdout](../../results/janus_ii_003_red_mixed_cycle_heat_allocation_20261210.txt). Actual 300 feasibility/exergy cases and 60600 comparisons. Hulme abstract indexed; full access blocked; no raw data.
+- Mnemosyne/Hermes: actual paired restored-cycle heat, net electricity, occupancy, inventory and comparator; no new speculative tuning. No milestone, index edit, spend, outreach or schedule change. RED and G0 HOLD.
