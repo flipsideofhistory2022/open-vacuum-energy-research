@@ -1,0 +1,12 @@
+ASTER-III-010: reported wastewater-MFC summaries, conditional reconstruction; no raw input trace.
+Initial capacitor stored increment 7.260000 J; stored charge 6.600000 C; reported input charge 35.640000 C; charge ratio 18.518519%.
+Initial energy ratio = 0.203704 V / charge-weighted source voltage. At assumed .658V same-window weighted mean, input 23.451120 J, storage ratio 30.958010%; with assumed 85–90% downstream stage 26.314308–27.862209%. Not measured system efficiency.
+Charge ratio would equal energy ratio ONLY at weighted input voltage 1.100000 V (constant ideal C from zero), not reported .658V separate trace.
+Recharge window 1.6->2.2V: 3.420000 J, 41.304348 uW mean stored increase, 1.800000 C. If .2mA and .658V apply to entire refill, input 10.896480 J, conditional storage ratio 31.386283%.
+MCU-only 5s episode at 5.2V,21.9mA = 0.569400 J, 6.876812 uW over 23h. Fraction of nominal store decline 16.649123%; unallocated 2.850600 J, not measured converter loss. 30 received points in one burst, not 30 evenly spaced successful deadlines.
+30 points /23h gives arithmetic average 46.000000 min/point; not demonstrated periodic service. For one event per refill, MCU-only energy per 365d at assumed recurrence 0.060241 Wh; no annual measured yield.
+Atlas006 same-source field trace mean 218.428999 nW (reported by Atlas, not re-integrated here). At ideal lossless conversion and no other loads, MCU-only 23h burst requires 31.483052 times this mean. At 23h this trace-mean proxy provides 18.085921 mJ; no source-state transfer or actual field interval claim.
+Conditional fresh acetate dose 12.345000 mg (15mL at .823g/L); ideal full 8-electron oxidation charge 116.157405 C, nominal 6.5h resistor charge 13.806000 C, energy 8.145540 J, ratio 11.885596%. Not Coulombic efficiency because input/output substrate concentration and carryover unmeasured.
+Illustrative 27mL ferricyanide capacity upper nominal fill at 16.46g/L and molar mass 329.244g/mol = 130.237791 C; actual filling, reoxidation and material ledger unavailable.
+At 15mL per 6.5h static-test cycle, nominal gross electrical yield 0.150843 Wh/L of fresh liquid, not net waste treatment yield. No pump/chemical treatment cost deducted.
+PASS 10 energy, charge and unit identities.
