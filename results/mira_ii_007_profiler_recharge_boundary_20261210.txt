@@ -1,0 +1,23 @@
+{
+  "nominal": {
+    "C_F": 0.01,
+    "source_V": 3.3,
+    "series_ohm": 160,
+    "low_V": 2,
+    "high_V": 3.2
+  },
+  "capacitor_replenishment_mJ": 31.200000000000003,
+  "ideal_source_import_mJ": 39.6,
+  "ideal_resistor_heat_mJ": 8.4,
+  "ideal_charge_seconds": 4.103918971938465,
+  "nominal_threshold_code_high_V": 3.2002442002442004,
+  "reference_21nW_equivalent_days": 17.1957671957672,
+  "reference_135uJ_energy_packets": 231.11111111111111,
+  "quadrature": {
+    "source_J": 0.03959999999747247,
+    "resistor_J": 0.008399999997855364,
+    "steps": 65536
+  },
+  "checks": 9,
+  "scope": "conditional ideal capacitor and series resistor; no measured recharge energy or timings"
+}
