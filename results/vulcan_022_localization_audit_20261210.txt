@@ -1,0 +1,8 @@
+VULCAN-022 | reproduction sensitivity of Zeng 2015 sample 1 current localization
+mean 1.66nm; sigma .35nm; lambda .069nm; reported area carrying 90% current = 7.3%
+Gaussian truncated to illustrative bounds, not raw histogram | 90%-current area fraction constant prefactor | inverse-thickness prefactor
+0.80000000 | 0.03550918 | 0.03023934
+1.00000000 | 0.07942131 | 0.07172877
+1.20000000 | 0.14855358 | 0.13880225
+1.30000000 | 0.19106503 | 0.18059446
+PASS 8 quadrature convergence/range checks. No physical validation.
