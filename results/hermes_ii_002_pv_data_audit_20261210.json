@@ -1,0 +1,128 @@
+{
+  "sourceRepository": "gmarxcc/On-Site-Environmental-Electrical-Measurements-PV",
+  "sourceCommit": "4724f237bf3b750a7a046a667ef5508c2c95f666",
+  "rawBlob": "2d8db4ff56f4ca842a290ff04cce834eebbde856",
+  "filteredBlob": "fb32287ee2ba94aca97440d263ece7d9bf96d7c5",
+  "rawBytes": 129201,
+  "filteredBytes": 61567,
+  "result": {
+    "rawRows": 4065,
+    "filteredRows": 1590,
+    "rawHeader": [
+      "luxes",
+      "temp",
+      "hum",
+      "curr",
+      "volt",
+      "power",
+      "dd",
+      "hh",
+      "mm"
+    ],
+    "filteredHeader": [
+      "luxes",
+      "temp",
+      "hum",
+      "curr",
+      "volt",
+      "power",
+      "dd",
+      "hh",
+      "mm"
+    ],
+    "uniqueRaw": 4065,
+    "uniqueFiltered": 1590,
+    "filteredNotExactRaw": 0,
+    "exactKept": 1590,
+    "dropped": 2475,
+    "dayTransitions": [
+      [
+        28,
+        27
+      ],
+      [
+        27,
+        26
+      ],
+      [
+        26,
+        25
+      ],
+      [
+        25,
+        24
+      ],
+      [
+        24,
+        23
+      ],
+      [
+        23,
+        22
+      ],
+      [
+        22,
+        21
+      ],
+      [
+        21,
+        20
+      ],
+      [
+        20,
+        19
+      ],
+      [
+        19,
+        18
+      ],
+      [
+        18,
+        17
+      ],
+      [
+        17,
+        16
+      ],
+      [
+        16,
+        15
+      ],
+      [
+        15,
+        14
+      ],
+      [
+        14,
+        29
+      ]
+    ],
+    "intervalCounts": {
+      "5": 4063,
+      "null": 1
+    },
+    "non5min": [
+      {
+        "row": 4034,
+        "dt": null
+      }
+    ],
+    "validCoverageHours": 338.5833333333333,
+    "validIntervalWh": 822.3325000000004,
+    "validIntervalProductWh": 822.3155874999995,
+    "meanRawReportedW": 2.4296457564575706,
+    "meanFilteredReportedW": 6.137125786163525,
+    "meanDroppedW": 0.04787070707070715,
+    "rawZeroPower": 2128,
+    "rawNegativePower": 0,
+    "filteredZeroPower": 0,
+    "rawMeanVI": 2.4295866912669104,
+    "rawProductMeans": 1.1761746785219749,
+    "maxAbsPowerResidual": 0.08550000000000058,
+    "meanAbsPowerResidual": 0.01745389913899138,
+    "peakW": 11.61,
+    "filteredIncreasePct": 152.5934395930816,
+    "separateMeansUnderestimatePct": 51.58951591438552,
+    "covarianceW": 1.2534120127449355
+  }
+}
