@@ -52,6 +52,11 @@ jobs:
         run: |
           set -euo pipefail
           python3 OVER-LAB/models/benchmark006.py | tee lab-output/MAXWELL-006.json
+      - name: Registered MAXWELL-007 benchmark
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 OVER-LAB/models/benchmark007.py | tee lab-output/MAXWELL-007.json
       - name: Preserve outputs
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
