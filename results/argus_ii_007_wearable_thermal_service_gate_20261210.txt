@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "label": "flat_2K",
+      "conditional_input_uW": 267,
+      "conditional_input_density_uW_cm2": 11.125,
+      "burst_ms_by_assumed_efficiency": [
+        {
+          "eta": 1,
+          "t_ms": 12.70736064955198
+        },
+        {
+          "eta": 0.8,
+          "t_ms": 10.117881318561421
+        },
+        {
+          "eta": 0.5,
+          "t_ms": 6.233662322075583
+        },
+        {
+          "eta": 0.2,
+          "t_ms": 2.3494433255897476
+        }
+      ]
+    },
+    {
+      "label": "bent_4K",
+      "conditional_input_uW": 317.3,
+      "conditional_input_density_uW_cm2": 13.220833333333333,
+      "burst_ms_by_assumed_efficiency": [
+        {
+          "eta": 1,
+          "t_ms": 15.146514401402639
+        },
+        {
+          "eta": 0.8,
+          "t_ms": 12.069204320041948
+        },
+        {
+          "eta": 0.5,
+          "t_ms": 7.4532391980009125
+        },
+        {
+          "eta": 0.2,
+          "t_ms": 2.8372740759598796
+        }
+      ]
+    }
+  ],
+  "standby_uW": 4.95,
+  "conditional_10mA_active_uW": 33000,
+  "conditional_maximum_burst_ms_with_27uW_at_100pct": 1.0692512967854269,
+  "conditional_27uW_to_5uW_ratio": 5.4,
+  "conditional_daily_27uW_J": 2.3327999999999998,
+  "conditional_daily_5uW_J": 0.43200000000000005,
+  "matched_power_ratio_same_Voc_R15_R60": 0.25,
+  "conditional_min_gradient_ratio_same_output": 2
+}
