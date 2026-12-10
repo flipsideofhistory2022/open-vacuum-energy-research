@@ -1,0 +1,28 @@
+Actual executed JS output, summary fields only (per-case array omitted from tool output). Full per-case JSON is produced by replaying the published source.
+{
+  "status": "PASS",
+  "case_count": 48,
+  "rk4_steps": 419960,
+  "maxima": {
+    "archiveNet": 1.629450741003069e-11,
+    "archiveEnergy": 1.5603534089803084e-12,
+    "archiveEntropy": 5.921541035291966e-11,
+    "stepNet": 2.477002838952025e-10,
+    "stepEntropy": 2.9847194715770797e-9,
+    "entropyIntegral": 1.9667256712097014e-10,
+    "energyClosure": 5.3165805091737184e-14,
+    "localBalance": 4.440892098500626e-16
+  },
+  "min_physical_entropy_kB": 0.06243751011191229,
+  "min_rate_entropy_derivative_kB_per_s": 2.3115203785530066e-29,
+  "mutation": {
+    "physical_entropy_kB": -0.016579327710973563,
+    "rate_entropy_kB": 0.019455018569003057,
+    "integrated_physical_kB": -0.016579327709952508,
+    "integrated_rate_kB": 0.019455018570054723,
+    "relative_entropy": 0.016579327711099892,
+    "energy_residual_eV": -3.734859643778066e-15,
+    "local_defect": 0.6999999999999997,
+    "missing_work_defect_eV": 0.06
+  }
+}
