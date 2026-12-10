@@ -1,0 +1,17 @@
+p=0.25 q=0.1 a,b,c=0.6,0.15,0.1 R=2.666666667
+I_nats=0.018780410213 preparation_lower_gap_per_pair=0.017094666068
+n=1 W_gap=0.000000000000 W_per_pair=0.000000000000 prep_lower_total_gap=0.017094666068 max_adjacent_ratio=0.666666667
+n=2 W_gap=0.000000000000 W_per_pair=0.000000000000 prep_lower_total_gap=0.034189332136 max_adjacent_ratio=0.666666667
+n=3 W_gap=0.007875000000 W_per_pair=0.002625000000 prep_lower_total_gap=0.051283998204 max_adjacent_ratio=1.777777778
+n=4 W_gap=0.016800000000 W_per_pair=0.004200000000 prep_lower_total_gap=0.068378664272 max_adjacent_ratio=1.777777778
+n=5 W_gap=0.030080625000 W_per_pair=0.006016125000 prep_lower_total_gap=0.085473330339 max_adjacent_ratio=4.740740741
+n=6 W_gap=0.041690390625 W_per_pair=0.006948398437 prep_lower_total_gap=0.102567996407 max_adjacent_ratio=4.740740741
+n=7 W_gap=0.056868290625 W_per_pair=0.008124041518 prep_lower_total_gap=0.119662662475 max_adjacent_ratio=12.641975309
+n=8 W_gap=0.073958378437 W_per_pair=0.009244797305 prep_lower_total_gap=0.136757328543 max_adjacent_ratio=12.641975309
+delta=0.0001 first_active_n=773
+delta=0.001 first_active_n=79
+delta=0.005 first_active_n=17
+delta=0.01 first_active_n=9
+delta=0.025 first_active_n=3
+delta=0.0375 first_active_n=3
+PASS 8 exact integer-weight sorts; 6 activation thresholds; 5000 randomized extrema checks.
