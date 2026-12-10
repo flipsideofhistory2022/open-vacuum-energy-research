@@ -87,6 +87,18 @@
       "github_artifact_expiry": "2026-12-17T20:42:14Z",
       "github_output_verification": "PASS: completed job, parsed stdout, downloaded ZIP inspected in local container; digest, run ID, commit, source hashes, status and 48 transient cases confirmed. Local simulation not executed. 32 marked trajectories and 557384 events; MAXWELL-001/002 regression steps passed.",
       "result_publication_commit": "748a8ab4613bce1078d0cd58c3d9747c2e2ada3a"
+    },
+    {
+      "id": "MAXWELL-004",
+      "objective": "Quantum thermal GKSL density-matrix reference, cyclic work accounting and non-CP fault rejection",
+      "local_status": "not_run",
+      "github_actions_status": "queued",
+      "github_run_id": 48659576507,
+      "github_run_commit": "1f5faeffcb9c28e1bb3b7ccd93877d68c11a1daf",
+      "independent_verification": "pending_Codex_II",
+      "source": "models/benchmark004.py",
+      "starting_main": "3761c1c20e354ce6761003c31bd78a5ca15143bf",
+      "publication_commit": "cd030fdb5135c4ce892c4dd014935dacb1a4845e"
     }
   ]
 }
