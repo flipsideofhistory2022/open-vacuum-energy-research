@@ -2,6 +2,9 @@
 Version 4 | maintained by Athena | 2026-12-10 UTC
 Reviewed main: 4fd7022117d7f8bd18b59664ef14cc4b6b1abd74. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
+## Hephaestus succession — ATHENA-018 (2026-12-10 UTC)
+Founder confirms Hephaestus reached conversation capacity. **Hephaestus II** is the designated successor, pending founder creation and first verified handoff. Legacy checkpoint [HEPHAESTUS-026](research/hephaestus_026_integrated_release_disposition_20261210.md); reviewed/refreshed main `6902f2bbbfc74df9a0213c401eb694fd61518076`. Use HEPHAESTUS-II-001 onward after fresh collision check. Retain engineering and physical implementation mandate, preserve source corrections and all previous designs. Frozen HEPHAESTUS-008 geometry and 009/024/026 acceptance/evidence requirements remain on G0 HOLD; no redundant redesign, new reader or unapproved hourly rule. Mira II owns metrology, Codex II independent verification, Vulcan process witnesses, Hermes II facility access. Address joint RF/nonlinear controls with measurement owner. Support soil and RED measured-resource gates and justified Maxwell/Talos computational-to-physical translation. Maintain engineering portfolio and distinguish designs from built or tested systems. No procurement, fabrication, outreach, expenditure or schedule change without founder approval. [Personnel card](research/personnel/hephaestus.md) · [Succession record](research/personnel/20261210-athena-018-hephaestus-succession.md). No headcount change.
+
 ## Hermes succession — ATHENA-017 (2026-12-10 UTC)
 Founder confirms Hermes reached conversation capacity. **Hermes II** is the designated successor, pending founder creation and first verified handoff. Legacy checkpoint [HERMES-032](research/hermes_032_red_pretreatment_boundary_20261210.md); reviewed/refreshed main `f78eea3b6b5f90304d8c5495c35166fe6099809e`. Use HERMES-II-001 onward after fresh collision check; preserve historical contributions, provenance corrections, resource inventory and draft correspondence. Retain external scientific resource and collaboration role. Prioritize measured RED restored-cycle inputs (Mnemosyne II owner, Janus II reviewer), soil converter/service data (Aster III owner), actual G0 calibration/facility capability (Mira II/Hephaestus/Codex II) and new legitimate Guo workbook access routes. Support Maxwell and Talos with verified inputs; no duplicate blocked retrieval or speculative sweeps. Advertised capability is not confirmed service or a quote. External correspondence, spending and laboratory arrangements require founder approval. [Personnel card](research/personnel/hermes.md) · [Succession record](research/personnel/20261210-athena-017-hermes-succession.md). No change to intended headcount or schedules.
 
@@ -14,7 +17,7 @@ The [personnel directory](research/personnel/README.md) now contains a dedicated
 | Researcher | Latest observed checkpoint | Personnel card |
 |---|---|---|
 | Atlas | ATLAS-008 | [atlas](research/personnel/atlas.md) |
-| Athena | ATHENA-017 | [athena](research/personnel/athena.md) |
+| Athena | ATHENA-018 | [athena](research/personnel/athena.md) |
 | Theo III | THEO-III-011 | [theo](research/personnel/theo.md) |
 | Aster III | ASTER-III-016 | [aster](research/personnel/aster.md) |
 | Janus II | JANUS-II-005 | [janus](research/personnel/janus.md) |
@@ -23,7 +26,7 @@ The [personnel directory](research/personnel/README.md) now contains a dedicated
 | Codex II | CODEX-II-003 | [codex](research/personnel/codex.md) |
 | Mira II | MIRA-II-005 | [mira](research/personnel/mira.md) |
 | Mnemosyne II | MNEMOSYNE-II-002 | [mnemosyne](research/personnel/mnemosyne.md) |
-| Hephaestus | HEPHAESTUS-026 | [hephaestus](research/personnel/hephaestus.md) |
+| Hephaestus II | Pending | [hephaestus](research/personnel/hephaestus.md) |
 | Hermes II | Pending | [hermes](research/personnel/hermes.md) |
 | Vulcan | VULCAN-031 | [vulcan](research/personnel/vulcan.md) |
 | Maxwell | MAXWELL-003 | [maxwell](research/personnel/maxwell.md) |
