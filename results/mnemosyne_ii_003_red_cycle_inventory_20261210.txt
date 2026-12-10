@@ -1,0 +1,54 @@
+{
+  "area_pair_m2": 0.064,
+  "cycles": [
+    {
+      "cycle": 1,
+      "current_eff_pct": 19.3,
+      "roundtrip_pct": 11.9,
+      "gross_mWm2": 124,
+      "partial_net_mWm2": 114,
+      "implied_voltage_eff_pct": 61.6580310880829,
+      "hydraulic_mWm2": 10
+    },
+    {
+      "cycle": 3,
+      "current_eff_pct": 31.3,
+      "roundtrip_pct": 19.6,
+      "gross_mWm2": 145,
+      "partial_net_mWm2": 134,
+      "implied_voltage_eff_pct": 62.619808306709274,
+      "hydraulic_mWm2": 11
+    }
+  ],
+  "roundtrip_relative_increase": 0.6470588235294119,
+  "roundtrip_percentage_points": 7.700000000000001,
+  "unballasted_synthetic_3cycle_water_g": 112.95580559999999,
+  "reported_plusminus_g": 0.5404584,
+  "average_water_g_per_cycle": 37.6519352,
+  "ballasted_seawater_or_reference_4cycle_water_g": [
+    -13.02504744,
+    -24.320628000000003
+  ],
+  "unballasted_seawater_or_reference_1cycle_water_g": [
+    31.706892800000002,
+    35.4901016
+  ],
+  "flow": [
+    {
+      "gradient": "2:1",
+      "low": 52.5,
+      "high": -25,
+      "change_mWm2": -77.5,
+      "low_partial_W": 0.0033599999999999997,
+      "high_partial_W": -0.0016
+    },
+    {
+      "gradient": "3:1",
+      "low": 91.5,
+      "high": -20.7,
+      "change_mWm2": -112.2,
+      "low_partial_W": 0.005856,
+      "high_partial_W": -0.0013248
+    }
+  ]
+}
