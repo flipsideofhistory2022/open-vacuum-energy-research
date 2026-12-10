@@ -1,0 +1,93 @@
+{
+  "gross": 171.6,
+  "reportedFeedPumpEstimate_W": 27.96,
+  "partial": 143.64,
+  "alternativeGrossInText_W": 173.2,
+  "alternativePartial_W": 145.23999999999998,
+  "grossDiscrepancy_W": 1.5999999999999943,
+  "partialDensity_W_m2": 0.8006688963210701,
+  "ccApprox_W": 154.44,
+  "ccPartial_W": 126.47999999999999,
+  "ccPartialAssuming173_2_W": 127.91999999999999,
+  "estimatedFeedHydraulic_W": 23.766000000000002,
+  "brineYield_Wh_m3": 108.81818181818183,
+  "combinedYield_Wh_m3": 45.16981132075472,
+  "brineFlow_m3d": 31.679999999999996,
+  "idealLinearScaling_kW": 272.0454545454545,
+  "idealLinearScaling_kWh_d": 6529.090909090909,
+  "riverFlowForScale_m3d": 84545.45454545454,
+  "graph60": [
+    {
+      "q": 0,
+      "y": 250,
+      "approxLowerFamilyInput_W": 222.64150943396226,
+      "partialAfterRinse_W": -79.00150943396227,
+      "ccAfterRinse_W": -96.16150943396227
+    },
+    {
+      "q": 20,
+      "y": 236,
+      "approxLowerFamilyInput_W": 249.0566037735849,
+      "partialAfterRinse_W": -105.41660377358491,
+      "ccAfterRinse_W": -122.5766037735849
+    },
+    {
+      "q": 40,
+      "y": 218,
+      "approxLowerFamilyInput_W": 283.0188679245283,
+      "partialAfterRinse_W": -139.37886792452832,
+      "ccAfterRinse_W": -156.53886792452832
+    },
+    {
+      "q": 60,
+      "y": 204,
+      "approxLowerFamilyInput_W": 309.433962264151,
+      "partialAfterRinse_W": -165.793962264151,
+      "ccAfterRinse_W": -182.953962264151
+    },
+    {
+      "q": 80,
+      "y": 190,
+      "approxLowerFamilyInput_W": 335.8490566037736,
+      "partialAfterRinse_W": -192.2090566037736,
+      "ccAfterRinse_W": -209.3690566037736
+    }
+  ],
+  "graph50": [
+    {
+      "q": 0,
+      "y": 307,
+      "approxInput_W": 130.3030303030303,
+      "partialAfterRinse_W": 13.336969696969675
+    },
+    {
+      "q": 20,
+      "y": 284,
+      "approxInput_W": 153.53535353535352,
+      "partialAfterRinse_W": -9.895353535353536
+    },
+    {
+      "q": 40,
+      "y": 261,
+      "approxInput_W": 176.76767676767676,
+      "partialAfterRinse_W": -33.127676767676775
+    },
+    {
+      "q": 60,
+      "y": 238,
+      "approxInput_W": 200,
+      "partialAfterRinse_W": -56.360000000000014
+    },
+    {
+      "q": 80,
+      "y": 213,
+      "approxInput_W": 225.25252525252523,
+      "partialAfterRinse_W": -81.61252525252524
+    }
+  ],
+  "even220WNet_W": -76.36000000000001,
+  "even200WNet_W": -56.360000000000014,
+  "rinse200VsPeakGross_W": 28.400000000000006,
+  "rinseMaxAtCC_W": 126.47999999999999,
+  "rinse50HzCrossing_L_min": 11.481391304347818
+}
