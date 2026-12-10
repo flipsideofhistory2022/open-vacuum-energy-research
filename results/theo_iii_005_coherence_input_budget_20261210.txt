@@ -1,0 +1,12 @@
+n=1 coherent_energy=0.018955831 incoherent_energy=0.018955831 coherent_ergotropy=0.006264110 direct_input_ergotropy=0.400000000
+n=2 coherent_energy=0.048097735 incoherent_energy=0.036444837 coherent_ergotropy=0.024162759 direct_input_ergotropy=0.800000000
+n=3 coherent_energy=0.085735789 incoherent_energy=0.052580524 coherent_ergotropy=0.052111084 direct_input_ergotropy=1.200000000
+n=4 coherent_energy=0.130109030 incoherent_energy=0.067467612 coherent_ergotropy=0.088234620 direct_input_ergotropy=1.600000000
+n=5 coherent_energy=0.179438309 incoherent_energy=0.081202721 coherent_ergotropy=0.130441228 direct_input_ergotropy=2.000000000
+n=6 coherent_energy=0.231974832 incoherent_energy=0.093874990 coherent_ergotropy=0.176517468 direct_input_ergotropy=2.400000000
+n=7 coherent_energy=0.286043509 incoherent_energy=0.105566665 coherent_ergotropy=0.224235970 direct_input_ergotropy=2.800000000
+n=8 coherent_energy=0.340080446 incoherent_energy=0.116353624 coherent_ergotropy=0.271459200 direct_input_ergotropy=3.200000000
+8-cycle energy ratio=2.922817823; stored ergotropy/direct=0.084831000; extra energy/direct=0.069914632
+Incoming energy=4 gap units; outgoing hot=3.605661066, outgoing cold=0.054258488, battery=0.340080446, balance residual=-3.330669e-16
+Coherence entropy deficit per hot packet=0.368064207 nats; 8 packets=2.944513657 nats
+PASS 10000 state positivity and entropy bounds; eight-cycle energy ledger.
