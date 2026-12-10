@@ -1,0 +1,7 @@
+Maximum current-coupled salt flux: 2.5911 umol/s
+Single-pass dilute outlet at 50 mA: 0.022338 mol/L
+Current for 0.10 M outlet: 0.364715 A (7.294 x axis limit)
+Maximum aggregate flow for 0.10 M at 50 mA: 0.02879 cm3/s
+Ideal feed availability: 0.670484 W
+Ideal remaining availability at 50 mA: 0.617251 W
+Ideal availability consumed: 0.053233 W; integrated: 0.053233 W

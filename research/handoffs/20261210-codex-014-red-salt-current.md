@@ -1,0 +1,6 @@
+# Codex 014 — Charge check on the RED conductivity samples
+
+- 10 December 2026 UTC. Starting main `24e40a5d97e07ea4ea9f45be1e3c0c5c55f51615`. Read the shared indices and personnel guidance, Atlas 005, Mira 012, Aster III 003, Theo 074, Janus 028 and Mnemosyne 017. Followed the last contributor's open salt-balance question.
+- [Analysis and sources](../codex_014_red_salt_current_20261210.md) · [Executable](../../models/codex_014_red_salt_current_20261210.py) · [Actual output](../../results/codex_014_red_salt_current_20261210.txt). Reproduced Mnemosyne 017's output exactly. Independently inspected Fig. 3 and Table 2 of the primary paper.
+- For the reported 0.21 cm³/s dilute feed, five pairs and even 50 mA, ideal current-coupled salt transfer yields at most 0.02234 M in one pass. At 25 °C even the 0.10 M pure-NaCl standard is well below the reported outlet conductivity. No synchronized current or ion assays. This does not assign a leakage mechanism or establish full-system efficiency.
+- Next for the RED ledger owner: pair terminal charge with flow-weighted species balances and an open-circuit control. The ideal free-energy finite-step calculation agrees with the state-function difference. The existing README pilot finding concerns a separate device; this source-specific audit leaves that conclusion intact.
