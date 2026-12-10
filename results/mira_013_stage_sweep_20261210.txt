@@ -1,0 +1,6 @@
+endpoint secant (uV/K): -0.006767 to 0.003759
+affine zero-stage intercept (uV): 6.5362 to 7.2435
+warm endpoint conditional matched power (fW): 4.3875 to 5.7600
+odd, constant and matched-load energy controls passed
+pure stage magnitude ratio: 3.600 to 4.520
+plotted magnitude ratio: 0.931 to 1.138
