@@ -1,0 +1,162 @@
+{
+  "experiment": "MAXWELL-007",
+  "python": "3.13.5",
+  "units": "hbar omega_s=1; tau normalized as TALOS-004 N=1",
+  "cases": [
+    {
+      "case": "vacuum_coupling_null",
+      "g": 0,
+      "kp": 0.1,
+      "ks": 1,
+      "ki": 1,
+      "T": 8,
+      "coarse": {
+        "probability": 0,
+        "reference": 0,
+        "purity": null,
+        "schmidt_lower": null,
+        "schmidt_upper": null
+      },
+      "fine": {
+        "probability": 0,
+        "reference": 0,
+        "purity": null,
+        "schmidt_lower": null,
+        "schmidt_upper": null
+      }
+    },
+    {
+      "case": "symmetric_weak",
+      "g": 1,
+      "kp": 0.1,
+      "ks": 0.25,
+      "ki": 0.25,
+      "T": 8,
+      "coarse": {
+        "probability": 0.5203582836524293,
+        "reference": 0.5203458868516669,
+        "purity": 0.48187165489505157,
+        "schmidt_lower": 0.5795832689556286,
+        "schmidt_upper": 0.6941697594213188,
+        "single_pair_capture_lower": 0.30159095506741523,
+        "single_pair_capture_upper": 0.3612169845758972
+      },
+      "fine": {
+        "probability": 0.5203489847075075,
+        "reference": 0.5203458868516669,
+        "purity": 0.4818857867040275,
+        "schmidt_lower": 0.579591059142582,
+        "schmidt_upper": 0.6941799382753923,
+        "single_pair_capture_lower": 0.30158961917039145,
+        "single_pair_capture_upper": 0.36121582608592057
+      }
+    },
+    {
+      "case": "symmetric_mid",
+      "g": 1,
+      "kp": 0.1,
+      "ks": 1,
+      "ki": 1,
+      "T": 8,
+      "coarse": {
+        "probability": 0.9041398130726768,
+        "reference": 0.9039505346078843,
+        "purity": 0.8758100116732199,
+        "schmidt_lower": 0.9348151011794165,
+        "schmidt_upper": 0.9358472159883898,
+        "single_pair_capture_lower": 0.845203550837873,
+        "single_pair_capture_upper": 0.8461367269283278
+      },
+      "fine": {
+        "probability": 0.9039978377526612,
+        "reference": 0.9039505346078843,
+        "purity": 0.8759099338716764,
+        "schmidt_lower": 0.9348689978931292,
+        "schmidt_upper": 0.9359006004227566,
+        "single_pair_capture_lower": 0.8451195526773859,
+        "single_pair_capture_upper": 0.8460521191335892
+      }
+    },
+    {
+      "case": "symmetric_strong",
+      "g": 1,
+      "kp": 0.1,
+      "ks": 4,
+      "ki": 4,
+      "T": 8,
+      "coarse": {
+        "probability": 0.8183687048989784,
+        "reference": 0.8156426173209886,
+        "purity": 0.30875327305507894,
+        "schmidt_lower": 0.49960479984559036,
+        "schmidt_upper": 0.5556557144987163,
+        "single_pair_capture_lower": 0.4088609330109491,
+        "single_pair_capture_upper": 0.454731247444031
+      },
+      "fine": {
+        "probability": 0.8163242037550861,
+        "reference": 0.8156426173209886,
+        "purity": 0.30936357528349817,
+        "schmidt_lower": 0.5001588506026727,
+        "schmidt_upper": 0.5562046163809665,
+        "single_pair_capture_lower": 0.40829177546928586,
+        "single_pair_capture_upper": 0.4540432905920956
+      }
+    },
+    {
+      "case": "asymmetric",
+      "g": 1,
+      "kp": 0.1,
+      "ks": 0.5,
+      "ki": 1.5,
+      "T": 8,
+      "coarse": {
+        "probability": 0.8777833153245418,
+        "reference": 0.8776407677860474,
+        "purity": 0.9019383578089967,
+        "schmidt_lower": 0.9490628204634944,
+        "schmidt_upper": 0.9497043528430291,
+        "single_pair_capture_lower": 0.8330715089977065,
+        "single_pair_capture_upper": 0.8336346354167026
+      },
+      "fine": {
+        "probability": 0.8776763887899388,
+        "reference": 0.8776407677860474,
+        "purity": 0.9020186594729059,
+        "schmidt_lower": 0.949105432607394,
+        "schmidt_upper": 0.9497466290926786,
+        "single_pair_capture_lower": 0.8330074286717702,
+        "single_pair_capture_upper": 0.8335701916874796
+      }
+    },
+    {
+      "case": "short_deadline",
+      "g": 1,
+      "kp": 0.1,
+      "ks": 1,
+      "ki": 1,
+      "T": 2,
+      "coarse": {
+        "probability": 0.38357763491123026,
+        "reference": 0.38356361098060754,
+        "purity": 0.941681704824563,
+        "schmidt_lower": 0.9700774137334369,
+        "schmidt_upper": 0.97040285697465,
+        "single_pair_capture_lower": 0.3721000000406747,
+        "single_pair_capture_upper": 0.3722248327894371
+      },
+      "fine": {
+        "probability": 0.38356711688894646,
+        "reference": 0.38356361098060754,
+        "purity": 0.9416939895578755,
+        "schmidt_lower": 0.9700838190235234,
+        "schmidt_upper": 0.9704091866619337,
+        "single_pair_capture_lower": 0.37209225360347137,
+        "single_pair_capture_upper": 0.3722170539304654
+      }
+    }
+  ],
+  "source_sha256": "92fecc094ae28ee3176e1ced6f61a150948bfff9272888cb8b68649e2db5142f",
+  "elapsed_s": 14.153469798999993,
+  "status": "PASS"
+}

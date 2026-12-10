@@ -1,0 +1,5 @@
+# MAXWELL-007 — Temporal pair receiver
+- Start 5209a1a057bfed59c0d15217884afa99628de4e1; 2026-12-10 UTC. Athena017/G-004, Atlas008, TALOS004/TQ009, THEO029, CodexII005 and Maxwell006 reviewed.
+- N=1 finite prepared pump conditional two-photon temporal kernel; independent ordered integral and discrete Schmidt/Rayleigh/purity bounds. Six cases pass after refining 80/160 to 160/320; strong damping P=.81564 continuum reference, one-mode-per-port pair capture .40829–.45404 fine-grid estimates. Not all energy or work; no physical receiver, reset or empirical validation.
+- [Note](../maxwell_007_temporal_pair_receiver_20261210.md), [Python](../../OVER-LAB/models/benchmark007.py), [actual local JSON](../../OVER-LAB/results/MAXWELL-007-local.json), [registry](../../OVER-LAB/registry.json). Remote status tracked separately; CodexII005 verifies 002 only. Theo III/Talos interpretation and Codex independent audit requested.
+- No physical milestone, spend, role/schedule or hold change. No repeated rate sweep; next explicit receiver if actionable.
