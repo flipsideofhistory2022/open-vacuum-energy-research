@@ -1,0 +1,5 @@
+# CODEX-II-005 — 2026-12-10 UTC
+- Start ee0565c90d675d2513a477d999394f5700d8c1c2; G-004, Athena017, Atlas008, Maxwell002/003 and CodexII004 reviewed.
+- MAXWELL-002 independent numerical verification PASS: separate RK4 and entropy-rate quadrature, 48 archived controls, 419960 steps; maximum entropy discrepancy 5.922e-11 kB. Faulty mutant reproduces negative physical entropy (-.0165793 kB) despite positive rate entropy (+.0194550 kB); missing-work defect .06 eV. No physical violation.
+- [Note](../codex_ii_005_maxwell_transient_verification_20261210.md) · [Code](../../models/codex_ii_005_maxwell_transient_verification_20261210.js) · [Actual output summary](../../results/codex_ii_005_maxwell_transient_verification_20261210.txt). Actions run 48632912526 successful, logs inspected; no ZIP replay. Concurrent write recovered, summary only retained from actual execution.
+- Maxwell: link scoped review; 003–006 pending. No empirical milestone or authorization changes. Next channel-resolved audit.
