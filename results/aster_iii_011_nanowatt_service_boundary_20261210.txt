@@ -1,0 +1,11 @@
+ASTER-III-011: conditional node-side service requirements; no new source trace or hardware measurement.
+Wang 2018 indexed abstract: 5.5nW reported total at 10S/s, average energy/sample 0.550000 nJ, radio average energy/sample 0.240000 nJ; 10bits per sample implies 24.000000 pJ/bit, NOT packet-level data/receiver guarantee.
+Sum individually rounded regulated load figures 3.866000 nW vs 3.9nW rounded; .705 conversion implies 5.531915 nW at upstream rail (includes converter losses, do not add .485nW twice). 5.5nW is BATTERY-side demand, not a low-voltage harvesting start-up qualification.
+Atlas006 reported field mean 218.428999nW, stored/restored ideal available over 469090s 0.102463J (prior report, not re-integration). Necessary mean source-to-battery-rail fraction for 5.5nW alone 2.517981%; for 60nW sensing block alone 27.468880%. Different loads and resources; not demonstrated compatibility.
+Wang nominal 1.8V supply would draw 3.055556nA average. 5.5nW x365d 0.048180mWh; ideal 10-year same constant load 0.481800mWh, not battery lifetime (calendar, voltage, pulse, package leakage excluded).
+At illustrative .6 capture of recorded resistor mean, budget 131.057400nW; after 5.5nW battery-side node 125.557400nW for unaccounted demands. This assumes unchanged source output; no measured conversion at nW.
+NTT 2012 abstract 8uJ stored capacitor energy per reported 36-bit ID event at 3m: 222.222222nJ per transmitted bit on charged-energy basis (not actual integrated discharge or TX-only metric). 36 all-one symbols x10nJ=0.360000uJ, cannot replace event budget.
+If 8uJ allocated to each event every 600s, event-energy mean 13.333333nW; plus illustrative independent 21nW clock and .7nW sensing block gives 35.033333nW. Necessary capture fraction 16.038774%; not the demonstrated event-driven architecture or actual periodic sensor.
+Arkansas sensor 60nW x9.2ms = 0.552000nJ close to reported .55nJ/conversion; assuming 1 read/600s, conversion energy mean 0.916667pW, excludes wake, idle and entire RF-powered node.
+Prior Janus031 reported 135uJ MCU sequence/600s = 225.000000nW before idle, higher than field gross 218.428999nW; no claim of equivalent payload, accuracy or link.
+PASS 9 identities.
