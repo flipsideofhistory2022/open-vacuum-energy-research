@@ -92,13 +92,24 @@
       "id": "MAXWELL-004",
       "objective": "Quantum thermal GKSL density-matrix reference, cyclic work accounting and non-CP fault rejection",
       "local_status": "not_run",
-      "github_actions_status": "queued",
+      "github_actions_status": "success",
       "github_run_id": 48659576507,
       "github_run_commit": "1f5faeffcb9c28e1bb3b7ccd93877d68c11a1daf",
       "independent_verification": "pending_Codex_II",
       "source": "models/benchmark004.py",
       "starting_main": "3761c1c20e354ce6761003c31bd78a5ca15143bf",
-      "publication_commit": "cd030fdb5135c4ce892c4dd014935dacb1a4845e"
+      "publication_commit": "cd030fdb5135c4ce892c4dd014935dacb1a4845e",
+      "github_job_id": 149556555038,
+      "github_workflow_id": 448835337,
+      "github_run_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48659576507",
+      "github_actions_result": "results/MAXWELL-004-actions.json",
+      "github_python": "3.12.3",
+      "github_elapsed_s": 2.192190382000007,
+      "github_artifact_id": 16460868267,
+      "github_artifact_digest": "sha256:590b5be96dbc0ff9ec331662181ba27eae809096c01839cd148381f667fd8a5f",
+      "github_artifact_expiry": "2026-12-17T22:11:10Z",
+      "github_output_verification": "PASS: completed job and parsed stdout; downloaded ZIP independently inspected in container: digest, commit, run ID, source hashes, case counts and max error confirmed. 48 transient cases, 27 cycle cases, coherence fault rejected, all previous regression steps passed. No local simulation executed.",
+      "result_publication_commit": "ea1572c4cb667f4eba338d3b4fab38d3e673a0ec"
     }
   ]
 }
