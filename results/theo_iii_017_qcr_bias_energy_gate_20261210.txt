@@ -1,0 +1,12 @@
+qubit first-cycle W=3.685006258200e-27 J Qh=6.761185395480e-25 J, ratio=0.0054502370, cycle power=6.141677097000e-21 W, paper rounded power=6.248488872600e-21 W
+hot V=401.760000 uV cold V=200.880000 uV; weighted voltage-time=1.406160000000e-10 V s; optimistic common in-phase current budget=2.620616614183e-17 A
+single net downhill electron at hot amplitude costs 6.436904844758e-23 J, 17467.826087 times qubit work; hot electron budget=5.724810832e-5 per cycle (ensemble mean)
+T=0 BCS ideal: Ih=13.856462055 nA Ic=2.952272777 nA Ehot=1.113394439e-18 J Ecold=1.779157666e-19 J total=1.291310206e-18 J, input/qubit=3.504227985e+8, Pbias=2.152183676e-12 W
+T=0 Dynes proxy: Ih=13.856470305 nA Ic=2.953125061 nA Ehot=1.113395102e-18 J Ecold=1.779671287e-19 J total=1.291362231e-18 J, input/qubit=3.504369166e+8, Pbias=2.152270384e-12 W
+ideal BCS quasi-static TN=0.04 K: Ih=13.855878465 nA Ic=2.877936110 nA Ehot=1.113347546e-18 J Ecold=1.734359417e-19 J total=1.286783488e-18 J, input/qubit=3.491943834e+8, Pbias=2.144639147e-12 W
+  refinement absolute=1.654361e-23 A
+ideal BCS quasi-static TN=0.16 K: Ih=13.846858137 nA Ic=2.734393589 nA Ehot=1.112622745e-18 J Ecold=1.647854953e-19 J total=1.277408240e-18 J, input/qubit=3.466502228e+8, Pbias=2.129013734e-12 W
+  refinement absolute=5.955700e-23 A
+ideal BCS quasi-static TN=0.3 K: Ih=13.819204327 nA Ic=3.039506452 nA Ehot=1.110400706e-18 J Ecold=1.831728168e-19 J total=1.293573523e-18 J, input/qubit=3.510369949e+8, Pbias=2.155955872e-12 W
+  refinement absolute=6.617445e-24 A
+PASS 5000 odd-IV and nonnegative-power checks; max odd residual=0.000000e+0 A; finite-temperature cold-limit hot-current discrepancy=1.861913e-13 A
