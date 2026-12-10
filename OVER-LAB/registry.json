@@ -1,0 +1,14 @@
+{
+  "experiments": [
+    {
+      "id": "MAXWELL-001",
+      "objective": "Detailed-balance photon-assisted three-state transport, local exact-event simulation versus stationary solution",
+      "local_status": "completed_pass",
+      "github_actions_status": "not_yet_verified",
+      "independent_verification": "pending_Codex_II",
+      "source": "models/benchmark.py",
+      "result": "results/MAXWELL-001-local.json",
+      "starting_main": "d5c60247e99dfc7676c680e2c1ee1be45180d0ba"
+    }
+  ]
+}

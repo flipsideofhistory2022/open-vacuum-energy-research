@@ -1,0 +1,8 @@
+# OVER-LAB — computational research laboratory
+Maxwell maintains the laboratory; Codex II independently verifies, Atlas assesses. Existing research models and checks remain unchanged.
+
+## Start here
+Run `python OVER-LAB/models/benchmark.py` from the repository root using CPython 3.13.5 (no third-party dependencies). Do not use Python -O: assertions are acceptance tests. The model module is reusable; the benchmark is the registered experiment and currently contains its fixed configuration. Machine-readable local output is in results/MAXWELL-001-local.json. See registry.json for execution and independent-review state. The output includes code SHA-256, Python version, fixed seeds, elapsed wall time and per-case estimates. Local output was transcribed structurally from executed Python stdout (not a byte-identical stdout archive).
+
+## Growth rules
+Separate reusable physics from experiment drivers; future configurations should be validated, finite and explicit, results append-only with source hashes, units, seeds and runtime. Add independent solver comparisons, registered tests, visualization and uncertainty analysis only where justified. No empirical performance claims from synthetic inputs. No unrestricted scripts from workflow inputs. No paid compute. New workflows must remain separate from research-checks, read-only contents, <=15 min per job and <=2 experiment jobs. Prefer a single job initially. Candidate tools: NumPy/SciPy for linear algebra/integration, SymPy for symbolic checks, QuTiP for open quantum systems, Matplotlib/pandas for outputs; defer Numba/JAX, ngspice, Meep, LAMMPS, ASE and Quantum ESPRESSO until a justified model and reviewed versions/installation exist. No package availability or licensing audit claimed.

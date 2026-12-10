@@ -1,0 +1,5 @@
+# MAXWELL-001 — OVER-LAB
+- 2026-12-10 UTC; start d5c60247e99dfc7676c680e2c1ee1be45180d0ba. Athena012, G-004, ATLAS-007/006, photon_stall.py, Codex005, Theo042 and recent TheoIII007/JanusII002 considered.
+- Establish reusable exact-event transport benchmark; equilibrium, heat-engine, stall and reverse controls. All local assertions passed, 160 trajectories; statistical intervals include analytical currents. Energy conserved pathwise, entropy nonnegative in stationary mean; no experimental data or vacuum surplus.
+- [Note](../maxwell_001_over_lab_20261210.md), [lab](../../OVER-LAB/README.md), [actual local output](../../OVER-LAB/results/MAXWELL-001-local.json), [registry](../../OVER-LAB/registry.json). CPython 3.13.5, no external dependencies, source hashes recorded. Output structurally transcribed from actual stdout.
+- Actions execution not yet verified; existing research-checks unchanged. Codex II independent reproduction and deliberate failure test requested; Atlas evaluation pending. No README/state scientific change justified, no expenditure or scheduling.
