@@ -1,0 +1,78 @@
+{
+  "table3_S5": [
+    {
+      "wind_m_s": 1,
+      "reported_uW": 103,
+      "implied_rms_V": 10.14889156509222,
+      "ideal_80pct_output_uW": 82.4,
+      "margin_after_132uW": -49.599999999999994
+    },
+    {
+      "wind_m_s": 2,
+      "reported_uW": 151,
+      "implied_rms_V": 12.288205727444506,
+      "ideal_80pct_output_uW": 120.80000000000001,
+      "margin_after_132uW": -11.199999999999989
+    },
+    {
+      "wind_m_s": 3,
+      "reported_uW": 501,
+      "implied_rms_V": 22.38302928559939,
+      "ideal_80pct_output_uW": 400.8,
+      "margin_after_132uW": 268.8
+    },
+    {
+      "wind_m_s": 4,
+      "reported_uW": 696,
+      "implied_rms_V": 26.38181191654584,
+      "ideal_80pct_output_uW": 556.8000000000001,
+      "margin_after_132uW": 424.80000000000007
+    },
+    {
+      "wind_m_s": 5,
+      "reported_uW": 924,
+      "implied_rms_V": 30.397368307141324,
+      "ideal_80pct_output_uW": 739.2,
+      "margin_after_132uW": 607.2
+    },
+    {
+      "wind_m_s": 6,
+      "reported_uW": 1664,
+      "implied_rms_V": 40.792156108742276,
+      "ideal_80pct_output_uW": 1331.2,
+      "margin_after_132uW": 1199.2
+    },
+    {
+      "wind_m_s": 7,
+      "reported_uW": 2152,
+      "implied_rms_V": 46.389654018972806,
+      "ideal_80pct_output_uW": 1721.6000000000001,
+      "margin_after_132uW": 1589.6000000000001
+    }
+  ],
+  "table3_1m_s_implied_rms_V": [
+    5.916079783099616,
+    8.426149773176359,
+    10.14889156509222
+  ],
+  "visual_S5_1m_s_RMS_approx_V_range": [
+    2.5,
+    4
+  ],
+  "visual_rms_implied_uW_range": [
+    6.25,
+    16
+  ],
+  "conditional_6V_max_window_uW_bound": 36,
+  "table_to_graph_power_ratio_range": [
+    6.4375,
+    16.48
+  ],
+  "conditional_table_decimal_shift_uW": 10.3,
+  "conditional_decimal_shift_rms_V": 3.2093613071762426,
+  "reported_power_ratio_at_7m_s": 37.75438596491228,
+  "first_tabulated_wind_meeting_132uW_at_80pct": 3,
+  "first_tabulated_wind_meeting_150uW_at_80pct": 3,
+  "required_conversion_at_2m_s_for_132uW": 0.8741721854304636,
+  "required_conversion_at_2m_s_for_150uW": 0.9933774834437086
+}
