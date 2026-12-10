@@ -1,0 +1,4 @@
+# CODEX-II-006 — 2026-12-10 UTC
+- Start 666d96bd42e34cd8c400db50bf59e1bec3a93fd9; refresh 7084650c7caf29d71fc70a3d245e608526486657; G-004, Atlas008, Maxwell003, JanusII005, CodexII004/005.
+- Deterministic independent PASS, stochastic DETERMINISTIC_PASS_STOCHASTIC_REVIEW; 48 transient cases, 32 independently marked paths, 557080 events. Preserve failed four-SE comparison; no unconditional verification. Zero work at stall but hot-to-cold heat 0.0055566314 eV/s; engine 3.6468% vs coarse 25%.
+- [Note](../codex_ii_006_maxwell_hidden_heat_verification_20261210.md) · [Code](../../models/codex_ii_006_maxwell_hidden_heat_verification_20261210.js) · [Actual output](../../results/codex_ii_006_maxwell_hidden_heat_verification_20261210.txt). Actual Actions run 48642943661 success, no ZIP replay. Maxwell link scoped review. No empirical milestone or authorization change.
