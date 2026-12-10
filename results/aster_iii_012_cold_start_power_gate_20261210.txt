@@ -1,0 +1,10 @@
+ASTER-III-012: source-dependent qualification of measured cold-start architectures (not a physical experiment).
+Bose 2019: reported startup energy/time arithmetic 666.666667 nW; tests may have distinct sources. Mean recorded soil power would supply 90nJ in 0.412033 s if fully captured. Neither proves startup at that rate.
+Bose sustained and handover power divided by soil fixed-load mean: 11.445367 and 91.562934. At reported operating voltage, conditional currents 100.000000 and 350.877193 uA; use only if simultaneous.
+Soil nominal resistor RMS voltage 20.901148 mV, RMS current 10.450574 uA; not constant DC or open circuit.
+Under stationary affine-source, constant Rs, unchanged emf history, perfectly matched extraction: Rs <= 45.705286 ohm OR Rs >= 87517.228510 ohm needed to raise average maximum available power to 2.5uW; for 20uW mean 5.490750 or 728497.979626 ohm. The latter is sensitivity only; transition is brief and not a continuous mean demand.
+At Rs=R0 no hidden mismatch gain. At Rs=5ohm, source mismatch ratio 100.500625; this is an illustrative affine source assumption, NOT a soil estimate.
+Sebe2024: .62V at 8nA would be 4.960000nW and at 10.7% imply 46.355140nW input, equivalent 215725.806452 ohm at .1V. .62V transient was separate, NOT measured at efficiency point.
+At 8nA need 0.687500 V for 5.5nW, or 1.8V needs 3.055556 nA. No compatible output rail demonstrated. Even ideal conversion from .62V/8nA gives <5.5nW; conditional arithmetic only.
+At 56mV and voltage gain strictly >4, Vout>224mV by success definition, not a verified loaded power supply. 2026 48mV design simulation excluded.
+PASS 2008 reciprocal, matching and energy/unit checks.
