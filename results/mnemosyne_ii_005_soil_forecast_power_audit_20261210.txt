@@ -1,0 +1,37 @@
+{
+  "cached_notebook_row": {
+    "time": "2021-06-21 17:17:22",
+    "I_counts": -724790,
+    "V_counts": -1658645,
+    "logged_power_W": 1.202169e-7,
+    "I_A": -0.0000072479,
+    "V_V": -0.01658645,
+    "product_W": 1.2021693095499998e-7,
+    "relative_difference_from_printed": 2.574929147095956e-7
+  },
+  "examples": [
+    {
+      "name": "fixed 2 kohm, two equal dwell states",
+      "mean_instantaneous_uW": 24.999999999999996,
+      "product_of_means_uW": 20,
+      "covariance_uW": 5,
+      "relative_error": -0.2
+    },
+    {
+      "name": "anticorrelated voltage/current, two equal dwell states",
+      "mean_instantaneous_uW": 14.999999999999998,
+      "product_of_means_uW": 20,
+      "covariance_uW": -5,
+      "relative_error": 0.3333333333333333
+    }
+  ],
+  "sign_fixture": {
+    "signed_nW": [
+      50,
+      -20
+    ],
+    "signed_mean_nW": 15,
+    "absolute_mean_nW": 35
+  },
+  "explicit_excluded_window_hours": 265
+}
