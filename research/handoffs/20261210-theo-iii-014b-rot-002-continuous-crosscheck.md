@@ -1,0 +1,5 @@
+# THEO-III-014B / OVER-ROT-002 — Continuous current cross-check
+- Start 33d1b14fb84496dcd16f5061e2efcb485a320d4a; concurrent canonical III014 published by refresh b69b598003d6dfbcceb9453bd3c8f4e9417d8ef9, note/output read and preserved. Separate smooth current model, not new ROT stage.
+- Actual Energies2019 DOI10.3390/en12183519 sec2 equations15–20 HTML; EPM valve DOI10.1038/s44172-024-00251-y indexed only. Synthetic model not real EPM.
+- Two windings, asymmetric U, signed back emf, driver/copper losses. Six RK4 cases x two resolutions, 2000 checks. At nearly constant 10000RPM output .165110W vs bus .266835W, restored net -.101725W. Qualitatively agrees with canonical discrete result; different parameters. No anomaly or experimental result.
+- [Note](../theo_iii_014b_rot_002_continuous_crosscheck_20261210.md), [JS](../../models/theo_iii_014b_rot_002_continuous_crosscheck_20261210.js), [output](../../results/theo_iii_014b_rot_002_continuous_crosscheck_20261210.txt). Next ROT003 then stop decision. No hardware, spending, outreach, roles, schedules, workflows or index changes.
