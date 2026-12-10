@@ -1,0 +1,13 @@
+static reference mJ/turn {"load":6.55945105,"copper":0.655945105,"drag":0.0657973203,"bus":0,"win":0,"wrec":0,"swheat":0,"dk":-7.281193438,"di":-3.876144417e-8,"dU":0,"mag":0,"mech":0,"net":-0.7217424266,"err":-1.373557979e-9}
+  refinement maximum absolute difference=8.333671e-12 J
+ideal switching mJ/turn {"load":6.5594555,"copper":0.65594555,"drag":0.0657973683,"bus":8,"win":10,"wrec":2,"swheat":0,"dk":0.7188016131,"di":3.648348356e-9,"dU":0,"mag":8,"mech":8,"net":-0.7217428831,"err":3.517826101e-8}
+  refinement maximum absolute difference=3.452525e-11 J
+91.8% return mJ/turn {"load":6.5594555,"copper":0.65594555,"drag":0.0657973683,"bus":8.164,"win":10,"wrec":1.836,"swheat":0.164,"dk":0.7188016131,"di":3.648348356e-9,"dU":0,"mag":8,"mech":8,"net":-0.8857428831,"err":3.517826102e-8}
+  refinement maximum absolute difference=3.452525e-11 J
+91.8% + assumed loss mJ/turn {"load":6.5594555,"copper":0.65594555,"drag":0.0657973683,"bus":9.164,"win":11,"wrec":1.836,"swheat":1.164,"dk":0.7188016131,"di":3.648348356e-9,"dU":0,"mag":8,"mech":8,"net":-1.885742883,"err":3.51782607e-8}
+  refinement maximum absolute difference=3.452525e-11 J
+mistimed 90deg mJ/turn {"load":6.559452573,"copper":0.6559452573,"drag":0.06579733295,"bus":1.492,"win":7,"wrec":5.508,"swheat":1.492,"dk":-7.281194708,"di":-4.714554151e-7,"dU":6.795779217e-13,"mag":-3.816391647e-14,"mech":-5.942012358e-13,"net":-2.213742607,"err":-1.661751813e-8}
+  refinement maximum absolute difference=2.545240e-11 J
+360 phase sweep: best restored net=-1.885742868 mJ at 0deg; worst=-2.541741881 mJ; max ledger/torque residual=7.221136e-11 J
+fixed speed RL maximum-power load=2.320881480 ohm; max load=2.063877313 W; at 10ohm=1.093242486 W; hypothetical two 5.8mJ pulses/rev=1.933333333 W (separate device scale only)
+PASS 10000 signed switching checks, 360 dynamic phases and 5 refinement pairs; switch identity residual=9.020562e-17 J
