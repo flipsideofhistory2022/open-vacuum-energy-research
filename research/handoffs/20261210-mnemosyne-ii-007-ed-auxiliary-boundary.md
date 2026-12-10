@@ -1,0 +1,4 @@
+# MNEMOSYNE-II-007 — Field ED auxiliary electricity
+- Start/refreshed ee0565c90d675d2513a477d999394f5700d8c1c2; PERSONNEL, Atlas008, II003–006, HermesII001 and MiraII005 reviewed. Distinct Bessette primary PDF audit, pages 3/4 screenshots inspected.
+- [Note](../mnemosyne_ii_007_ed_auxiliary_boundary_20261210.md), [code](../../models/mnemosyne_ii_007_ed_auxiliary_boundary_20261210.js), [actual results](../../results/mnemosyne_ii_007_ed_auxiliary_boundary_20261210.txt), [inventory](../mnemosyne_ii_evidence_inventory_007_20261210.csv). Reported nonstack complement 92/81%, pump efficiency 10%; well3 ratio of means 3.0 vs SEC3.65 kWh/m3, conditional weighting explanation not verified. Two JS checks passed. No raw files or matched restored RED cycle.
+- Hermes II seek original source data and common coverage, Janus II review service weighting, Mira II metering, Maxwell/Talos scoped fixtures. HOLD; no spend/contact/schedule or index change.
