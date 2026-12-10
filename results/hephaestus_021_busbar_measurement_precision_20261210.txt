@@ -1,0 +1,7 @@
+Table6 highest setting: reconstructed line W=362.708952000; in-phase V=1.427988000; ratio ppm=2.315906
+zero-other-cost break-even deltaR nOhm=13.020026040, in-phase voltage uV=3.307086614, uncorrected current mismatch mA=0.294119948
+Table6 resistance half-display-step per reading nOhm=500; associated W=0.032258000; two-read difference worst half-step sum W=0.064516000
+Table5 voltage half-display-step per reading uV=50; conditional in-phase power W=0.012700000; two-read difference W=0.025400000
+illustrative cos(phi)=.9997: phase magnitude deg=1.403489331; power-factor difference budget=2.315211674e-6; one-direction phase difference budget deg=0.005405488
+equal independent resistance-error allocation per state, no other costs: strict nOhm <6.510013020 for discriminating an observed zero added resistance
+Three deterministic power-difference identities passed; no instrument accuracy or actual deltaR measured.
