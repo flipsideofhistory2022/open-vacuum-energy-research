@@ -1,0 +1,134 @@
+{
+  "rows": [
+    {
+      "id": 1,
+      "p": 0.57,
+      "A": 40,
+      "Q": 0.24,
+      "P": 0.022799999999999997,
+      "pubV": 10.5,
+      "pubBasic": 0.21,
+      "V": 10.526315789473685,
+      "basic": 0.6315789473684211,
+      "regular": 1.2631578947368423,
+      "advanced": 1.8947368421052633,
+      "cap": 2.5901893241475076,
+      "capPlusBasic": 3.221768271515929,
+      "pretreatmentOnlyLimitAt175": 0.016624999999999997,
+      "advancedDensityTarget": 6.171428571428571
+    },
+    {
+      "id": 2,
+      "p": 0.96,
+      "A": 179.4,
+      "Q": 3.18,
+      "P": 0.172224,
+      "pubV": 18.5,
+      "pubBasic": 1.11,
+      "V": 18.464325529542922,
+      "basic": 1.1078595317725752,
+      "regular": 2.2157190635451505,
+      "advanced": 3.3235785953177257,
+      "cap": 1.5379249112125826,
+      "capPlusBasic": 2.645784442985158,
+      "pretreatmentOnlyLimitAt175": 0.009477735849056602,
+      "advancedDensityTarget": 18.232202580028666
+    },
+    {
+      "id": 3,
+      "p": 0.76,
+      "A": 250,
+      "Q": 2.34,
+      "P": 0.19,
+      "pubV": 12.3,
+      "pubBasic": 0.738,
+      "V": 12.315789473684209,
+      "basic": 0.7389473684210525,
+      "regular": 1.477894736842105,
+      "advanced": 2.2168421052631575,
+      "cap": 1.9426419931106305,
+      "capPlusBasic": 2.681589361531683,
+      "pretreatmentOnlyLimitAt175": 0.014209401709401711,
+      "advancedDensityTarget": 9.62742857142857
+    },
+    {
+      "id": 4,
+      "p": 2.1,
+      "A": 97,
+      "Q": 3.72,
+      "P": 0.20370000000000002,
+      "pubV": 15.3,
+      "pubBasic": 0.918,
+      "V": 18.262150220913107,
+      "basic": 1.0957290132547863,
+      "regular": 2.1914580265095727,
+      "advanced": 3.287187039764359,
+      "cap": 0.7030513879828947,
+      "capPlusBasic": 1.7987804012376811,
+      "pretreatmentOnlyLimitAt175": 0.009582661290322581,
+      "advancedDensityTarget": 39.446244477172314
+    }
+  ],
+  "ok": {
+    "id": "Okinawa reported hydraulic-adjusted",
+    "p": 0.8006688963210701,
+    "A": 179.4,
+    "Q": 3.18,
+    "P": 0.14364,
+    "pubV": 18.5,
+    "pubBasic": 1.11,
+    "V": 22.13868003341688,
+    "basic": 1.3283208020050128,
+    "regular": 2.6566416040100256,
+    "advanced": 3.984962406015038,
+    "cap": 1.843968114095488,
+    "capPlusBasic": 3.172288916100501,
+    "pretreatmentOnlyLimitAt175": 0.007904716981132074,
+    "advancedDensityTarget": 18.232202580028666
+  },
+  "grossDiff": 1.1946532999164579,
+  "understatementFraction": 0.16596989966555187,
+  "correctedWithAux": [
+    {
+      "aux": 0,
+      "P": 0.14364,
+      "combinedYieldWhM3": 45.16981132075471,
+      "basicPretreatCostPerKWh": 1.3283208020050126
+    },
+    {
+      "aux": 10,
+      "P": 0.13363999999999998,
+      "combinedYieldWhM3": 42.025157232704395,
+      "basicPretreatCostPerKWh": 1.4277162526189766
+    },
+    {
+      "aux": 50,
+      "P": 0.09363999999999999,
+      "combinedYieldWhM3": 29.44654088050314,
+      "basicPretreatCostPerKWh": 2.0375907731738576
+    },
+    {
+      "aux": 100,
+      "P": 0.043639999999999984,
+      "combinedYieldWhM3": 13.723270440251568,
+      "basicPretreatCostPerKWh": 4.3721356553620545
+    },
+    {
+      "aux": 143.64,
+      "P": 0,
+      "combinedYieldWhM3": 0,
+      "basicPretreatCostPerKWh": null
+    },
+    {
+      "aux": 150,
+      "P": -0.006360000000000013,
+      "combinedYieldWhM3": -2.000000000000004,
+      "basicPretreatCostPerKWh": null
+    }
+  ],
+  "capOnlyDensityThreshold": 8.436616655794737,
+  "capOnlyEquipmentThresholdAt2_1": 96.57899999999998,
+  "case4BasicDifference": 0.1777290132547863,
+  "case1BasicDifference": 0.42157894736842116,
+  "case1BasicFromPublishedVolume": 0.63
+}
