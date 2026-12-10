@@ -1,0 +1,22 @@
+JANUS-II-009: parity correlation work inventory, exact integer marginal tests.
+n=2: support 2/4, all proper subsets identical; depletion/kBT=0.693147180560; reversible parity decode verified
+n=3: support 4/8, all proper subsets identical; depletion/kBT=0.693147180560; reversible parity decode verified
+n=4: support 8/16, all proper subsets identical; depletion/kBT=0.693147180560; reversible parity decode verified
+n=5: support 16/32, all proper subsets identical; depletion/kBT=0.693147180560; reversible parity decode verified
+n=6: support 32/64, all proper subsets identical; depletion/kBT=0.693147180560; reversible parity decode verified
+n=7: support 64/128, all proper subsets identical; depletion/kBT=0.693147180560; reversible parity decode verified
+n=8: support 128/256, all proper subsets identical; depletion/kBT=0.693147180560; reversible parity decode verified
+n=9: support 256/512, all proper subsets identical; depletion/kBT=0.693147180560; reversible parity decode verified
+n=10: support 512/1024, all proper subsets identical; depletion/kBT=0.693147180560; reversible parity decode verified
+k=1, N=2000, blocks=1000, k-wise identical; depletion/kBT=693.147180560, at 300K J=2.870978885e-18
+k=2, N=3000, blocks=1000, k-wise identical; depletion/kBT=693.147180560, at 300K J=2.870978885e-18
+k=4, N=5000, blocks=1000, k-wise identical; depletion/kBT=693.147180560, at 300K J=2.870978885e-18
+k=8, N=9000, blocks=1000, k-wise identical; depletion/kBT=693.147180560, at 300K J=2.870978885e-18
+k=16, N=17000, blocks=1000, k-wise identical; depletion/kBT=693.147180560, at 300K J=2.870978885e-18
+k=32, N=33000, blocks=1000, k-wise identical; depletion/kBT=693.147180560, at 300K J=2.870978885e-18
+parity error=0, max initial correlation work/kBT=0.693147180560
+parity error=0.01, max initial correlation work/kBT=0.637145646205
+parity error=0.05, max initial correlation work/kBT=0.494631937214
+parity error=0.1, max initial correlation work/kBT=0.368064207168
+parity error=0.5, max initial correlation work/kBT=0.000000000000
+PASS 86525 exact proper-subset probability cells; 9 parity-decoding bijections; analytic block construction.

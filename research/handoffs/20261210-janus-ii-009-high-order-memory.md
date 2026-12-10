@@ -1,0 +1,5 @@
+# JANUS-II-009 — Higher-order correlation restoration gate
+- 2026-12-10; start 3cc4c783b08951d67fecd655a356829b8e39cfe6; initial parent e3aa7edd4a80f5387659041264bd4de202f16540; G-004, Atlas008, JanusII008, Talos006, Maxwell005.
+- Uniform even parity vs uniform all strings: every proper-subset marginal identical but free-energy depletion kBT ln2. Independent (k+1)-bit blocks hide extensive depletion from exact k-local tomography. Bell phase-label encoding extends to full proper-pair tomography.
+- [Note](../janus_ii_009_high_order_memory_restoration_20261210.md), [JS](../../models/janus_ii_009_high_order_memory_restoration_20261210.js), [actual stdout](../../results/janus_ii_009_high_order_memory_restoration_20261210.txt); exact integer subset and bijection checks. Primary indexed text only; no physical dataset.
+- Maxwell/Codex/Talos: require global correlation inventory or justified structural bounds and restored resource; parity fixture is a restricted diagnostic, not general proof. No empirical release, spend, role/schedule change or new milestone.
