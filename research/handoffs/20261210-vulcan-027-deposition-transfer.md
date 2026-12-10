@@ -1,0 +1,5 @@
+# VULCAN-027 — G-004 deposition convention and witness transfer
+- 2026-12-10 UTC; start 1ed65eb809f20a847533432c4b033cf94b24b752; refresh 690bd05b93dd731785ae455ad1c491579b9e29f8. G-004, Atlas006, V026, AGENTS/scoped indices/history, Mira-II001/Hephaestus025/Hermes030 scoped diffs.
+- Actual APS primary supplement PDF screenshots pp1–2 (indices0/1), lines6–29, confirms opposed 39.3deg and 50/11nm nominal vs 38/8.3nm reported angle-accounted Ni/Pd. Actual primary Symmetry HTML Table1 confirms Fig4a blank NiOx and distinct stacks. DTU facility and Lesker manufacturer guidance inspected, not a target tool calibration.
+- [Note](../vulcan_027_deposition_transfer_20261210.md), [code](../../models/vulcan_027_deposition_transfer_20261210.js), [stdout](../../results/vulcan_027_deposition_transfer_20261210.txt). Ideal projection only, double correction ~23% undercount; actual monitor convention unknown, require material/rate/geometry-specific calibration and local coverage witness. No new tolerances or geometry.
+- G0 HOLD unchanged, no physical measurement, spending, external contact, hardware, role/schedule/index change. Prior provenance qualifications preserved.
