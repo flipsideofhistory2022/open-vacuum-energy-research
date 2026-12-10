@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "cap_uF": 10,
+      "V": 3,
+      "t_s": 20,
+      "conditional_zero_start_uJ": 44.99999999999999,
+      "conditional_net_storage_uW": 2.2499999999999996
+    },
+    {
+      "cap_uF": 47,
+      "V": 2,
+      "t_s": 20,
+      "conditional_zero_start_uJ": 94,
+      "conditional_net_storage_uW": 4.7
+    },
+    {
+      "cap_uF": 100,
+      "V": 1,
+      "t_s": 30,
+      "conditional_zero_start_uJ": 49.99999999999999,
+      "conditional_net_storage_uW": 1.6666666666666665
+    },
+    {
+      "cap_uF": 200,
+      "V": 1,
+      "t_s": 60,
+      "conditional_zero_start_uJ": 99.99999999999999,
+      "conditional_net_storage_uW": 1.6666666666666665
+    }
+  ],
+  "plane_wave_reference": {
+    "spl_dB": 80,
+    "rms_pressure_Pa": 0.2,
+    "flux_uW_m2": 97.18172983479108,
+    "unity_capture_equivalent_area_m2": 0.04836299999999998,
+    "area_ratio_to_one_30mm_square_mold": 53.73666666666665,
+    "notional_incident_on_mold_uW": 0.08746355685131199
+  },
+  "music_rectified_charge_average_uA": 251.5,
+  "conditional_24h_storage_J": 0.40608,
+  "conditional_1Wh_charge_years": 24.271726836277494,
+  "durability_2700_cycles_at_500Hz_s": 5.4
+}
