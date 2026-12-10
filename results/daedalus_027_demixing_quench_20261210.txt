@@ -1,0 +1,13 @@
+hot_K 333.15 cold_K 296.15 chi_hot 2.5 chi_cold 1.9 hot_binodal_x 0.144794108 concentration_ratio 5.90635836 hot_delta_mu_J_mol 0.00000000 cold_delta_mu_J_mol 1049.56014 demix_enthalpy_J_mol 1678.40045 cold_available_work_J_mol 98.1243176 hot_spontaneous_free_energy_drop_J_mol 99.3101478 cold_work_over_demix_enthalpy 0.0584629952 Carnot 0.111061084
+sensible_regenerator_effectiveness 0 hot_heat_J_kg 121000.000 conditional_work_J_kg 292.314976 efficiency_pct 0.241582625 max_aux_J_kg_to_beat_0.9pct -796.685024
+sensible_regenerator_effectiveness 0.5 hot_heat_J_kg 65500.0000 conditional_work_J_kg 292.314976 efficiency_pct 0.446282406 max_aux_J_kg_to_beat_0.9pct -297.185024
+sensible_regenerator_effectiveness 0.8 hot_heat_J_kg 32200.0000 conditional_work_J_kg 292.314976 efficiency_pct 0.907810485 max_aux_J_kg_to_beat_0.9pct 2.51497624
+sensible_regenerator_effectiveness 0.9 hot_heat_J_kg 21100.0000 conditional_work_J_kg 292.314976 efficiency_pct 1.38537903 max_aux_J_kg_to_beat_0.9pct 102.414976
+sensible_regenerator_effectiveness 0.95 hot_heat_J_kg 15550.0000 conditional_work_J_kg 292.314976 efficiency_pct 1.87983908 max_aux_J_kg_to_beat_0.9pct 152.364976
+sensible_regenerator_effectiveness 0.99 hot_heat_J_kg 11110.0000 conditional_work_J_kg 292.314976 efficiency_pct 2.63109790 max_aux_J_kg_to_beat_0.9pct 192.324976
+sensible_regenerator_effectiveness 1 hot_heat_J_kg 10000.0000 conditional_work_J_kg 292.314976 efficiency_pct 2.92314976 max_aux_J_kg_to_beat_0.9pct 202.314976
+mixing_work_recovery_fraction 0.25 min_sensible_recovery_to_match_0.9pct 0.943786298 feasible true
+mixing_work_recovery_fraction 0.5 min_sensible_recovery_to_match_0.9pct 0.797482506 feasible true
+mixing_work_recovery_fraction 0.75 min_sensible_recovery_to_match_0.9pct 0.651178714 feasible true
+mixing_work_recovery_fraction 1 min_sensible_recovery_to_match_0.9pct 0.504874922 feasible true
+random_thermodynamic_checks 10000 max_identity_residual_J_mol 3.31203864e-8
