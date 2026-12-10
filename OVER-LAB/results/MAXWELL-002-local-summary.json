@@ -1,0 +1,30 @@
+{
+  "experiment": "MAXWELL-002",
+  "python": "3.13.5",
+  "cases_passed": 48,
+  "expected_rejections": 2,
+  "maxima": {
+    "stationary_probability_error": 1.5265566588595902e-16,
+    "uniformization_24_48_error": 5.467981623041851e-9,
+    "energy_residual_eV": 1.5751289161869408e-15,
+    "entropy_ledger_error_kB": 8.881784197001252e-16
+  },
+  "mutation": {
+    "affinity_original": 4.440892098500626e-16,
+    "affinity_mutant": 4.996003610813204e-16,
+    "physical_entropy_kB": -0.016579327711068154,
+    "rate_entropy_kB": 0.019455018568895505,
+    "energy_residual_eV": -1.5222198501696482e-15,
+    "relative_entropy": 0.016579327711106262,
+    "missing_work_rejected": "edge first law",
+    "mutant_rejected": "edge local detailed balance"
+  },
+  "source_sha256": {
+    "transport.py": "4a293adb03cc7a9da26acc5137053ac3436425de55120c934f3110bac4dfd059",
+    "ctmc.py": "6e0846e0d269e40f11e83d5a25a2c42ccc71a48669f25f5ad9ae724e25adcc7d",
+    "benchmark002.py": "d9b62217783efe65461b6a52255e9a5f4541026034125315a8e6f14aa6c9d795"
+  },
+  "elapsed_s": 0.08131108399993536,
+  "status": "PASS",
+  "note": "Selected values transcribed from actual local JSON; full remote output to be archived separately."
+}
