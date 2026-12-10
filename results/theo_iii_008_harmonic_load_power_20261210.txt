@@ -1,0 +1,10 @@
+reported harmonic proxy=0.12999999999999998 fW; conditional R=500kohm voltage convention amplitude=8.062257748 uV, current=16.124515497 pA
+heater conditional at 100nA: RMS 5.000000000 pW; peak 2.500000000 pW
+proxy / heater, RMS-current case=26.000000 ppm; peak-current case=52.000000 ppm
+tau=0 ms; RMS harmonic assumption: DC-only power=0.260000000 fW, total AC-heated load power=0.390000000 fW; peak harmonic alternative total=0.195000000 fW
+tau=1 ms; RMS harmonic assumption: DC-only power=0.304711677 fW, total AC-heated load power=0.434711677 fW; peak harmonic alternative total=0.217355838 fW
+tau=5 ms; RMS harmonic assumption: DC-only power=1.377791916 fW, total AC-heated load power=1.507791916 fW; peak harmonic alternative total=0.753895958 fW
+tau=10 ms; RMS harmonic assumption: DC-only power=4.731167664 fW, total AC-heated load power=4.861167664 fW; peak harmonic alternative total=2.430583832 fW
+quasistatic identical convention heater-to-load proxy corrected ratio=78.000000 ppm (RMS/RMS or peak/peak), conditional not measured
+illustrative abstract temperatures Carnot=0.471830986; P_proxy/Carnot=0.275522388 fW (only if proxy is actual mean output at constant temperatures; not established)
+PASS 2000 quadrature/Parseval/single-pole checks; max normalized-unit absolute error=3.375078e-14
