@@ -1,0 +1,63 @@
+{
+  "cellPairArea_m2": 0.1,
+  "nominalTwoMembraneArea_m2": 0.2,
+  "rows": [
+    {
+      "label": "II day 2",
+      "E": 1.78,
+      "R": 5.55,
+      "reportedCorrectedDensity": 1.49,
+      "terminalAffineW": 0.14272072072072073,
+      "correctedAffineW": 0.15001893939393943,
+      "reportedCorrectedW": 0.149
+    },
+    {
+      "label": "II late (approx day 25)",
+      "E": 1.58,
+      "R": 7.85,
+      "reportedCorrectedDensity": 0.82,
+      "terminalAffineW": 0.07950318471337581,
+      "correctedAffineW": 0.08233509234828497,
+      "reportedCorrectedW": 0.082
+    }
+  ],
+  "UV": [
+    {
+      "nominalW": 0.5,
+      "ratioToInitialCorrected": 3.3557046979865772,
+      "conditionalBalanceAtInitialCorrectedW": -0.351,
+      "maximumDutyAtInitialCorrected": 0.298,
+      "maximumDutyAtInitialAffineTerminal": 0.28544144144144146,
+      "illustrative25DayWh": 300,
+      "initialCorrectedConstant25DayWh": 89.39999999999999
+    },
+    {
+      "nominalW": 1,
+      "ratioToInitialCorrected": 6.7114093959731544,
+      "conditionalBalanceAtInitialCorrectedW": -0.851,
+      "maximumDutyAtInitialCorrected": 0.149,
+      "maximumDutyAtInitialAffineTerminal": 0.14272072072072073,
+      "illustrative25DayWh": 600,
+      "initialCorrectedConstant25DayWh": 89.39999999999999
+    }
+  ],
+  "relativeResistanceIncrease": 0.4144144144144144,
+  "relativeResistanceChangeUsingFinalDenominator": 0.2929936305732484,
+  "runIII": {
+    "meanCorrectedGrossW": 0.118,
+    "preWashPartialW": 0.014000000000000002,
+    "postWashPartialW": 0.083,
+    "partialRecoveryW": 0.06899999999999999,
+    "afterSwitchPartialW": 0.019000000000000003
+  },
+  "runI": {
+    "initialPressureHydraulicW": [
+      0.03333333333333333,
+      0.0375
+    ],
+    "finalPressureHydraulicW": [
+      0.13066666666666665,
+      0.147
+    ]
+  }
+}
