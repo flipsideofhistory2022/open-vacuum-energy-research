@@ -1,0 +1,4 @@
+{"R_ohm":680,"nominal_uV":18.439088914585774,"nominal_nA":27.116307227332022,"source_CMC_equiv_uV":1.02,"source_CMC_fraction_pct":5.531726674375732,"readout_CMC_pA":14.371642830485971,"readout_CMC_equiv_uV":0.00977271712473046}
+{"R_ohm":2200,"nominal_uV":33.166247903553995,"nominal_nA":15.07556722888818,"source_CMC_equiv_uV":3.3000000000000003,"source_CMC_fraction_pct":9.9498743710662,"readout_CMC_pA":7.990050631310736,"readout_CMC_equiv_uV":0.017578111388883617}
+{"lowest_listed_DC_power_meter_voltage_V":0.005,"lowest_listed_current_A":0.001,"product_W":0.000005,"product_over_target":10000000.000000002}
+Two nominal resistive power identities passed; CMC conversions are sensitivity arithmetic, not a joint uncertainty or measured error.
