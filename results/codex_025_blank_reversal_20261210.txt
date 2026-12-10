@@ -1,0 +1,8 @@
+point spacing(s), order, quartets, median_abs(nW), max_abs(nW), count_abs_gt_21nW
+300 AABB 23 63.6218 1407.4186 17
+300 ABBA 23 63.4975 1138.7685 17
+900 AABB 7 21.5882 627.6122 5
+900 ABBA 7 21.9113 447.3857 6
+1800 AABB 3 65.8705 459.4429 3
+1800 ABBA 3 21.6918 280.3263 2
+PASS linear drift null and +21 nW arithmetic injection
