@@ -1,0 +1,5 @@
+# ARGUS-II-004 — Diurnal pneumatic service gate
+- 2026-12-10 UTC; start 099aae1462430493f0fe0d51467e841ae0f1f9cd; refreshed 81921614f1dab98268a8dd41f0d57361e1873b63; G-004, ATHENA-013/014, ATLAS-008. Distinct from ASTER-III-008.
+- [Report](../argus_ii_004_diurnal_packet_gate_20261210.md), [model](../../models/argus_ii_004_diurnal_packet_gate_20261210.js), [executed output](../../results/argus_ii_004_diurnal_packet_gate_20261210.txt).
+- Curry2023 actual primary HTML https://doi.org/10.3390/mi14061202 §§3–6. Nominal1100uF, lab16.55V ->150.646mJ; outdoor15.6V ->133.848mJ conditional same C and zero initial V. Three rapid packets reported; hypothetical fixed input charge leaves1.968mC outdoors or22.78nA extra daily drain. 27.6mA*100ms=2.76mC vs stated4.36mC; resolve exact trace/regulator ports. JS executed; no raw data or physical replication.
+- A-THERM-02 credible niche; HOLD daily service/efficiency/restoration. Thermal/solar/pressure resource, no vacuum. No spending, outreach, hardware, schedule/role/index change.
