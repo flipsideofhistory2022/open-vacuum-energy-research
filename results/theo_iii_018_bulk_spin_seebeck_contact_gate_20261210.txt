@@ -1,0 +1,17 @@
+PF=5.059824000000e-13 W/m/K^2; zT at 300K=8.117364705882e-11 (scalar proxy)
+paper Fig5 conditional fixed heat flux t=1mm: deltaT=8.021390374 K; Voc=1.187165775 uV; R=0.432900433 ohm; P=0.813906889 pW; heat=1.5 W
+paper Fig5 conditional fixed heat flux t=10mm: deltaT=80.213903743 K; Voc=1.187165775 uV; R=0.043290043 ohm; P=8.139068890 pW; heat=1.5 W
+paper Fig5 conditional fixed heat flux t=20mm: deltaT=160.427807487 K; Voc=1.187165775 uV; R=0.021645022 ohm; P=16.278137779 pW; heat=1.5 W
+hypothetical contacts rA=0.001 m2 K/W deltaTtotal=10 K: t_opt=1.870000 mm Pmax=169.111764706 fW heat=0.500000000 W eta=3.382235294e-13; 10mm P=89.778838285 fW; deltaTactive=8.424600 K
+  t/topt=0.1: normalized P=0.330578512
+  t/topt=1: normalized P=1.000000000
+  t/topt=10: normalized P=0.330578512
+hypothetical contacts rA=0.01 m2 K/W deltaTtotal=10 K: t_opt=18.700000 mm Pmax=16.911176471 fW heat=0.0500000000 W eta=3.382235294e-13; 10mm P=15.357185349 fW; deltaTactive=3.484321 K
+  t/topt=0.1: normalized P=0.330578512
+  t/topt=1: normalized P=1.000000000
+  t/topt=10: normalized P=0.330578512
+hypothetical contacts rA=0.1 m2 K/W deltaTtotal=10 K: t_opt=187.000000 mm Pmax=1.691117647 fW heat=0.00500000000 W eta=3.382235294e-13; 10mm P=0.325943982 fW; deltaTactive=0.507614 K
+  t/topt=0.1: normalized P=0.330578512
+  t/topt=1: normalized P=1.000000000
+  t/topt=10: normalized P=0.330578512
+PASS 10000 thermal contact matching checks; max normalized residual=6.661338148e-16
