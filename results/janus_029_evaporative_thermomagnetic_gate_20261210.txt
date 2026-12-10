@@ -1,0 +1,25 @@
+{"activity":1,"RH":0.5,"wetBulb_C_aspirated":15.893414662701918,"wetBulb_C_natural":16.359906842033162,"evaporationExergy_J_kg":94574.7168548708,"min_g_hour_per_mW":0.03806514171778451,"min_g_hour_per_mW_at_1pct":3.8065141717784505}
+{"activity":1,"RH":0.7,"wetBulb_C_aspirated":18.730697989278156,"wetBulb_C_natural":18.9735289362389,"evaporationExergy_J_kg":48665.61212148689,"min_g_hour_per_mW":0.07397420566730166,"min_g_hour_per_mW_at_1pct":7.397420566730166}
+{"activity":1,"RH":0.8,"wetBulb_C_aspirated":20.0466103997856,"wetBulb_C_natural":20.19789062853595,"evaporationExergy_J_kg":30446.258421600276,"min_g_hour_per_mW":0.11824112999861944,"min_g_hour_per_mW_at_1pct":11.824112999861944}
+{"activity":1,"RH":0.9,"wetBulb_C_aspirated":21.301423355848343,"wetBulb_C_natural":21.37225623149692,"evaporationExergy_J_kg":14375.649523630078,"min_g_hour_per_mW":0.2504234674115054,"min_g_hour_per_mW_at_1pct":25.042346741150542}
+{"activity":1,"RH":0.95,"wetBulb_C_aspirated":21.90745662406151,"wetBulb_C_natural":21.941755499930707,"evaporationExergy_J_kg":6998.584037140996,"min_g_hour_per_mW":0.5143897652575223,"min_g_hour_per_mW_at_1pct":51.43897652575224}
+{"activity":1,"RH":0.97,"wetBulb_C_aspirated":22.146062279930234,"wetBulb_C_natural":22.166382210341027,"evaporationExergy_J_kg":4155.929655752173,"min_g_hour_per_mW":0.8662321786455848,"min_g_hour_per_mW_at_1pct":86.62321786455848}
+{"activity":1,"RH":0.98,"wetBulb_C_aspirated":22.264566690682706,"wetBulb_C_natural":22.27802806679285,"evaporationExergy_J_kg":2756.5073881029666,"min_g_hour_per_mW":1.306000490162853,"min_g_hour_per_mW_at_1pct":130.6000490162853}
+{"activity":1,"RH":0.99,"wetBulb_C_aspirated":22.382544523949235,"wetBulb_C_natural":22.389232990550077,"evaporationExergy_J_kg":1371.2926984329827,"min_g_hour_per_mW":2.625260095174304,"min_g_hour_per_mW_at_1pct":262.5260095174304}
+{"activity":1,"RH":1,"wetBulb_C_aspirated":22.5,"wetBulb_C_natural":22.5,"evaporationExergy_J_kg":0,"min_g_hour_per_mW":null,"min_g_hour_per_mW_at_1pct":null}
+{"activity":1,"target_wet_surface_C":22,"RH_ceiling_aspirated":0.9577357230728124,"RH_ceiling_natural":0.955170615650451}
+{"activity":1,"target_wet_surface_C":20,"RH_ceiling_aspirated":0.7963744737710968,"RH_ceiling_natural":0.7835489366592897}
+{"activity":1,"target_wet_surface_C":18,"RH_ceiling_aspirated":0.6465182125828337,"RH_ceiling_natural":0.6234322457815807}
+{"activity":0.98,"RH":0.5,"wetBulb_C_aspirated":16.093129805800096,"wetBulb_C_natural":16.548025796782866,"evaporationExergy_J_kg":91818.20946676783,"min_g_hour_per_mW":0.03920790898566764,"min_g_hour_per_mW_at_1pct":3.920790898566764}
+{"activity":0.98,"RH":0.7,"wetBulb_C_aspirated":18.94650784895058,"wetBulb_C_natural":19.176694117364214,"evaporationExergy_J_kg":45909.10473338393,"min_g_hour_per_mW":0.07841581797133525,"min_g_hour_per_mW_at_1pct":7.841581797133525}
+{"activity":0.98,"RH":0.8,"wetBulb_C_aspirated":20.269789581722748,"wetBulb_C_natural":20.408059915673185,"evaporationExergy_J_kg":27689.7510334973,"min_g_hour_per_mW":0.1300120032009298,"min_g_hour_per_mW_at_1pct":13.001200320092979}
+{"activity":0.98,"RH":0.9,"wetBulb_C_aspirated":21.53156262645669,"wetBulb_C_natural":21.58910565149855,"evaporationExergy_J_kg":11619.142135527096,"min_g_hour_per_mW":0.3098335451971548,"min_g_hour_per_mW_at_1pct":30.98335451971548}
+{"activity":0.98,"RH":0.95,"wetBulb_C_aspirated":22.140932102660614,"wetBulb_C_natural":22.161828918556914,"evaporationExergy_J_kg":4242.076649038052,"min_g_hour_per_mW":0.848640960039312,"min_g_hour_per_mW_at_1pct":84.8640960039312}
+{"activity":0.98,"RH":0.97,"wetBulb_C_aspirated":22.380846569539187,"wetBulb_C_natural":22.387724255086773,"evaporationExergy_J_kg":1399.422267649189,"min_g_hour_per_mW":2.5724901505586573,"min_g_hour_per_mW_at_1pct":257.24901505586575}
+{"activity":0.98,"RH":0.98,"wetBulb_C_aspirated":22.5,"wetBulb_C_natural":22.5,"evaporationExergy_J_kg":0,"min_g_hour_per_mW":null,"min_g_hour_per_mW_at_1pct":null}
+{"activity":0.98,"RH":0.99,"wetBulb_C_aspirated":null,"wetBulb_C_natural":null,"evaporationExergy_J_kg":0,"min_g_hour_per_mW":null,"min_g_hour_per_mW_at_1pct":null}
+{"activity":0.98,"RH":1,"wetBulb_C_aspirated":null,"wetBulb_C_natural":null,"evaporationExergy_J_kg":0,"min_g_hour_per_mW":null,"min_g_hour_per_mW_at_1pct":null}
+{"activity":0.98,"target_wet_surface_C":22,"RH_ceiling_aspirated":0.938334907000689,"RH_ceiling_natural":0.9357697995783276}
+{"activity":0.98,"target_wet_surface_C":20,"RH_ceiling_aspirated":0.7792164762423391,"RH_ceiling_natural":0.7663909391305319}
+{"activity":0.98,"target_wet_surface_C":18,"RH_ceiling_aspirated":0.6313729338351727,"RH_ceiling_natural":0.6082869670339198}
+10000 seeded psychrometric root and exergy ledger checks passed.
