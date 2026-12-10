@@ -1,0 +1,13 @@
+{"l":0.9794899854086989,"p":1.0592537251772889,"A":1.0193718552929938,"M":0.039881869884294985,"D":1.0185913880541169,"d":0.0003902336194384755,"N":0.01937185529299379,"r":0.0195719732904494,"W":2.3012866501860905e-27,"frac":0.04028871923068836}
+symmetric input energy=5.711987609e-26 J per pair; ideal inverse-squeeze work=0.000230129 aW at assumed 100k independent pairs/s; symmetric fraction=4.028871923%
+energy-weighting bounds at fixed total occupation: fractions=3.735100012 to 4.372800014% (not necessarily attainable)
+dB corner -0.11,0.23: ideal W=2.290713198e-27 J, symmetric fraction=5.289128%, physical symmetric determinant=1.013911386
+dB corner -0.11,0.27: ideal W=2.874709025e-27 J, symmetric fraction=4.982743%, physical symmetric determinant=1.018591388
+dB corner -0.07,0.23: ideal W=1.791608496e-27 J, symmetric fraction=3.164816%, physical symmetric determinant=1.018591388
+dB corner -0.07,0.27: ideal W=2.311908907e-27 J, symmetric fraction=3.256501%, physical symmetric determinant=1.023292992
+n=.01 each m=0.000000000 separable=true work fraction=0.000000000
+n=.01 each m=0.005000000 separable=true work fraction=0.002451039
+n=.01 each m=0.010000000 separable=true work fraction=0.009804864
+n=.01 each m=0.020000000 separable=false work fraction=0.039230775
+n=.01 each m=0.100498756 separable=false work fraction=1.000000000
+PASS 10000 inverse transformation and energy checks; max abs residual 8.526513e-14
