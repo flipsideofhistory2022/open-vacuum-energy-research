@@ -1,0 +1,10 @@
+JANUS-II-001: normalized conjugate flux/force model; synthetic, not measured.
+A=[[4,0,2],[0,2,1],[2,1,2]] B=[[8,-4,2],[-4,6,1],[2,1,2]]
+{"force":[1,1,-1],"A":{"flux":[2,1,1],"resource":3,"electric":1,"dissipation":2},"B":{"flux":[2,1,1],"resource":3,"electric":1,"dissipation":2}}
+{"force":[1,0.9,-1],"A":{"flux":[2,0.8,0.9],"resource":2.72,"electric":0.9,"dissipation":1.82},"B":{"flux":[2.4,0.4,0.9],"resource":2.76,"electric":0.9,"dissipation":1.86}}
+{"force":[1,1.1,-1],"A":{"flux":[2,1.2,1.1],"resource":3.32,"electric":1.1,"dissipation":2.22},"B":{"flux":[1.6,1.6,1.1],"resource":3.36,"electric":1.1,"dissipation":2.26}}
+1501 identical full generating-load points; max power=1.125 at electric force=-0.75
+A centered water-force derivative=[0,2,1]
+B centered water-force derivative=[-4,6,1]
+With exact force step and independent bounded absolute flux error epsilon per endpoint, derivative error <= epsilon/delta; salt derivative intervals disjoint if epsilon < 0.2 (normalized only).
+10000 seeded three-force tests: sum-of-squares dissipation and signed resource ledger passed for both models.
