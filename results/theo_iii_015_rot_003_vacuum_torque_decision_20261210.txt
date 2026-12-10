@@ -1,0 +1,14 @@
+reported speed-decay gamma/2pi=3.8500000000000005 uHz; speed e-fold=11.483040627 h; energy half-life=3.979718617 h; energy fraction after 10h=0.175222450
+IF transferred to reference kg rotor (not validated): initial loss=0.132637961 W; 1pW residual requires relative damping precision=7.539319738e-12
+reported speed-decay gamma/2pi=21.5 uHz; speed e-fold=2.056265415 h; energy half-life=0.712647287 h; energy fraction after 10h=0.000059689
+IF transferred to reference kg rotor (not validated): initial loss=0.740705498 W; 1pW residual requires relative damping precision=1.350064232e-12
+isolated rotating transverse permanent dipole (assumed 10 Am2): classical radiation P=2.975507875e-19 W; braking torque=2.841400719e-22 Nm; lambda=1798754.748 m
+initial power-equivalent 1.000000e+0 W torque=9.549296586e-4 Nm; ideal one-hour constant-torque speed change=6.565612700e+3 RPM; relative=6.565612700e-1
+initial power-equivalent 1.000000e-6 W torque=9.549296586e-10 Nm; ideal one-hour constant-torque speed change=6.565612700e-3 RPM; relative=6.565612700e-7
+initial power-equivalent 1.000000e-12 W torque=9.549296586e-16 Nm; ideal one-hour constant-torque speed change=6.565612700e-9 RPM; relative=6.565612700e-13
+initial power-equivalent 2.975508e-19 W torque=2.841400719e-22 Nm; ideal one-hour constant-torque speed change=1.953603230e-15 RPM; relative=1.953603230e-19
+m=2 low-order superradiance balanced f=166.666667 Hz; thermal occupation at 300K=3.750591442e+10; at 4.2K=5.250828014e+8; n<=.1 temperature=3.335733027e-9 K
+conditional single-angular-momentum emitted photon band f>=1.000e+9 Hz: Pmech/Prad<=1.666666667e-7; Pmech/Qhot<=1.666666389e-7 at Tcold=0 (emission-only model)
+conditional single-angular-momentum emitted photon band f>=1.000e+12 Hz: Pmech/Prad<=1.666666667e-10; Pmech/Qhot<=1.666666666e-10 at Tcold=0 (emission-only model)
+conditional single-angular-momentum emitted photon band f>=1.000e+13 Hz: Pmech/Prad<=1.666666667e-11; Pmech/Qhot<=1.666666667e-11 at Tcold=0 (emission-only model)
+PASS 5000 ringdown inversion and emission-only photon-angular-momentum checks; max normalized error=4.707346e-14
