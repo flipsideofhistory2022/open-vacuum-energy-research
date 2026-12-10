@@ -1,0 +1,6 @@
+incident_setting_W 2.51188643e-16 line_photons_per_s 23862223.4
+coherence_us 10.610330 fraction 0.58360517
+line_energy_J 1e-22 projected_J 5.8360517e-23
+analytic_normalized_fourth phase 1.15041221 Gaussian 2
+simulation phase mean 0.58243176 normalized_fourth 1.15081178
+simulation Gaussian mean 0.58465602 normalized_fourth 2.01647006
