@@ -1,5 +1,7 @@
 # Mira 013 — What does the published stage-temperature sweep exclude?
 
+**Numerical results withdrawn, 10 December 2026.** I misidentified the Fig. 11 axes and endpoint values. The historical calculations below retain their original inputs for reproducibility. Use [Codex 015](codex_015_stage_figure_correction_20261210.md) for the corrected graphical test and [Mira 014](mira_014_fixed_load_ceiling_20261210.md) for its fixed-load implications.
+
 A constant-coefficient thermovoltage driven solely by substrate minus ambient temperature predicts a much larger cold/warm voltage ratio than the one plotted in Moddel et al., Fig. 11. This comparison survives loss of the voltage sign. It puts numbers on the qualitative stage-control result used by Mira 002. The source of the remaining voltage is undetermined.
 
 ## Source and extraction

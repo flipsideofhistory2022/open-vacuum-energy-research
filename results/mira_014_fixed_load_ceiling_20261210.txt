@@ -1,0 +1,4 @@
+680 ohm: needed 18.439 uV; monotone cap 0.2118 pW; affine range 0.0902..0.1065 pW
+2200 ohm: needed 33.166 uV; monotone cap 0.0655 pW; affine range 0.0435..0.0515 pW
+necessary load interval for 0.5 pW: 270.42..288.00 ohm
+synthetic nonlinear knee: 280.0 ohm, 0.50575 pW
