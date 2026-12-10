@@ -115,13 +115,24 @@
       "id": "MAXWELL-005",
       "objective": "Interacting qubit local/global thermal equilibrium and reversed-current acceptance gate",
       "local_status": "analytical_JS_executed; Python_not_run",
-      "github_actions_status": "in_progress",
+      "github_actions_status": "success",
       "github_run_id": 48673354973,
       "github_run_commit": "603e25fd0f591fb5d986c7fbe14aa7fc76eae409",
       "independent_verification": "pending_Codex_II",
       "source": "models/benchmark005.py",
       "starting_main": "440e3879ff86b99f8b4d63619561e65c8c247011",
-      "publication_commit": "021d8c2877a0e1b5465d718d2a9aa3e0f779c7ea"
+      "publication_commit": "021d8c2877a0e1b5465d718d2a9aa3e0f779c7ea",
+      "github_job_id": 149604895947,
+      "github_workflow_id": 448835337,
+      "github_run_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48673354973",
+      "github_actions_result": "results/MAXWELL-005-actions.json",
+      "github_python": "3.12.3",
+      "github_elapsed_s": 0.39152240800000015,
+      "github_artifact_id": 16468327283,
+      "github_artifact_digest": "sha256:5b70ef546e2fd101c2eadc204a1ac0f2941aa74106dce38455c88b6c6f91af6d",
+      "github_artifact_expiry": "2026-12-17T23:32:46Z",
+      "github_output_verification": "PASS: completed job and parsed stdout archived; downloaded ZIP inspected in container, SHA-256, run ID, commit, source hash values, status, case count and max analytical error matched. 32 full density-matrix cases, two expected-reject witnesses, all four earlier regression benchmarks passed. Independent analytical JS controls executed; local Python not run.",
+      "result_publication_commit": "c5f66df021f3d6ba7c065d84751aeed54b4e90bf"
     }
   ]
 }
