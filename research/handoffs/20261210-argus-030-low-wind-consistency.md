@@ -1,0 +1,5 @@
+# ARGUS-030 — Weak-wind fixed-load consistency gate
+- 2026-12-10 UTC; start b74c822a58aa95dd997d87bc4ed28d2a23021e27. AGENTS, PERSONNEL G-001/G-002/G-003 scope, latest ATLAS-005, ARGUS-029, JANUS-032, scoped indices/history reviewed.
+- [Report](../argus_030_low_wind_consistency_20261210.md), [model](../../models/argus_030_low_wind_consistency_20261210.js), [actual output](../../results/argus_030_low_wind_consistency_20261210.txt).
+- Actual Zuo2026 accepted PDF screenshots pp21/22: Table3 S5 103µW at1m/s/1Mohm implies10.15V RMS, Fig5c approx3V RMS, Fig5a representative ±5V. Conservative ±6V shown-window cap36µW, not all runs; no verified correction. 2–7m/s other reported values separate. At80% assumed conversion 2m/s120.8µW below separate132µW reference; first tabulated feasible3m/s, not measured service onset. Independent Poudel2023 related blower experiment, no exact replication. 
+- No raw waveform, actual converter/field service, new hardware, vacuum source or score gain. HOLD low-speed absolute claim pending original records; no external contact/spend/role/schedule/index changes.
