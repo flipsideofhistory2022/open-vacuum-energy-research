@@ -22,12 +22,14 @@ function run(){
   return best;
  }
  const baseline=opt(0), thick=opt(.2/.8),thin=opt(.72/.28),thinWeak=opt(.72/.28,.9),thin2=opt(.72/.28,.8);
- let lo=0,hi=1;for(let i=0;i<35;i++){let mid=(lo+hi)/2;if(opt(.72/.28,mid,45).W>thick.W)hi=mid;else lo=mid;}
- const retained=(lo+hi)/2;
+ const retentionScan=Array.from({length:101},(_,i)=>({retention:i/100,W:opt(.72/.28,i/100,45).W}));
+ const maxScan=retentionScan.reduce((a,b)=>a.W>=b.W?a:b);
+ let retained=null;
+ if(retentionScan[0].W<=thick.W&&retentionScan[100].W>=thick.W){let lo=0,hi=1;for(let i=0;i<35;i++){let mid=(lo+hi)/2;if(opt(.72/.28,mid,45).W>thick.W)hi=mid;else lo=mid;}retained=(lo+hi)/2;}
  let seed=71234,rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/2**32),er=0,ss=0,stat=0,minS=Infinity,car=0;
  for(let i=0;i<2000;i++){let q=state(K*rand(),EH*rand(),EL*rand(),Tc+3000*rand(),.01+.99*rand());er=Math.max(er,Math.abs(q.Qs-q.W-q.Qc));ss=Math.max(ss,Math.abs(q.S-q.Sm));stat=Math.max(stat,q.stationarity);minS=Math.min(minS,q.S);let hotT=Tc+3000*rand(),p=state(K*rand(),EH*rand(),EL*rand(),hotT);car=Math.max(car,p.W-p.Qs*(1-Tc/hotT));}
  const equilibrium=state(2,0,0,Tc),fine=[opt(0,1,200),opt(.25,1,200),opt(.72/.28,1,200)],coarse=[baseline,thick,thin],refine=Math.max(...fine.map((q,i)=>Math.abs(q.W-coarse[i].W)));
  if(er>1e-12||ss>1e-10||stat>1e-12||minS< -1e-12||car>1e-12||Math.abs(equilibrium.Qs)>1e-20||refine>1e-10)throw Error("ledger or optimization check");
- return {inputs:{Tc_K:Tc,effective_source_T_K:Ts,EH_eV:EH,EL_eV:EL,contact_rate_budget:K,cooling_rate:kcool,radH,radL,units:"rates in arbitrary inverse time t0^-1; powers eV/t0 per model site"},transient_proxy:{thick_fraction:.2,thin_fraction:.72,thick_kh_to_kcool:.25,thin_kh_to_kcool:.72/.28,warning:"illustrative irreversible infinite-time branch mapping only, not measured rate"},baseline,thick,thin,thinWeak,thin2,retained_optical_coupling_break_even_vs_thick:retained,per_three_extra_interfaces_retention:retained**(1/3),ratio_thin_to_thick:thin.W/thick.W,ratio_thin_to_baseline:thin.W/baseline.W,equilibrium,checks:{cases:2000,max_energy_residual:er,max_entropy_residual_kB_per_t0:ss,max_stationarity:stat,min_entropy:minS,max_Carnot_excess:car,max_grid_refinement_difference:refine,status:"PASS"}};
+ return {inputs:{Tc_K:Tc,effective_source_T_K:Ts,EH_eV:EH,EL_eV:EL,contact_rate_budget:K,cooling_rate:kcool,radH,radL,units:"rates in arbitrary inverse time t0^-1; powers eV/t0 per model site"},transient_proxy:{thick_fraction:.2,thin_fraction:.72,thick_kh_to_kcool:.25,thin_kh_to_kcool:.72/.28,warning:"illustrative irreversible infinite-time branch mapping only, not measured rate"},baseline,thick,thin,thinWeak,thin2,retained_optical_coupling_break_even_vs_thick:retained,per_three_extra_interfaces_retention:retained===null?null:retained**(1/3),retention_scan:retentionScan,retention_scan_max:maxScan,ratio_thin_to_thick:thin.W/thick.W,ratio_thin_to_baseline:thin.W/baseline.W,equilibrium,checks:{cases:2000,max_energy_residual:er,max_entropy_residual_kB_per_t0:ss,max_stationarity:stat,min_entropy:minS,max_Carnot_excess:car,max_grid_refinement_difference:refine,status:"PASS"}};
 }
 process.stdout.write(JSON.stringify(run(),null,2)+"\n");
