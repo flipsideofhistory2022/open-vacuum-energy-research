@@ -1,0 +1,23 @@
+function audit(base64){
+ const abc="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",s=base64.replace(/\s/g,"").replace(/=+$/,""),a=new Uint8Array(Math.floor(s.length*6/8));let buf=0,nbit=0,j=0;for(const c of s){const k=abc.indexOf(c);if(k<0)throw Error("base64");buf=(buf<<6)|k;nbit+=6;if(nbit>=8){nbit-=8;a[j++]=(buf>>nbit)&255;}}
+ const d=new DataView(a.buffer),u16=i=>d.getUint16(i),u32=i=>d.getUint32(i),sz=u16(16),str=(i,n)=>String.fromCharCode(...a.slice(i,i+n));if(a.length!==61440||sz!==4096||str(0,15)!=="SQLite format 3")throw Error("format");
+ function vi(p){let x=0;for(let k=0;k<9;k++){const v=a[p++];if(k===8)return [x*256+v,p];x=x*128+(v&127);if(!(v&128))return [x,p];}throw Error("varint");}
+ function record(p,len){const start=p,[hl,hp]=vi(p);let t=hp,q=start+hl,vals=[];while(t<start+hl){let [k,t1]=vi(t);t=t1;let z=0,v=null;if(k>=1&&k<=6){z=[0,1,2,3,4,6,8][k];v=a[q]&128?-1:0;for(let i=0;i<z;i++)v=v*256+a[q+i];}else if(k===7){z=8;v=d.getFloat64(q);}else if(k===8||k===9)v=k-8;else if(k>=12){z=Math.floor((k-12)/2);v=k%2?str(q,z):a.slice(q,q+z);}else if(k!==0)throw Error("serial");q+=z;vals.push(v);}if(q!==start+len)throw Error("length");return vals;}
+ function walk(pg,seen=new Set()){if(seen.has(pg)||pg<1||pg>a.length/sz)throw Error("page");seen.add(pg);const off=(pg-1)*sz,h=off+(pg===1?100:0),type=a[h],n=u16(h+3),out=[];if(type!==5&&type!==13)throw Error("page type");for(let k=0;k<n;k++){let p=off+u16(h+(type===5?12:8)+2*k);if(type===5)out.push(...walk(u32(p),seen));else {let [len,p1]=vi(p),[id,p2]=vi(p1);if(len>sz-35||p2+len>off+sz)throw Error("overflow");out.push([id,...record(p2,len)]);}}if(type===5)out.push(...walk(u32(h+8),seen));return out;}
+ const schema=walk(1),table=schema.find(x=>x[1]==="table"&&x[2]==="data");if(!table)throw Error("schema");const rows=walk(table[4]);if(rows.length!==1000||rows.some((x,i)=>x.length!==6||x[0]!==i+1||!x.slice(1).every(Number.isFinite)||(i&&x[1]<=rows[i-1][1])))throw Error("rows");
+ const p=rows.map(([id,irr,v,i,vb,ib])=>({id,irr,lux:irr*117/1.1,src:-v*i*1e6,out:-vb*ib*1e6,vb,ib}));
+ const f=x=>Number(x.toFixed(9)),avg=(a,k)=>a.reduce((s,x)=>s+x[k],0)/a.length;
+ let checks=0;const ck=b=>{if(!b)throw Error("assert");checks++};
+ const threshold=(demand,arr)=>{const bad=arr.filter(x=>x.out<demand),last=bad[bad.length-1],tail=arr.filter(x=>x.irr>last.irr),first=tail[0],min=tail.reduce((a,b)=>a.out<b.out?a:b);ck(tail.every(x=>x.out>=demand));ck(arr.every(x=>x.irr>last.irr||x.irr<=last.irr));return {demand_uW:demand,passing:arr.length-bad.length,firstPassing:arr.find(x=>x.out>=demand),lastFailure:last,tailFirst:first,tailCount:tail.length,tailMinimum:min};};
+ const low=p.filter(x=>x.lux<10),keep=p.filter(x=>x.out> -2.5),lf=keep.filter(x=>x.lux<10);
+ ck(Math.abs(avg(low,"out")+0.5329468710396911)<1e-10);ck(Math.abs(avg(lf,"out")-.012499622404373708)<1e-10);
+ const demands=[0,.0585,.246],res=demands.map(q=>({all:threshold(q,p),filtered:threshold(q,keep)}));
+ const margin=p.filter(x=>x.out>=.0585).map(x=>({...x,margin_nA:(x.out-.0585)*1000/Math.abs(x.vb)}));const least=margin.reduce((a,b)=>a.margin_nA<b.margin_nA?a:b);const fullTail=p.filter(x=>x.irr>res[1].all.lastFailure.irr);const tailMargin=fullTail.map(x=>({...x,margin_nA:(x.out-.0585)*1000/Math.abs(x.vb)})).reduce((a,b)=>a.margin_nA<b.margin_nA?a:b);
+ ck(p.every(x=>Number.isFinite(x.out)&&Number.isFinite(x.src)));ck(low.length===396&&lf.length===368);ck(p.filter(x=>x.out<0).length===250);ck(keep.length===953);ck(res.every(x=>x.all.tailCount<=p.length&&x.filtered.tailCount<=keep.length));ck(Math.abs(least.margin_nA*1e-3*Math.abs(least.vb)+.0585-least.out)<1e-12);
+ return {sourceBlob:"c5fa85069e645c35763c95282509ab6146c4777d",bytes:a.length,pageSize:sz,schema:table.slice(1),n:p.length,lowLuxMeans:{all:f(avg(low,"out")),filtered:f(avg(lf,"out"))},thresholds:res,minSinglePassingCurrentMargin:least,minAllPointTailCurrentMargin:tailMargin,checks,limitations:"Ordered characterization points only; no timestamps/dwell/uncertainty. Tail threshold is observed sampled envelope, not physical guarantee, not source or service autonomy. Author lux conversion assumed. Current margin assumes exact voltage and no other error."};
+}
+// Replay from pinned author data: git -C WakeLoc cat-file blob c5fa85069e645c35763c95282509ab6146c4777d > solar.db3
+// node models/aster_iii_019_signed_solar_service_gate_20261210.js solar.db3
+const fs=require("fs"),crypto=require("crypto"),raw=fs.readFileSync(process.argv[2]);
+if(crypto.createHash("sha1").update("blob "+raw.length+"\0").update(raw).digest("hex")!=="c5fa85069e645c35763c95282509ab6146c4777d")throw Error("blob mismatch");
+console.log(JSON.stringify(audit(raw.toString("base64")),null,2));
