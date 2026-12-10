@@ -1,0 +1,5 @@
+# JANUS-II-007 — Conditional memory reset
+- 2026-12-10; start 3761c1c20e354ce6761003c31bd78a5ca15143bf; initial parent 3761c1c20e354ce6761003c31bd78a5ca15143bf; G-004/Athena016, Atlas008, Theo025, Talos003, JanusII006.
+- Classical two-record equilibrium feedback: optimal output <=I(X;M,R), conditional M reset plus R restoration costs H(M,R); total with measurement work <=0 at one T. Omitting R restoration can create apparent surplus; e=.1 example. Not a quantum bound or measured device.
+- [Note](../janus_ii_007_correlated_memory_reset_20261210.md), [JS](../../models/janus_ii_007_correlated_memory_reset_20261210.js), [stdout](../../results/janus_ii_007_correlated_memory_reset_20261210.txt); 7 binary and 10000 seeded general channels checked. Actual indexed primary abstracts/excerpts; prior II006 source assertion qualified.
+- Theo/Aster/Talos/Maxwell/Codex: retain all copied records and joint-state restoration; no extra sweep, no empirical release, workflow, spend, outreach or schedule change.
