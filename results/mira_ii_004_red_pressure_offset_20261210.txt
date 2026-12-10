@@ -1,0 +1,21 @@
+{
+  "rows": [
+    {
+      "streams": 1,
+      "energy_bias_J": 0.15,
+      "early_bias_mW": 2.5,
+      "full_bias_mW": 1.25,
+      "contrast_bias_mW": 1.25
+    },
+    {
+      "streams": 2,
+      "energy_bias_J": 0.3,
+      "early_bias_mW": 5,
+      "full_bias_mW": 2.5,
+      "contrast_bias_mW": 2.5
+    }
+  ],
+  "checks": 502,
+  "maxOffsetIdentityResidual_W": 4.2500725161431774e-17,
+  "scope": "synthetic arithmetic, no measured cycle or sensor bias"
+}
