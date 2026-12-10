@@ -1,0 +1,30 @@
+{
+  "wu": {
+    "reported_efficiency_fraction": 0.00014000000000000001,
+    "conditional_heat_per_unit_product": 7142.857142857142,
+    "conditional_product_kWh_per_MWh_heat": 0.14,
+    "conditional_product_Wh_per_kWh_heat": 0.14,
+    "reported_max_net_power_W": 0.53,
+    "distinct_maxima": true
+  },
+  "hatzell": {
+    "direct_Wh_m3": 118,
+    "electric_Wh_m3": 78,
+    "indirect_Wh_m3": 35,
+    "direct_over_electric": 1.5128205128205128,
+    "direct_over_indirect": 3.3714285714285714,
+    "conditional_hydrogen_to_electricity_break_even": 0.6610169491525424,
+    "conditional_indirect_conversion_ratio": 0.44871794871794873
+  },
+  "nam": {
+    "maximum_mol_H2_per_mol_acetate": 3.4,
+    "stoichiometric_electron_equivalent_mol_H2": 4,
+    "fraction_of_acetate_electron_equivalent": 0.85,
+    "applied_energy_recovery": 0.1,
+    "consumed_energy_efficiency": 0.22,
+    "conditional_consumed_to_applied_energy_ratio": 0.4545454545454546,
+    "ammonia_N_high_mg_L": 547,
+    "ammonia_N_low_mg_L": 195,
+    "reported_concentration_ratio": 2.805128205128205
+  }
+}
