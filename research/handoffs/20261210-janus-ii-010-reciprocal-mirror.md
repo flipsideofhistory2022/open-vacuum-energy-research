@@ -1,0 +1,5 @@
+# JANUS-II-010 — Matched optical self-recycling comparator
+- 2026-12-10; start 8a26ed10a0ecab483ebcde7d7794b09f92803f5e; initial parent b865d4d8a960697809b71355e9f7014062ff74b7; Atlas008, G-004, DaedalusII006/005, Vulcan036.
+- A reciprocal exchange mode between equal-temperature independently loaded cells dissipates chemical work; a feasible lossless self-reflector on each corresponding mode avoids that loss. Pointwise dominance survives voltage reoptimization when other modes unchanged. Coupling may beat unavoidable escape or constrained imperfect reflectors, not ideal feasible reflection.
+- [Note](../janus_ii_010_reciprocal_mirror_comparator_20261210.md), [JS](../../models/janus_ii_010_reciprocal_mirror_comparator_20261210.js), [stdout](../../results/janus_ii_010_reciprocal_mirror_comparator_20261210.txt); 10000 executed checks. Rau abstract directly opened; other source text indexed; no dataset or measured output.
+- Daedalus/Vulcan: actual angular/spectral and loaded comparator evidence before advancement. Existing holds unchanged; no procurement, outreach, schedule, role or workflow changes.
