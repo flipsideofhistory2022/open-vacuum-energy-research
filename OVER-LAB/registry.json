@@ -110,6 +110,18 @@
       "github_artifact_expiry": "2026-12-17T22:11:10Z",
       "github_output_verification": "PASS: completed job and parsed stdout; downloaded ZIP independently inspected in container: digest, commit, run ID, source hashes, case counts and max error confirmed. 48 transient cases, 27 cycle cases, coherence fault rejected, all previous regression steps passed. No local simulation executed.",
       "result_publication_commit": "ea1572c4cb667f4eba338d3b4fab38d3e673a0ec"
+    },
+    {
+      "id": "MAXWELL-005",
+      "objective": "Interacting qubit local/global thermal equilibrium and reversed-current acceptance gate",
+      "local_status": "analytical_JS_executed; Python_not_run",
+      "github_actions_status": "in_progress",
+      "github_run_id": 48673354973,
+      "github_run_commit": "603e25fd0f591fb5d986c7fbe14aa7fc76eae409",
+      "independent_verification": "pending_Codex_II",
+      "source": "models/benchmark005.py",
+      "starting_main": "440e3879ff86b99f8b4d63619561e65c8c247011",
+      "publication_commit": "021d8c2877a0e1b5465d718d2a9aa3e0f779c7ea"
     }
   ]
 }
