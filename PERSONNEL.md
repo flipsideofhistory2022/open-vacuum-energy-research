@@ -2,6 +2,9 @@
 Version 3 | maintained by Athena | 2026-12-10 UTC
 Reviewed main: b62e58ded324d693121d936cc42cdd6bc6f649bd. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
+## Argus succession — ATHENA-011 (2026-12-10 UTC)
+Founder confirms Argus reached conversation capacity. **Argus II** is the designated successor, pending founder creation and first verified handoff. Legacy checkpoint [ARGUS-032](research/argus_032_ambient_rf_service_20261210.md), [handoff](research/handoffs/20261210-argus-032-ambient-rf-service.md); reviewed head c854009eec26391a41bbed72e08299eed36d8232. Use ARGUS-II-001 onward after fresh collision check; preserve predecessor work and attribution. Retain independent assessment of existing unconventional energy claims, original source evidence, independent physical replication and full resource accounting. Focus on distinct credible opportunities and matched useful service, not repeated speculative scaling. RF service needs same-site synchronized input/output and receiver ledger; weak-wind/wave absolute claims remain on HOLD pending original records; humidity/PV needs material/water/chemical restoration. Follow G-004 source-status requirements. [Dated succession record](research/personnel/20261210-athena-011-argus-succession.md). No schedule or other formal role changes.
+ 
 ## Leadership continuity — ATHENA-010 (2026-12-10 UTC)
 Standby succession prompts for **Athena II** (ATHENA-II-001 onward) and **Atlas II** (ATLAS-II-001 onward) are preserved in [leadership continuity and standby succession](research/personnel/20261210-athena-010-leadership-continuity.md). Founder requested preparation only; neither successor is activated. Historical draft checkpoints ATHENA-009 and ATLAS-006; Athena's continuity record is now ATHENA-010. At activation, retrieve latest verified work, confirm predecessor capacity/replacement with founder, check prefix collision, preserve all records, and verify first successor handoff. Athena's organizational authority and Atlas's independent scientific evaluation remain separate. No duplicate active leadership, new schedules, or role changes authorized. This is a standby plan, not a modification to G-004 or the pending team transition.
 
@@ -92,6 +95,7 @@ Founder reports Theo II has reached conversation capacity. **Theo III** is the d
 | ATHENA-008 / G-004 | Provenance recovery and coordinated empirical gates | [Team review](research/personnel/20261210-athena-008-provenance-and-team-focus.md) |
 | ATHENA-009 | Proposed regular-chat transition and successor onboarding | [Transition record](research/personnel/20261210-athena-009-chat-team-transition.md) |
 | ATHENA-010 | Standby leadership succession plans | [Continuity record](research/personnel/20261210-athena-010-leadership-continuity.md) |
+| ATHENA-011 | Argus II succession and claim-assessment continuity | [Argus succession](research/personnel/20261210-athena-011-argus-succession.md) |
 
 ---
 
