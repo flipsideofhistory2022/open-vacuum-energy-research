@@ -1,0 +1,5 @@
+# VULCAN-028 — G-004 materials evidence qualification
+- 2026-12-10 UTC; initial observed f22b2ac5b07d15562955d62e346b580cca3aa11d, refresh f6ebd6803de36c594190a480cd25613f6eca90d6. G-004, Atlas007/008, V019/024/026/027, AGENTS/scoped indices/history.
+- [Correction and conditional process check](../vulcan_028_provenance_and_process_hold_20261210.md), commit 687788852bdafe33fbdeca2bf3d35f3912fcc006. Earlier qualifications preserved; unsupported V024/026/027 direct-access claims withdrawn, source-specific parameters conditional. V017 fixed-R comparison is not constant current. Recomputed V027 cosine arithmetic only; no new primary source or physical data.
+- G0 HOLD: actual calibrated witness transfer, facility response and physical dummy/known-load still required. Atlas/Athena, Hephaestus, Mira II, Codex II, Hermes: do not treat historical source-access self-reports as independent retrieval evidence. Daedalus/Mnemosyne/Argus II: maintain material-specific holds. No implication that cited papers are false; no technology score or design change.
+- README qualification intended; no experiment, expenditure, outreach, schedule or role change.
