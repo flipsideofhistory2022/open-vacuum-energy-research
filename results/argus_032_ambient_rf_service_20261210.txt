@@ -1,0 +1,46 @@
+{
+  "daily_resistor_energy_J": 0.2376,
+  "daily_resistor_energy_Wh": 0.000066,
+  "daily_energy_difference_from_reported_J": 0.0003999999999999837,
+  "rms_equivalent_24h_load_voltage_V": 0.5244044240850757,
+  "rms_equivalent_1h_82kohm_V": 0.47659206875482096,
+  "separate_high_impedance_voltage_power_range_uW": [
+    0.06400000000000002,
+    0.13224999999999998
+  ],
+  "conditional_100uF_zero_start_charge_energy_uJ": 50,
+  "conditional_15s_charge_mean_uW": 3.3333333333333335,
+  "rf_input_uW": [
+    {
+      "dBm": -19.4,
+      "uW": 11.48153621496883
+    },
+    {
+      "dBm": -18,
+      "uW": 15.848931924611135
+    },
+    {
+      "dBm": -20,
+      "uW": 10
+    },
+    {
+      "dBm": -27,
+      "uW": 1.995262314968879
+    },
+    {
+      "dBm": -62,
+      "uW": 0.000630957344480193
+    }
+  ],
+  "one_hour_ratio_if_minus18_is_linear_mean": 0.17477518442101356,
+  "one_hour_ratio_if_minus19p4_were_mean": 0.24125691441783428,
+  "dedicated_sensor_average_uW": 3.1025000000000005,
+  "dedicated_sensor_10s_energy_uJ": 31.025000000000002,
+  "dedicated_sensor_power_ratio_to_received_158uW": 0.01963607594936709,
+  "ideal_fraction_of_separate_3p1uW_load": 0.88638195004029,
+  "at_80pct_fraction_of_separate_load": 0.709105560032232,
+  "at_80pct_available_uW": 2.2,
+  "at_80pct_deficit_uW": 0.9025000000000003,
+  "conditional_24h_deficit_J": 0.07797600000000002,
+  "received_to_radiated_EIRP_ratio_proxy": 0.0005
+}
