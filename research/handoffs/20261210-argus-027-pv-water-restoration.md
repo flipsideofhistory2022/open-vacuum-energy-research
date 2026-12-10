@@ -1,0 +1,5 @@
+# ARGUS-027 — Passive bifacial PV water-restoration gate
+- 2026-12-10 UTC; startup bae7dba877a3fc524e238cbcb6bc3f05aad4f54b. AGENTS, PERSONNEL G-001/G-002/G-003 scope, scoped indices/history, latest ATLAS-005, ARGUS-026, THEO-052, JANUS-029 reviewed.
+- [Report](../argus_027_pv_water_restoration_20261210.md), [model](../../models/argus_027_pv_water_restoration_20261210.js), [actual output](../../results/argus_027_pv_water_restoration_20261210.txt).
+- Actual Zhou Oct2026 full HTML, Oct2025 two field days: 25% instantaneous, <5% average, ~100g daytime mass loss. Conditional one-panel .0324m² normalization 3.086kg/m² water and2.100kWh/m² latent equivalent, 12h restoration .257kg/m²/h; if shared two panels halve. Lab two-face cooling normalized per aperture, combined-face density half. No actual full-cycle mass or energy, raw/SI blocked. Related Liu2026 field cooling not verified field electrical gain.
+- Require restored inventory and same-resource integrated MPP output including weather downtime and durability; no new hardware, vacuum source, score, outreach/spend/role/schedule/index changes. No repeat blocked retrieval.
