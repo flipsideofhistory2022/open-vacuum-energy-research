@@ -1,0 +1,17 @@
+{
+  "load_uW": 11.144,
+  "voltage_V": 0.3338263021393012,
+  "current_uA": 33.38263021393012,
+  "current_density_uA_cm2": 119.22367933546471,
+  "conditional_1240h_J": 49.746816,
+  "conditional_1240h_charge_C": 149.02006127498404,
+  "conditional_Ga_mg": 35.895354951822746,
+  "conditional_O2_mg": 12.355100552347407,
+  "Ga_mg_per_C": 0.24087599108945265,
+  "Ga_mg_per_day_at_peak": 0.69474880551915,
+  "conditional_4V_full_same_Q_energy_J": 596.0802450999362,
+  "conditional_4V_break_even_charge_C": 12.436704,
+  "conditional_4V_full_same_Q_input_to_load_energy_ratio": 11.982279330197457,
+  "load_gain_vs_no_additive": 39.8,
+  "days": 51.666666666666664
+}
