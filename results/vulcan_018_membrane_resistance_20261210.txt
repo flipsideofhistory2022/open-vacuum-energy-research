@@ -1,0 +1,22 @@
+VULCAN-018 | membrane-only ohmic comparison, not measured HEC output
+24x24 mm active area; assumed homogeneous through-plane conductivity; same EMF and all other resistances
+SP-01 20um estimated membrane R min/max ohm 0.868056 | 1.388889
+material | thickness um | conductivity mS/cm | area resistance ohm cm2 | R ohm | retained power fraction at 36ohm | at 3.4ohm (both other R=0, baseline R=min)
+SP-01 standard thickness high sigma | 150 | 0.4 | 37.500000 | 6.510417 | 0.752159 | 0.185471
+SP-01 standard thickness low sigma | 150 | 0.25 | 60.000000 | 10.416667 | 0.630888 | 0.095423
+LAGTP unsealed | 250 | 0.77 | 32.467532 | 5.636724 | 0.784056 | 0.223068
+LAGTP epoxy | 250 | 0.44 | 56.818182 | 9.864268 | 0.646177 | 0.103537
+LAGTP epoxy LiCl air | 250 | 0.88 | 28.409091 | 4.932134 | 0.811282 | 0.262390
+LAGTP epoxy LiCl partly Ar | 250 | 0.72 | 34.722222 | 6.028164 | 0.769520 | 0.204930
+LAGTP epoxy LiCl all Ar | 250 | 0.43 | 58.139535 | 10.093669 | 0.639761 | 0.100046
+max thickness um for 90% retained power conditional sufficient criterion, minimum baseline R and other R=0
+36.000000 | 0.880000 | 2.862343 | 145.086433
+36.000000 | 0.720000 | 2.862343 | 118.707081
+36.000000 | 0.440000 | 2.862343 | 72.543216
+36.000000 | 0.430000 | 2.862343 | 70.894507
+3.400000 | 0.880000 | 1.098926 | 55.702340
+3.400000 | 0.720000 | 1.098926 | 45.574642
+3.400000 | 0.440000 | 1.098926 | 27.851170
+3.400000 | 0.430000 | 1.098926 | 27.218189
+historical cost scenario only: 50% total cost target requires membrane <= JPY 17750.40; 90% reduction requires <= 2958.40
+PASS 10000 algebra checks; no membrane or HEC tested.
