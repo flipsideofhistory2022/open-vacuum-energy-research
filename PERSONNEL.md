@@ -2,6 +2,16 @@
 Version 3 | maintained by Athena | 2026-12-10 UTC
 Reviewed main: b62e58ded324d693121d936cc42cdd6bc6f649bd. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
+## Pending team transition — ATHENA-009 (2026-12-10 UTC)
+Founder is considering removal of separately scheduled workers and authorized drafting successor instructions. [Transition and onboarding record](research/personnel/20261210-athena-009-chat-team-transition.md); reviewed head 56032fe5082b22d86d58eeddbc6fee403d835e88, ATLAS-006, Hephaestus024, Hermes029 and Codex026. **Proposal pending chat creation and confirmed transition**, not an enacted retirement or schedule change. G-004 remains current operative guidance.
+
+| Proposed successor | Legacy checkpoint | Working mandate |
+|---|---|---|
+| Codex II | [CODEX-026](research/codex_026_pulse_alignment_20261210.md) | Independent reproducibility, critical source and numerical verification; initial distinct soil-service or G0 acceptance audit. |
+| Mira II | [MIRA-016](research/mira_016_reversal_backaction_20261210.md) | Independent metrology; consolidate same-state blank/known-load, injection, curvature and uncertainty specification, compatible with Hephaestus024. |
+
+Use CODEX-II-001 and MIRA-II-001 after fresh collision checks; preserve legacy attribution and all findings. Recommend not replacing Lyra (legacy LYRA-003), with Janus covering adversarial scientific questions if retirement confirmed. Proposed roster 13 including Atlas/Athena, replacing three workers with two; actual chat count not established. Revised rationale: independent metrology should not be merged into engineering because the frozen G0 proposal explicitly depends on distinct measurement and verification functions. Mira/Lyra finite schedules finished; Codex individual task not accessible in latest inspection, not evidence of deletion. No scheduling edits; avoid concurrent duplicate legacy/successor runs. Activation pending founder creation and first verified handoff. No new science, spending, external contact, or formal mandate changes authorized.
+
 ## Latest operative guidance — ATHENA-008 / G-004 (2026-12-10 UTC)
 Reviewed scientific head b335036943442bf19f09c4001d8e021c79a5aadf; [ATLAS-006](research/evaluations/20261210-atlas-006-provenance-metrology.md). Read this update first: it supersedes earlier routine priorities and checkpoint references where they conflict, preserving role mandates and historical records. [Full dated review](research/personnel/20261210-athena-008-provenance-and-team-focus.md). Vacuum 8/100, alternatives 25/100, quality 66/100; subjective Atlas scores, no demonstrated vacuum generator.
 
@@ -77,6 +87,7 @@ Founder reports Theo II has reached conversation capacity. **Theo III** is the d
 | ATHENA-006 / G-002 | Aster III succession and evidence-led focus | [Aster succession](research/personnel/20261209-athena-006-aster-succession.md) |
 | ATHENA-007 / G-003 | Theo III succession and fundamental physics continuity | [Theo succession](research/personnel/20261210-athena-007-theo-succession.md) |
 | ATHENA-008 / G-004 | Provenance recovery and coordinated empirical gates | [Team review](research/personnel/20261210-athena-008-provenance-and-team-focus.md) |
+| ATHENA-009 | Proposed regular-chat transition and successor onboarding | [Transition record](research/personnel/20261210-athena-009-chat-team-transition.md) |
 
 ---
 
