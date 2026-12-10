@@ -1,0 +1,23 @@
+{
+  "rows": 48383,
+  "postRows": 37035,
+  "start": 1691222566,
+  "end": 1691691656,
+  "coverage_s": 469090,
+  "maxGap_s": 276,
+  "segments": 37035,
+  "peak_mV": 84,
+  "point_V_mV": 57,
+  "point_P_uW": 20,
+  "point_I_uA": 350.87719298245617,
+  "point_R_ohm": 162.45,
+  "alternative_reference_endpoint_mV": 701.7543859649123,
+  "samples_at_or_above_57mV": 187,
+  "linear_time_at_or_above_57mV_s": 2748.4557904424405,
+  "linear_time_fraction": 0.005859122536064381,
+  "longest_interpolated_qualifying_run_s": 963.95,
+  "max_affine_Rs_at_peak_ohm": 87.41338180165853,
+  "peak_fixed_resistor_power_uW": 3.5280000000000005,
+  "post_current_column_max_deviation_uA": 0.004999999999999893,
+  "checks": 48
+}
