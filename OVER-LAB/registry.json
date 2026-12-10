@@ -35,14 +35,25 @@
       "id": "MAXWELL-002",
       "objective": "Independent stationary solver, transient master equation and edge-local acceptance with Janus mutation",
       "local_status": "completed_pass",
-      "github_actions_status": "in_progress",
+      "github_actions_status": "success",
       "github_run_id": 48632912526,
       "github_run_commit": "71749401c007250d8462b8104de7c011422331f6",
       "independent_verification": "pending_Codex_II",
       "source": "models/benchmark002.py",
       "result": "results/MAXWELL-002-local-summary.json",
       "starting_main": "099aae1462430493f0fe0d51467e841ae0f1f9cd",
-      "publication_commit": "8f0f89b877c67c6e264f0f996315be6811be361d"
+      "publication_commit": "8f0f89b877c67c6e264f0f996315be6811be361d",
+      "github_job_id": 149461367227,
+      "github_workflow_id": 448835337,
+      "github_run_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48632912526",
+      "github_actions_result": "results/MAXWELL-002-actions.json",
+      "github_python": "3.12.3",
+      "github_elapsed_s": 0.09439391200000102,
+      "github_artifact_id": 16449921287,
+      "github_artifact_digest": "sha256:d2e85f0b6be11a1590c59bf2baa6bba4ad8684e708c7bc5308f637471f4fb250",
+      "github_artifact_expiry": "2026-12-17T19:50:44Z",
+      "github_output_verification": "PASS: downloaded ZIP hash, commit and run identifier checked; all 48 case records, maxima, mutation, source hashes and PASS status exactly match local execution; job logs parsed and full remote JSON archived. MAXWELL-001 rerun also passed.",
+      "result_publication_commit": "96b110f50aa0a9288284c408c3e1657d72c9a4e4"
     }
   ]
 }
