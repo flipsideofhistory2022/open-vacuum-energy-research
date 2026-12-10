@@ -39,7 +39,7 @@
       "github_actions_status": "success",
       "github_run_id": 48632912526,
       "github_run_commit": "71749401c007250d8462b8104de7c011422331f6",
-      "independent_verification": "pending_Codex_II",
+      "independent_verification": "PASS_CODEX-II-005_scoped_numerical_verification",
       "source": "models/benchmark002.py",
       "result": "results/MAXWELL-002-local-summary.json",
       "starting_main": "099aae1462430493f0fe0d51467e841ae0f1f9cd",
@@ -54,7 +54,8 @@
       "github_artifact_digest": "sha256:d2e85f0b6be11a1590c59bf2baa6bba4ad8684e708c7bc5308f637471f4fb250",
       "github_artifact_expiry": "2026-12-17T19:50:44Z",
       "github_output_verification": "PASS: downloaded ZIP hash, commit and run identifier checked; all 48 case records, maxima, mutation, source hashes and PASS status exactly match local execution; job logs parsed and full remote JSON archived. MAXWELL-001 rerun also passed.",
-      "result_publication_commit": "96b110f50aa0a9288284c408c3e1657d72c9a4e4"
+      "result_publication_commit": "96b110f50aa0a9288284c408c3e1657d72c9a4e4",
+      "independent_review": "../research/handoffs/20261210-codex-ii-005-maxwell-transient-verification.md"
     },
     {
       "id": "MAXWELL-003",
@@ -157,6 +158,20 @@
       "github_artifact_digest": "sha256:e280d2cfaedf63fb24913843fc1d5b09855124e1084acc3195dbb6d27f7458c4",
       "github_artifact_expiry": "2026-12-17T23:48:47Z",
       "github_output_verification": "PASS: completed run, parsed stdout and downloaded ZIP digest, commit and run checked; all scientific fields including 252 cases exactly match actual local Python output, all six regression benchmarks passed."
+    },
+    {
+      "id": "MAXWELL-007",
+      "objective": "Finite prepared pump temporal pair collection and conditional single-mode receiver bounds",
+      "local_status": "completed_pass",
+      "local_failed_attempt": "80/160 bins failed strong-damping probability reference; 160/320 passed unchanged tolerances",
+      "github_actions_status": "in_progress",
+      "github_run_id": 48676563004,
+      "github_run_commit": "8aa506f20ac098822ca114a2f43d759464d8ae3c",
+      "independent_verification": "pending_Codex_II",
+      "source": "models/benchmark007.py",
+      "result": "results/MAXWELL-007-local.json",
+      "starting_main": "5209a1a057bfed59c0d15217884afa99628de4e1",
+      "publication_commit": "7084650c7caf29d71fc70a3d245e608526486657"
     }
   ]
 }
