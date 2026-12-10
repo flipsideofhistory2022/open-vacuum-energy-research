@@ -1,0 +1,16 @@
+ASTER-III-013: decision-oriented matched-service ledger, not a field experiment or source-trace reintegration.
+Atlas006 reported nominal field gross 218.428999 nW across 469090s; energy 0.102463 J; conditional hourly gross 786.344397 uJ; recurring 365d 1.913438 mWh, NOT annual measured yield.
+Yen patent same-group lab loss-of-signal point: 0.780332 uW; effective V/I 41428.571429 ohm at that point, NOT internal resistance. Ratio to fixed-load mean 3.575533.
+If tag consumes >=.781uW throughout active period, source mean unchanged and no imported/stored energy depleted, ideal active duty <=27.967862% (16.780717 min/hr averaged). Threshold not universal or measured constant draw; no deadline guarantee.
+If incremental interrogator energy alone exceeded nominal hourly gross 786.344397uJ, extra link consumption outweighs at most that local electrical offset under same service. For illustrative 1s extra interrogation, average incremental DC draw during that second would need <0.786344mW; common interrogator/gateway energy cancels only if same actual operation. Not measured equipment power or all-in economic ranking.
+Proposed hourly 135uJ burst + 21nW clock = 58.500000nW, 210.600000uJ/h; necessary same-source net capture 26.782158%. Burst is measured separate BLE sequence, clock illustrative; workload does not prove VWC service.
+For proposed 30d/720 hourly readings: gross extrapolated 0.566168J; service scenario 0.151632J. Equivalent 5-lux 702nW selected charging interval at ideal conversion: 2.000000 h/day, NOT a measured field light requirement. Ten-minute 135uJ +21nW scenario 246.000000nW exceeds recorded gross.
+Nominal 3V*.225Ah conventional-cell energy .675Wh; hourly 30d scenario 0.042120mWh delivered (before startup/calendar/pulse loss). No lifetime or physical superiority claim. Battery comparator must use measured delivered energy at same service.
+SYNTHETIC service check: 720 records each, on-time unique valid slots 720, all delayed to last second 1, all duplicated first-slot 1, one invalid value 719. Count alone cannot certify deadlines.
+SYNTHETIC ledger 1 (arbitrary joules): {"residual":[0,0],"sourceMargin":2,"restored":true,"importUpper":0,"closureCompatible":true}
+SYNTHETIC ledger 2 (arbitrary joules): {"residual":[0,0],"sourceMargin":-2,"restored":false,"importUpper":0,"closureCompatible":true}
+SYNTHETIC ledger 3 (arbitrary joules): {"residual":[0,0],"sourceMargin":-2,"restored":true,"importUpper":2,"closureCompatible":true}
+SYNTHETIC ledger 4 (arbitrary joules): {"residual":[-4,4],"sourceMargin":-1,"restored":false,"importUpper":0,"closureCompatible":true}
+SYNTHETIC ledger 5 (arbitrary joules): {"residual":[4,4],"sourceMargin":4,"restored":true,"importUpper":0,"closureCompatible":false}
+SYNTHETIC ledger 6 (arbitrary joules): "INCONCLUSIVE"
+PASS 12 arithmetic and synthetic counterexample assertions. No physical acceptance is implied.
