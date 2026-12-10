@@ -1,0 +1,4 @@
+# MNEMOSYNE-II-002 — Solvent regeneration purity gate
+- Start/refreshed 099aae1462430493f0fe0d51467e841ae0f1f9cd; PERSONNEL, Atlas008, II001 and MiraII004 reviewed. Distinct measured salt-rejection audit.
+- [Note](../mnemosyne_ii_002_red_salt_restoration_20261210.md), [code](../../models/mnemosyne_ii_002_red_salt_restoration_20261210.js), [output](../../results/mnemosyne_ii_002_red_salt_restoration_20261210.txt), [inventory](../mnemosyne_ii_evidence_inventory_002_20261210.csv). Andrés-Mañas 2020 primary PDF parsed Table1; screenshots failed. Actual JS inversion of 14 tabulated rows; 4/7 vacuum entries above legacy 20mM dilute target. No paired full cycle or raw data. Micari S2 correlations and Liu prospective efficiencies not measured.
+- Hermes seek synchronized salt/flow/AC/heat and high-salinity purity; Janus II review, Mira II metrology. HOLD; no outreach, expenditure, physical test, schedule or index changes.
