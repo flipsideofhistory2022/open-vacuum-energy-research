@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "supported": 4,
+  "out_of_support": 1,
+  "min_conditional_margin_uW": 9.742857142857144,
+  "rows": [
+    {
+      "label": 30,
+      "core": 39.36666666666667,
+      "bg": 19.003809523809526,
+      "qc": 0.7222000000000015,
+      "qb": 0.5442666666666682,
+      "status": "CONDITIONAL",
+      "bracket_labels": [
+        30,
+        35
+      ],
+      "bg_lower_uW": 19.003809523809526,
+      "bg_upper_uW": 29.623809523809523,
+      "core_minus_bg_lower_uW": 9.742857142857144,
+      "core_minus_bg_upper_uW": 20.36285714285714,
+      "relative_lower_pct": 32.8886031184697
+    },
+    {
+      "label": 35,
+      "core": 56.762857142857136,
+      "bg": 29.623809523809523,
+      "qc": 0.9158333333333372,
+      "qb": 0.7274333333333411,
+      "status": "CONDITIONAL",
+      "bracket_labels": [
+        35,
+        40
+      ],
+      "bg_lower_uW": 29.623809523809523,
+      "bg_upper_uW": 42.75666666666666,
+      "core_minus_bg_lower_uW": 14.006190476190476,
+      "core_minus_bg_upper_uW": 27.139047619047613,
+      "relative_lower_pct": 32.75791021171859
+    },
+    {
+      "label": 40,
+      "core": 75.35857142857142,
+      "bg": 42.75666666666666,
+      "qc": 1.093766666666676,
+      "qb": 0.9315333333333341,
+      "status": "CONDITIONAL",
+      "bracket_labels": [
+        40,
+        45
+      ],
+      "bg_lower_uW": 42.75666666666666,
+      "bg_upper_uW": 56.1947619047619,
+      "core_minus_bg_lower_uW": 19.163809523809526,
+      "core_minus_bg_upper_uW": 32.60190476190476,
+      "relative_lower_pct": 34.10248370886968
+    },
+    {
+      "label": 45,
+      "core": 93.62571428571428,
+      "bg": 56.1947619047619,
+      "qc": 1.282166666666661,
+      "qb": 1.1303999999999985,
+      "status": "CONDITIONAL",
+      "bracket_labels": [
+        45,
+        50
+      ],
+      "bg_lower_uW": 56.1947619047619,
+      "bg_upper_uW": 71.67999999999999,
+      "core_minus_bg_lower_uW": 21.94571428571429,
+      "core_minus_bg_upper_uW": 37.430952380952384,
+      "relative_lower_pct": 30.61623086734695
+    },
+    {
+      "label": 50,
+      "core": 113.60666666666665,
+      "bg": 71.67999999999999,
+      "qc": 1.4653333333333285,
+      "qb": 1.329266666666674,
+      "status": "OUT_OF_SUPPORT"
+    }
+  ],
+  "scope": "monotonic scalar bracket-heat proxy only; not physically matched heat or measured net output"
+}
