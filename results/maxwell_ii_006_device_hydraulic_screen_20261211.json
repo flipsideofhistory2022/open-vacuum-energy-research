@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "reported_flow_each_L_min": 0.4,
+  "figure6_output_W": 0.00046,
+  "reported_peak_W": 0.00084,
+  "rows": [
+    {
+      "streams": 1,
+      "eta": 1,
+      "other_aux_share": 0,
+      "flow_m3_s": 0.000006666666666666667,
+      "max_mean_dissipative_pressure_Pa": 69,
+      "optimistic_peak_pressure_Pa": 126
+    },
+    {
+      "streams": 1,
+      "eta": 1,
+      "other_aux_share": 0.5,
+      "flow_m3_s": 0.000006666666666666667,
+      "max_mean_dissipative_pressure_Pa": 34.5,
+      "optimistic_peak_pressure_Pa": 63
+    },
+    {
+      "streams": 1,
+      "eta": 0.5,
+      "other_aux_share": 0,
+      "flow_m3_s": 0.000006666666666666667,
+      "max_mean_dissipative_pressure_Pa": 34.5,
+      "optimistic_peak_pressure_Pa": 63
+    },
+    {
+      "streams": 1,
+      "eta": 0.5,
+      "other_aux_share": 0.5,
+      "flow_m3_s": 0.000006666666666666667,
+      "max_mean_dissipative_pressure_Pa": 17.25,
+      "optimistic_peak_pressure_Pa": 31.5
+    },
+    {
+      "streams": 1,
+      "eta": 0.25,
+      "other_aux_share": 0,
+      "flow_m3_s": 0.000006666666666666667,
+      "max_mean_dissipative_pressure_Pa": 17.25,
+      "optimistic_peak_pressure_Pa": 31.5
+    },
+    {
+      "streams": 1,
+      "eta": 0.25,
+      "other_aux_share": 0.5,
+      "flow_m3_s": 0.000006666666666666667,
+      "max_mean_dissipative_pressure_Pa": 8.625,
+      "optimistic_peak_pressure_Pa": 15.75
+    },
+    {
+      "streams": 2,
+      "eta": 1,
+      "other_aux_share": 0,
+      "flow_m3_s": 0.000013333333333333333,
+      "max_mean_dissipative_pressure_Pa": 34.5,
+      "optimistic_peak_pressure_Pa": 63
+    },
+    {
+      "streams": 2,
+      "eta": 1,
+      "other_aux_share": 0.5,
+      "flow_m3_s": 0.000013333333333333333,
+      "max_mean_dissipative_pressure_Pa": 17.25,
+      "optimistic_peak_pressure_Pa": 31.5
+    },
+    {
+      "streams": 2,
+      "eta": 0.5,
+      "other_aux_share": 0,
+      "flow_m3_s": 0.000013333333333333333,
+      "max_mean_dissipative_pressure_Pa": 17.25,
+      "optimistic_peak_pressure_Pa": 31.5
+    },
+    {
+      "streams": 2,
+      "eta": 0.5,
+      "other_aux_share": 0.5,
+      "flow_m3_s": 0.000013333333333333333,
+      "max_mean_dissipative_pressure_Pa": 8.625,
+      "optimistic_peak_pressure_Pa": 15.75
+    },
+    {
+      "streams": 2,
+      "eta": 0.25,
+      "other_aux_share": 0,
+      "flow_m3_s": 0.000013333333333333333,
+      "max_mean_dissipative_pressure_Pa": 8.625,
+      "optimistic_peak_pressure_Pa": 15.75
+    },
+    {
+      "streams": 2,
+      "eta": 0.25,
+      "other_aux_share": 0.5,
+      "flow_m3_s": 0.000013333333333333333,
+      "max_mean_dissipative_pressure_Pa": 4.3125,
+      "optimistic_peak_pressure_Pa": 7.875
+    }
+  ],
+  "checks": 12,
+  "scope": "conditional flow duty and output alignment; not measured pump or net power"
+}
