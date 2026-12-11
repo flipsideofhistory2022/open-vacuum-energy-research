@@ -1,0 +1,97 @@
+{
+  "iteration": "MNEMOSYNE-III-008",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_007_20261211.json",
+  "scope": "ALT01 metrology adjacent evidence and existing decision updates; no new physical replication",
+  "records": [
+    {
+      "record_id": "ALT01-TEG-MASSAGUER-2020-CAL",
+      "gate_id": "GAP-03 / ALT-01 calibration comparator",
+      "publication_id": "10.3390/en13133407",
+      "source_location": "https://www.mdpi.com/1996-1073/13/13/3407",
+      "access_this_iteration": "actual direct primary HTML sections 2.4/3.1/3.2/3.3 and supplements; actual Zenodo catalogue; workbook download failed",
+      "dataset_location": "https://zenodo.org/records/3883750",
+      "dataset_version": "v1, June 7 2020",
+      "checksum": {
+        "algorithm": "MD5",
+        "value": "6e6087d8d8748e7fb5f4bb53ee722231",
+        "verified": false,
+        "filename": "Figure_7_data.xlsx",
+        "scope": "catalogue-listed only"
+      },
+      "rights": "catalogue CC BY 4.0",
+      "variables_units": "lab maximum power mW, TEG face temperature difference K, NI current uncertainty",
+      "conditions": "single H-19-14-06-L2, manually optimized 5ohm rheostat, 3 repeats each orientation, quasi steady, cold side >=17C",
+      "calibration_uncertainty": "current ±(12.7mA +0.37% reading), temperature/power uncertainty not fully resolved",
+      "missing": "original workbook, per-point voltage/current, load, calibration covariance, fixed-load service",
+      "supported_scope": "conditional empirical fit aggregation bounds, not measured field electricity",
+      "owner": "Mnemosyne III / Mira II",
+      "reviewer": "Codex III proposed",
+      "decision_after": "ALT01 provisional baseline unchanged",
+      "next_measurement": "actual fixed-load signed V and measured R with synchronized temperature under matched controls"
+    },
+    {
+      "record_id": "ALT01-TEG-MASSAGUER-2020-FIELD",
+      "gate_id": "GAP-03 / ALT-01 adjacent comparator",
+      "publication_id": "10.3390/en13133407",
+      "source_location": "https://zenodo.org/records/3883750",
+      "access_this_iteration": "actual catalogue and primary article; Figure_9_data.xlsx direct download inaccessible",
+      "checksum": {
+        "algorithm": "MD5",
+        "value": "a86c90b17ba482fe4c499963423ba189",
+        "verified": false,
+        "filename": "Figure_9_data.xlsx"
+      },
+      "rights": "catalogue CC BY 4.0",
+      "variables_units": "signed open-circuit face temperature K, July24–31 2017; annual modeled energy separately",
+      "conditions": "9 commercial modules, air-soil gradient, irregular intervals <15min",
+      "missing": "actual field loaded power, raw thermal traces, matched weather/service; distinction from sky TEG",
+      "supported_scope": "open-circuit temperature summaries, not observed electricity export",
+      "owner": "Mnemosyne III",
+      "reviewer": "Codex III proposed",
+      "decision_after": "adjacent evidence-only",
+      "next_measurement": "founder browser download laboratory and outdoor workbook, verify file MD5; do not substitute modeled year for actual data"
+    },
+    {
+      "record_id": "ALT01-TEG-JI-LV-2023",
+      "gate_id": "GAP-03 / ALT-01 sky comparator",
+      "publication_id": "10.1016/j.energy.2023.126734",
+      "source_location": "https://www.sciencedirect.com/science/article/pii/S0360544223001287",
+      "access_this_iteration": "actual indexed primary publisher abstract/method/results snippets; direct open/find inaccessible",
+      "checksum": null,
+      "rights": "unknown",
+      "variables_units": "open-circuit 87mV at 2.5K, 200x200mm radiative plate, 40x40mm module",
+      "conditions": "TiO2/PMMA film, passive sky thermal experiment July15–16 2022; excerpt duration inconsistency 8h vs 19:00–05:00",
+      "missing": "actual loaded trace, DC resistance, duration reconciliation, calibration and raw data",
+      "supported_scope": "temperature and Voc observation only",
+      "owner": "Mnemosyne III",
+      "reviewer": "Mira II proposed",
+      "decision_after": "no claim of output power or energy",
+      "next_measurement": "exact load voltage/current and timestamp trace"
+    }
+  ],
+  "gate_updates": [
+    {
+      "gate_id": "GAP-02 / MAT-MCE1",
+      "record_id": "MAT-MCE1-MCML",
+      "linked_review": "research/codex_iii_001_mat_mce1_compatibility_20261211.md",
+      "reviewer": "Codex III PASS_SCOPED structural and compatibility, 237/1360 exact compound-reference-field-size pairs; not same specimens",
+      "decision_after": "HOLD practical sizing; PROMETHEUS-005 localized phase-front evidence-only"
+    },
+    {
+      "gate_id": "GAP-03 / ALT-01",
+      "record_id": "PYRO-2026-JOULE-102340",
+      "linked_reviews": [
+        "research/argus_iii_010_alt01_baseline_decision_20261211.md",
+        "research/hephaestus_ii_013_alt01_owner_acceptance_20261211.md",
+        "research/hermes_iii_007_alt01_sky_reference_planes_20261211.md"
+      ],
+      "decision_after": "pyroelectric evidence-only HOLD; H006 sole provisional calibration baseline; physical authorization HOLD"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "III007 external source-access assertions",
+      "status": "not reauthenticated this iteration; historical access unsupported where no execution evidence available; prior arithmetic conditional, no new source verification claimed"
+    }
+  ]
+}
