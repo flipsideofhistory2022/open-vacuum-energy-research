@@ -1,0 +1,75 @@
+{
+  "source": {
+    "T_K": 295.15,
+    "applied_compression_V": 0.045,
+    "closed_cathode_pressure_bar": 26.03,
+    "inlet_bar": 1,
+    "warning": "conditional loss product inferred from compressor pressure plateau, not measured reverse generator or independently identified permeability/ASR"
+  },
+  "V": 0.041447975026698745,
+  "b": 0.08569839590506444,
+  "a": 0.2809517543913606,
+  "p1": 0.5613390536713012,
+  "single_optimal_area_normalized": 0.2809517543913606,
+  "two_stage_min_area_lower_bound": 0.31573555318233365,
+  "best": [
+    {
+      "cap": 0.2809517543913606,
+      "ratio": 1,
+      "z": null
+    },
+    {
+      "cap": 0.5619035087827212,
+      "ratio": 2,
+      "z": {
+        "mid": 9.024955381506885,
+        "a": 0.5619035087827211,
+        "eta": 0.424954597767435,
+        "aa": [
+          0.2786791783152549,
+          0.28322433046746626
+        ]
+      }
+    },
+    {
+      "cap": 1.1238070175654424,
+      "ratio": 4,
+      "z": {
+        "mid": 7.844760230865708,
+        "a": 1.1238070175654424,
+        "eta": 0.5945379227607699,
+        "aa": [
+          0.49483293049709814,
+          0.6289740870683443
+        ]
+      }
+    },
+    {
+      "cap": 2.809517543913606,
+      "ratio": 10,
+      "z": {
+        "mid": 6.083768629469121,
+        "a": 1.3165922578678921,
+        "eta": 0.5971200739014829,
+        "aa": [
+          0.45727901382786634,
+          0.8593132440400257
+        ]
+      }
+    }
+  ],
+  "Whkg": 1102.116317591792,
+  "single_Whkg": 618.6609307526758,
+  "best_sampled_two_stage_Whkg": 658.0957770084411,
+  "flow_kg_h_for_100W_single": 0.16163942966034386,
+  "flow_kg_h_for_100W_best_two_stage": 0.1519535658693603,
+  "checks": {
+    "cases": 1000,
+    "stage_energy_ledger_error": 1.1102230246251565e-16,
+    "min_dissipation": 0.0007296537781220315,
+    "max_exergy_excess": 0,
+    "min_two_stage_floor_margin": 0.0000012087392775583794,
+    "pressure_grid_points_per_budget": 999,
+    "status": "PASS"
+  }
+}

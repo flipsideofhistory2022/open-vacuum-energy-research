@@ -1,0 +1,12 @@
+function run(){
+ const R=8.31446261815324,F=96485.33212,T=295.15,p=26.03,low=1,V=R*T/(2*F)*Math.log(p/low),b=(.045-V)/V;
+ const a=Math.sqrt(b/(1+b)),p1=(1-a)*(1-b*(1-a)/a);
+ function stage(mid,cap){const vs=[Math.log(p/mid)/Math.log(p),Math.log(mid)/Math.log(p)],ls=[(p-mid)/(p-1),(mid-1)/(p-1)],mins=vs.map((v,i)=>b/(v+b*ls[i])),opt=vs.map((v,i)=>Math.sqrt(b/(ls[i]*v+b*ls[i]**2)));if(cap<mins[0]+mins[1])return null;function alloc(mu){return vs.map((v,i)=>Math.max(mins[i],Math.sqrt(b/(ls[i]*v+b*ls[i]**2+mu))))}let aa=opt;if(opt.reduce((s,x)=>s+x,0)>cap){let lo=0,hi=1;while(alloc(hi).reduce((s,x)=>s+x,0)>cap)hi*=2;for(let k=0;k<80;k++){let m=(lo+hi)/2;if(alloc(m).reduce((s,x)=>s+x,0)>cap)lo=m;else hi=m}aa=alloc(hi)}return{mid,a:aa.reduce((s,x)=>s+x,0),eta:aa.reduce((s,x,i)=>s+(1-ls[i]*x)*(vs[i]-b*(1-ls[i]*x)/x),0),aa}}
+ const best=[];for(let cap of [a,2*a,4*a,10*a]){let z=null;for(let i=1;i<1000;i++){let x=stage(Math.exp(i/1000*Math.log(p)),cap);if(x&&(!z||x.eta>z.eta))z=x;}best.push({cap,ratio:cap/a,z})}
+ let seed=6712,rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/2**32),err=0,minD=Infinity,maxExcess=0,minFloorMargin=Infinity;
+ for(let i=0;i<1000;i++){const t=.001+.998*rand(),mid=Math.exp(t*Math.log(p)),vs=[1-t,t],ls=[(p-mid)/(p-1),(mid-1)/(p-1)],bb=.001+rand(),floor=vs.map((v,k)=>bb/(v+bb*ls[k]));minFloorMargin=Math.min(minFloorMargin,floor[0]+floor[1]-4*bb/(1+bb));for(let k=0;k<2;k++){let v=vs[k],l=ls[k],x=floor[k]+(1/l-floor[k])*rand(),f=1-l*x,loss=(1-f)*v+bb*f*f/x,P=f*(v-bb*f/x);err=Math.max(err,Math.abs(P+loss-v));minD=Math.min(minD,loss);maxExcess=Math.max(maxExcess,P-v)}}
+ if(err>1e-12||minD<0||maxExcess>1e-12||minFloorMargin< -1e-12)throw Error("checks");
+ const Whkg=R*T*Math.log(p)/.00201588/3600;
+ return{source:{T_K:T,applied_compression_V:.045,closed_cathode_pressure_bar:p,inlet_bar:low,warning:"conditional loss product inferred from compressor pressure plateau, not measured reverse generator or independently identified permeability/ASR"},V,b,a,p1,single_optimal_area_normalized:a,two_stage_min_area_lower_bound:4*b/(1+b),best,Whkg,single_Whkg:p1*Whkg,best_sampled_two_stage_Whkg:best[3].z.eta*Whkg,flow_kg_h_for_100W_single:100/(p1*Whkg),flow_kg_h_for_100W_best_two_stage:100/(best[3].z.eta*Whkg),checks:{cases:1000,stage_energy_ledger_error:err,min_dissipation:minD,max_exergy_excess:maxExcess,min_two_stage_floor_margin:minFloorMargin,pressure_grid_points_per_budget:999,status:"PASS"}};
+}
+process.stdout.write(JSON.stringify(run(),null,2)+"\n");
