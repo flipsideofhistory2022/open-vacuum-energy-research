@@ -1,0 +1,49 @@
+{
+  "cases": [
+    {
+      "id": "GEN1",
+      "capacitors": 60,
+      "voltage_V": 500,
+      "reported_power_W": 0.4,
+      "frequency_Hz": 0.2,
+      "reported_active_W_L": 400,
+      "implied_active_cm3": 1,
+      "reported_energy_per_cycle_J": 2,
+      "energy_per_capacitor_per_cycle_mJ": 33.333333333333336,
+      "power_per_capacitor_mW": 6.666666666666667,
+      "ideal_max_additional_auxiliary_W": 0.4
+    },
+    {
+      "id": "GEN2",
+      "capacitors": 154,
+      "voltage_V": 500,
+      "reported_power_W": 0.9,
+      "frequency_Hz": 0.2,
+      "reported_active_W_L": 350,
+      "implied_active_cm3": 2.5714285714285716,
+      "reported_energy_per_cycle_J": 4.5,
+      "energy_per_capacitor_per_cycle_mJ": 29.22077922077922,
+      "power_per_capacitor_mW": 5.8441558441558445,
+      "ideal_max_additional_auxiliary_W": 0.9
+    },
+    {
+      "id": "GEN3",
+      "capacitors": 255,
+      "voltage_V": 350,
+      "reported_power_W": 1,
+      "frequency_Hz": 0.2,
+      "reported_active_W_L": 233,
+      "implied_active_cm3": 4.291845493562231,
+      "reported_energy_per_cycle_J": 5,
+      "energy_per_capacitor_per_cycle_mJ": 19.607843137254903,
+      "power_per_capacitor_mW": 3.9215686274509802,
+      "ideal_max_additional_auxiliary_W": 1
+    }
+  ],
+  "gen3_active_density_from_reported_volume_W_L": 232.55813953488374,
+  "gen3_to_gen1_active_density_ratio": 0.5825,
+  "gen2_vs_gen1_capacitor_power_ratio": 0.8766233766233766,
+  "gen3_vs_gen2_capacitor_power_ratio": 0.6710239651416122,
+  "prior_HARV2_terminal_W": 0.04666666666666666,
+  "gen3_to_prior_HARV2_reported_power_ratio": 21.42857142857143
+}
