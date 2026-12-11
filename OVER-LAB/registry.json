@@ -190,7 +190,7 @@
       "id": "MAXWELL-008",
       "objective": "Exact receiver measurement partition, conditional discharge and memory/ground reset accounting",
       "local_status": "completed_pass_ECMAScript_isolate",
-      "github_actions_status": "in_progress",
+      "github_actions_status": "success",
       "github_run_id": 48679319450,
       "github_run_commit": "c78fdd997ccd3ed640a857679f19f3a024a7e00e",
       "independent_verification": "pending_Codex_II",
@@ -199,7 +199,17 @@
       "starting_main": "7b3644dc5903972a2c56d5d582b4a3f7e388ee2d",
       "publication_commit": "c60b2d11dd092fc21cb9a4a71150d6258ecebf2a",
       "input_blob": "48a2524169382730800c8d6b4baef84f9b004201",
-      "publication_pr": 1
+      "publication_pr": 1,
+      "github_job_id": 149625654498,
+      "github_workflow_id": 448835337,
+      "github_run_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48679319450",
+      "github_actions_result": "results/MAXWELL-008-actions.json",
+      "github_node": "v22.23.5",
+      "github_artifact_id": 16471236800,
+      "github_artifact_digest": "sha256:128f4c2e50838f2a088c8cdbeaf66f774013fc9ba2e1817a7a2181b953ab905f",
+      "github_artifact_expiry": "2026-12-18T00:11:51Z",
+      "github_output_verification": "PASS: successful eight-test workflow, parsed stdout and downloaded ZIP inspected in container; digest, run ID, commit, source SHA256, status and policy count checked. Local/remote numerical field max difference 2.220446049250313e-16, same case labels and optimal partitions.",
+      "result_publication_commit": "0062be54827a603e37e2129035ed724b21f48f18"
     }
   ]
 }
