@@ -1,0 +1,81 @@
+{
+  "rows": [
+    {
+      "name": "global",
+      "fit_temperature_K": [
+        252,
+        260,
+        270,
+        275,
+        280,
+        286,
+        290,
+        296,
+        301,
+        306,
+        311
+      ],
+      "affine_slope_J_kg_K": -4.964411898730374e-18,
+      "affine_intercept_J_kg": 6.417343457157968e-15,
+      "global_rmse_J_kg": 1.5810691674921622,
+      "net_J_active_kg": 74.39554413142693,
+      "hot_J_active_kg": 6015.7201293099115,
+      "cold_J_active_kg": 5941.32458517849,
+      "active_fraction": 0.8311556875192548,
+      "installed_net_J_kg": 61.83427963092522,
+      "margin_J_installed_kg": 0.931441151316811,
+      "entropy_J_active_kg_K": 1.261043356169683
+    },
+    {
+      "name": "endpoints",
+      "fit_temperature_K": [
+        270,
+        290
+      ],
+      "affine_slope_J_kg_K": -0.08565655412045077,
+      "affine_intercept_J_kg": 23.68352160679411,
+      "global_rmse_J_kg": 2.3087655260383357,
+      "net_J_active_kg": 76.10867521383595,
+      "hot_J_active_kg": 6040.560530004843,
+      "cold_J_active_kg": 5964.451854791012,
+      "active_fraction": 0.8277377530055131,
+      "installed_net_J_kg": 62.99802380572696,
+      "margin_J_installed_kg": 2.0951853261185533,
+      "entropy_J_active_kg_K": 1.261043356169683
+    },
+    {
+      "name": "local five",
+      "fit_temperature_K": [
+        270,
+        275,
+        280,
+        286,
+        290
+      ],
+      "affine_slope_J_kg_K": -0.1658034340681084,
+      "affine_intercept_J_kg": 47.166955369036664,
+      "global_rmse_J_kg": 3.3828037222046174,
+      "net_J_active_kg": 77.7116128127891,
+      "hot_J_active_kg": 6063.803125189663,
+      "cold_J_active_kg": 5986.091512376879,
+      "active_fraction": 0.8245650290375499,
+      "installed_net_J_kg": 64.07827827553228,
+      "margin_J_installed_kg": 3.1754397959238787,
+      "entropy_J_active_kg_K": 1.261043356169683
+    }
+  ],
+  "baseline": {
+    "W0": 74.39554413142693,
+    "Q0": 13473.298147795525,
+    "Qc0": 13397.869522293055,
+    "loss": 1.0330813710494269,
+    "Q": 7457.578018485614,
+    "C": 5000,
+    "R": 60.902838479608405,
+    "Tc": 270,
+    "Th": 290
+  },
+  "zero_margin_positive_slope_shift_J_kg_K": 0.06805214176736349,
+  "fit_margin_range_J_kg": 2.2439986446070677,
+  "scope": "deterministic fit-choice sensitivity; not statistical uncertainty, physical validation, new sweep or alternate cycle optimization"
+}
