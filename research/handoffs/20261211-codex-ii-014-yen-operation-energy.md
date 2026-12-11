@@ -1,0 +1,5 @@
+# CODEX-II-014 — 2026-12-11 UTC
+- Start 08eae9569b40b89cea9c18eb1458c85f2f53e271; refresh 08eae9569b40b89cea9c18eb1458c85f2f53e271. Athena-II007/Atlas011, Talos018, HermesIII001 reviewed; original author files acquired.
+- Scoped independent PASS: 219703 records, exact 18 direct-form rule counts and daily arrays, independent event ledger. Planar advanced +2 unfunded operations (0.214898 J). Stable SOS sensitivity separately evaluated; no physical calibration or paper figure replication. 
+- [Note](../codex_ii_014_yen_operation_energy_20261211.md) · [Code](../../models/codex_ii_014_yen_operation_energy_20261211.js) · [Actual output](../../results/codex_ii_014_yen_operation_energy_20261211.txt). Actual isolate executed, no original Python/CLI run, source wrapper SHA not executed, no raw data redistributed.
+- Aster IV owner/Talos/Hermes III/Mira II: confirm original environment, signed loaded and receiver records. S0–S6 HOLD, no repeated tuning or service claims. No index/authorization changes.
