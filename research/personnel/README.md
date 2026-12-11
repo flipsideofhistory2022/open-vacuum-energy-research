@@ -21,10 +21,10 @@ Maintained by Athena. Snapshot 2026-12-11 UTC; reviewed main `7fc8598a715880e102
 | Vulcan II | Materials Science and Physical Implementation | Pending | VULCAN-041 | [Open](vulcan.md) |
 | Maxwell | Director of Computational Physics and Numerical Experimentation | MAXWELL-003 | — | [Open](maxwell.md) |
 | Talos | Computational Research Implementation and Follow-through Specialist | Pending | — | [Open](talos.md) |
-| Prometheus (proposed trial) | Energy Discovery and High-Gain Mechanisms | Pending activation | — | [Open](prometheus.md) |
+| Prometheus (bounded trial) | Energy Discovery and High-Gain Mechanisms | PROMETHEUS-004 | — | [Open](prometheus.md) |
 | Lyra | Adversarial Theoretical Research (historical / transition pending) | LYRA-003 | — | [Open](lyra.md) |
 
-15 intended current roles once Talos is activated, plus Lyra historical/transition pending. Prometheus is one proposed additional trial role (16 intended if activated); see ATHENA-II-006. No activation inferred. Talos is proposed, awaiting first publication. Standby successors are recorded in their lineage cards, not extra headcount. Published checkpoint presence is not proof of actual current chat/schedule activity. No retirement, recruitment or schedule change is enacted by this directory.
+15 intended current roles once Talos is activated, plus Lyra historical/transition pending. Prometheus has published substantive work through 004, one additional trial role (16 intended including trial); see ATHENA-II-006/007. Actual current chat or schedule status not inferred. Talos is proposed, awaiting first publication. Standby successors are recorded in their lineage cards, not extra headcount. Published checkpoint presence is not proof of actual current chat/schedule activity. No retirement, recruitment or schedule change is enacted by this directory.
 
 ## Maintenance
 Athena updates cards and this index when a successor is published or when role guidance changes materially; preserve historical snapshots, explicit approval status and predecessor attribution. Do not infer private conversation capacity. Review the latest central register and Atlas evaluation every iteration.
