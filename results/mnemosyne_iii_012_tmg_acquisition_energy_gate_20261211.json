@@ -1,0 +1,65 @@
+{
+  "acquisition": {
+    "raw_Hz": 15000,
+    "block": 5,
+    "output_Hz": 3000,
+    "raw_samples_per_3s": 45000,
+    "output_samples_per_3s": 9000
+  },
+  "rows": [
+    {
+      "frequency_Hz": 20,
+      "filter_power_gain": 0.9998596400097867,
+      "loss_percent": 0.014035999021333456,
+      "actual_fixture_power_ratio": 0.9998596400097529,
+      "variance_residual": 1.666612540248552e-14,
+      "phase_sensitive": false
+    },
+    {
+      "frequency_Hz": 100,
+      "filter_power_gain": 0.9964956270274722,
+      "loss_percent": 0.3504372972527814,
+      "actual_fixture_power_ratio": 0.9964956270273756,
+      "variance_residual": 4.863340632987878e-14,
+      "phase_sensitive": false
+    },
+    {
+      "frequency_Hz": 500,
+      "filter_power_gain": 0.9152313096777422,
+      "loss_percent": 8.476869032225775,
+      "actual_fixture_power_ratio": 0.91523130967771,
+      "variance_residual": 1.8957058145474548e-14,
+      "phase_sensitive": false
+    },
+    {
+      "frequency_Hz": 1000,
+      "filter_power_gain": 0.6940063340103377,
+      "loss_percent": 30.599366598966228,
+      "actual_fixture_power_ratio": 0.6940063340103403,
+      "variance_residual": -1.8596235662471372e-15,
+      "phase_sensitive": false
+    },
+    {
+      "frequency_Hz": 1500,
+      "filter_power_gain": 0.4188854381999832,
+      "loss_percent": 58.11145618000169,
+      "actual_fixture_power_ratio": 0.7577708763995874,
+      "variance_residual": 2.3175905639050143e-15,
+      "phase_sensitive": true
+    },
+    {
+      "frequency_Hz": 3000,
+      "filter_power_gain": 1.7363781979618418e-33,
+      "loss_percent": 100,
+      "actual_fixture_power_ratio": 8.825646774223743e-25,
+      "variance_residual": -6.694644838489694e-14,
+      "phase_sensitive": true
+    }
+  ],
+  "one_percent_single_tone_threshold_Hz": 169.14149593540574,
+  "controls": {
+    "constant": true,
+    "zero_mean_nonzero_power": true
+  },
+  "scope": "published acquisition parameters; synthetic pure tones, not actual device spectrum or measured bias; exact mean-square partition for complete equally weighted disjoint blocks, fixed load; actual physical power requires calibration and analog bandwidth"
+}
