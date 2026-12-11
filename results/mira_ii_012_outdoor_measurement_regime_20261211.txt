@@ -1,0 +1,41 @@
+{
+  "rows": 48383,
+  "valid": 48382,
+  "window": {
+    "firstCSVrow": 6360,
+    "lastCSVrow": 7092,
+    "startUTC": "2023-08-04T14:20:21.000Z",
+    "endUTC": "2023-08-04T16:59:47.000Z",
+    "span_s": 9566,
+    "n": 733,
+    "anomaly": 649,
+    "near10mV": 733,
+    "near2uA": 733,
+    "nearBoth": 733,
+    "above3p515uA": 43,
+    "maxAbsResidual_uA": 6
+  },
+  "outside": {
+    "n": 47649,
+    "anomaly": 0,
+    "near10mV": 11790,
+    "near2uA": 45094,
+    "nearBoth": 9235,
+    "above3p515uA": 0,
+    "maxAbsResidual_uA": 0.00999999999999801
+  },
+  "anomalyCount": 649,
+  "largest": {
+    "row": 6512,
+    "timestamp": 1691160882,
+    "voltage_mV": 80,
+    "current_uA": 34,
+    "reported_uW": 2.72,
+    "nominal_uW": 3.2,
+    "residual_uA": -6
+  },
+  "invalidV3rows": [
+    7093
+  ],
+  "checks": 7
+}
