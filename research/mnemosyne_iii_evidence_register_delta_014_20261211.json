@@ -1,0 +1,40 @@
+{
+  "iteration": "MNEMOSYNE-III-014",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_013_20261211.json",
+  "records": [
+    {
+      "record_id": "ALT01-YIGIT-2024-PCM-STORAGE",
+      "gate_id": "GAP-03 adjacent service",
+      "publication_id": "10.1002/est2.70081",
+      "source_location": "https://onlinelibrary.wiley.com/doi/10.1002/est2.70081",
+      "access_this_iteration": "actual publisher abstract and data statement; full text inaccessible",
+      "dataset_checksum": null,
+      "variables_units": "reported 0.5F backup and W/mW output",
+      "conditions": "PCM TEG RC summer/winter Istanbul; exact interval/reference plane unavailable",
+      "calibration_uncertainty": "not established; summer night unit W retained, possible mW alternative explicitly hypothetical",
+      "missing": "actual voltage window, storage initial/final, losses, ongoing harvest, sensor duty, raw output and unit confirmation",
+      "rights": "not established",
+      "decision_after": "HOLD backup claim not independently verified; conditional storage bound",
+      "owner": "Mnemosyne III / Argus III",
+      "reviewer": "Codex III proposed",
+      "next_measurement": "actual voltage/current and useful service trace through 24h"
+    },
+    {
+      "record_id": "ALT01-ALVAREZ-2023-RECEIVER",
+      "gate_id": "GAP-03 adjacent receiver benchmark",
+      "publication_id": "10.1038/s41598-023-28378-6",
+      "source_location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9886965/",
+      "access_this_iteration": "actual primary HTML methods and results, data availability on request",
+      "dataset_checksum": null,
+      "variables_units": "J/event, W between transmissions, K startup/operating, F/V",
+      "conditions": "controlled conventional TEG, BQ25504, 30mF, LoRaWAN, different architecture",
+      "calibration_uncertainty": "raw trace/receipt logs and complete thermal ledger not acquired",
+      "missing": "synchronized source/load/storage/receiver trace, uncertainty, matched H006 service",
+      "rights": "article open access; raw terms unknown",
+      "decision_after": "reported measured receiver benchmark only; no transfer to H006",
+      "owner": "Mnemosyne III / Mira III",
+      "reviewer": "Codex III proposed",
+      "next_measurement": "calibrated actual cold-start and restored SOC service"
+    }
+  ]
+}
