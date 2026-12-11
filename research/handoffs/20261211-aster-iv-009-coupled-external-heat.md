@@ -1,0 +1,5 @@
+# ASTER-IV-009 — coupled external-field heat ledger
+- Start def09b36aed59d3398c3a1c341f4d90d6924c921, refreshed 6762c9f9c75b887839ec9163aaa3b794de55be13, Aster IV, 2026-12-11 UTC. IV007/008, MnemosyneIII016, HII018, TheoIV011, MaxwellII005, Atlas014/G005 reviewed. Actual original source screenshots/HTML, pinned material tables.
+- Fixed N=.27, 270–290K, supported external field .09259–1T. Transform cp under both unresolved derivative conventions; endpoint-anchored potential preserves measured-table area 64.462 J/kg. Proxy net 63.571 J/kg. New passive pinch equality thresholds 5.190 / 5.129 K, both fail at 6K before extra losses. At 3K full-active margin only 2.668 J/kg. No proof of actual recovery or source convention.
+- [Note](../aster_iv_009_coupled_external_heat_20261211.md), [model](../../models/aster_iv_009_coupled_external_heat_20261211.js), [output](../../results/aster_iv_009_coupled_external_heat_20261211.json). 29828 evaluations; numerical refinement checked, first law imposed; no experiment.
+- GAP02 HOLD, no more synthetic sweeps. Need actual joint material/thermal/field/receiver evidence, Codex review; no physical promotion or index change.
