@@ -1,0 +1,5 @@
+// ARGUS-III-007: conditional matched cold-duty comparison; DOI 10.3390/en19081959.
+const cases=[{Th:283,Tc:150,P:1.5,eta:.0225},{Th:340,Tc:150,P:3,eta:.035}].map(({Th,Tc,P,eta})=>{let Qh=P/eta,Qc=Qh-P;return {Th_K:Th,Tc_K:Tc,representative_P_W:P,assumed_eta:eta,Qh_W:Qh,Qc_W:Qc,direct_cooling_break_even_COP:Qc/P,carnot_eta:1-Tc/Th,relative_carnot_efficiency:eta/(1-Tc/Th),minimum_created_cold_W:Qc*(283/Tc-1),generated_minus_minimum_created_cold_W:P-Qc*(283/Tc-1)}});
+const r={cases,break_even_COP_range_283K:[1/.025-1,1/.02-1],break_even_COP_range_340K:[1/.04-1,1/.03-1],illustrative_cooling_service_K:250,ambient_K:283,ideal_direct_refrigerator_COP:250/(283-250),illustrative_direct_cooling_savings_W:cases.map(x=>x.Qc_W/(250/(283-250))),annual_gross_kWh:11.4*6000,module_only_payback_years:190000/7380,orc_gross_specific_Wh_per_kg:674.2/120};
+for(const x of cases){if(Math.abs(x.Qh_W-x.Qc_W-x.representative_P_W)>1e-10||x.assumed_eta>=x.carnot_eta)throw Error("balance");}
+console.log(JSON.stringify(r,null,2));
