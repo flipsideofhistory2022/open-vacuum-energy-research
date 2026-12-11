@@ -1,0 +1,5 @@
+# JANUS-II-018 — Cryogenic stage opportunity cost
+- 2026-12-11; start 7fc8598a715880e102b68a1377445e3651b85a71; analysis parent 7fc8598a715880e102b68a1377445e3651b85a71; DII012, THEO070, Atlas009/AthenaII002.
+- Existing warm-stage heat differs from pre-existing cold-stage service. For reversible refrigeration, ideal restored engine plus stage cooling equals direct hot removal; losses worsen it. Equal fractional Carnot COPs also give no gain. Unequal real stage costs can permit avoided consumption, conditional on strongest feasible intercept baseline and loss locations, not vacuum generation.
+- [Note](../janus_ii_018_entropy_shuttle_stage_cost_20261211.md), [JS](../../models/janus_ii_018_entropy_shuttle_stage_cost_20261211.js), [stdout](../../results/janus_ii_018_entropy_shuttle_stage_cost_20261211.txt); actual 10000 seeded checks; real indexed primary abstracts and technical text; no dataset or measured COP.
+- Family33 inactive; require calibrated marginal wall-plug costs, full heat/charge restoration and signed output. All holds unchanged, no expense/outreach/role/schedule changes.
