@@ -1,0 +1,99 @@
+{
+  "source_scope": "actual workbook cached cells B:F rows 1–7,9–10; indexed paper supplies rounded background endpoint voltages only; no raw time-series electrical integration",
+  "conductance_W_K": 1.5700000000000003,
+  "rows": [
+    {
+      "hot_label_C": 30,
+      "core_bracket_delta_K": 0.46000000000000085,
+      "bg_bracket_delta_K": 0.34666666666666757,
+      "core_heat_proxy_W": 0.7222000000000015,
+      "bg_heat_proxy_W": 0.5442666666666682,
+      "heat_ratio": 1.326923076923076,
+      "core_voltage_mV": 10.699999999999998,
+      "core_power_uW": 38.16333333333332,
+      "core_eff_percent": 0.005284316440505849,
+      "check_heat_core_W": 1.1102230246251565e-16,
+      "check_heat_bg_W": 1.1102230246251565e-16,
+      "check_power_uW": 0
+    },
+    {
+      "hot_label_C": 35,
+      "core_bracket_delta_K": 0.5833333333333357,
+      "bg_bracket_delta_K": 0.46333333333333826,
+      "core_heat_proxy_W": 0.9158333333333372,
+      "bg_heat_proxy_W": 0.7274333333333411,
+      "heat_ratio": 1.2589928057553874,
+      "core_voltage_mV": 12.866666666666667,
+      "core_power_uW": 55.183703703703706,
+      "core_eff_percent": 0.006025518147811116,
+      "check_heat_core_W": -1.1102230246251565e-16,
+      "check_heat_bg_W": 1.1102230246251565e-16,
+      "check_power_uW": 0
+    },
+    {
+      "hot_label_C": 40,
+      "core_bracket_delta_K": 0.6966666666666725,
+      "bg_bracket_delta_K": 0.5933333333333337,
+      "core_heat_proxy_W": 1.093766666666676,
+      "bg_heat_proxy_W": 0.9315333333333341,
+      "heat_ratio": 1.1741573033707957,
+      "core_voltage_mV": 14.766666666666666,
+      "core_power_uW": 72.6848148148148,
+      "core_eff_percent": 0.006645367520325557,
+      "check_heat_core_W": 2.220446049250313e-16,
+      "check_heat_bg_W": 1.1102230246251565e-16,
+      "check_power_uW": 0
+    },
+    {
+      "hot_label_C": 45,
+      "core_bracket_delta_K": 0.8166666666666629,
+      "bg_bracket_delta_K": 0.7199999999999989,
+      "core_heat_proxy_W": 1.282166666666661,
+      "bg_heat_proxy_W": 1.1303999999999985,
+      "heat_ratio": 1.1342592592592557,
+      "core_voltage_mV": 16.7,
+      "core_power_uW": 92.96333333333332,
+      "core_eff_percent": 0.007250487456128981,
+      "check_heat_core_W": 2.220446049250313e-16,
+      "check_heat_bg_W": 2.220446049250313e-16,
+      "check_power_uW": 0
+    },
+    {
+      "hot_label_C": 50,
+      "core_bracket_delta_K": 0.93333333333333,
+      "bg_bracket_delta_K": 0.8466666666666711,
+      "core_heat_proxy_W": 1.4653333333333285,
+      "bg_heat_proxy_W": 1.329266666666674,
+      "heat_ratio": 1.1023622047243997,
+      "core_voltage_mV": 18.366666666666667,
+      "core_power_uW": 112.44481481481482,
+      "core_eff_percent": 0.007673667980992847,
+      "check_heat_core_W": 2.220446049250313e-16,
+      "check_heat_bg_W": 2.220446049250313e-16,
+      "check_power_uW": 0
+    }
+  ],
+  "endpoint_comparison": [
+    {
+      "hot_label_C": 30,
+      "bg_voltage_mV_indexed_rounded": 7.37,
+      "bg_power_uW": 18.105633333333333,
+      "core_to_background_power_ratio": 2.107815431293022,
+      "core_to_background_heat_ratio": 1.326923076923076,
+      "relative_efficiency_gain_percent": 58.84985859019889
+    },
+    {
+      "hot_label_C": 50,
+      "bg_voltage_mV_indexed_rounded": 14.5,
+      "bg_power_uW": 70.08333333333333,
+      "core_to_background_power_ratio": 1.6044444444444446,
+      "core_to_background_heat_ratio": 1.1023622047243997,
+      "relative_efficiency_gain_percent": 45.546031746033044
+    }
+  ],
+  "checks": {
+    "formula_cells": 15,
+    "pass": true
+  },
+  "scope": "heat inferred from copper bracket; P from mean voltage squared; same reservoir labels, not matched heat input or net whole-system performance"
+}
