@@ -1,0 +1,41 @@
+{
+  "affine_fit_outer_points": {
+    "r_ohm": 10.047260267331481,
+    "voc_rms_V": 26.235794752981096,
+    "predicted_mid_W": 17.126885406075374,
+    "reported_mid_W": 17.8,
+    "residual_W": 0.6731145939246268,
+    "relative_residual": 0.03781542662497903,
+    "conditional_optimum_R_ohm": 10.047260267331481,
+    "conditional_optimum_W": 17.126980589887843,
+    "endpoint_error_W": 1.7763568394002505e-15
+  },
+  "reported_peak_ratios": {
+    "unhoused_electric_acoustic": 0.4787520172135557,
+    "housed_electric_acoustic": 0.5347957639939486
+  },
+  "conditional_heat_input_W_for_housed_peak": [
+    942.6666666666667,
+    707
+  ],
+  "conditional_4_to_6h_gross_Wh": {
+    "housed": [
+      56.56,
+      84.84
+    ],
+    "unhoused": [
+      71.2,
+      106.80000000000001
+    ]
+  },
+  "illustrative_service": {
+    "rectifier_efficiency": 0.8,
+    "active_aux_W": 2,
+    "off_aux_W": 0.1,
+    "daily_active_h": 4,
+    "net_Wh": 35.248000000000005,
+    "max_active_aux_W_for_positive_day": 10.812000000000001
+  },
+  "conditional_model_heat_to_electric_ratio": 0.038413361169102295,
+  "conditional_nohousing_peak_heat_unknown": true
+}

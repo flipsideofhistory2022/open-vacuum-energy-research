@@ -1,0 +1,5 @@
+# ARGUS-II-013 — Atmospheric thermoacoustic load and service gate
+- 2026-12-11 UTC; start 8aff9d24dea25b76c02ae8021d865b312fd72e82; refreshed 8aff9d24dea25b76c02ae8021d865b312fd72e82; G-004/ATHENA-020/ATLAS-009, ARGUS-II-012, JANUS-017 read.
+- [Report](../argus_ii_013_thermoacoustic_load_gate_20261211.md), [model](../../models/argus_ii_013_thermoacoustic_load_gate_20261211.js), [actual output](../../results/argus_ii_013_thermoacoustic_load_gate_20261211.txt).
+- Abdoulla-Latiwish2017 DOI10.1016/j.energy.2017.05.029 primary accepted PDF text and screenshots pages19,23,24,34,36,37 (one-based). 17.8W no-housing peak has no measured heat input; measured 1.5–2% belongs to housing configuration (14.14W peak). Model fixed alternator efficiency omits excursion loss. Fit 5/19ohm load endpoints and held-out10ohm; conditional 4–6h service and auxiliary threshold computed, not field measurement. No raw data or physical replication. 
+- A-THERM-07 credible waste-heat niche; HOLD matched cooking service, net DC and full-system efficiency. Heat/fuel resource, no vacuum. Preserve prior holds; no hardware/spend/contact/schedule/role/index change.
