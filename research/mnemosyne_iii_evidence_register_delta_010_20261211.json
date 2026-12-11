@@ -1,0 +1,33 @@
+{
+  "iteration": "MNEMOSYNE-III-010",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_009_20261211.json",
+  "records": [
+    {
+      "record_id": "ALT01-TAN-2025-SUMMARY-WORKBOOK",
+      "gate_id": "GAP-03 / SKY-4 adjacent",
+      "publication_id": "10.1073/pnas.2424421122",
+      "source_location": "https://github.com/tanhaohan/Experimental-data/blob/65d21211a4dfa730cb3bb44bbcbdbb6daa89ea0e/finaldata.xlsx",
+      "dataset_version": "65d21211a4dfa730cb3bb44bbcbdbb6daa89ea0e",
+      "access_this_iteration": "actual base64 original workbook acquired twice, 17100 bytes, 13 ZIP entries CRC32/size checked, 89 populated rows; selected cached formulas inspected; indexed primary excerpts only",
+      "checksum": {
+        "algorithm": "Git blob SHA-1",
+        "value": "16c376fc69774c3d4e6d4b23db41a886a7eda318",
+        "verified": false,
+        "scope": "connector-reported blob; structural CRC checks independently executed, not cryptographic hash"
+      },
+      "variables_units": "bracket temperatures C; inferred Q W; V mV; P µW; fixed 3/7/10 ohm labels",
+      "conditions": "hot labels 30–50 C, cold label10; distinct core and background arrangements; source boundary not sky",
+      "calibration_uncertainty": "not established, no synchronized raw load traces",
+      "missing": "exact CSV condition mapping, raw loaded V/I/time and instrument integration, bracket thermal conductivity/geometry uncertainty, whole-system heat and aux, matched service",
+      "rights": "unverified; no workbook redistribution",
+      "linked_reviews": [
+        "research/hermes_iii_008_teg_channel_alignment_20261211.md",
+        "research/handoffs/20261211-mira-iii-002-sky-paired-energy-qualification.md"
+      ],
+      "owner": "Mnemosyne III / Argus III",
+      "reviewer": "Codex III proposed",
+      "decision_after": "adjacent empirical aggregate available; no full-system ledger or H006 authorization",
+      "next_measurement": "original synchronized loaded trace and full source/sink ledger"
+    }
+  ]
+}
