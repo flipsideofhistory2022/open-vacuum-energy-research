@@ -1,0 +1,17 @@
+{
+  "generated_Wh": 11176.81,
+  "reported_demand_Wh": 6333.33,
+  "measured_load_extrapolated_Wh": 6386.09,
+  "difference_Wh": 52.76000000000022,
+  "reference_margin_Wh": 4790.719999999999,
+  "minimum_aggregate_delivery_fraction": 0.5713696484059405,
+  "nominal_bank_Wh": 5280,
+  "bank_hours_at_measured_load": 11.988556378002816,
+  "nominal_hydraulic_W": 2648.7,
+  "nominal_efficiency": 0.6040699210933665,
+  "literal_printed_pv_formula_Ah": 2096.4782788115244,
+  "corrected_pv_Ah": 2588.244788656203,
+  "matched_measured_load_pv_Ah": 1478.853115320202,
+  "matched_pv_branches_220Ah": 7,
+  "reported_turbine_bank_fraction_of_matched_pv_design": 0.148763929102158
+}
