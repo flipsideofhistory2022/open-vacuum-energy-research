@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "year": 2018,
+      "bulk_loss_Jkg": 9.7,
+      "particle_loss_Jkg": 1.9,
+      "bulk_width_K": 5.5,
+      "particle_width_K": 1.3,
+      "bulk_net_RC_Jkg": null,
+      "particle_net_RC_Jkg": 117.1,
+      "loss_reduction_Jkg": 7.799999999999999,
+      "loss_reduction_percent": 80.41237113402062,
+      "particle_loss_fraction": 0.1958762886597938
+    },
+    {
+      "year": 2025,
+      "bulk_loss_Jkg": 21.8,
+      "particle_loss_Jkg": 16.8,
+      "bulk_width_K": null,
+      "particle_width_K": null,
+      "bulk_net_RC_Jkg": 57.7,
+      "particle_net_RC_Jkg": 104,
+      "loss_reduction_Jkg": 5,
+      "loss_reduction_percent": 22.935779816513758,
+      "particle_loss_fraction": 0.7706422018348624
+    }
+  ],
+  "breakdown": {
+    "net_RC_gain_Jkg": 46.3,
+    "net_RC_gain_percent": 80.24263431542461,
+    "conditional_gross_RC_bulk_Jkg": 79.5,
+    "conditional_gross_RC_particles_Jkg": 120.8,
+    "conditional_gross_RC_gain_Jkg": 41.3,
+    "conditional_hysteresis_share_percent": 10.799136069114471,
+    "conditional_gross_share_percent": 89.20086393088553
+  },
+  "decision": "For a hypothetical generator at equal mass and cycle rate, if the reported refrigeration-loop loss difference transferred without double counting, allowable lost gross work plus additional auxiliary work is <7.8 J/kg per cycle (2018) or <5.0 J/kg (2025). Not established for actual generator.",
+  "scope": "indexed publisher abstracts; conditional RC definition and transfer, not measured electricity, same-cycle performance, or efficiency"
+}
