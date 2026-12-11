@@ -1,0 +1,534 @@
+{
+  "rows": {
+    "labels": 945,
+    "coverage": 945,
+    "qc": 955
+  },
+  "types": {
+    "type1": 13,
+    "type2": 3,
+    "type3": 5,
+    "type4": 2
+  },
+  "tests": [
+    {
+      "date": "2023-06-14",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2023-06-15",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2023-06-22",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2023-07-13",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": true,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2023-07-17",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2023-07-18",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2023-10-11",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2023-10-12",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-02-13",
+      "type": 4,
+      "flow_period": "day",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 55.9,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        0,
+        0
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        585,
+        320
+      ]
+    },
+    {
+      "date": "2024-02-28",
+      "type": 2,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-02-29",
+      "type": 2,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-03-05",
+      "type": 2,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 97.2,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        86.00000000000001,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        40,
+        0
+      ]
+    },
+    {
+      "date": "2024-03-06",
+      "type": 3,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-03-13",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-03-14",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 71.9,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        0
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        405
+      ]
+    },
+    {
+      "date": "2024-03-19",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 83.7,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        18.500000000000014,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        235,
+        0
+      ]
+    },
+    {
+      "date": "2024-03-21",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 68.1,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        0
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        460
+      ]
+    },
+    {
+      "date": "2024-04-03",
+      "type": 1,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-04-04",
+      "type": 3,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-04-10",
+      "type": 3,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-04-15",
+      "type": 3,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-04-16",
+      "type": 3,
+      "flow_period": "day+night",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 100,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        100,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2024-10-01",
+      "type": 4,
+      "flow_period": "none",
+      "hasBoth": true,
+      "unreliable": false,
+      "minimum_group_coverage_pct": 28.8,
+      "nominal_group_overlap_lower_pct_from_rounded_marginals": [
+        0,
+        100
+      ],
+      "validity_checked": [
+        "True",
+        "True"
+      ],
+      "max_gap_min": [
+        1025,
+        0
+      ]
+    }
+  ],
+  "drift_candidates": 16,
+  "screen_pass_count": 12,
+  "screen_dates": [
+    "2023-06-14",
+    "2023-06-15",
+    "2023-06-22",
+    "2023-07-17",
+    "2023-07-18",
+    "2023-10-11",
+    "2023-10-12",
+    "2024-02-28",
+    "2024-02-29",
+    "2024-03-05",
+    "2024-03-13",
+    "2024-04-03"
+  ],
+  "screen_validity_both_count": 12,
+  "screen_validity_both_dates": [
+    "2023-06-14",
+    "2023-06-15",
+    "2023-06-22",
+    "2023-07-17",
+    "2023-07-18",
+    "2023-10-11",
+    "2023-10-12",
+    "2024-02-28",
+    "2024-02-29",
+    "2024-03-05",
+    "2024-03-13",
+    "2024-04-03"
+  ],
+  "missing_keys": [],
+  "extra_cov": [],
+  "extra_qc": [
+    "2019-07-13|RCE",
+    "2022-09-01|RCE",
+    "2022-09-05|RCE",
+    "2022-09-06|RCE",
+    "2022-09-07|RCE",
+    "2022-09-08|RCE",
+    "2022-09-09|RCE",
+    "2022-09-10|RCE",
+    "2022-09-11|RCE",
+    "2022-09-12|RCE"
+  ],
+  "screening_definition": "type1 or2; both local dates present; no unreliable diary flag on either; each of five group-level usable coverage >=95% on both dates; not joint cell or night coverage; rounded percent input",
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
