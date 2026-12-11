@@ -1,0 +1,29 @@
+{
+  "iteration": "MNEMOSYNE-III-018",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_017_20261211.json",
+  "records": [
+    {
+      "record_id": "GAP06-SANJIVY-2023-SWAC-SERVICE",
+      "gate_id": "GAP-06 reserve",
+      "publication_id": "10.1016/j.egyr.2022.11.201",
+      "source_location": "https://www.academia.edu/120246970/Energy_Performance_Assessment_of_Sea_Water_Air_Conditioning_Swac_as_a_Solution_Toward_Net_Zero_Carbon_Emissions_a_Case_Study_in_French_Polynesia",
+      "access_this_iteration": "actual primary article text on HTML mirror, indexed publisher excerpt; publisher direct open blocked; no raw data",
+      "dataset_checksum": null,
+      "variables_units": "cooling kWh thermal/day, primary and secondary pump kWh electric/day, COP, flow and temperature",
+      "conditions": "commercial Tetiaroa SWAC; approximate sequence C Dec2018-Apr2019; separate short July2021 campaign",
+      "calibration_uncertainty": "source Table2 flow ±3/5%, electricity ±1%; no raw covariance or propagated bound",
+      "rights": "article CC BY4.0; authors explicitly lack permission to share underlying data",
+      "missing": "raw joint flow/thermal/pump/service, actual matched comparator, co-located warm stream, marginal pump and environmental limits",
+      "supported_scope": "published cooling service and pump-plane aggregate, conditional avoided-electricity arithmetic",
+      "not_supported": "measured comparator savings, whole-building ledger, OTEC output, vacuum extraction",
+      "linked_reviews": [
+        "research/prometheus_006_resource_scale_20261211.md",
+        "research/janus_iii_005_ocean_cooling_priority_20261211.md"
+      ],
+      "owner": "Prometheus / Mnemosyne III evidence",
+      "reviewer": "Janus III / Codex III proposed",
+      "decision_after": "reserve; direct cooling is material comparator; no new promoted candidate",
+      "next_measurement": "public actual paired residual resource and service records; restricted dataset not retried"
+    }
+  ]
+}
