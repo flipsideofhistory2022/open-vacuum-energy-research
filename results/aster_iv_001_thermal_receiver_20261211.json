@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "cases": 65,
+  "maxEnergy": 5.551115123125783e-17,
+  "maxLedger": 1.997263032044172e-15,
+  "maxPop": 1.1102230246251565e-16,
+  "examples": [
+    {
+      "q": 0.5,
+      "lambda": 0.001,
+      "M": 1,
+      "b_initial": 0.3333333333333333,
+      "b_final": 0.33349999999999996,
+      "energy_gain_E": 0.0001666666666666483,
+      "free_energy_gain_E": 9.016092887849359e-8,
+      "ergotropy_E": 0,
+      "field_free_energy_change_E": -4.805249371956223e-7,
+      "mutual_information_nats": 2.705797118320669e-7,
+      "ledger_residual_E": 1.081590134634409e-16
+    },
+    {
+      "q": 0.5,
+      "lambda": 0.001,
+      "M": 8,
+      "b_initial": 0.3333333333333333,
+      "b_final": 0.33366536458333335,
+      "energy_gain_E": 0.0003320312500000311,
+      "free_energy_gain_E": 3.578021335699441e-7,
+      "ergotropy_E": 0,
+      "field_free_energy_change_E": -0.000003664823747375227,
+      "mutual_information_nats": 0.00000229225270773021,
+      "ledger_residual_E": 1.0138942026986612e-16
+    },
+    {
+      "q": 0.5,
+      "lambda": 1,
+      "M": 1,
+      "b_initial": 0.3333333333333333,
+      "b_final": 0.5,
+      "energy_gain_E": 0.16666666666666669,
+      "free_energy_gain_E": 0.08496250072115617,
+      "ergotropy_E": 0,
+      "field_free_energy_change_E": -0.39624062518028913,
+      "mutual_information_nats": 0.21576155433883576,
+      "ledger_residual_E": 0
+    },
+    {
+      "q": 0.5,
+      "lambda": 1,
+      "M": 8,
+      "b_initial": 0.3333333333333333,
+      "b_final": 0.6653645833333333,
+      "energy_gain_E": 0.33203124999999994,
+      "free_energy_gain_E": 0.3307346665389987,
+      "ergotropy_E": 0.3307291666666665,
+      "field_free_energy_change_E": -0.7893856204763572,
+      "mutual_information_nats": 0.31791261558280925,
+      "ledger_residual_E": -1.6653345369377348e-16
+    }
+  ],
+  "noCorrelation": {
+    "q": 0.5,
+    "lambda": 0,
+    "M": 8,
+    "b_initial": 0.3333333333333333,
+    "b_final": 0.3333333333333333,
+    "energy_gain_E": 0,
+    "free_energy_gain_E": 0,
+    "ergotropy_E": 0,
+    "field_free_energy_change_E": 9.259904737589997e-17,
+    "mutual_information_nats": 6.1678115775900616e-18,
+    "ledger_residual_E": 1.0149731855202668e-16
+  }
+}
