@@ -2,7 +2,7 @@ name: OVER-LAB benchmark
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/over-lab.yml', 'OVER-LAB/models/benchmark003.py']
+    paths: ['.github/workflows/over-lab.yml', 'OVER-LAB/models/**', 'OVER-LAB/config/**', 'results/talos_008_temporal_receiver_20261210.json']
   workflow_dispatch:
 permissions:
   contents: read
@@ -64,6 +64,12 @@ jobs:
           node --version
           sha256sum OVER-LAB/models/benchmark008.js >> lab-output/source-sha256.txt
           node OVER-LAB/models/benchmark008.js | tee lab-output/MAXWELL-008.json
+      - name: Registered MAXWELL-009 manifest and negative controls
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          node OVER-LAB/models/manifest009.js lab-output
       - name: Preserve outputs
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
