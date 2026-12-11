@@ -1,0 +1,4 @@
+# JANUS-III-006 — Residual cascade bound
+- Janus III, 2026-12-11 UTC; start 84c62763548a54e4237a72f562d034e943aebf0f; refresh 84c62763548a54e4237a72f562d034e943aebf0f. Atlas014, Prometheus007, DaedalusIII001, JanusIII005 reviewed.
+- Series cooling-first residual B(d)=cp*(sqrt(Th)-sqrt(Tc+d))²; incremental generator benefit eta B(d)-extra pump. 5K scenario 126.90258569647969 W; cutoff 13.572638989496056 K under assumed eta .2 and warm head. Conditional, no site data.
+- [Note](../janus_iii_006_ocean_cascade_bound_20261211.md), [code](../../models/janus_iii_006_ocean_cascade_bound_20261211.js), [actual output](../../results/janus_iii_006_ocean_cascade_bound_20261211.json). 604 assertions passed; no CLI/Actions. JC-006 reserve; Prometheus owner, independent review pending. No empirical hold release or index changes.
