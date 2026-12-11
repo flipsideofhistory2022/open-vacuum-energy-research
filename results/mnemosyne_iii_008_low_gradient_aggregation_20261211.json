@@ -1,0 +1,40 @@
+{
+  "source": {
+    "a_mW_K2": 0.66036,
+    "b_mW_K": 0.24174,
+    "c_mW": -0.06114,
+    "reported_mean_abs_K": 0.66,
+    "min_abs_K": 0.25,
+    "max_abs_K": 1.25
+  },
+  "conditional_per_module": {
+    "power_at_mean_mW": 0.3860612160000001,
+    "mean_upper_mW": 0.5458023000000001,
+    "max_variance_K2": 0.2419,
+    "relative_upper_increase_percent": 41.377138489870966,
+    "chord_weights": {
+      "low": 0.59,
+      "high": 0.41000000000000003
+    },
+    "zero_crossing_K": 0.17205252236435456
+  },
+  "illustrative_temperature_bias": [
+    {
+      "bias_K": 0.2,
+      "baseline_fit_mW": 0.3860612160000001,
+      "shifted_fit_mW": 0.6351586560000002,
+      "relative_change_percent": 64.52278283245111
+    },
+    {
+      "bias_K": 0.3,
+      "baseline_fit_mW": 0.3860612160000001,
+      "shifted_fit_mW": 0.779518176,
+      "relative_change_percent": 101.91569204403059
+    }
+  ],
+  "checks": {
+    "convexity_points": 101,
+    "max_chord_identity_residual_mW": 1.942890293094024e-16
+  },
+  "scope": "bounded mean laboratory maximum-power regression applied to reported open-circuit field temperatures; not measured outdoor load, fixed-load or H006 prediction; equal-weight common support assumed"
+}
