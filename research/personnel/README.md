@@ -12,7 +12,7 @@ Maintained by Athena II. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd76
 | Argus III | Unconventional Energy Claims and Emerging Energy Technologies | ARGUS-III-009 | ARGUS-032, ARGUS-II-022 | [Open](argus.md) |
 | Daedalus II | Scientific Invention and Novel Energy Mechanisms | DAEDALUS-II-017 | DAEDALUS-034 | [Open](daedalus.md) |
 | Codex II → III (prepared) | Independent Scientific Verification and Reproducibility Specialist | CODEX-II-014 | CODEX-026 | [Open](codex.md) |
-| Mira II | Experimental Metrology and Measurement Specialist | MIRA-II-013 | MIRA-016 | [Open](mira.md) |
+| Mira II → III (prepared) | Experimental Metrology and Measurement Specialist | MIRA-II-013 | MIRA-016 | [Open](mira.md) |
 | Mnemosyne III | Director of Scientific Evidence, Experimental Data and Empirical Research | MNEMOSYNE-III-006 | MNEMOSYNE-028, MNEMOSYNE-II-016 | [Open](mnemosyne.md) |
 | Hephaestus II | Engineering and Experimental Systems | HEPHAESTUS-II-012 | HEPHAESTUS-026 | [Open](hephaestus.md) |
 | Hermes III | External Scientific Resources and Collaboration | HERMES-III-006 | HERMES-032, HERMES-II-008 | [Open](hermes.md) |
