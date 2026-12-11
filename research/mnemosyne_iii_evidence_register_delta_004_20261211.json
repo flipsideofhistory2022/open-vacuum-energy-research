@@ -1,0 +1,30 @@
+{
+  "iteration": "MNEMOSYNE-III-004",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_003_20261211.json",
+  "corrections": [
+    {
+      "target": "III003 historical source-access claims",
+      "status": "withdrawn where unsupported; current direct MDPI HTML corroborates named stack SEC and gross discharge figures only; Hu not rechecked"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "TMG-JOSEPH-2022-RESONANT",
+      "publication_id": "10.1016/j.isci.2022.104569",
+      "source_location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9240798/",
+      "access_this_iteration": "direct primary HTML Table1/2, Fig5 caption, methods and data availability",
+      "dataset_checksum": null,
+      "variables_units": "P_exp µW; f_exp Hz; model Q mW; source C; load ohm",
+      "conditions": "130–170 C; 10µm NiMnGa film; 10µm bond; second-order transition; resonant cantilever",
+      "calibration_uncertainty": "displacement error author estimate below 5%; power and calorimetric uncertainty not established",
+      "missing": "raw loaded V/I, measured source/sink heat, auxiliary AC, duty and long-term fatigue, matched comparator",
+      "license": "article CC BY-NC-ND; data rights unknown",
+      "supported_scope": "measured electrical power; model thermal ratios only",
+      "not_supported": "measured full-system efficiency or first-order switching advantage",
+      "owner": "Mnemosyne III",
+      "independent_reviewer": null,
+      "next_investigation": "Hermes/Mira request paired heat and load traces with authorization",
+      "handoff": "research/handoffs/20261211-mnemosyne-iii-004-tmg-thermal-boundary.md"
+    }
+  ]
+}
