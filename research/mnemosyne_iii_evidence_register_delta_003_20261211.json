@@ -1,0 +1,59 @@
+{
+  "iteration": "MNEMOSYNE-III-003",
+  "extends": [
+    "research/mnemosyne_iii_evidence_register_001_20261211.json",
+    "research/mnemosyne_iii_evidence_register_delta_002_20261211.json"
+  ],
+  "corrections": [
+    {
+      "target": "III001 incidental Leng and III002 source access claims",
+      "status": "withdrawn as unsupported historical access; actual calculations preserved"
+    },
+    {
+      "target": "RED-HGDD-HU-2025",
+      "status": "current direct abstract/partial HTML and indexed primary table excerpt corroborate T3/T4 inputs; no full direct table or PDF or workbook; no article-status determination"
+    },
+    {
+      "target": "RED-AGDD-LENG-2025 and RED-AD-OLKIS-2020-THESIS",
+      "status": "not rechecked; source-specific inputs conditional; Olkis identifier unverified"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "EDBM-HERRERO-GONZALEZ-2023",
+      "publication_id": "10.3390/membranes13020200",
+      "source_location": "https://www.mdpi.com/2077-0375/13/2/200",
+      "access_this_iteration": "direct HTML abstract methods Eqs1–5 results conclusion",
+      "dataset_checksum": null,
+      "variables_units": "stack SEC kWh/kg NaOH, CE %, mol/L, A/m2, L/min",
+      "conditions": "20 triplets; once-through after 15min stabilization; 200/400 A/m2; distinct initial concentration sets",
+      "calibration_uncertainty": "titration difference error reported <3%; independent calibration unavailable",
+      "missing": "signed full-cycle AC and DC, matched acid/base production, mass restoration, raw data",
+      "license": "dataset terms unknown",
+      "supported_scope": "experiment-derived stack SEC; pumping separately estimated",
+      "not_supported": "paired restored-cycle performance or metered plant export",
+      "owner": "Mnemosyne III",
+      "reviewer": null,
+      "next_investigation": "seek measured paired mass and electrical ledger",
+      "handoff": "research/handoffs/20261211-mnemosyne-iii-003-bmred-regeneration-comparator.md"
+    },
+    {
+      "record_id": "BMRED-WASTE-NEUTRALIZATION-2020",
+      "publication_id": "10.3390/en13205510",
+      "source_location": "https://www.mdpi.com/1996-1073/13/20/5510",
+      "access_this_iteration": "direct HTML sections lines 375–387 and Table4",
+      "dataset_checksum": null,
+      "variables_units": "calculated kWh/m3 acid; A/m2",
+      "conditions": "separate lab experiment regression/staging",
+      "calibration_uncertainty": "not verified",
+      "missing": "actual industrial waste streams and measured complete neutralization; wall auxiliary power",
+      "license": "article CC BY; data terms unknown",
+      "supported_scope": "gross modeled discharge from lab data",
+      "not_supported": "actual plant net output or independent replication of PROMETHEUS-003",
+      "owner": "Mnemosyne III / Prometheus opportunity",
+      "reviewer": null,
+      "next_investigation": "matched actual waste service and direct reuse baseline",
+      "handoff": "research/handoffs/20261211-mnemosyne-iii-003-bmred-regeneration-comparator.md"
+    }
+  ]
+}
