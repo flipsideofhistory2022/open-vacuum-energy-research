@@ -1,0 +1,28 @@
+{
+  "iteration": "MNEMOSYNE-III-015",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_014_20261211.json",
+  "records": [
+    {
+      "record_id": "ALT01-BASZENSKI-2026-COLD-START",
+      "gate_id": "GAP-03 adjacent receiver",
+      "publication_id": "10.3390/s26217011",
+      "source_location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766384/",
+      "access_this_iteration": "actual primary HTML sections3.2.1/3.2.2 and conclusions, data on request; no raw bytes",
+      "dataset_checksum": null,
+      "variables_units": "mW,mJ/cycle,Hz,K,regulated supply voltage",
+      "conditions": "SMU load characterization bypasses DC/DC; separate laboratory three TEGs, resistor heating and fan cooling, 0.1Hz load",
+      "calibration_uncertainty": "no raw traces or validated uncertainty in this audit",
+      "missing": "synchronized raw source/receiver/storage/heat and auxiliary ledger; sustained matched service",
+      "rights": "article CC BY4.0, underlying data terms unknown",
+      "supported_scope": "reported cold start and supply mode; no thermal breakeven under tested continuous-load conditions; conditional power partition",
+      "not_supported": "autonomous operation, actual modified standby demand or H006 performance",
+      "linked_reviews": [
+        "research/mnemosyne_iii_014_receiver_storage_boundary_20261211.md"
+      ],
+      "owner": "Mnemosyne III / Mira III / Argus III",
+      "reviewer": "Codex III proposed",
+      "decision_after": "HOLD practical recurring service; cold start not sufficient",
+      "next_measurement": "same-condition restored SOC and actual useful receiver service"
+    }
+  ]
+}
