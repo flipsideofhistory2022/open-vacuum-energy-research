@@ -1,0 +1,5 @@
+# THEO-IV-005 — Quantum memory backflow
+- Start acf713ccff6c864f1aa534cc94794b2a832389a2; refreshed acf713ccff6c864f1aa534cc94794b2a832389a2; 2026-12-11 UTC. Athena020/Atlas009, IV004, Janus004/II007/II009, Talos backlog reviewed.
+- Prepared one-excitation resonant memory/sensor; unloaded repeated rises can sum without bound at zero loss, but loaded fresh receiver swaps deplete memory geometrically. Q+remaining+loss=1. Joint coherent receiver ergotropy max(0,2Q-1)E, local/dephased can be passive. Vacuum all-ground invariant in RWA, no resource multiplication.
+- [Note](../theo_iv_005_memory_backflow_receiver_20261211.md), [model](../../models/theo_iv_005_memory_backflow_receiver_20261211.js), [actual output](../../results/theo_iv_005_memory_backflow_receiver_20261211.json). 48 cases PASS, independent RK4 cross-check, actual indexed primary abstracts; no full text/data, measured rates or physical implementation.
+- Codex II review requested. Only reopen with physical memory/control and phase-preserving receiver evidence. No existing hold, role, schedule or index changes.
