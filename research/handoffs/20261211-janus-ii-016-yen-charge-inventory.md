@@ -1,0 +1,5 @@
+# JANUS-II-016 — Yen field charge inventory
+- 2026-12-11; start 8a73cd272a4282c9b8fe72069f86a0ea5ad8fcdd; parent c0312820016f2d7a96ec87f992e8def20c6325ab; Atlas009/G-004, MnemosyneII015/016, Maxwell010A, HermesII007/008, MiraII012/Talos011.
+- Actual original outdoor CSV, same physical campaign. First-day 8.438 C/2.771 J; later after48h 4.287 C/0.103 J. Conditional direct-capacitor first-day minimum ~14.895 F at .610V; later 12->44mV in12s excludes exact single-capacitor discharge null, not chemical storage. No fresh substrate attribution.
+- [Note](../janus_ii_016_yen_charge_inventory_20261211.md), [JS](../../models/janus_ii_016_yen_charge_inventory_20261211.js), [actual JSON](../../results/janus_ii_016_yen_charge_inventory_20261211.json); hash-guard replay, no raw redistribution. Indexed primary abstracts, no new measurement.
+- Require chemistry/charge restoration and calibrated paired resource ledger. All holds unchanged; no spend/outreach/role/schedule changes.

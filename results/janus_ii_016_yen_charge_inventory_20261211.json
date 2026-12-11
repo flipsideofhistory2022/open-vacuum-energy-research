@@ -1,0 +1,383 @@
+{
+  "datasetRows": 48383,
+  "initialVoltage_V": 0.61,
+  "windows": [
+    {
+      "cap": 30,
+      "windows": [
+        {
+          "label": "first24h",
+          "seconds": 57726,
+          "chargeC": 5.956717500000037,
+          "nominalChargeC": 5.956717500000037,
+          "workJ": 1.352961225000003,
+          "controlChargeC": 0.29190000000000815,
+          "controlWorkJ": 0.003010799999999982,
+          "intervals": 4580,
+          "meanCurrent_uA": 103.18950732772126,
+          "chargeWeightedVoltage_V": 0.2271320110446726,
+          "electronEquivalent_umol": 61.7370264382942,
+          "oxygenEquivalent_mg": 0.4938962115063536,
+          "capacitanceForCharge_F": 9.765110655737766,
+          "capacitanceForWork_F": 7.272030233808132
+        },
+        {
+          "label": "24to48h",
+          "seconds": 84786,
+          "chargeC": 2.091536598333296,
+          "nominalChargeC": 2.0909129341666377,
+          "workJ": 0.1438925652335855,
+          "controlChargeC": 0.5314157433333326,
+          "controlWorkJ": 0.007974844973000113,
+          "intervals": 6661,
+          "meanCurrent_uA": 24.668419294851695,
+          "chargeWeightedVoltage_V": 0.06879753638939459,
+          "electronEquivalent_umol": 21.67724930181124,
+          "oxygenEquivalent_mg": 0.1734179944144899,
+          "capacitanceForCharge_F": 3.428748521857862,
+          "capacitanceForWork_F": 0.7734080367298335
+        },
+        {
+          "label": "post48h",
+          "seconds": 468118,
+          "chargeC": 4.281781081666936,
+          "nominalChargeC": 4.28194887833359,
+          "workJ": 0.10264026518940378,
+          "controlChargeC": 1.8617776316669712,
+          "controlWorkJ": 0.019745040858297275,
+          "intervals": 37020,
+          "meanCurrent_uA": 9.146798631257367,
+          "chargeWeightedVoltage_V": 0.023971394901265014,
+          "electronEquivalent_umol": 44.37753374100046,
+          "oxygenEquivalent_mg": 0.35502026992800373,
+          "capacitanceForCharge_F": 7.0193132486343215,
+          "capacitanceForWork_F": 0.5516810813727696
+        },
+        {
+          "label": "all",
+          "seconds": 610630,
+          "chargeC": 12.33003517999621,
+          "nominalChargeC": 12.3295793124971,
+          "workJ": 1.599494055423213,
+          "controlChargeC": 2.6850933750001795,
+          "controlWorkJ": 0.030730685831299353,
+          "intervals": 48259,
+          "meanCurrent_uA": 20.19231806494311,
+          "chargeWeightedVoltage_V": 0.1297233975470056,
+          "electronEquivalent_umol": 127.79180948106384,
+          "oxygenEquivalent_mg": 1.0223344758485107,
+          "capacitanceForCharge_F": 20.213172426223295,
+          "capacitanceForWork_F": 8.597119351911923
+        }
+      ],
+      "maxRise": {
+        "mV": 32,
+        "from": 12,
+        "to": 44,
+        "dt": 12,
+        "relativeHour": 171.10944444444445,
+        "sourceRows": [
+          46337,
+          46338
+        ]
+      },
+      "maxPostRise": {
+        "mV": 32,
+        "from": 12,
+        "to": 44,
+        "dt": 12,
+        "relativeHour": 171.10944444444445,
+        "sourceRows": [
+          46337,
+          46338
+        ]
+      },
+      "rises20": 12,
+      "post20": 5,
+      "negativeEndpointIntervals": 0
+    },
+    {
+      "cap": 120,
+      "windows": [
+        {
+          "label": "first24h",
+          "seconds": 66510,
+          "chargeC": 8.437874999999844,
+          "nominalChargeC": 8.437874999999844,
+          "workJ": 2.7712630000000344,
+          "controlChargeC": 0.4664624999999775,
+          "controlWorkJ": 0.009971774999998783,
+          "intervals": 4666,
+          "meanCurrent_uA": 126.86626071267243,
+          "chargeWeightedVoltage_V": 0.32843138823460716,
+          "electronEquivalent_umol": 87.4524118288317,
+          "oxygenEquivalent_mg": 0.6996192946306536,
+          "capacitanceForCharge_F": 13.832581967212858,
+          "capacitanceForWork_F": 14.895259338887582
+        },
+        {
+          "label": "24to48h",
+          "seconds": 85398,
+          "chargeC": 2.109337218333283,
+          "nominalChargeC": 2.108795934166625,
+          "workJ": 0.1450971568335856,
+          "controlChargeC": 0.5360497608333327,
+          "controlWorkJ": 0.00806049561662511,
+          "intervals": 6675,
+          "meanCurrent_uA": 24.700077499862797,
+          "chargeWeightedVoltage_V": 0.06878803236034292,
+          "electronEquivalent_umol": 21.86173972754609,
+          "oxygenEquivalent_mg": 0.17489391782036873,
+          "capacitanceForCharge_F": 3.457929866120136,
+          "capacitanceForWork_F": 0.779882595181863
+        },
+        {
+          "label": "post48h",
+          "seconds": 468612,
+          "chargeC": 4.286770721666939,
+          "nominalChargeC": 4.286938698333595,
+          "workJ": 0.10279005613110369,
+          "controlChargeC": 1.86417169166697,
+          "controlWorkJ": 0.019773468315697325,
+          "intervals": 37033,
+          "meanCurrent_uA": 9.14780398638306,
+          "chargeWeightedVoltage_V": 0.023978435704891884,
+          "electronEquivalent_umol": 44.42924771544995,
+          "oxygenEquivalent_mg": 0.3554339817235995,
+          "capacitanceForCharge_F": 7.027492986339245,
+          "capacitanceForWork_F": 0.5524861925885713
+        },
+        {
+          "label": "all",
+          "seconds": 620520,
+          "chargeC": 14.833982939995844,
+          "nominalChargeC": 14.833609632496824,
+          "workJ": 3.0191502129634764,
+          "controlChargeC": 2.8666839525003507,
+          "controlWorkJ": 0.037805738932329504,
+          "intervals": 48372,
+          "meanCurrent_uA": 23.905728969244898,
+          "chargeWeightedVoltage_V": 0.20352930330148555,
+          "electronEquivalent_umol": 153.74339927178397,
+          "oxygenEquivalent_mg": 1.229947194174272,
+          "capacitanceForCharge_F": 24.31800481966532,
+          "capacitanceForWork_F": 16.22762812665131
+        }
+      ],
+      "maxRise": {
+        "mV": 32,
+        "from": 12,
+        "to": 44,
+        "dt": 12,
+        "relativeHour": 171.10944444444445,
+        "sourceRows": [
+          46337,
+          46338
+        ]
+      },
+      "maxPostRise": {
+        "mV": 32,
+        "from": 12,
+        "to": 44,
+        "dt": 12,
+        "relativeHour": 171.10944444444445,
+        "sourceRows": [
+          46337,
+          46338
+        ]
+      },
+      "rises20": 13,
+      "post20": 5,
+      "negativeEndpointIntervals": 0
+    },
+    {
+      "cap": 300,
+      "windows": [
+        {
+          "label": "first24h",
+          "seconds": 66769,
+          "chargeC": 8.450177499999844,
+          "nominalChargeC": 8.450177499999844,
+          "workJ": 2.7724349750000346,
+          "controlChargeC": 0.4677574999999775,
+          "controlWorkJ": 0.009984724999998782,
+          "intervals": 4667,
+          "meanCurrent_uA": 126.55839536311527,
+          "chargeWeightedVoltage_V": 0.32809192173774876,
+          "electronEquivalent_umol": 87.57991825628224,
+          "oxygenEquivalent_mg": 0.700639346050258,
+          "capacitanceForCharge_F": 13.852749999999745,
+          "capacitanceForWork_F": 14.901558586401691
+        },
+        {
+          "label": "24to48h",
+          "seconds": 85398,
+          "chargeC": 2.109337218333283,
+          "nominalChargeC": 2.108795934166625,
+          "workJ": 0.1450971568335856,
+          "controlChargeC": 0.5360497608333327,
+          "controlWorkJ": 0.00806049561662511,
+          "intervals": 6675,
+          "meanCurrent_uA": 24.700077499862797,
+          "chargeWeightedVoltage_V": 0.06878803236034292,
+          "electronEquivalent_umol": 21.86173972754609,
+          "oxygenEquivalent_mg": 0.17489391782036873,
+          "capacitanceForCharge_F": 3.457929866120136,
+          "capacitanceForWork_F": 0.779882595181863
+        },
+        {
+          "label": "post48h",
+          "seconds": 469090,
+          "chargeC": 4.289234721666941,
+          "nominalChargeC": 4.289402698333597,
+          "workJ": 0.1028154361311037,
+          "controlChargeC": 1.86580769166697,
+          "controlWorkJ": 0.01978504831569733,
+          "intervals": 37035,
+          "meanCurrent_uA": 9.143735150327103,
+          "chargeWeightedVoltage_V": 0.023970578157388914,
+          "electronEquivalent_umol": 44.454785275883864,
+          "oxygenEquivalent_mg": 0.35563828220707094,
+          "capacitanceForCharge_F": 7.031532330601543,
+          "capacitanceForWork_F": 0.5526226075307912
+        },
+        {
+          "label": "all",
+          "seconds": 621257,
+          "chargeC": 14.848749439995844,
+          "nominalChargeC": 14.848376132496824,
+          "workJ": 3.0203475679634764,
+          "controlChargeC": 2.869614952500352,
+          "controlWorkJ": 0.03783026893232951,
+          "intervals": 48375,
+          "meanCurrent_uA": 23.90113824068919,
+          "chargeWeightedVoltage_V": 0.20340753813435763,
+          "electronEquivalent_umol": 153.89644325966842,
+          "oxygenEquivalent_mg": 1.2311715460773474,
+          "capacitanceForCharge_F": 24.3422121967145,
+          "capacitanceForWork_F": 16.23406378910764
+        }
+      ],
+      "maxRise": {
+        "mV": 32,
+        "from": 12,
+        "to": 44,
+        "dt": 12,
+        "relativeHour": 171.10944444444445,
+        "sourceRows": [
+          46337,
+          46338
+        ]
+      },
+      "maxPostRise": {
+        "mV": 32,
+        "from": 12,
+        "to": 44,
+        "dt": 12,
+        "relativeHour": 171.10944444444445,
+        "sourceRows": [
+          46337,
+          46338
+        ]
+      },
+      "rises20": 13,
+      "post20": 5,
+      "negativeEndpointIntervals": 0
+    },
+    {
+      "cap": 600,
+      "windows": [
+        {
+          "label": "first24h",
+          "seconds": 67210,
+          "chargeC": 8.584682499999863,
+          "nominalChargeC": 8.584682499999863,
+          "workJ": 2.854483025000022,
+          "controlChargeC": 0.4765774999999753,
+          "controlWorkJ": 0.010337524999998777,
+          "intervals": 4668,
+          "meanCurrent_uA": 127.72924416009319,
+          "chargeWeightedVoltage_V": 0.33250886389800294,
+          "electronEquivalent_umol": 88.9739643464458,
+          "oxygenEquivalent_mg": 0.7117917147715664,
+          "capacitanceForCharge_F": 14.073249999999776,
+          "capacitanceForWork_F": 15.342558586401625
+        },
+        {
+          "label": "24to48h",
+          "seconds": 85398,
+          "chargeC": 2.109337218333283,
+          "nominalChargeC": 2.108795934166625,
+          "workJ": 0.1450971568335856,
+          "controlChargeC": 0.5360497608333327,
+          "controlWorkJ": 0.00806049561662511,
+          "intervals": 6675,
+          "meanCurrent_uA": 24.700077499862797,
+          "chargeWeightedVoltage_V": 0.06878803236034292,
+          "electronEquivalent_umol": 21.86173972754609,
+          "oxygenEquivalent_mg": 0.17489391782036873,
+          "capacitanceForCharge_F": 3.457929866120136,
+          "capacitanceForWork_F": 0.779882595181863
+        },
+        {
+          "label": "post48h",
+          "seconds": 469090,
+          "chargeC": 4.289234721666941,
+          "nominalChargeC": 4.289402698333597,
+          "workJ": 0.1028154361311037,
+          "controlChargeC": 1.86580769166697,
+          "controlWorkJ": 0.01978504831569733,
+          "intervals": 37035,
+          "meanCurrent_uA": 9.143735150327103,
+          "chargeWeightedVoltage_V": 0.023970578157388914,
+          "electronEquivalent_umol": 44.454785275883864,
+          "oxygenEquivalent_mg": 0.35563828220707094,
+          "capacitanceForCharge_F": 7.031532330601543,
+          "capacitanceForWork_F": 0.5526226075307912
+        },
+        {
+          "label": "all",
+          "seconds": 621698,
+          "chargeC": 14.983254439995862,
+          "nominalChargeC": 14.982881132496843,
+          "workJ": 3.102395617963464,
+          "controlChargeC": 2.878434952500364,
+          "controlWorkJ": 0.03818306893232982,
+          "intervals": 48376,
+          "meanCurrent_uA": 24.10053505077363,
+          "chargeWeightedVoltage_V": 0.20705752748094697,
+          "electronEquivalent_umol": 155.290489349832,
+          "oxygenEquivalent_mg": 1.242323914798656,
+          "capacitanceForCharge_F": 24.56271219671453,
+          "capacitanceForWork_F": 16.675063789107572
+        }
+      ],
+      "maxRise": {
+        "mV": 32,
+        "from": 12,
+        "to": 44,
+        "dt": 12,
+        "relativeHour": 171.10944444444445,
+        "sourceRows": [
+          46337,
+          46338
+        ]
+      },
+      "maxPostRise": {
+        "mV": 32,
+        "from": 12,
+        "to": 44,
+        "dt": 12,
+        "relativeHour": 171.10944444444445,
+        "sourceRows": [
+          46337,
+          46338
+        ]
+      },
+      "rises20": 13,
+      "post20": 5,
+      "negativeEndpointIntervals": 0
+    }
+  ],
+  "checks": "PASS partition closure, time order, header/count and prior 120s recorded-work cross-check; inventory values conditional on interpolation and model."
+}
