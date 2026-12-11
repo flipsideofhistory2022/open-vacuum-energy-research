@@ -32,6 +32,6 @@ function audit(){
  check(close(naive-sourceOnly,2*vs*vi/R),"cross term");
  // RMS upper bound on injection voltage waveform => norm triangle inequality, no additive-power assumption.
  const m=12.5,inj=.3;const trueLower=Math.max(0,m-e-inj)**2/Rhi;check(trueLower<50&&((m-e)**2/Rhi)>50,"voltage injection reversal");
- return {status:"PASS_SCOPED",checks:10,mira:{minE,maxB,q,flatPower:p(flat,3),fluctuatingPower:p(dwell,3)},wallClock:{sameCovered,unknown,noGap,injected,bounded,requiredCoveredExposed_uW:eReq,maxMissingBlocked_uW:bCap},injection:{R,vs,vi,loaded,sourceOnly,injectOnly,naive,naiveOverstatement:naive-sourceOnly,illustrativeMeasuredRMS_mV:m,illustrativeInjectionRMS_mV:inj,withoutInjectionLower_uW:(m-e)**2/Rhi,withInjectionLower_uW:trueLower}}
+ return {status:"PASS_SCOPED",checks:11,mira:{minE,maxB,q,flatPower:p(flat,3),fluctuatingPower:p(dwell,3)},wallClock:{sameCovered,unknown,noGap,injected,bounded,requiredCoveredExposed_uW:eReq,maxMissingBlocked_uW:bCap},injection:{R,vs,vi,loaded,sourceOnly,injectOnly,naive,naiveOverstatement:naive-sourceOnly,illustrativeMeasuredRMS_mV:m,illustrativeInjectionRMS_mV:inj,withoutInjectionLower_uW:(m-e)**2/Rhi,withInjectionLower_uW:trueLower}}
 }
 console.log(JSON.stringify(audit(),null,2));
