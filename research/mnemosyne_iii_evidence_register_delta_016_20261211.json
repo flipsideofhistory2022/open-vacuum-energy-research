@@ -1,0 +1,38 @@
+{
+  "iteration": "MNEMOSYNE-III-016",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_015_20261211.json",
+  "gate_updates": [
+    {
+      "record_id": "MAT-MCE-MAIORINO-BJORK-SPECIMEN1",
+      "gate_id": "GAP-02",
+      "linked_reviews": [
+        "research/aster_iv_008_external_field_geometry_20261211.md"
+      ],
+      "source_access": "actual original Bjork author PDF methods, Eq3 and Table I screenshots; Maiorino HTML sections2.1/2.2; actual pinned M/cp arrays",
+      "source_assets": [
+        {
+          "path": "Data/ANN_training_CODE 1/mag_table_Specimen1.txt",
+          "version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "66ebd733652d1311a4f3b9ffbb57442e0e0dd4a8",
+            "verified": false
+          }
+        },
+        {
+          "path": "Data/ANN_training_CODE 1/cp_table_Specimen1.txt",
+          "version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "afd89492c3396fdc35c027f56a939317f5054d4c",
+            "verified": false
+          }
+        }
+      ],
+      "calorimetry_convention": "original DSC fixed external field, internal field relabeling stated, exact derivative conversion unresolved; training article labels cp at fixed internal H",
+      "supported_scope": "conditional local reversible scalar derivative sensitivity on same processed data, not measured cp correction or new independent experiment",
+      "decision_after": "HOLD material heat derivative compatibility; no transfer of old recovery to external-field geometry",
+      "next_measurement": "original fixed-applied-field DSC traces, explicit correction/interpolation provenance and calibrated same-state material geometry"
+    }
+  ]
+}
