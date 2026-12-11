@@ -1,0 +1,18 @@
+{
+  "gross_kWh": 38.411,
+  "own_kWh": 7.652,
+  "device_net_kWh": 30.759,
+  "gross_to_own_ratio": 5.019733403031887,
+  "allowable_incremental_compressor_plus_other_kWh": 30.759,
+  "conditional_24h_mean_gross_W": 1600.4583333333333,
+  "conditional_24h_mean_own_W": 318.8333333333333,
+  "nominal_power_W": 450,
+  "conditional_24h_gross_to_nominal": 3.556574074074074,
+  "hours_at_nominal_to_generate_total": 85.35777777777778,
+  "tank_exergy_high_J": 5745.9298648673985,
+  "tank_exergy_low_J": 2293.276288869897,
+  "isothermal_tank_exergy_drop_J": 3452.6535759975013,
+  "isothermal_tank_exergy_drop_Wh": 0.9590704377770837,
+  "FAD_exergy_power_W": 1145.3634148426938,
+  "conditional_nominal_exergy_efficiency": 0.3928884004574249
+}
