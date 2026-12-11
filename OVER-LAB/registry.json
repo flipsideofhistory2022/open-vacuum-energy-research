@@ -277,6 +277,20 @@
       "starting_main": "1a8be67c00ae108657c141a29bdc48d7e16c029a",
       "publication_commit": "34a1739d6322dd804e7f8d35e3e45658f09658db",
       "independent_verification": "pending_Codex_II"
+    },
+    {
+      "id": "MAXWELL-012",
+      "objective": "Exact two-port independent passive load attainable optimum; closes explicit comparator gap",
+      "local_status": "completed_pass_ECMAScript_isolate",
+      "github_actions_status": "not_run_local_only",
+      "remote_execution_reason": "Bounded local comparator on existing fixed synthetic cases; no change to registered regression workflow.",
+      "source": "../models/maxwell_012_passive_twoport_20261211.js",
+      "result": "results/MAXWELL-012-local.json",
+      "input_blob": "75e26580c8eec0d7e25ec67de56c077d345a9406",
+      "starting_main": "7cd1b8a660adf2f068f3ad3f62712a7b9c43a6a8",
+      "publication_commit": "de00b8f7c6a1883ee498abde17a305dfe4414a14",
+      "local_failed_attempt": "Exact floating-point symmetry equality failed; symmetric product construction and roundoff-level check corrected, same fixed seeds rerun.",
+      "independent_verification": "pending_Codex_II"
     }
   ]
 }
