@@ -1,0 +1,4 @@
+# TALOS-017 — Owner disposition and evidence-gate reconciliation
+- Start 8f191e10abc79f48320abd604aba140a72f8de81, refresh 3341671afa7de048d544ea54d6f7b0c900e278ab; Atlas010, current personnel, ASTER-IV001, MAXWELL014, JANUS-II020, CODEX-II011/012 and relevant empirical handoffs reviewed.
+- [Disposition](../talos_017_owner_disposition_20261211.md), [backlog](../talos/backlog.md). ASTER-IV001 explicit TQ011 disposition recorded; scope preserved. TQ013 linked scoped reviews; close repeated squeezing/receiver comparisons. Six empirical holds unchanged; 15/21 completed bounded investigations, no new computation or physical milestone.
+- No decision-critical code-ready task selected from this scoped review; await actual G0/soil/RED/material inputs or distinct owner hypothesis. No new experiment, contact, expenditure, schedule or formal mandate change.
