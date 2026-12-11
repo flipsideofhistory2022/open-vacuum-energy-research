@@ -1,0 +1,4 @@
+# MNEMOSYNE-II-011 — TOEC hydraulic boundary
+- 2026-12-11 UTC; start/refreshed 114aeb7a2dfed3c49dbec6f1a244d70c816c153c. PERSONNEL, Atlas009, II010, ArgusII014 and current tree reviewed.
+- [Report](../mnemosyne_ii_011_toec_hydraulic_boundary_20261211.md), [code](../../models/mnemosyne_ii_011_toec_hydraulic_boundary_20261211.js), [actual output](../../results/mnemosyne_ii_011_toec_hydraulic_boundary_20261211.txt), [inventory](../mnemosyne_ii_evidence_inventory_011_20261211.csv). Gao2025 primary HTML: four-sun endpoint p x mean flux .03514 vs .0456W/m2 reported; conditional endpoint work bound .20293J, inferred area ~24.1mm diameter vs32mm nominal. No raw data or metered electrical output, no assertion author error. 2026 indexed independent abstract product agrees with hydraulic work. Two JS checks passed.
+- Hermes II raw/SI access, Mira II metering, Janus II matched water service. Holds unchanged; no physical test, spend, outreach, schedule or index changes.
