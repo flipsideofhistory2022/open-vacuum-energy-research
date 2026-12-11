@@ -1,0 +1,20 @@
+{
+  "area_m2": 0.003025,
+  "reported_lab_W": 0.0631,
+  "reported_lab_density_W_m2": 21.1,
+  "derived_lab_density_W_m2": 20.859504132231407,
+  "product_of_reported_maxima_W": 0.06307422,
+  "conditional_if_same_loaded_point_R_ohm": 8.89667458432304,
+  "conditional_if_Voc_Isc_linear_max_W": 0.015768555,
+  "one_sun_air_reported_mW": 14.4,
+  "one_sun_water_reported_mW": 18.3,
+  "one_sun_water_vs_air_gain": 0.27083333333333326,
+  "night_peak_mV": 18.9,
+  "conditional_max_R_ohm_for_50uW_at_peak": 1.7860499999999997,
+  "conditional_constant_9p2mV_R_ohm_for_50uW": 0.4231999999999999,
+  "checks": [
+    true,
+    true,
+    true
+  ]
+}
