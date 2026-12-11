@@ -1,0 +1,6 @@
+// ARGUS-III-001. Source: https://doi.org/10.3390/w14050710 sections 2.3, 3.2, 4.1-4.3. Aggregate arithmetic, not raw-data integration.
+const g=11176.81,l=6333.33,p=440.42,t=14.5,v=24,inv=.9,w=.98,b=.9,dod=.85,temp=.8;
+function capacity(P){return 3*P*t/(v*inv*w*b*dod*temp)}
+const res={generated_Wh:g,reported_demand_Wh:l,measured_load_extrapolated_Wh:p*t,difference_Wh:p*t-l,reference_margin_Wh:g-p*t,minimum_aggregate_delivery_fraction:p*t/g,nominal_bank_Wh:v*220,bank_hours_at_measured_load:v*220/p,nominal_hydraulic_W:1000*9.81*20*.0135,nominal_efficiency:1600/(1000*9.81*20*.0135),literal_printed_pv_formula_Ah:3*(770.81*t/v)*inv/(w*b*dod*temp),corrected_pv_Ah:capacity(770.81),matched_measured_load_pv_Ah:capacity(p),matched_pv_branches_220Ah:Math.ceil(capacity(p)/220),reported_turbine_bank_fraction_of_matched_pv_design:220/capacity(p)};
+if(Math.abs(res.corrected_pv_Ah/res.literal_printed_pv_formula_Ah-1/(inv*inv))>1e-12||res.reference_margin_Wh<=0||res.nominal_efficiency>=1)throw Error("check");
+console.log(JSON.stringify(res,null,2));
