@@ -1,0 +1,67 @@
+{
+  "experiment": "MAXWELL-009",
+  "status": "PASS",
+  "commit": "5d0186cb6cdaf37757413f37d915b7c01c02123c",
+  "run": "48732155827",
+  "attempt": "1",
+  "experiment_count": 8,
+  "case_count": 495,
+  "negative_controls": 10,
+  "config_sha256": "dea310cfb81a3da3b50b036c9a1cdf13a1d86ec4d348a25eecb0769fb1e0ce1f",
+  "validator_sha256": "534279b85242243735fdf4299de5ad7df1ed7bedd75ff095f74aeda4c5b39e9f",
+  "metadata_faults": [],
+  "parse_errors": {},
+  "scope": "Parsed actual workflow stdout plus independent downloaded ZIP inspection; compact verification record, not byte-identical full manifest.",
+  "artifact": {
+    "id": 16495475566,
+    "zip_sha256": "95ab046405f079c1df17fa55acd393d726c9d30dcf062d49c2542840338e4f0d",
+    "manifest_sha256": "d5cbc63c68b547d00802d16028cee7de230145daae00ab59b43ac1b93c639279",
+    "manifest_bytes": 23741,
+    "all_eight_result_sha256_match": true,
+    "commit_and_run_match": true
+  },
+  "case_inventory": [
+    [
+      "MAXWELL-001",
+      4
+    ],
+    [
+      "MAXWELL-002",
+      48
+    ],
+    [
+      "MAXWELL-003",
+      54
+    ],
+    [
+      "MAXWELL-004",
+      75
+    ],
+    [
+      "MAXWELL-005",
+      32
+    ],
+    [
+      "MAXWELL-006",
+      252
+    ],
+    [
+      "MAXWELL-007",
+      6
+    ],
+    [
+      "MAXWELL-008",
+      24
+    ]
+  ],
+  "result_sha256": {
+    "MAXWELL-001": "9cf4af3a3e3595d3c8c280ff5a589318e63c1da4f5bf02f89a5f613ffc37ca88",
+    "MAXWELL-002": "1b4a62ee8fdb48436453c398fdfb902d8bdd920298da8fbf6dfc3d2409d0da88",
+    "MAXWELL-003": "5557e9f2bcb1ed803f3157145bc8bb1f9319a4695c7bec2a026e7860d1463645",
+    "MAXWELL-004": "9030b26bfc5511f25b584f8c8a35a03426d6c673b7a9744be7839fd3988475b0",
+    "MAXWELL-005": "7d3d26303496221c83960ecff2602874a45fe7d09c5a016ae3c3c71837bedb49",
+    "MAXWELL-006": "7582b853bc981e6ac319991157736c8f0a366b18156dcabea5c0e7a4742426b4",
+    "MAXWELL-007": "b0de9930ec3fc9e871460d7e4715599240089f3c370b81982bc25f5e3fb0ab5b",
+    "MAXWELL-008": "aea66d63918413aa7a8a0304b08256df3981dc682c2ddea3f76e3231f6654091"
+  }
+}
