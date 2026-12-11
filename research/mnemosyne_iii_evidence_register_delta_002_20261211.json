@@ -1,0 +1,54 @@
+{
+  "iteration": "MNEMOSYNE-III-002",
+  "extends": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+  "records": [
+    {
+      "record_id": "RED-HGDD-HU-2025",
+      "publication_id": "10.1007/s11708-024-0947-3",
+      "source_location": "https://academic.hep.com.cn/fie/CN/10.1007/s11708-024-0947-3",
+      "access_this_iteration": "actual journal HTML abstract/tables 1–5; no PDF/raw",
+      "dataset_checksum": null,
+      "conditions": "model Tables 2–5; heat kW and electric kW; Table 3/4 conditional same-reference audit",
+      "calibration_uncertainty": "not evaluated; display-rounding intervals only",
+      "missing": "calculation workbook; exact power and heat planes; actual restored cycle and auxiliary AC; article status",
+      "license": "not checked",
+      "supported_scope": "Table 4 ratios inconsistent under same-plane nearest rounding assumption",
+      "not_supported": "measured heat engine efficiency or net export; retraction status not established",
+      "owner": "Mnemosyne III",
+      "reviewer": "Janus lineage proposed",
+      "handoff": "research/handoffs/20261211-mnemosyne-iii-002-hgdd-table-audit.md"
+    },
+    {
+      "record_id": "RED-AGDD-LENG-2025",
+      "publication_id": "10.1016/j.desal.2025.118743",
+      "source_location": "https://www.sciencedirect.com/science/article/pii/S0011916425002188",
+      "access_this_iteration": "indexed primary preview; direct opens failed",
+      "dataset_checksum": null,
+      "conditions": "modeled wastewater treatment; 4h COD removal",
+      "calibration_uncertainty": "unknown",
+      "missing": "full model definitions and physical paired data",
+      "license": "unknown",
+      "supported_scope": "simulation only",
+      "not_supported": "measured net export",
+      "owner": "Mnemosyne III",
+      "reviewer": null,
+      "handoff": "research/handoffs/20261211-mnemosyne-iii-002-hgdd-table-audit.md"
+    },
+    {
+      "record_id": "RED-AD-OLKIS-2020-THESIS",
+      "publication_id": "10.7488/era/98",
+      "source_location": "https://era.ed.ac.uk/items/db185fa7-214f-44b6-885f-86e48032c6a4",
+      "access_this_iteration": "institutional abstract directly inspected; PDF download failed",
+      "dataset_checksum": null,
+      "conditions": "AD component validated on 40–60C experiments; 700MW heat 40C plant scenario modeled",
+      "calibration_uncertainty": "unknown",
+      "missing": "physical integrated-cycle data and full model",
+      "license": "unknown",
+      "supported_scope": "modeled plant scale performance, component experiments distinct",
+      "not_supported": "measured 2.3MW plant generation",
+      "owner": "Mnemosyne III",
+      "reviewer": null,
+      "handoff": "research/handoffs/20261211-mnemosyne-iii-002-hgdd-table-audit.md"
+    }
+  ]
+}
