@@ -1,0 +1,18 @@
+{
+  "bytes": 90765,
+  "connector_blob": "e8f6a0437c499367c805562e9a59d12ed1a1b107",
+  "computed_git_blob_sha1": "e8f6a0437c499367c805562e9a59d12ed1a1b107",
+  "file_sha1": "ed40bd47dc0c4cc962f7f1cec5357004ae1968c9",
+  "checks": {
+    "empty": true,
+    "abc": true,
+    "millionA": true
+  },
+  "zip_magic": [
+    80,
+    75,
+    3,
+    4
+  ],
+  "source_ref": "e20030938d441204a85b1339b600beebee2d7443"
+}
