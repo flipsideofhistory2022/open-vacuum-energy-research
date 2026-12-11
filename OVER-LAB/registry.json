@@ -64,7 +64,7 @@
       "github_actions_status": "success",
       "github_run_id": 48642943661,
       "github_run_commit": "547ec78ed9348f32779f338330ee45a678a35a06",
-      "independent_verification": "DETERMINISTIC_PASS_STOCHASTIC_REVIEW_CODEX-II-006",
+      "independent_verification": "DETERMINISTIC_PASS_FIXED_FOLLOWUP_PASS_ORIGINAL_STOCHASTIC_FAIL_CODEX-II-006_007",
       "source": "models/benchmark003.py",
       "starting_main": "106736151b11c6ea150537bf9d6954757bf01477",
       "publication_commit": "467b5ca84a922ad1d288404d72189cc544a76721",
@@ -90,7 +90,9 @@
       "github_output_verification": "PASS: completed job, parsed stdout, downloaded ZIP inspected in local container; digest, run ID, commit, source hashes, status and 48 transient cases confirmed. Local simulation not executed. 32 marked trajectories and 557384 events; MAXWELL-001/002 regression steps passed.",
       "result_publication_commit": "748a8ab4613bce1078d0cd58c3d9747c2e2ada3a",
       "independent_review": "../research/handoffs/20261210-codex-ii-006-maxwell-hidden-heat-verification.md",
-      "independent_stochastic_failure": "20000s hot heat deviation 4.34908712795258 sample SE; independent stochastic PASS not established"
+      "independent_stochastic_failure": "20000s hot heat deviation 4.34908712795258 sample SE; independent stochastic PASS not established",
+      "independent_followup": "../research/handoffs/20261211-codex-ii-007-marked-variance.md",
+      "independent_followup_result": "64 fixed new paths, 445233 events, sample z 1.536/0.446/0.274, original 4.349 sample SE failure retained; analytical reference z 2.572; no unique causal diagnosis"
     },
     {
       "id": "MAXWELL-004",
@@ -99,7 +101,7 @@
       "github_actions_status": "success",
       "github_run_id": 48659576507,
       "github_run_commit": "1f5faeffcb9c28e1bb3b7ccd93877d68c11a1daf",
-      "independent_verification": "pending_Codex_II",
+      "independent_verification": "PASS_CODEX-II-008_scoped_numerical_verification",
       "source": "models/benchmark004.py",
       "starting_main": "3761c1c20e354ce6761003c31bd78a5ca15143bf",
       "publication_commit": "cd030fdb5135c4ce892c4dd014935dacb1a4845e",
@@ -113,7 +115,8 @@
       "github_artifact_digest": "sha256:590b5be96dbc0ff9ec331662181ba27eae809096c01839cd148381f667fd8a5f",
       "github_artifact_expiry": "2026-12-17T22:11:10Z",
       "github_output_verification": "PASS: completed job and parsed stdout; downloaded ZIP independently inspected in container: digest, commit, run ID, source hashes, case counts and max error confirmed. 48 transient cases, 27 cycle cases, coherence fault rejected, all previous regression steps passed. No local simulation executed.",
-      "result_publication_commit": "ea1572c4cb667f4eba338d3b4fab38d3e673a0ec"
+      "result_publication_commit": "ea1572c4cb667f4eba338d3b4fab38d3e673a0ec",
+      "independent_review": "../research/handoffs/20261211-codex-ii-008-quantum-thermal-verification.md"
     },
     {
       "id": "MAXWELL-005",
@@ -122,7 +125,7 @@
       "github_actions_status": "success",
       "github_run_id": 48673354973,
       "github_run_commit": "603e25fd0f591fb5d986c7fbe14aa7fc76eae409",
-      "independent_verification": "pending_Codex_II",
+      "independent_verification": "PASS_CODEX-II-009_scoped_numerical_verification",
       "source": "models/benchmark005.py",
       "starting_main": "440e3879ff86b99f8b4d63619561e65c8c247011",
       "publication_commit": "021d8c2877a0e1b5465d718d2a9aa3e0f779c7ea",
@@ -136,7 +139,8 @@
       "github_artifact_digest": "sha256:5b70ef546e2fd101c2eadc204a1ac0f2941aa74106dce38455c88b6c6f91af6d",
       "github_artifact_expiry": "2026-12-17T23:32:46Z",
       "github_output_verification": "PASS: completed job and parsed stdout archived; downloaded ZIP inspected in container, SHA-256, run ID, commit, source hash values, status, case count and max analytical error matched. 32 full density-matrix cases, two expected-reject witnesses, all four earlier regression benchmarks passed. Independent analytical JS controls executed; local Python not run.",
-      "result_publication_commit": "c5f66df021f3d6ba7c065d84751aeed54b4e90bf"
+      "result_publication_commit": "c5f66df021f3d6ba7c065d84751aeed54b4e90bf",
+      "independent_review": "../research/handoffs/20261211-codex-ii-009-interacting-qubit-verification.md"
     },
     {
       "id": "MAXWELL-006",
@@ -210,6 +214,20 @@
       "github_artifact_expiry": "2026-12-18T00:11:51Z",
       "github_output_verification": "PASS: successful eight-test workflow, parsed stdout and downloaded ZIP inspected in container; digest, run ID, commit, source SHA256, status and policy count checked. Local/remote numerical field max difference 2.220446049250313e-16, same case labels and optimal partitions.",
       "result_publication_commit": "0062be54827a603e37e2129035ed724b21f48f18"
+    },
+    {
+      "id": "MAXWELL-009",
+      "objective": "Automated case inventory, run metadata, source/input/result hash verification and negative controls",
+      "local_status": "completed_pass_archive_based_validation",
+      "github_actions_status": "in_progress",
+      "github_run_id": 48732155827,
+      "github_run_commit": "5d0186cb6cdaf37757413f37d915b7c01c02123c",
+      "independent_verification": "pending_Codex_II",
+      "source": "models/manifest009.js",
+      "config": "config/acceptance-v1.json",
+      "result": "results/MAXWELL-009-local.json",
+      "starting_main": "9b8a40adf7ca43f8fa3dbde69a2c6e72cfe62814",
+      "publication_commit": "ef074663b9a6be0f038423e27a60bc2bd4f3e32c"
     }
   ]
 }
