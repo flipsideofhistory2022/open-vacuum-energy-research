@@ -1,0 +1,81 @@
+{
+  "rho": 1000,
+  "nominalArea": 0.000804247719318987,
+  "rows": [
+    {
+      "sun": 1,
+      "g": 0.24,
+      "bar": 0.25,
+      "flux_kg_m2_h": 0.1502,
+      "reported_W_m2": 0.0014,
+      "inferred_area_m2": 0.00045653414494959093,
+      "inferred_diameter_mm": 24.109693628739333,
+      "area_fraction_of_32mm": 0.5676536395231191,
+      "endpoint_pressure_times_mean_flux_W_m2": 0.0010430555555555555,
+      "reported_over_product": 1.3422103861517976,
+      "implied_volume_weighted_pressure_bar": 0.33555259653794933,
+      "conditional_hydraulic_work_J": 0.006,
+      "conditional_mean_hydraulic_power_W": 4.761904761904762e-7,
+      "reported_power_over_incident_pct": 0.00014
+    },
+    {
+      "sun": 2,
+      "g": 0.79,
+      "bar": 0.41,
+      "flux_kg_m2_h": 0.4938,
+      "reported_W_m2": 0.0072,
+      "inferred_area_m2": 0.0004570965688827171,
+      "inferred_diameter_mm": 24.124539938913564,
+      "area_fraction_of_32mm": 0.5683529563127302,
+      "endpoint_pressure_times_mean_flux_W_m2": 0.005623833333333334,
+      "reported_over_product": 1.2802655365557298,
+      "implied_volume_weighted_pressure_bar": 0.5249088699878492,
+      "conditional_hydraulic_work_J": 0.03239,
+      "conditional_mean_hydraulic_power_W": 0.0000025706349206349207,
+      "reported_power_over_incident_pct": 0.00035999999999999997
+    },
+    {
+      "sun": 3,
+      "g": 1.33,
+      "bar": 0.57,
+      "flux_kg_m2_h": 0.8272,
+      "reported_W_m2": 0.0171,
+      "inferred_area_m2": 0.0004593810444874275,
+      "inferred_diameter_mm": 24.184749573711443,
+      "area_fraction_of_32mm": 0.5711934686944685,
+      "endpoint_pressure_times_mean_flux_W_m2": 0.013097333333333332,
+      "reported_over_product": 1.3056092843326887,
+      "implied_volume_weighted_pressure_bar": 0.7441972920696325,
+      "conditional_hydraulic_work_J": 0.07581,
+      "conditional_mean_hydraulic_power_W": 0.000006016666666666667,
+      "reported_power_over_incident_pct": 0.00057
+    },
+    {
+      "sun": 4,
+      "g": 2.23,
+      "bar": 0.91,
+      "flux_kg_m2_h": 1.3903,
+      "reported_W_m2": 0.0456,
+      "inferred_area_m2": 0.0004582772474594383,
+      "inferred_diameter_mm": 24.155676639617006,
+      "area_fraction_of_32mm": 0.5698210096852918,
+      "endpoint_pressure_times_mean_flux_W_m2": 0.03514369444444444,
+      "reported_over_product": 1.297530061106268,
+      "implied_volume_weighted_pressure_bar": 1.1807523556067037,
+      "conditional_hydraulic_work_J": 0.20293,
+      "conditional_mean_hydraulic_power_W": 0.000016105555555555555,
+      "reported_power_over_incident_pct": 0.0011400000000000002
+    }
+  ],
+  "new2026": {
+    "flux": 1.09,
+    "bar": 0.413,
+    "reported_W_m2": 0.0125,
+    "reconstructed_W_m2": 0.012504722222222223
+  },
+  "model_4000W_m2": {
+    "reported_output_W_m2": 0.0629,
+    "ratio_pct": 0.0015725000000000001
+  },
+  "checks": 2
+}
