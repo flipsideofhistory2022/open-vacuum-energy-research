@@ -1,0 +1,75 @@
+{
+  "label": "PROMETHEUS-001 conditional screening — not site measurements",
+  "units": "W except stated",
+  "source_parameters": {
+    "water": {
+      "Q_m3_s": 0.01,
+      "deltaP_Pa": 300000,
+      "eta_t": 0.55,
+      "eta_p": 0.7,
+      "aux_W": 2
+    },
+    "waste_heat": {
+      "heatInput_W": 100000,
+      "Th_K": 363.15,
+      "Tc_K": 298.15,
+      "assumedGrossFraction": 0.07,
+      "aux_W": 500
+    },
+    "RED_net_density_W_m2": 0.1,
+    "sky_demo_density_W_m2": 0.1
+  },
+  "water_unavoidable_gravity": {
+    "hydraulic_W": 3000,
+    "turbine_gross_W": 1650.0000000000002,
+    "pat_net_W": 1648.0000000000002,
+    "pump_avoidance_only_W": 0,
+    "hybrid_W": 1648.0000000000002,
+    "hybrid_increment_W": 0,
+    "threshold_f_avoidance_vs_full_pat": 0.3845333333333334,
+    "fully_avoidable_pump_saving_W": 4285.714285714286,
+    "fully_avoidable_harvest_minus_pump_avoidance_W": -2637.7142857142862
+  },
+  "water_25pct_pump_avoidable": {
+    "hydraulic_W": 3000,
+    "turbine_gross_W": 1650.0000000000002,
+    "pat_net_W": 1648.0000000000002,
+    "pump_avoidance_only_W": 1071.4285714285716,
+    "hybrid_W": 2306.9285714285716,
+    "hybrid_increment_W": 658.9285714285713,
+    "threshold_f_avoidance_vs_full_pat": 0.3845333333333334,
+    "fully_avoidable_pump_saving_W": 4285.714285714286,
+    "fully_avoidable_harvest_minus_pump_avoidance_W": -2637.7142857142862
+  },
+  "water_fully_avoidable_pumped": {
+    "hydraulic_W": 3000,
+    "turbine_gross_W": 1650.0000000000002,
+    "pat_net_W": 1648.0000000000002,
+    "pump_avoidance_only_W": 4285.714285714286,
+    "hybrid_W": 4283.714285714286,
+    "hybrid_increment_W": 2635.7142857142862,
+    "threshold_f_avoidance_vs_full_pat": 0.3845333333333334,
+    "fully_avoidable_pump_saving_W": 4285.714285714286,
+    "fully_avoidable_harvest_minus_pump_avoidance_W": -2637.7142857142862
+  },
+  "water_gravity_24h_kWh_if_continuous": 39.55200000000001,
+  "water_performance_parameter_sweep_not_uncertainty_interval": {
+    "min_net_W": 1030,
+    "max_net_W": 2099
+  },
+  "waste_heat_hypothetical": {
+    "heatInput_W": 100000,
+    "Th_K": 363.15,
+    "Tc_K": 298.15,
+    "ideal_isothermal_Carnot_fraction": 0.1789893983202534,
+    "ideal_max_W": 17898.93983202534,
+    "assumedGrossFraction": 0.07,
+    "illustrative_gross_W": 7000.000000000001,
+    "illustrative_net_W": 6500.000000000001,
+    "aux_W": 500
+  },
+  "RED_100m2_example_W": 10,
+  "sky_100m2_selected_conditions_W": 10,
+  "tests": "101 pump-avoidance fractions + identity/physical bounds passed",
+  "caveat": "All water and heat input conditions are hypothetical; no site resource flow, power, restoration or hardware has been measured."
+}
