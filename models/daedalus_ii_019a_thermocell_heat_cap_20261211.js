@@ -1,0 +1,11 @@
+function run(){
+ const rho=1000,cp=4180,beta=.0003,g=9.81,H=1,Th=333.15,Tc=298.15,D=Th-Tc,q0=.6e-6/60,B=rho*g*beta*H*D,R=B/q0,S=.0014,Re0=1,ohm=.5,A=(Re0-ohm)*q0,K=.002,C=rho*cp,Ucrit=C*q0;
+ function flow(B,R,L,U){if(B<=R*U)return 0;if(L===0)return B/R-U;let c=R+L*U,disc=c*c+4*L*(B-R*U);return 2*(B-R*U)/(c+Math.sqrt(disc))}
+ function cell(q,U){const adv=q>0?C*D*q*q/(q+U):0,re=q>0?ohm+A/q:Infinity,I=q>0?S*D/(2*re):0,P=I*S*D/2,j=q>0?I*I*re:0,Qh=K*D+adv+S*Th*I-j/2,Qc=K*D+adv+S*Tc*I+j/2;return{q_mL_min:q*6e7,adv_W:adv,resistance_ohm:Number.isFinite(re)?re:null,I_A:I,P_W:P,Qh_W:Qh,Qc_W:Qc,eta:P/Qh,entropy_W_K:Qc/Tc-Qh/Th}}
+ const base=cell(q0,0),cases=[0,.25,.5,.75,1,1.25].map(k=>{let U=k*q0,q=flow(B,R,0,U),z=cell(q,U);const refq=Math.max(0,Math.min(q0,(z.Qh_W-K*D)/(C*D))),ref=cell(refq,0);return{k,UA_W_K:C*U,...z,power_ratio:z.P_W/base.P_W,adv_heat_ratio:z.adv_W/base.adv_W,optimistic_unrecuperated_same_heat_upper_W:ref.P_W,certified_conditional_gain_lower_W:z.P_W-ref.P_W}});
+ let seed=23951,rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/2**32),maxPressure=0,maxEnergy=0,maxEntropy=0,minEntropy=Infinity,maxExergy=0,maxFlow=0;
+ for(let i=0;i<1000;i++){let r=.1+rand(),l=rand(),b=.1+rand(),u=2*rand(),q=flow(b,r,l,u),qref=flow(b,r,l,0);if(q>0)maxPressure=Math.max(maxPressure,Math.abs((r+l*q)*(q+u)-b));maxFlow=Math.max(maxFlow,q-qref);let q2=q0*rand(),U=q0*rand(),z=cell(q2,U),j=z.I_A*z.I_A*z.resistance_ohm,Q=K*D+z.adv_W;maxEnergy=Math.max(maxEnergy,Math.abs(z.Qh_W-z.Qc_W-z.P_W));maxEntropy=Math.max(maxEntropy,Math.abs(z.entropy_W_K-(Q*D/(Th*Tc)+j/2*(1/Tc+1/Th))));minEntropy=Math.min(minEntropy,z.entropy_W_K);maxExergy=Math.max(maxExergy,z.P_W-(1-Tc/Th)*z.Qh_W)}
+ if(Math.max(maxPressure,maxEnergy,maxEntropy,maxExergy,maxFlow)>1e-10||minEntropy<0)throw Error("checks");
+ return {inputs:{rho,cp,beta,g,H,Th,Tc,D,q0_mL_min:q0*6e7,B_Pa:B,R_Pa_s_m3:R,S_V_K:S,Re0_ohm:Re0,ohmic_ohm:ohm,thermal_leak_W_K:K,warning:"hypothetical loop, not fitted material or actual 2026 device; zero-flow diffusive electrical power neglected"},critical_UA_W_K:Ucrit,base,cases,checks:{cases:1000,max_pressure_residual:maxPressure,max_energy_residual_W:maxEnergy,max_entropy_identity_residual_W_K:maxEntropy,min_entropy_W_K:minEntropy,max_Carnot_excess_W:maxExergy,max_flow_excess:maxFlow,status:"PASS"}};
+}
+process.stdout.write(JSON.stringify(run(),null,2)+"\n");
