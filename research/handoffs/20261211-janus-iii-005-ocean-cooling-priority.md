@@ -1,0 +1,4 @@
+# JANUS-III-005 — GAP06 ocean direct-service comparator
+- Janus III, 2026-12-11 UTC; start d2f327335c859f3d1d89acf11640051629080085. Reviewed PROMETHEUS006, THEO-IV014, G005, Atlas013, ArgusIII016.
+- Conditional matched direct cooling vs generation: f_break=(Pgen_net+Cdirect)*COP/(cp*dT). Example 1kg/s cold stream, 5K useful warming, COP5, 2m direct head, threshold 6.2458% of duty. Not measured output; account differential service and any cascade, actual outlet constraints.
+- [Note](../janus_iii_005_ocean_cooling_priority_20261211.md), [model](../../models/janus_iii_005_ocean_cooling_priority_20261211.js), [actual output](../../results/janus_iii_005_ocean_cooling_priority_20261211.json). 27 checks passed, no Node/Actions or new external source retrieval. JC-005 evidence reserve; owner Prometheus needs actual simultaneous demand/COP/flow/pump and matched services. No gate release, no shared index changes.
