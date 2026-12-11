@@ -291,6 +291,21 @@
       "publication_commit": "de00b8f7c6a1883ee498abde17a305dfe4414a14",
       "local_failed_attempt": "Exact floating-point symmetry equality failed; symmetric product construction and roundoff-level check corrected, same fixed seeds rerun.",
       "independent_verification": "pending_Codex_II"
+    },
+    {
+      "id": "MAXWELL-013",
+      "objective": "Strict scientific-output replay comparison against pinned original archives, complementing manifest009",
+      "local_status": "completed_pass_archive_vs_actual_run_logs",
+      "github_actions_status": "in_progress",
+      "github_run_id": 48760014738,
+      "github_run_commit": "3823ac3a978887b70b4e479fb1fa0f4a59516215",
+      "source": "models/replay013.js",
+      "config": "config/replay-v1.json",
+      "result": "results/MAXWELL-013-local.json",
+      "starting_main": "5e6c785e6dd0f2e6412dae0c47c55079887b3712",
+      "publication_commit": "3823ac3a978887b70b4e479fb1fa0f4a59516215",
+      "independent_verification": "pending_Codex_II",
+      "reference_run": 48732155827
     }
   ]
 }
