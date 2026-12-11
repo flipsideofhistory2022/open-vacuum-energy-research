@@ -1,0 +1,399 @@
+{
+  "status": "PASS",
+  "runtime_ms": 8,
+  "environment": "ECMAScript isolate, exact BigInt rational arithmetic",
+  "tolerance_W": {
+    "fraction": "1/10000000",
+    "decimal": 1e-7
+  },
+  "fixture": {
+    "R_min_ohm": "1/10",
+    "R_max_ohm": "20",
+    "states": [
+      {
+        "id": "A",
+        "b_Ns_m": "1",
+        "c_ohm": "1",
+        "g2_N2_A2": "3",
+        "total_W": "1",
+        "Fmax2_N2": "2"
+      },
+      {
+        "id": "B",
+        "b_Ns_m": "1",
+        "c_ohm": "4",
+        "g2_N2_A2": "8",
+        "total_W": "1",
+        "Fmax2_N2": "3/2"
+      }
+    ]
+  },
+  "fixed": {
+    "status": "PASS",
+    "R_ohm": {
+      "fraction": "12/1",
+      "decimal": 12
+    },
+    "lower_W": {
+      "fraction": "9/52",
+      "decimal": 0.17307692307692307
+    },
+    "upper_W": {
+      "fraction": "9/52",
+      "decimal": 0.17307692307692307
+    },
+    "gap_W": {
+      "fraction": "0/1",
+      "decimal": 0
+    },
+    "domain_ohm": [
+      {
+        "fraction": "12/1",
+        "decimal": 12
+      },
+      {
+        "fraction": "20/1",
+        "decimal": 20
+      }
+    ],
+    "nodes": 1
+  },
+  "adaptive": [
+    {
+      "policy": {
+        "plane": "internal",
+        "aux_W": "1/50"
+      },
+      "states": [
+        {
+          "id": "A",
+          "status": "PASS",
+          "R_ohm": {
+            "fraction": "2/1",
+            "decimal": 2
+          },
+          "lower_W": {
+            "fraction": "47/150",
+            "decimal": 0.31333333333333335
+          },
+          "upper_W": {
+            "fraction": "47/150",
+            "decimal": 0.31333333333333335
+          },
+          "gap_W": {
+            "fraction": "0/1",
+            "decimal": 0
+          },
+          "domain_ohm": [
+            {
+              "fraction": "2/1",
+              "decimal": 2
+            },
+            {
+              "fraction": "20/1",
+              "decimal": 20
+            }
+          ],
+          "nodes": 1,
+          "force2_N2": {
+            "fraction": "2/1",
+            "decimal": 2
+          },
+          "efficiency": {
+            "fraction": "47/150",
+            "decimal": 0.31333333333333335
+          }
+        },
+        {
+          "id": "B",
+          "status": "PASS",
+          "R_ohm": {
+            "fraction": "12/1",
+            "decimal": 12
+          },
+          "lower_W": {
+            "fraction": "23/100",
+            "decimal": 0.23
+          },
+          "upper_W": {
+            "fraction": "23/100",
+            "decimal": 0.23
+          },
+          "gap_W": {
+            "fraction": "0/1",
+            "decimal": 0
+          },
+          "domain_ohm": [
+            {
+              "fraction": "12/1",
+              "decimal": 12
+            },
+            {
+              "fraction": "20/1",
+              "decimal": 20
+            }
+          ],
+          "nodes": 1,
+          "force2_N2": {
+            "fraction": "3/2",
+            "decimal": 1.5
+          },
+          "efficiency": {
+            "fraction": "23/100",
+            "decimal": 0.23
+          }
+        }
+      ],
+      "worst_service_W": [
+        {
+          "fraction": "23/100",
+          "decimal": 0.23
+        },
+        {
+          "fraction": "23/100",
+          "decimal": 0.23
+        }
+      ],
+      "difference_of_optimal_minima_W": [
+        {
+          "fraction": "37/650",
+          "decimal": 0.05692307692307692
+        },
+        {
+          "fraction": "37/650",
+          "decimal": 0.05692307692307692
+        }
+      ],
+      "paired_lower_at_fixed_witness_W": [
+        {
+          "fraction": "-1/50",
+          "decimal": -0.02
+        },
+        {
+          "fraction": "-1/50",
+          "decimal": -0.02
+        }
+      ]
+    },
+    {
+      "policy": {
+        "plane": "external",
+        "aux_W": "1/50"
+      },
+      "states": [
+        {
+          "id": "A",
+          "status": "PASS",
+          "R_ohm": {
+            "fraction": "34847/17408",
+            "decimal": 2.0017807904411766
+          },
+          "lower_W": {
+            "fraction": "6369474048/19498393375",
+            "decimal": 0.32666660916620266
+          },
+          "upper_W": {
+            "fraction": "49/150",
+            "decimal": 0.32666666666666666
+          },
+          "gap_W": {
+            "fraction": "6727/116990360250",
+            "decimal": 5.750046401793177e-8
+          },
+          "domain_ohm": [
+            {
+              "fraction": "32/17",
+              "decimal": 1.8823529411764706
+            },
+            {
+              "fraction": "20/1",
+              "decimal": 20
+            }
+          ],
+          "nodes": 25,
+          "force2_N2": {
+            "fraction": "731353/373250",
+            "decimal": 1.9594186202277295
+          },
+          "efficiency": {
+            "fraction": "6369474048/19498393375",
+            "decimal": 0.32666660916620266
+          }
+        },
+        {
+          "id": "B",
+          "status": "PASS",
+          "R_ohm": {
+            "fraction": "144/13",
+            "decimal": 11.076923076923077
+          },
+          "lower_W": {
+            "fraction": "156/625",
+            "decimal": 0.2496
+          },
+          "upper_W": {
+            "fraction": "156/625",
+            "decimal": 0.2496
+          },
+          "gap_W": {
+            "fraction": "0/1",
+            "decimal": 0
+          },
+          "domain_ohm": [
+            {
+              "fraction": "144/13",
+              "decimal": 11.076923076923077
+            },
+            {
+              "fraction": "20/1",
+              "decimal": 20
+            }
+          ],
+          "nodes": 1,
+          "force2_N2": {
+            "fraction": "3/2",
+            "decimal": 1.5
+          },
+          "efficiency": {
+            "fraction": "156/625",
+            "decimal": 0.2496
+          }
+        }
+      ],
+      "worst_service_W": [
+        {
+          "fraction": "156/625",
+          "decimal": 0.2496
+        },
+        {
+          "fraction": "156/625",
+          "decimal": 0.2496
+        }
+      ],
+      "difference_of_optimal_minima_W": [
+        {
+          "fraction": "2487/32500",
+          "decimal": 0.07652307692307693
+        },
+        {
+          "fraction": "2487/32500",
+          "decimal": 0.07652307692307693
+        }
+      ],
+      "paired_lower_at_fixed_witness_W": [
+        {
+          "fraction": "-1/2500",
+          "decimal": -0.0004
+        },
+        {
+          "fraction": "-1/2500",
+          "decimal": -0.0004
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "no_force_cap": {
+      "status": "PASS",
+      "R_ohm": {
+        "fraction": "58720169/10485760",
+        "decimal": 5.599991703033448
+      },
+      "lower_W": {
+        "fraction": "4925804794347520/18577323649408401",
+        "decimal": 0.2651514764617014
+      },
+      "upper_W": {
+        "fraction": "6413830062080/24189297404603",
+        "decimal": 0.26515156495862124
+      },
+      "gap_W": {
+        "fraction": "39768073857040273899520/449372406737104566605684269803",
+        "decimal": 8.849691983937437e-8
+      },
+      "domain_ohm": [
+        {
+          "fraction": "1/10",
+          "decimal": 0.1
+        },
+        {
+          "fraction": "20/1",
+          "decimal": 20
+        }
+      ],
+      "nodes": 41
+    },
+    "infeasible_force": {
+      "status": "INFEASIBLE",
+      "reason": [
+        [
+          "A",
+          "force cap"
+        ]
+      ]
+    },
+    "zero_coupling": {
+      "status": "PASS",
+      "R_ohm": {
+        "fraction": "1/10",
+        "decimal": 0.1
+      },
+      "lower_W": {
+        "fraction": "0/1",
+        "decimal": 0
+      },
+      "upper_W": {
+        "fraction": "0/1",
+        "decimal": 0
+      },
+      "gap_W": {
+        "fraction": "0/1",
+        "decimal": 0
+      },
+      "domain_ohm": [
+        {
+          "fraction": "1/10",
+          "decimal": 0.1
+        },
+        {
+          "fraction": "20/1",
+          "decimal": 20
+        }
+      ],
+      "nodes": 1
+    },
+    "known_maxwell_interval_endpoints": {
+      "status": "PASS",
+      "R_ohm": {
+        "fraction": "251658167/41943040",
+        "decimal": 5.999998259544372
+      },
+      "lower_W": {
+        "fraction": "284993331249807360/1108307546273223889",
+        "decimal": 0.25714282304412805
+      },
+      "upper_W": {
+        "fraction": "10555308564807680/41048416753201563",
+        "decimal": 0.25714289124158296
+      },
+      "gap_W": {
+        "fraction": "3102593429263351635865763840/45494270050141519994496882243738507",
+        "decimal": 6.819745488484215e-8
+      },
+      "domain_ohm": [
+        {
+          "fraction": "1/10",
+          "decimal": 0.1
+        },
+        {
+          "fraction": "20/1",
+          "decimal": 20
+        }
+      ],
+      "nodes": 45
+    },
+    "duplicate_id_rejected": true
+  },
+  "nodes": 116,
+  "exact_witness_checks": 129
+}
