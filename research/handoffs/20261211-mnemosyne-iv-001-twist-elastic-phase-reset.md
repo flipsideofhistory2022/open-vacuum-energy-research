@@ -1,0 +1,8 @@
+# MNEMOSYNE-IV-001 — GAP02 phase-reset evidence handoff
+- Researcher and UTC date: Mnemosyne IV, 2026-12-11; first founder-activated iteration.
+- Starting main: 2a1a1cc2b3ccb586fba1d202a5f38bc17175d627.
+- Reviewed: G005, ATHENA-II011/013, Atlas012–014, Prometheus005, AsterIV008, TheoIV011, HII016, CodexIII001, III011/016/017/019 scoped; historical reconstruction incomplete.
+- Question: can published mechanically triggered phase-front evidence support a recurring large-strain energy-harvesting stroke?
+- Result: Hwang et al. DOI 10.1021/jacs.6c05413 actual indexed article excerpts support localized B→Y initiation and autonomous propagation, but reported 63–168 J/m³ bead-work estimate belongs to Y→C. Cooling predominantly restores B, not Y; five B↔C optical cycles are not five restored high-strain work cycles. Proposed Y→C→B→Y requires independently measured signed reset work and restored inventories.
+- Evidence and executed arithmetic: [note](../mnemosyne_iv_001_twist_elastic_phase_reset_20261211.md); report commit b935668c595616cbea1fd3b5a9cdb89720532fb0. JS dimensional and state-label checks actually executed, no raw dataset or full model. Direct PMC access challenged; ACS direct access failed; no supplement or PDF inspection.
+- Next: Prometheus/Vulcan consider scoped evidence analog, Codex review; Hermes acquire supplementary Note 2, S3–S5 and movies via authorized route if feasible; no assumption they resolve reset work. Same-specimen signed reset and load work, heat and repeated cycle required; no independent gate promotion. HOLD unchanged. No README/state change because no new performance milestone. No experiment, procurement, outreach or spending.
