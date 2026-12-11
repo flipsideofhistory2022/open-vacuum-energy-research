@@ -1,0 +1,66 @@
+{
+  "source": "actual independently fetched original author workbook, all 13 ZIP entries checked; selected derived outputs from executed ECMAScript; no raw trace",
+  "bytes": 17100,
+  "connector_blob": "16c376fc69774c3d4e6d4b23db41a886a7eda318",
+  "archive_entries_crc_and_size_pass": 13,
+  "comparisons": 30,
+  "summary_voltage_mismatches": [
+    {
+      "hot_C": 45,
+      "load_ohm": 3,
+      "arm": "core",
+      "summary_mV": 16.7,
+      "repeat_mean_mV": 16.400000000000002,
+      "delta_mV": 0.29999999999999716,
+      "summary_gain_pct": 49.29376120831244,
+      "repeat_mean_square_gain_pct": 43.9904239539938,
+      "repeat_mean_square_power_uW": 89.66222222222223
+    }
+  ],
+  "best_tested_load_all_10_arm_temperature_conditions_ohm": 7,
+  "matched_7ohm": [
+    {
+      "hot_C": 30,
+      "core_uW": 39.36666666666667,
+      "background_uW": 19.003809523809526,
+      "gain_pct": 56.11413497420921
+    },
+    {
+      "hot_C": 35,
+      "core_uW": 56.762857142857136,
+      "background_uW": 29.623809523809523,
+      "gain_pct": 52.19489746710544
+    },
+    {
+      "hot_C": 40,
+      "core_uW": 75.35857142857142,
+      "background_uW": 42.75666666666666,
+      "gain_pct": 50.107548792886526
+    },
+    {
+      "hot_C": 45,
+      "core_uW": 93.62571428571428,
+      "background_uW": 56.1947619047619,
+      "gain_pct": 46.88822246521891
+    },
+    {
+      "hot_C": 50,
+      "core_uW": 113.60666666666665,
+      "background_uW": 71.67999999999999,
+      "gain_pct": 43.77438084608969
+    }
+  ],
+  "coreTc_population_variance_matches_labeled_sd": 5,
+  "coreTc_sample_sd_K": [
+    0.07505553499465242,
+    0.13650396819629002,
+    0.1429452109492743,
+    0.16258331197676287,
+    0.15044378795195779
+  ],
+  "checks": {
+    "all_var_match": true,
+    "all_best_7": true,
+    "one_summary_mismatch": true
+  }
+}
