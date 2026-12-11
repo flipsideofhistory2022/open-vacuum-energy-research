@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "volCp_J_L_K": 3800,
+  "hypotheticalCOP": 5,
+  "result": [
+    {
+      "date": "2024-03-13",
+      "groups": [
+        {
+          "marginK": 0,
+          "bins": 5,
+          "negIR": 5,
+          "integralLK": 17.250940999999965,
+          "heatJ": 65553.57579999797,
+          "exergyJ": 168.14361156487487,
+          "negativeIRExergyJ": 168.14361156487487,
+          "peakBinW": 0.16439186549184454,
+          "heatWh": 18.209326611110548,
+          "exergyWh": 0.046706558768020795,
+          "fraction": 0.002564980010821623,
+          "averageOver12hW": 0.0038922132306683996,
+          "meanQualifiedBinW": 0.11209574104324992,
+          "conditionalCoolingElectricityAvoidedWh": 3.6418653222221096
+        },
+        {
+          "marginK": 1,
+          "bins": 1,
+          "negIR": 1,
+          "integralLK": 3.134114999999989,
+          "heatJ": 11909.636999999322,
+          "exergyJ": 49.31755964755336,
+          "negativeIRExergyJ": 49.31755964755336,
+          "peakBinW": 0.16439186549184454,
+          "heatWh": 3.3082324999998116,
+          "exergyWh": 0.013699322124320377,
+          "fraction": 0.004140979246265539,
+          "averageOver12hW": 0.0011416101770266981,
+          "meanQualifiedBinW": 0.16439186549184454,
+          "conditionalCoolingElectricityAvoidedWh": 0.6616464999999623
+        },
+        {
+          "marginK": 2,
+          "bins": 0,
+          "negIR": 0,
+          "integralLK": 0,
+          "heatJ": 0,
+          "exergyJ": 0,
+          "negativeIRExergyJ": 0,
+          "peakBinW": 0,
+          "heatWh": 0,
+          "exergyWh": 0,
+          "fraction": null,
+          "averageOver12hW": 0,
+          "meanQualifiedBinW": null,
+          "conditionalCoolingElectricityAvoidedWh": 0
+        },
+        {
+          "marginK": 3,
+          "bins": 0,
+          "negIR": 0,
+          "integralLK": 0,
+          "heatJ": 0,
+          "exergyJ": 0,
+          "negativeIRExergyJ": 0,
+          "peakBinW": 0,
+          "heatWh": 0,
+          "exergyWh": 0,
+          "fraction": null,
+          "averageOver12hW": 0,
+          "meanQualifiedBinW": null,
+          "conditionalCoolingElectricityAvoidedWh": 0
+        }
+      ]
+    },
+    {
+      "date": "2024-04-03",
+      "groups": [
+        {
+          "marginK": 0,
+          "bins": 20,
+          "negIR": 20,
+          "integralLK": 53.758537500000216,
+          "heatJ": 204282.44249999002,
+          "exergyJ": 1078.1646193402757,
+          "negativeIRExergyJ": 1078.1646193402757,
+          "peakBinW": 0.3936931041794801,
+          "heatWh": 56.745122916663895,
+          "exergyWh": 0.2994901720389655,
+          "fraction": 0.005277813433919209,
+          "averageOver12hW": 0.024957514336580458,
+          "meanQualifiedBinW": 0.17969410322337928,
+          "conditionalCoolingElectricityAvoidedWh": 11.34902458333278
+        },
+        {
+          "marginK": 1,
+          "bins": 14,
+          "negIR": 14,
+          "integralLK": 33.78602550000013,
+          "heatJ": 128386.896899996,
+          "exergyJ": 991.1879179632518,
+          "negativeIRExergyJ": 991.1879179632518,
+          "peakBinW": 0.3936931041794801,
+          "heatWh": 35.66302691666556,
+          "exergyWh": 0.2753299772120144,
+          "fraction": 0.007720319922797999,
+          "averageOver12hW": 0.022944164767667866,
+          "meanQualifiedBinW": 0.23599712332458378,
+          "conditionalCoolingElectricityAvoidedWh": 7.132605383333112
+        },
+        {
+          "marginK": 2,
+          "bins": 10,
+          "negIR": 10,
+          "integralLK": 21.496094500000062,
+          "heatJ": 81685.15909999867,
+          "exergyJ": 735.8619376348618,
+          "negativeIRExergyJ": 735.8619376348618,
+          "peakBinW": 0.3936931041794801,
+          "heatWh": 22.690321972221852,
+          "exergyWh": 0.2044060937874616,
+          "fraction": 0.009008514468754628,
+          "averageOver12hW": 0.017033841148955134,
+          "meanQualifiedBinW": 0.24528731254495392,
+          "conditionalCoolingElectricityAvoidedWh": 4.538064394444371
+        },
+        {
+          "marginK": 3,
+          "bins": 2,
+          "negIR": 2,
+          "integralLK": 3.0662614999999893,
+          "heatJ": 11651.79370000265,
+          "exergyJ": 139.7195969022224,
+          "negativeIRExergyJ": 139.7195969022224,
+          "peakBinW": 0.2494210092585719,
+          "heatWh": 3.236609361111847,
+          "exergyWh": 0.038810999139506225,
+          "fraction": 0.011991252205417148,
+          "averageOver12hW": 0.0032342499282921855,
+          "meanQualifiedBinW": 0.23286599483703735,
+          "conditionalCoolingElectricityAvoidedWh": 0.6473218722223695
+        }
+      ]
+    }
+  ],
+  "checks": 913,
+  "startingCommit": "534b222ff75e77086d3d7a62bf0b85ab375543fb",
+  "publicationParent": "534b222ff75e77086d3d7a62bf0b85ab375543fb",
+  "source": {
+    "repo": "SEMBAC/rce-dataset",
+    "ref": "62654ae465110f3a121d5b70d0621370e2360ae4",
+    "csvBlob": "c302f2ab0e5c0be1140f335bb274ef6d1529dea3",
+    "flagBlob": "c68f74f61a9f40db159a5462aafed9c3b99da980",
+    "argusBlob": "4c3a969340f846bc5e22179934cd48ee5fc17914"
+  },
+  "runtime": "ECMAScript isolate; Node CLI not run"
+}
