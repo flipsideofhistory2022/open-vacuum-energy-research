@@ -1,0 +1,25 @@
+{
+  "status": "Manual coarse visual estimates from Fig3A; linear interpolation model, not raw data or a bound",
+  "hours": [
+    20,
+    22,
+    24
+  ],
+  "mid_mW_m2": [
+    21,
+    15,
+    10
+  ],
+  "total_mW_m2": [
+    65,
+    47,
+    31
+  ],
+  "aperture_m2": 0.0121,
+  "mid_graph_proxy_J": 2.6571599999999997,
+  "total_mixed_graph_proxy_J": 8.2764,
+  "mid_graph_proxy_mean_uW": 184.52499999999998,
+  "target_J": 0.7200000000000001,
+  "mid_graph_proxy_to_target": 3.6904999999999992,
+  "checks": 4
+}
