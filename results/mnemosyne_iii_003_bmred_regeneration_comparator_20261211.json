@@ -1,0 +1,60 @@
+{
+  "basis": {
+    "acid_m3": 1,
+    "base_m3": 1,
+    "molarity_mol_L": 1,
+    "NaOH_kg": 40,
+    "HCl_kg": 36.46
+  },
+  "cases": [
+    {
+      "sec_kWh_per_kg_NaOH": 1.02,
+      "stack_input_kWh": 40.8,
+      "discharge": [
+        {
+          "gross_kWh": 4.6,
+          "ratio_percent": 11.274509803921568,
+          "net_kWh_before_aux": -36.199999999999996,
+          "break_even_sec_kWh_per_kg": 0.11499999999999999
+        },
+        {
+          "gross_kWh": 5.8,
+          "ratio_percent": 14.215686274509805,
+          "net_kWh_before_aux": -35,
+          "break_even_sec_kWh_per_kg": 0.145
+        },
+        {
+          "gross_kWh": 10.3,
+          "ratio_percent": 25.245098039215687,
+          "net_kWh_before_aux": -30.499999999999996,
+          "break_even_sec_kWh_per_kg": 0.2575
+        }
+      ]
+    },
+    {
+      "sec_kWh_per_kg_NaOH": 1.18,
+      "stack_input_kWh": 47.199999999999996,
+      "discharge": [
+        {
+          "gross_kWh": 4.6,
+          "ratio_percent": 9.745762711864407,
+          "net_kWh_before_aux": -42.599999999999994,
+          "break_even_sec_kWh_per_kg": 0.11499999999999999
+        },
+        {
+          "gross_kWh": 5.8,
+          "ratio_percent": 12.28813559322034,
+          "net_kWh_before_aux": -41.4,
+          "break_even_sec_kWh_per_kg": 0.145
+        },
+        {
+          "gross_kWh": 10.3,
+          "ratio_percent": 21.822033898305087,
+          "net_kWh_before_aux": -36.89999999999999,
+          "break_even_sec_kWh_per_kg": 0.2575
+        }
+      ]
+    }
+  ],
+  "scope": "cross-study screening only; no matched state, charge/discharge cycle or universal bound"
+}
