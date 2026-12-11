@@ -1,0 +1,28 @@
+{
+  "source": "ASTER-IV-007 archived data-driven thermodynamic model, not measured machine",
+  "rec": 0.8,
+  "loss_fraction": 0.01,
+  "hot_K": 290,
+  "cold_K": 270,
+  "recovered_J_per_kg_cycle": 9428.85684147517,
+  "model_net_J_per_kg_cycle": 74.39554413142693,
+  "comparisons": [
+    {
+      "comparison": "full available heat cap",
+      "reference_J_per_kg_cycle": 60.902838479608405,
+      "margin_J_per_kg_cycle": 13.492705651818525,
+      "max_incremental_aux_per_regenerated_heat": 0.00143100122089748,
+      "max_incremental_aux_percent": 0.143100122089748,
+      "normalized_pressure_limit_eta1": 0.00143100122089748
+    },
+    {
+      "comparison": "equal actually used hot heat",
+      "reference_J_per_kg_cycle": 49.26359112381701,
+      "margin_J_per_kg_cycle": 25.131953007609923,
+      "max_incremental_aux_per_regenerated_heat": 0.002665429482083213,
+      "max_incremental_aux_percent": 0.2665429482083213,
+      "normalized_pressure_limit_eta1": 0.002665429482083213
+    }
+  ],
+  "checks": 10
+}
