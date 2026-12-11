@@ -1,0 +1,88 @@
+{
+  "rows": [
+    {
+      "table": 3,
+      "m": 2,
+      "Q": 32.17,
+      "P": 0.54,
+      "eta": 1.68,
+      "calculated_percent": 1.67858253030774,
+      "ratio_rounding_interval_percent": [
+        1.6627816627816625,
+        1.694388310275144
+      ],
+      "reported_rounding_interval_percent": [
+        1.675,
+        1.6849999999999998
+      ],
+      "rounding_overlap": true,
+      "implied_P_kW": 0.540456,
+      "implied_minus_printed_W": 0.45600000000001195,
+      "minimum_gap_percentage_points": 0
+    },
+    {
+      "table": 4,
+      "m": 1.5,
+      "Q": 30.04,
+      "P": 0.45,
+      "eta": 1.59,
+      "calculated_percent": 1.4980026631158456,
+      "ratio_rounding_interval_percent": [
+        1.4811116658345815,
+        1.51489928416847
+      ],
+      "reported_rounding_interval_percent": [
+        1.5850000000000002,
+        1.595
+      ],
+      "rounding_overlap": false,
+      "implied_P_kW": 0.47763600000000006,
+      "implied_minus_printed_W": 27.63600000000005,
+      "minimum_gap_percentage_points": 0.0701007158315301
+    },
+    {
+      "table": 4,
+      "m": 2,
+      "Q": 32.17,
+      "P": 0.51,
+      "eta": 1.68,
+      "calculated_percent": 1.5853279452906435,
+      "ratio_rounding_interval_percent": [
+        1.5695415695415693,
+        1.6011192289755947
+      ],
+      "reported_rounding_interval_percent": [
+        1.675,
+        1.6849999999999998
+      ],
+      "rounding_overlap": false,
+      "implied_P_kW": 0.540456,
+      "implied_minus_printed_W": 30.45600000000004,
+      "minimum_gap_percentage_points": 0.07388077102440538
+    },
+    {
+      "table": 4,
+      "m": 2.5,
+      "Q": 34.26,
+      "P": 0.54,
+      "eta": 1.65,
+      "calculated_percent": 1.576182136602452,
+      "ratio_rounding_interval_percent": [
+        1.5613599883262805,
+        1.5910086118814777
+      ],
+      "reported_rounding_interval_percent": [
+        1.645,
+        1.6549999999999998
+      ],
+      "rounding_overlap": false,
+      "implied_P_kW": 0.56529,
+      "implied_minus_printed_W": 25.289999999999925,
+      "minimum_gap_percentage_points": 0.05399138811852233
+    }
+  ],
+  "table3_heat_to_salinity_percent": 2.455704072116879,
+  "table3_salinity_to_output_percent": 68.35443037974683,
+  "table3_P_difference_same_printed_Q_and_m_W": 30.00000000000003,
+  "wastewater_model_conditional_salinity_to_electric_percent": 18.38074398249453
+}
