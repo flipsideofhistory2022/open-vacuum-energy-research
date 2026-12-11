@@ -1,0 +1,37 @@
+{
+  "reported_ac_sum_uW": 831.7,
+  "reported_dc_section_peak_sum_uW": 686,
+  "abstract_dc_uW": 680,
+  "conditional_dc_to_ac_peak_ratio": 0.8176025009017674,
+  "conditional_resistor_power_uW_if_4p42_is_rms": 723.5703703703704,
+  "conditional_resistor_power_uW_if_4p42_is_sinusoid_peak": 361.7851851851852,
+  "invalid_amplitude_times_mean_flow_W": 32.1407,
+  "conditional_constant_680uW_for_2h_J": 4.896000000000001,
+  "conditional_constant_680uW_for_2h_Wh": 0.0013600000000000003,
+  "conditional_water_turbine_min_pressure_Pa": 25000,
+  "conditional_water_turbine_head_m": 2.54841997961264,
+  "conditional_water_turbine_pressure_at_60pct_Pa": 41666.66666666667,
+  "illustrative_equal_service_new_pressure_drop_Pa_for_50W_pump_eta_0p7": 17500,
+  "phase_example": [
+    {
+      "phase_deg": 0,
+      "mean_pQ_W": 12.532999999999998,
+      "oscillatory_component_W": 1.4499999999999993
+    },
+    {
+      "phase_deg": 59.99999999999999,
+      "mean_pQ_W": 11.80799999999998,
+      "oscillatory_component_W": 0.7249999999999996
+    },
+    {
+      "phase_deg": 90,
+      "mean_pQ_W": 11.082999999999977,
+      "oscillatory_component_W": 0
+    },
+    {
+      "phase_deg": 180,
+      "mean_pQ_W": 9.633000000000015,
+      "oscillatory_component_W": -1.4499999999999993
+    }
+  ]
+}
