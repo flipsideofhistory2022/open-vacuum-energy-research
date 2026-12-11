@@ -1,0 +1,4 @@
+JANUS-II-019: exact two-copy activation witness, n=1, eta=1/2; energies in E=hbar omega.
+{"p0":0.7559289460184544,"p1":0.10798984943120776,"p2":0.07713560673657698,"p3":0.028650368216442873,"sum":1,"mean":0.49999999999999994,"plus":0.021657642648896285,"minus":0.011661807580174923,"work":0.009995835068721362,"exactWork":0.009995835068721367,"preparation":2,"received":1,"lost":1,"remaining":0.9900041649312786,"recoveryFraction":0.004997917534360681,"batteryEntropy":0.16767056056356533,"freeEnergyCrossover":0.059615922050501265,"atKT_over_E_point1":-0.006771220987635171}
+{"finite64x64FieldPermutationLowerEstimate":0.0264249102359132,"finiteInitialEnergy":0.9999999999999953,"tailEnergyEstimate":4.6629367034256575e-15,"explicitBatteryEnergyChange":0.00999583506872136,"explicitFieldEnergyChange":-0.009995835068721357,"checks":499}
+PASS 499 ratio checks, exact witness, 48-state energy-conserving swap bijection and finite sorting lower estimate.

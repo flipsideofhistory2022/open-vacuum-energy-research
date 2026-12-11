@@ -1,0 +1,5 @@
+# JANUS-II-019 — Passive squeezed-state pair activation
+- 2026-12-11; start 2db3e8b0827ca5b9203c18588dde5dfe17a90352; analysis parent 2db3e8b0827ca5b9203c18588dde5dfe17a90352; Atlas009/AthenaII003, Talos013/014, note003, TheoIV006.
+- Exact proof of single-copy passivity at n=1,eta=.5 via recurrence ratio induction. Two independent copies admit |0,3><->|1,1> inversion, work 24E/2401, ~0.5% of supplied 2E. Explicit 3-level battery receives same mean energy but entropy reduces usable free energy. No restored net gain.
+- [Note](../janus_ii_019_dephased_pair_activation_20261211.md), [JS](../../models/janus_ii_019_dephased_pair_activation_20261211.js), [stdout](../../results/janus_ii_019_dephased_pair_activation_20261211.txt); actual execution, indexed primary records, no physical data. Talos/Theo/Codex follow-through; no new parameter sweep or hardware claim.
+- All holds unchanged; no expenditure, schedule, role or workflow changes.
