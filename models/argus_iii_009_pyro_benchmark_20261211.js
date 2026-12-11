@@ -1,0 +1,5 @@
+// ARGUS-III-009, reported aggregates only, Song et al. Joule 2026 DOI 10.1016/j.joule.2026.102340.
+const p=[.4,.9,1],n=[60,154,255],d=[400,350,233],v=[500,500,350],f=.2;
+const result={cases:p.map((x,i)=>({id:"GEN"+(i+1),capacitors:n[i],voltage_V:v[i],reported_power_W:x,frequency_Hz:f,reported_active_W_L:d[i],implied_active_cm3:1000*x/d[i],reported_energy_per_cycle_J:x/f,energy_per_capacitor_per_cycle_mJ:1000*x/f/n[i],power_per_capacitor_mW:1000*x/n[i],ideal_max_additional_auxiliary_W:x})),gen3_active_density_from_reported_volume_W_L:1000/4.3,gen3_to_gen1_active_density_ratio:233/400,gen2_vs_gen1_capacitor_power_ratio:(.9/154)/(.4/60),gen3_vs_gen2_capacitor_power_ratio:(1/255)/(.9/154),prior_HARV2_terminal_W:11.2/240,gen3_to_prior_HARV2_reported_power_ratio:1/(11.2/240)};
+if(!result.cases.every(c=>Math.abs(c.reported_energy_per_cycle_J*f-c.reported_power_W)<1e-12&&c.implied_active_cm3>0)||Math.abs(result.gen3_active_density_from_reported_volume_W_L-233)>1)throw Error("aggregate check");
+console.log(JSON.stringify(result,null,2));
