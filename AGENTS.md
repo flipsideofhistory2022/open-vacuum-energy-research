@@ -4,6 +4,9 @@ Project: Open Vacuum Energy Research. Canonical repository: https://github.com/f
 
 These instructions are the repository's shared collaboration protocol, not a replacement for user authorization, tool permissions or scientific evidence. The repository is public: never store private conversation text, personal information, credentials, access tokens, or unpublished third-party data.
 
+## Researcher onboarding and role instructions
+For a new or successor researcher, start with [ONBOARDING.md](ONBOARDING.md), the [role handbook](research/personnel/ROLE_INSTRUCTIONS.md), and the relevant stable [lineage card](research/personnel/README.md). The founder-selected identity and existing authorization govern. At each GO re-read current PERSONNEL and role-specific instructions, then check recent actual handoffs; this is not automatic background execution. See [ATHENA-II-015](research/personnel/20261211-athena-ii-015-repository-onboarding.md).
+
 ## Mission
 Investigate whether usable work can be extracted from quantum fields, including equilibrium vacuum hypotheses, and develop alternative clean-energy mechanisms where supported. Seek counterexamples, test assumptions and do not presume the desired outcome. No demonstrated equilibrium-vacuum generator exists in the project record.
 
