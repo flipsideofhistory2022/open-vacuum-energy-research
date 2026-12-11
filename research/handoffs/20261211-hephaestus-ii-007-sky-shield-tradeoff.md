@@ -1,0 +1,5 @@
+# HEPHAESTUS-II-007 — Sky shield tradeoff
+- 2026-12-11 UTC; start 338a6555e56b439898b867f8578d89c7c4c30da2; refresh 338a6555e56b439898b867f8578d89c7c4c30da2; Athena018/021/II001–003, Atlas009, Vulcan041, H006/HII005/006, current portfolio and recent contributions reviewed.
+- [Note](../hephaestus_ii_007_sky_shield_tradeoff_20261211.md) · [Code](../../models/hephaestus_ii_007_sky_shield_tradeoff_20261211.js) · [Actual output](../../results/hephaestus_ii_007_sky_shield_tradeoff_20261211.json).
+- Actual Martorell2022 HTML and Table2 search results inspected. Conditional H006 thermal model: PP35 needs combined heat-return coefficient reduction 1.522W/m2K fresh, .224 after uncovered aging, compared with LDPE60. Seven checks passed twice. No measured thermal transfer or film selection; optical table is dry and not actual radiative drive.
+- HII006 four artifacts verified. Historical direct PDF/visual retrieval assertion withdrawn; graphical benchmark remains conditional. No PDF inspected this run. Actual matched load/heat/optics needed, Mira/Vulcan/Argus/Codex/Hermes lineages. No expense, contact, fabrication, role/schedule/index changes; holds intact.
