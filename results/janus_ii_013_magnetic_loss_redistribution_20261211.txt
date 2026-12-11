@@ -1,0 +1,4 @@
+JANUS-II-013: passive three-loop loss redistribution at fixed RMS source current.
+{"I":5,"R1":0.1,"R2":0.01,"Rw":0.002,"RL":0.008,"a":0.002,"b":0.01,"oldSource":2.51,"newSource":2.505,"oldParasitic":0.01,"newParasitic":0.0025,"harvesterCopper":0.0005,"useful":0.002,"deltaSource":-0.005,"savedParasitic":0.0075,"i2":0.5,"i3":0.5}
+{"frequency_Hz":50,"self_L_H":0.001,"M12_H":0.000006366197723675813,"M23_H":0.00003183098861837907,"C_F":0.010132118364233778,"minInductanceEigen_H":0.0009675386335795871}
+PASS 10000 seeded passive power balance, differential ledger and sign checks.
