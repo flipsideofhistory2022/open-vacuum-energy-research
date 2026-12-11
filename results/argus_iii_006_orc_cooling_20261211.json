@@ -1,0 +1,18 @@
+{
+  "generator_W": 85,
+  "expander_enthalpy_power_W": 312,
+  "thermal_transfer_W": 3310,
+  "ideal_shaft_net_W": 120.815,
+  "inferred_modeled_auxiliary_W": 191.185,
+  "conditional_electrical_balance_W": -106.185,
+  "gross_electric_efficiency": 0.0256797583081571,
+  "conditional_electric_efficiency": -0.03208006042296072,
+  "generator_fraction": 0.2724358974358974,
+  "break_even_generator_fraction": 0.6127724358974359,
+  "avoided_baseline_cooling_W_before_extra_hydraulic_cost": 106.185,
+  "low_endpoint_hydraulic_W": 2.4,
+  "high_endpoint_hydraulic_W": 24.8,
+  "illustrative_high_endpoint_pump_input_W": 35.42857142857143,
+  "steady_equation_flow_min_Lmin": 20,
+  "steady_equation_flow_max_Lmin": 60
+}
