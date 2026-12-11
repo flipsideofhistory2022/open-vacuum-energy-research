@@ -1,0 +1,134 @@
+{
+  "blob": "9d0750bd1c31a44bbc46336f24603c8ce12a6f79",
+  "bytes": 23834,
+  "worksheetCRCVerified": true,
+  "rows": 31,
+  "elapsedHours": 292.0000000001164,
+  "gates": {
+    "C": [
+      {
+        "threshold_mV": 0,
+        "observationsAtOrAbove": 26,
+        "L_min_mV_per_h": 40.55172413760546,
+        "largestSlope": {
+          "h": 0.48333333333721384,
+          "a": -61.7,
+          "b": -42.1,
+          "id": 4
+        },
+        "optimisticLowerHours": 152.94940476231983,
+        "optimisticUpperHours": 290.0380102041221,
+        "linearHours_notObserved": 289.68099415203017,
+        "lowerFraction": 0.5237993313775988,
+        "upperFraction": 0.9932808568630358
+      },
+      {
+        "threshold_mV": 57,
+        "observationsAtOrAbove": 19,
+        "L_min_mV_per_h": 40.55172413760546,
+        "largestSlope": {
+          "h": 0.48333333333721384,
+          "a": -61.7,
+          "b": -42.1,
+          "id": 4
+        },
+        "optimisticLowerHours": 139.15969387824677,
+        "optimisticUpperHours": 285.4233843537148,
+        "linearHours_notObserved": 277.69335515944397,
+        "lowerFraction": 0.4765742941033948,
+        "upperFraction": 0.9774773436767159
+      },
+      {
+        "threshold_mV": 180,
+        "observationsAtOrAbove": 19,
+        "L_min_mV_per_h": 40.55172413760546,
+        "largestSlope": {
+          "h": 0.48333333333721384,
+          "a": -61.7,
+          "b": -42.1,
+          "id": 4
+        },
+        "optimisticLowerHours": 111.8612244902725,
+        "optimisticUpperHours": 282.39022108838435,
+        "linearHours_notObserved": 248.89342791321081,
+        "lowerFraction": 0.38308638524050653,
+        "upperFraction": 0.9670897982475061
+      }
+    ],
+    "E": [
+      {
+        "threshold_mV": 0,
+        "observationsAtOrAbove": 28,
+        "L_min_mV_per_h": 255.76363635822275,
+        "largestSlope": {
+          "h": 1.8333333333721384,
+          "a": 87.1,
+          "b": 556,
+          "id": 21
+        },
+        "optimisticLowerHours": 68.5057297228627,
+        "optimisticUpperHours": 291.12568067117843,
+        "linearHours_notObserved": 290.42279040407647,
+        "lowerFraction": 0.23460866343436776,
+        "upperFraction": 0.9970057557228164
+      },
+      {
+        "threshold_mV": 57,
+        "observationsAtOrAbove": 22,
+        "L_min_mV_per_h": 255.76363635822275,
+        "largestSlope": {
+          "h": 1.8333333333721384,
+          "a": 87.1,
+          "b": 556,
+          "id": 21
+        },
+        "optimisticLowerHours": 62.4314566013616,
+        "optimisticUpperHours": 289.49822279089733,
+        "linearHours_notObserved": 287.65082304531285,
+        "lowerFraction": 0.21380635822375588,
+        "upperFraction": 0.991432269831445
+      },
+      {
+        "threshold_mV": 180,
+        "observationsAtOrAbove": 18,
+        "L_min_mV_per_h": 255.76363635822275,
+        "largestSlope": {
+          "h": 1.8333333333721384,
+          "a": 87.1,
+          "b": 556,
+          "id": 21
+        },
+        "optimisticLowerHours": 54.7719200973188,
+        "optimisticUpperHours": 285.13300632681944,
+        "linearHours_notObserved": 270.0343406078601,
+        "lowerFraction": 0.18757506882635946,
+        "upperFraction": 0.9764828983791293
+      }
+    ]
+  },
+  "joint": [
+    {
+      "threshold_mV": 0,
+      "both": 26,
+      "either": 28,
+      "neither": 3,
+      "discordant": 2
+    },
+    {
+      "threshold_mV": 57,
+      "both": 19,
+      "either": 22,
+      "neither": 9,
+      "discordant": 3
+    },
+    {
+      "threshold_mV": 180,
+      "both": 18,
+      "either": 19,
+      "neither": 12,
+      "discordant": 1
+    }
+  ],
+  "checks": 188,
+  "limitations": "No measured maximum slew; minimum compatible slope is a conditional optimistic assumption. No current, load, actual duration above threshold, storage or receiver data."
+}
