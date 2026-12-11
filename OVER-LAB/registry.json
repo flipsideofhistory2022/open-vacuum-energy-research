@@ -327,8 +327,10 @@
       "result": "results/MAXWELL-014-local.json",
       "starting_main": "87a089c607aaaa6d6d75a40e8b7d198681b387f3",
       "publication_commit": "e5f9bbb37570553cc1e2834752c66eda6610f51d",
-      "independent_verification": "pending_Codex_II",
-      "remote_execution_reason": "Bounded mathematical witness and local exact arithmetic, no workflow expansion."
+      "independent_verification": "PASS_CODEX-III-005_scoped_mathematical_verification",
+      "remote_execution_reason": "Bounded mathematical witness and local exact arithmetic, no workflow expansion.",
+      "independent_review": "../research/handoffs/20261211-codex-iii-005-collective-activation-verification.md",
+      "independent_review_scope": "Independent analytic two-copy existence proof and five exact rational witnesses; 32 Gibbs controls; original recurrence not replayed; ideal prepared-state work, not physical validation or equilibrium vacuum extraction."
     }
   ]
 }
