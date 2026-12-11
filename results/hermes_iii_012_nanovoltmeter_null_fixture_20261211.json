@@ -1,0 +1,64 @@
+{
+  "source": "https://github.com/jaromir-sukuba/nvm/tree/7365e55a05b8c2c294afe2d194345400885a05b0",
+  "path": "measurement_data/noise_long_term.ods",
+  "blob": "0811e30c042345853ef779d2bb6ecc9d2022e714",
+  "bytes": 87120,
+  "content_xml_crc_size_verified": true,
+  "scope": "Actual decoded author-provided 64 s aggregate shorted-input records; no time stamps, raw samples or traceable calibration; not CAV-G0 qualification.",
+  "n": 472,
+  "nominal_hours": 8.391111111111112,
+  "raw_nV": {
+    "mean": 433.5579396186442,
+    "sd_population": 7.7828908243838155,
+    "min": 413.71000000000004,
+    "max": 461.22999999999996,
+    "rms": 433.6277901564289
+  },
+  "corrected_nV": {
+    "mean": -6.932307835117079e-14,
+    "sd_population": 7.782890824383816,
+    "min": -19.8479396186441,
+    "max": 27.6720603813558,
+    "rms": 7.782890824383817
+  },
+  "temp_C": {
+    "mean": 24.8703113407733,
+    "sd_population": 0.6769804734680707,
+    "min": 23.51578513,
+    "max": 25.69650537
+  },
+  "offset_nV": 433.55793961864896,
+  "max_offset_identity_error_nV": 4.888534022029489e-12,
+  "lag1_autocorr_estimate": 0.682017834607165,
+  "temp_ols_slope_nV_K": 3.137404044813362,
+  "temp_pearson": 0.2729013323769124,
+  "rolling4h_windows": 248,
+  "rolling4h_raw_nV": {
+    "mean": 434.03399581093174,
+    "sd_population": 2.157571103230171,
+    "min": 430.1862666666666,
+    "max": 436.8331611111113,
+    "rms": 434.03935839122875
+  },
+  "rolling4h_corrected_nV": {
+    "mean": 0.4760561922828734,
+    "sd_population": 2.1575711032301723,
+    "min": -3.3716729519823616,
+    "max": 3.2752214924623217,
+    "rms": 2.209466578997005
+  },
+  "conditional_author_reported_uncompensated_input_nA": 2,
+  "conditional_effective_resistance_ohm": [
+    680,
+    2200
+  ],
+  "conditional_load_offset_uV": [
+    1.36,
+    4.4
+  ],
+  "conditional_current_limit_nA": [
+    2.9411764705882355,
+    0.9090909090909091
+  ],
+  "g0_24h_available": false
+}
