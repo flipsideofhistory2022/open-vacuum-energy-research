@@ -1,0 +1,143 @@
+{
+  "source_reported_endpoints": [
+    {
+      "geometry": "electrodes parallel to walls",
+      "V": 33,
+      "I": 3.3e-10,
+      "R_ohm": 100000000000,
+      "linear_P_W": 2.7225e-9
+    },
+    {
+      "geometry": "electrodes perpendicular to walls",
+      "V": 7,
+      "I": 1e-10,
+      "R_ohm": 70000000000,
+      "linear_P_W": 1.7500000000000002e-10
+    }
+  ],
+  "aperture_assumption": {
+    "gap_m": 0.00008,
+    "electrode_length_m": 0.0003,
+    "area_m2": 2.4e-8,
+    "laser_irradiance_W_m2": 550000,
+    "conditional_incident_W": 0.0132,
+    "conditional_linear_efficiency": 2.0625e-7,
+    "conditional_linear_power_density_W_m2": 0.1134375,
+    "warning": "linear IV proxy; uniform gap illumination assumed, no raw measured MPP or area-integrated optical flux"
+  },
+  "example": [
+    {
+      "f": 0.0125,
+      "u": 10,
+      "k": 1,
+      "series": 0.98875,
+      "parallel": 0.898876404494382,
+      "ideal_independent": 0.98875,
+      "series_current": 0.5,
+      "series_local_fields": [
+        0.5,
+        0.05
+      ],
+      "parallel_field": 0.449438202247191,
+      "series_source_work": 1.9775,
+      "series_joule": 0.98875,
+      "parallel_source_work": 1.797752808988764,
+      "parallel_joule": 0.898876404494382,
+      "threshold_series": 5.487272054053616,
+      "threshold_parallel": 5.380092438915938,
+      "threshold_independent": 3.1622776601683795
+    },
+    {
+      "f": 0.0125,
+      "u": 10,
+      "k": 2,
+      "series": 0.9912515802781289,
+      "parallel": 0.9214887640449437,
+      "ideal_independent": 0.9925,
+      "series_current": 0.5006321112515802,
+      "series_local_fields": [
+        0.49936788874841975,
+        0.14993678887484196
+      ],
+      "parallel_field": 0.45505617977528084,
+      "series_source_work": 1.9874968394437424,
+      "series_joule": 0.9962452591656134,
+      "parallel_source_work": 1.8429775280898872,
+      "parallel_joule": 0.9214887640449436,
+      "threshold_series": 5.487272054053616,
+      "threshold_parallel": 5.380092438915938,
+      "threshold_independent": 3.1622776601683795
+    },
+    {
+      "f": 0.0125,
+      "u": 10,
+      "k": 4,
+      "series": 0.9962642225031606,
+      "parallel": 0.9675561797752811,
+      "ideal_independent": 1.0075,
+      "series_current": 0.5018963337547409,
+      "series_local_fields": [
+        0.49810366624525915,
+        0.3498103666245259
+      ],
+      "parallel_field": 0.4662921348314607,
+      "series_source_work": 2.037471554993679,
+      "series_joule": 1.0412073324905182,
+      "parallel_source_work": 1.9351123595505622,
+      "parallel_joule": 0.9675561797752811,
+      "threshold_series": 5.487272054053616,
+      "threshold_parallel": 5.380092438915938,
+      "threshold_independent": 3.1622776601683795
+    },
+    {
+      "f": 0.0125,
+      "u": 10,
+      "k": 6,
+      "series": 1.0012895069532237,
+      "parallel": 1.014747191011236,
+      "ideal_independent": 1.0325,
+      "series_current": 0.5031605562579013,
+      "series_local_fields": [
+        0.49683944374209865,
+        0.5496839443742099
+      ],
+      "parallel_field": 0.47752808988764045,
+      "series_source_work": 2.1274209860935525,
+      "series_joule": 1.126131479140329,
+      "parallel_source_work": 2.029494382022472,
+      "parallel_joule": 1.014747191011236,
+      "threshold_series": 5.487272054053616,
+      "threshold_parallel": 5.380092438915938,
+      "threshold_independent": 3.1622776601683795
+    },
+    {
+      "f": 0.0125,
+      "u": 10,
+      "k": 10,
+      "series": 1.011378002528445,
+      "parallel": 1.1125,
+      "ideal_independent": 1.1125,
+      "series_current": 0.5056890012642224,
+      "series_local_fields": [
+        0.49431099873577755,
+        0.9494310998735778
+      ],
+      "parallel_field": 0.5,
+      "series_source_work": 2.4272439949431104,
+      "series_joule": 1.4158659924146653,
+      "parallel_source_work": 2.225,
+      "parallel_joule": 1.1125,
+      "threshold_series": 5.487272054053616,
+      "threshold_parallel": 5.380092438915938,
+      "threshold_independent": 3.1622776601683795
+    }
+  ],
+  "checks": {
+    "cases": 1000,
+    "max_independent_bound_excess": 0,
+    "max_ledger_residual": 8.526512829121202e-14,
+    "max_conductivity_only_gain": 0,
+    "max_threshold_residual": 6.661338147750939e-16,
+    "status": "PASS"
+  }
+}
