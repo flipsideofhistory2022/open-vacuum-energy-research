@@ -1,0 +1,908 @@
+{
+  "results": [
+    {
+      "date": "2023-06-14",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 108,
+      "nonflowing_bins": 36,
+      "negative_heat_bins": 5,
+      "positive_delta_gt_nominal_0p09K_bins": 98,
+      "signed_flowing_integral_L_K": 313.3327560000001,
+      "ir_valid_bins": 0,
+      "ir_negative_bins": 0,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 47,
+          "outlet_integral_L_K": 134.23958300000004,
+          "both_bins": 31,
+          "both_integral_L_K": 70.9112420000001,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 30,
+          "longest_both_start_local": "2023-06-14T21:55:00"
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 27,
+          "outlet_integral_L_K": 56.98025150000008,
+          "both_bins": 22,
+          "both_integral_L_K": 38.3978585000001,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 21,
+          "longest_both_start_local": "2023-06-14T21:55:00"
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 20,
+          "outlet_integral_L_K": 33.74782950000011,
+          "both_bins": 17,
+          "both_integral_L_K": 25.602720000000115,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 16,
+          "longest_both_start_local": "2023-06-14T21:55:00"
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 6,
+          "outlet_integral_L_K": 9.307002500000008,
+          "both_bins": 5,
+          "both_integral_L_K": 8.143012499999992,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 4,
+          "longest_both_start_local": "2023-06-14T21:55:00"
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        }
+      ]
+    },
+    {
+      "date": "2023-06-15",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 108,
+      "nonflowing_bins": 36,
+      "negative_heat_bins": 5,
+      "positive_delta_gt_nominal_0p09K_bins": 102,
+      "signed_flowing_integral_L_K": 341.574349,
+      "ir_valid_bins": 0,
+      "ir_negative_bins": 0,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 57,
+          "outlet_integral_L_K": 167.323631,
+          "both_bins": 39,
+          "both_integral_L_K": 92.91253950000004,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 32,
+          "longest_both_start_local": "2023-06-15T21:30:00"
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 33,
+          "outlet_integral_L_K": 73.19096800000005,
+          "both_bins": 31,
+          "both_integral_L_K": 66.23806000000005,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 31,
+          "longest_both_start_local": "2023-06-15T21:30:00"
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 31,
+          "outlet_integral_L_K": 66.23806000000005,
+          "both_bins": 30,
+          "both_integral_L_K": 62.75194900000003,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 30,
+          "longest_both_start_local": "2023-06-15T21:30:00"
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 29,
+          "outlet_integral_L_K": 60.43149200000004,
+          "both_bins": 21,
+          "both_integral_L_K": 36.01880600000002,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 21,
+          "longest_both_start_local": "2023-06-15T21:30:00"
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 10,
+          "outlet_integral_L_K": 13.913989000000033,
+          "both_bins": 9,
+          "both_integral_L_K": 11.594689000000042,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 9,
+          "longest_both_start_local": "2023-06-15T21:30:00"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-22",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 108,
+      "nonflowing_bins": 36,
+      "negative_heat_bins": 11,
+      "positive_delta_gt_nominal_0p09K_bins": 92,
+      "signed_flowing_integral_L_K": 334.8482235000002,
+      "ir_valid_bins": 0,
+      "ir_negative_bins": 0,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 21,
+          "outlet_integral_L_K": 72.86675299999999,
+          "both_bins": 10,
+          "both_integral_L_K": 28.822480999999918,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 10,
+          "longest_both_start_local": "2023-06-22T22:20:00"
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 10,
+          "outlet_integral_L_K": 28.822480999999918,
+          "both_bins": 9,
+          "both_integral_L_K": 25.369138999999908,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 9,
+          "longest_both_start_local": "2023-06-22T22:20:00"
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 5,
+          "outlet_integral_L_K": 12.677589499999975,
+          "both_bins": 1,
+          "both_integral_L_K": 1.1532839999999753,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 1,
+          "longest_both_start_local": "2023-06-22T22:20:00"
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        }
+      ]
+    },
+    {
+      "date": "2023-07-17",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 108,
+      "nonflowing_bins": 36,
+      "negative_heat_bins": 1,
+      "positive_delta_gt_nominal_0p09K_bins": 104,
+      "signed_flowing_integral_L_K": 354.6700759999994,
+      "ir_valid_bins": 0,
+      "ir_negative_bins": 0,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 31,
+          "outlet_integral_L_K": 77.84606549999967,
+          "both_bins": 21,
+          "both_integral_L_K": 37.42064549999959,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 16,
+          "longest_both_start_local": "2023-07-17T21:20:00"
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 20,
+          "outlet_integral_L_K": 34.15979549999958,
+          "both_bins": 14,
+          "both_integral_L_K": 16.704715999999685,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 11,
+          "longest_both_start_local": "2023-07-17T21:20:00"
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 3,
+          "outlet_integral_L_K": 3.3456304999999285,
+          "both_bins": 1,
+          "both_integral_L_K": 1.1155959999999763,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 1,
+          "longest_both_start_local": "2023-07-17T21:30:00"
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        }
+      ]
+    },
+    {
+      "date": "2023-07-18",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 108,
+      "nonflowing_bins": 36,
+      "negative_heat_bins": 7,
+      "positive_delta_gt_nominal_0p09K_bins": 96,
+      "signed_flowing_integral_L_K": 220.84708000000006,
+      "ir_valid_bins": 0,
+      "ir_negative_bins": 0,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 43,
+          "outlet_integral_L_K": 102.09216050000019,
+          "both_bins": 41,
+          "both_integral_L_K": 95.78711200000019,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 13,
+          "longest_both_start_local": "2023-07-19T01:00:00"
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 35,
+          "outlet_integral_L_K": 78.15248900000016,
+          "both_bins": 31,
+          "both_integral_L_K": 66.79926250000018,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 9,
+          "longest_both_start_local": "2023-07-19T01:00:00"
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 23,
+          "outlet_integral_L_K": 44.119068500000175,
+          "both_bins": 20,
+          "both_integral_L_K": 35.27068900000019,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 8,
+          "longest_both_start_local": "2023-07-18T22:00:00"
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 9,
+          "outlet_integral_L_K": 15.14120449999999,
+          "both_bins": 7,
+          "both_integral_L_K": 10.089843500000008,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 6,
+          "longest_both_start_local": "2023-07-18T22:00:00"
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 4,
+          "outlet_integral_L_K": 5.051143000000026,
+          "both_bins": 4,
+          "both_integral_L_K": 5.051143000000026,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 3,
+          "longest_both_start_local": "2023-07-18T22:00:00"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-11",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 108,
+      "nonflowing_bins": 36,
+      "negative_heat_bins": 0,
+      "positive_delta_gt_nominal_0p09K_bins": 108,
+      "signed_flowing_integral_L_K": 549.5300960000002,
+      "ir_valid_bins": 0,
+      "ir_negative_bins": 0,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 75,
+          "outlet_integral_L_K": 367.1913350000001,
+          "both_bins": 53,
+          "both_integral_L_K": 253.40783550000006,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 49,
+          "longest_both_start_local": "2023-10-11T21:00:00"
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 52,
+          "outlet_integral_L_K": 248.87224550000005,
+          "both_bins": 29,
+          "both_integral_L_K": 107.81749350000003,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 29,
+          "longest_both_start_local": "2023-10-11T21:05:00"
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 28,
+          "outlet_integral_L_K": 131.31922150000005,
+          "both_bins": 23,
+          "both_integral_L_K": 80.02582550000002,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 23,
+          "longest_both_start_local": "2023-10-11T21:05:00"
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 19,
+          "outlet_integral_L_K": 91.93040400000011,
+          "both_bins": 10,
+          "both_integral_L_K": 29.004339000000044,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 9,
+          "longest_both_start_local": "2023-10-11T21:05:00"
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 2,
+          "outlet_integral_L_K": 3.476851500000008,
+          "both_bins": 2,
+          "both_integral_L_K": 3.476851500000008,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 2,
+          "longest_both_start_local": "2023-10-11T21:05:00"
+        }
+      ]
+    },
+    {
+      "date": "2023-10-12",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 108,
+      "nonflowing_bins": 36,
+      "negative_heat_bins": 0,
+      "positive_delta_gt_nominal_0p09K_bins": 105,
+      "signed_flowing_integral_L_K": 502.3919265000002,
+      "ir_valid_bins": 0,
+      "ir_negative_bins": 0,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 92,
+          "outlet_integral_L_K": 434.84751000000017,
+          "both_bins": 41,
+          "both_integral_L_K": 169.45204200000006,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 29,
+          "longest_both_start_local": "2023-10-12T21:20:00"
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 36,
+          "outlet_integral_L_K": 146.49718000000007,
+          "both_bins": 27,
+          "both_integral_L_K": 102.92940000000002,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 26,
+          "longest_both_start_local": "2023-10-12T21:20:00"
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 26,
+          "outlet_integral_L_K": 98.31047600000004,
+          "both_bins": 22,
+          "both_integral_L_K": 63.58260950000008,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 22,
+          "longest_both_start_local": "2023-10-12T21:20:00"
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 21,
+          "outlet_integral_L_K": 78.68453650000008,
+          "both_bins": 10,
+          "both_integral_L_K": 20.790001999999966,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 10,
+          "longest_both_start_local": "2023-10-12T21:20:00"
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 5,
+          "outlet_integral_L_K": 6.9298319999999745,
+          "both_bins": 4,
+          "both_integral_L_K": 4.6190679999999835,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 4,
+          "longest_both_start_local": "2023-10-12T21:20:00"
+        }
+      ]
+    },
+    {
+      "date": "2024-02-28",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 144,
+      "nonflowing_bins": 0,
+      "negative_heat_bins": 0,
+      "positive_delta_gt_nominal_0p09K_bins": 144,
+      "signed_flowing_integral_L_K": 1761.0431025000005,
+      "ir_valid_bins": 144,
+      "ir_negative_bins": 144,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        }
+      ]
+    },
+    {
+      "date": "2024-02-29",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 118,
+      "nonflowing_bins": 26,
+      "negative_heat_bins": 0,
+      "positive_delta_gt_nominal_0p09K_bins": 118,
+      "signed_flowing_integral_L_K": 1416.6740364999996,
+      "ir_valid_bins": 144,
+      "ir_negative_bins": 141,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 10,
+          "outlet_integral_L_K": 71.51157350000003,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        }
+      ]
+    },
+    {
+      "date": "2024-03-05",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 144,
+      "nonflowing_bins": 0,
+      "negative_heat_bins": 0,
+      "positive_delta_gt_nominal_0p09K_bins": 144,
+      "signed_flowing_integral_L_K": 1577.9439505000005,
+      "ir_valid_bins": 144,
+      "ir_negative_bins": 144,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        }
+      ]
+    },
+    {
+      "date": "2024-03-13",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 144,
+      "nonflowing_bins": 0,
+      "negative_heat_bins": 0,
+      "positive_delta_gt_nominal_0p09K_bins": 144,
+      "signed_flowing_integral_L_K": 775.6594384999996,
+      "ir_valid_bins": 144,
+      "ir_negative_bins": 144,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 6,
+          "outlet_integral_L_K": 20.389250999999955,
+          "both_bins": 5,
+          "both_integral_L_K": 17.250940999999965,
+          "both_negative_IR_bins": 5,
+          "both_IR_available_bins": 5,
+          "longest_both_run_bins": 5,
+          "longest_both_start_local": "2024-03-13T19:00:00"
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 4,
+          "outlet_integral_L_K": 14.115234999999977,
+          "both_bins": 3,
+          "both_integral_L_K": 9.409722999999966,
+          "both_negative_IR_bins": 3,
+          "both_IR_available_bins": 3,
+          "longest_both_run_bins": 3,
+          "longest_both_start_local": "2024-03-13T19:00:00"
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 3,
+          "outlet_integral_L_K": 9.409722999999966,
+          "both_bins": 1,
+          "both_integral_L_K": 3.134114999999989,
+          "both_negative_IR_bins": 1,
+          "both_IR_available_bins": 1,
+          "longest_both_run_bins": 1,
+          "longest_both_start_local": "2024-03-13T19:00:00"
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 0,
+          "outlet_integral_L_K": 0,
+          "both_bins": 0,
+          "both_integral_L_K": 0,
+          "both_negative_IR_bins": 0,
+          "both_IR_available_bins": 0,
+          "longest_both_run_bins": 0,
+          "longest_both_start_local": null
+        }
+      ]
+    },
+    {
+      "date": "2024-04-03",
+      "grid_rows": 144,
+      "valid_joint_bins": 144,
+      "missing_or_invalid_bins": 0,
+      "flowing_bins": 138,
+      "nonflowing_bins": 6,
+      "negative_heat_bins": 6,
+      "positive_delta_gt_nominal_0p09K_bins": 129,
+      "signed_flowing_integral_L_K": 616.5481830000002,
+      "ir_valid_bins": 144,
+      "ir_negative_bins": 144,
+      "margins": [
+        {
+          "margin_K": 0,
+          "outlet_bins": 26,
+          "outlet_integral_L_K": 78.35026200000027,
+          "both_bins": 20,
+          "both_integral_L_K": 53.758537500000216,
+          "both_negative_IR_bins": 20,
+          "both_IR_available_bins": 20,
+          "longest_both_run_bins": 16,
+          "longest_both_start_local": "2024-04-03T20:50:00"
+        },
+        {
+          "margin_K": 0.5,
+          "outlet_bins": 15,
+          "outlet_integral_L_K": 36.861690500000144,
+          "both_bins": 15,
+          "both_integral_L_K": 36.861690500000144,
+          "both_negative_IR_bins": 15,
+          "both_IR_available_bins": 15,
+          "longest_both_run_bins": 15,
+          "longest_both_start_local": "2024-04-03T20:50:00"
+        },
+        {
+          "margin_K": 1,
+          "outlet_bins": 15,
+          "outlet_integral_L_K": 36.861690500000144,
+          "both_bins": 14,
+          "both_integral_L_K": 33.78602550000013,
+          "both_negative_IR_bins": 14,
+          "both_IR_available_bins": 14,
+          "longest_both_run_bins": 14,
+          "longest_both_start_local": "2024-04-03T20:50:00"
+        },
+        {
+          "margin_K": 2,
+          "outlet_bins": 11,
+          "outlet_integral_L_K": 24.56814350000008,
+          "both_bins": 10,
+          "both_integral_L_K": 21.496094500000062,
+          "both_negative_IR_bins": 10,
+          "both_IR_available_bins": 10,
+          "longest_both_run_bins": 10,
+          "longest_both_start_local": "2024-04-03T20:50:00"
+        },
+        {
+          "margin_K": 3,
+          "outlet_bins": 3,
+          "outlet_integral_L_K": 6.135995499999979,
+          "both_bins": 2,
+          "both_integral_L_K": 3.0662614999999893,
+          "both_negative_IR_bins": 2,
+          "both_IR_available_bins": 2,
+          "longest_both_run_bins": 2,
+          "longest_both_start_local": "2024-04-03T20:50:00"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "margin_K": 0,
+      "nights_with_both": 9,
+      "total_both_bins": 261,
+      "longest_nominal_minutes": 245,
+      "best_date": "2023-10-11",
+      "best_start_local": "2023-10-11T21:00:00",
+      "nights_with_both_and_negative_IR": [
+        "2024-03-13",
+        "2024-04-03"
+      ]
+    },
+    {
+      "margin_K": 0.5,
+      "nights_with_both": 9,
+      "total_both_bins": 181,
+      "longest_nominal_minutes": 155,
+      "best_date": "2023-06-15",
+      "best_start_local": "2023-06-15T21:30:00",
+      "nights_with_both_and_negative_IR": [
+        "2024-03-13",
+        "2024-04-03"
+      ]
+    },
+    {
+      "margin_K": 1,
+      "nights_with_both": 9,
+      "total_both_bins": 129,
+      "longest_nominal_minutes": 150,
+      "best_date": "2023-06-15",
+      "best_start_local": "2023-06-15T21:30:00",
+      "nights_with_both_and_negative_IR": [
+        "2024-03-13",
+        "2024-04-03"
+      ]
+    },
+    {
+      "margin_K": 2,
+      "nights_with_both": 6,
+      "total_both_bins": 63,
+      "longest_nominal_minutes": 105,
+      "best_date": "2023-06-15",
+      "best_start_local": "2023-06-15T21:30:00",
+      "nights_with_both_and_negative_IR": [
+        "2024-04-03"
+      ]
+    },
+    {
+      "margin_K": 3,
+      "nights_with_both": 5,
+      "total_both_bins": 21,
+      "longest_nominal_minutes": 45,
+      "best_date": "2023-06-15",
+      "best_start_local": "2023-06-15T21:30:00",
+      "nights_with_both_and_negative_IR": [
+        "2024-04-03"
+      ]
+    }
+  ],
+  "total_bins": 1728,
+  "valid_joint_bins": 1728,
+  "checks": 9319,
+  "scope": "nominal local 19:00-07:00 bins, single source sample per accepted bin, only exact variable-specific flag exclusions, signed flow proxy; no calibrated uncertainty or net energy; strict margin sensitivities are diagnostic"
+}
