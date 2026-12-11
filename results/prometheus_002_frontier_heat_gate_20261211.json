@@ -1,0 +1,113 @@
+{
+  "status": "conditional scenarios; no workbook acquired or annual time-series analyzed",
+  "cases": [
+    {
+      "Q_MW": 5,
+      "Tin_C": 45,
+      "Tout_C": 30,
+      "sink_C": 25,
+      "reversible_finite_stream_MW": 0.20025834680985122,
+      "isothermal_hot_inlet_ceiling_MW": 0.31431714600031413,
+      "assumed_exergy_fraction": 0.4,
+      "gross_MW": 0.08010333872394049,
+      "aux_MW": 0.05,
+      "net_MW": 0.030103338723940484,
+      "heating_COP": 4,
+      "heat_displacement_break_even_fraction": 0.024082670979152388,
+      "maximum_displaced_heat_MW": 0.12041335489576194
+    },
+    {
+      "Q_MW": 10,
+      "Tin_C": 45,
+      "Tout_C": 30,
+      "sink_C": 25,
+      "reversible_finite_stream_MW": 0.40051669361970244,
+      "isothermal_hot_inlet_ceiling_MW": 0.6286342920006283,
+      "assumed_exergy_fraction": 0.4,
+      "gross_MW": 0.16020667744788097,
+      "aux_MW": 0.05,
+      "net_MW": 0.11020667744788097,
+      "heating_COP": 4,
+      "heat_displacement_break_even_fraction": 0.04408267097915239,
+      "maximum_displaced_heat_MW": 0.4408267097915239
+    },
+    {
+      "Q_MW": 15,
+      "Tin_C": 45,
+      "Tout_C": 30,
+      "sink_C": 25,
+      "reversible_finite_stream_MW": 0.6007750404295537,
+      "isothermal_hot_inlet_ceiling_MW": 0.9429514380009424,
+      "assumed_exergy_fraction": 0.4,
+      "gross_MW": 0.24031001617182146,
+      "aux_MW": 0.05,
+      "net_MW": 0.19031001617182147,
+      "heating_COP": 4,
+      "heat_displacement_break_even_fraction": 0.050749337645819056,
+      "maximum_displaced_heat_MW": 0.7612400646872859
+    }
+  ],
+  "sink_sensitivity": [
+    {
+      "Q_MW": 10,
+      "Tin_C": 45,
+      "Tout_C": 30,
+      "sink_C": 10,
+      "reversible_finite_stream_MW": 0.8834690652303168,
+      "isothermal_hot_inlet_ceiling_MW": 1.1001100110010997,
+      "assumed_exergy_fraction": 0.4,
+      "gross_MW": 0.3533876260921267,
+      "aux_MW": 0.05,
+      "net_MW": 0.3033876260921267,
+      "heating_COP": 4,
+      "heat_displacement_break_even_fraction": 0.12135505043685069,
+      "maximum_displaced_heat_MW": 1.2135505043685069
+    },
+    {
+      "Q_MW": 10,
+      "Tin_C": 45,
+      "Tout_C": 30,
+      "sink_C": 20,
+      "reversible_finite_stream_MW": 0.5615008174899072,
+      "isothermal_hot_inlet_ceiling_MW": 0.7857928650007862,
+      "assumed_exergy_fraction": 0.4,
+      "gross_MW": 0.22460032699596288,
+      "aux_MW": 0.05,
+      "net_MW": 0.1746003269959629,
+      "heating_COP": 4,
+      "heat_displacement_break_even_fraction": 0.06984013079838516,
+      "maximum_displaced_heat_MW": 0.6984013079838516
+    },
+    {
+      "Q_MW": 10,
+      "Tin_C": 45,
+      "Tout_C": 30,
+      "sink_C": 25,
+      "reversible_finite_stream_MW": 0.40051669361970244,
+      "isothermal_hot_inlet_ceiling_MW": 0.6286342920006283,
+      "assumed_exergy_fraction": 0.4,
+      "gross_MW": 0.16020667744788097,
+      "aux_MW": 0.05,
+      "net_MW": 0.11020667744788097,
+      "heating_COP": 4,
+      "heat_displacement_break_even_fraction": 0.04408267097915239,
+      "maximum_displaced_heat_MW": 0.4408267097915239
+    },
+    {
+      "Q_MW": 10,
+      "Tin_C": 45,
+      "Tout_C": 30,
+      "sink_C": 30,
+      "reversible_finite_stream_MW": 0.23953256974949766,
+      "isothermal_hot_inlet_ceiling_MW": 0.47147571900047147,
+      "assumed_exergy_fraction": 0.4,
+      "gross_MW": 0.09581302789979906,
+      "aux_MW": 0.05,
+      "net_MW": 0.04581302789979906,
+      "heating_COP": 4,
+      "heat_displacement_break_even_fraction": 0.018325211159919624,
+      "maximum_displaced_heat_MW": 0.18325211159919624
+    }
+  ],
+  "checks": "101 finite-stream and isothermal bound checks passed"
+}
