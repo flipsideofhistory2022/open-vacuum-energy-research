@@ -1,0 +1,56 @@
+{
+  "P_density_W_m2": 2728,
+  "conditional_3mm_face_area_m2": 0.000007068583470577034,
+  "conditional_device_power_W": 0.01928309570773415,
+  "conditional_MPP_current_A": 0.030608088424974842,
+  "MPP_current_density_A_cm2": 0.4330158730158731,
+  "electron_heat_flux_proxy_W_m2": 10294.33962264151,
+  "conditional_inferred_barrier_eV": 2.1320833339297316,
+  "conditional_blackbody_flux_W_m2": 232143.2355349424,
+  "cases": [
+    {
+      "assumed_effective_emissivity": 0,
+      "net_radiative_flux_W_m2": 0,
+      "conditional_core_efficiency_percent": 26.5
+    },
+    {
+      "assumed_effective_emissivity": 0.01,
+      "net_radiative_flux_W_m2": 2321.432355349424,
+      "conditional_core_efficiency_percent": 21.623726275008615
+    },
+    {
+      "assumed_effective_emissivity": 0.04,
+      "net_radiative_flux_W_m2": 9285.729421397697,
+      "conditional_core_efficiency_percent": 13.932535140015197
+    },
+    {
+      "assumed_effective_emissivity": 0.1,
+      "net_radiative_flux_W_m2": 23214.32355349424,
+      "conditional_core_efficiency_percent": 8.14117825489031
+    },
+    {
+      "assumed_effective_emissivity": 1,
+      "net_radiative_flux_W_m2": 232143.2355349424,
+      "conditional_core_efficiency_percent": 1.1252381146886188
+    }
+  ],
+  "targets": [
+    {
+      "target_fraction": 0.2,
+      "additional_heat_budget_W_m2": 3345.66037735849,
+      "conditional_effective_emissivity_max_if_no_other_losses": 0.014412051980101306
+    },
+    {
+      "target_fraction": 0.1,
+      "additional_heat_budget_W_m2": 16985.66037735849,
+      "conditional_effective_emissivity_max_if_no_other_losses": 0.07316887928359125
+    },
+    {
+      "target_fraction": 0.05,
+      "additional_heat_budget_W_m2": 44265.660377358494,
+      "conditional_effective_emissivity_max_if_no_other_losses": 0.19068253389057116
+    }
+  ],
+  "comparator_power_density_W_m2": 620,
+  "maximum_heat_input_ratio_for_efficiency_advantage": 4.4
+}
