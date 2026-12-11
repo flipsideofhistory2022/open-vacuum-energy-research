@@ -1,0 +1,39 @@
+{
+  "baliozian": {
+    "duration_before_drop_s": 35,
+    "mass_reduction_fraction": 0.5555555555555556,
+    "first_reservoir_delta_K": 56,
+    "first_carnot_fraction": 0.16859852476290837,
+    "first_valve_duty_lower_fraction": 0.9230769230769231
+  },
+  "batzorig": {
+    "measured_open_circuit_rms_V": 0.238,
+    "reported_max_pp_V": 1.87,
+    "conditional_sine_rms_V": 0.6611448404094219,
+    "conditional_mean_square_overestimate": 7.716836734693877,
+    "cooling_flow_m3_s": 0.000008666666666666666,
+    "coils": [
+      {
+        "assumed_turn_diameter_m": 0.0125,
+        "wire_length_m": 39.269908169872416,
+        "ideal_copper_resistance_ohm": 84.00000000000001,
+        "conditional_matched_power_W": 0.00016858333333333327,
+        "conditional_ideal_pump_pressure_budget_Pa": 19.451923076923073,
+        "conditional_half_efficiency_pump_pressure_budget_Pa": 9.725961538461537,
+        "conditional_electrical_to_heater_pct": 0.00021205450733752612
+      },
+      {
+        "assumed_turn_diameter_m": 0.016,
+        "wire_length_m": 50.26548245743669,
+        "ideal_copper_resistance_ohm": 107.52000000000001,
+        "conditional_matched_power_W": 0.00013170572916666664,
+        "conditional_ideal_pump_pressure_budget_Pa": 15.196814903846152,
+        "conditional_half_efficiency_pump_pressure_budget_Pa": 7.598407451923076,
+        "conditional_electrical_to_heater_pct": 0.0001656675838574423
+      }
+    ],
+    "conditional_coolant_delta_K_if_all_79_5W": 2.194516010305484,
+    "relative_thermal_resistance_report_difference": 0.1170731707317073
+  },
+  "checks": 3
+}
