@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "checks": 27,
+  "inputs": {
+    "cp": 4000,
+    "Th": 298,
+    "Tc": 278,
+    "g": 9.81,
+    "H": 2,
+    "ep": 0.7,
+    "k": 0.2
+  },
+  "B": 1389.3077639025303,
+  "gross": 277.8615527805061,
+  "pump": 56.057142857142864,
+  "net": 221.8044099233632,
+  "Tf": 287.82633652951216,
+  "rows": [
+    {
+      "dT": 2,
+      "COP": 3,
+      "coolingWPerKgS": 8000,
+      "avoidedWFull": 2666.6666666666665,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.0936873680069755,
+      "grossOnlyBreakEvenFraction": 0.10419808229268979
+    },
+    {
+      "dT": 2,
+      "COP": 5,
+      "coolingWPerKgS": 8000,
+      "avoidedWFull": 1600,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.15614561334495916,
+      "grossOnlyBreakEvenFraction": 0.1736634704878163
+    },
+    {
+      "dT": 2,
+      "COP": 10,
+      "coolingWPerKgS": 8000,
+      "avoidedWFull": 800,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.3122912266899183,
+      "grossOnlyBreakEvenFraction": 0.3473269409756326
+    },
+    {
+      "dT": 2,
+      "COP": 20,
+      "coolingWPerKgS": 8000,
+      "avoidedWFull": 400,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.6245824533798366,
+      "grossOnlyBreakEvenFraction": 0.6946538819512652
+    },
+    {
+      "dT": 5,
+      "COP": 3,
+      "coolingWPerKgS": 20000,
+      "avoidedWFull": 6666.666666666667,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.037474947202790196,
+      "grossOnlyBreakEvenFraction": 0.04167923291707591
+    },
+    {
+      "dT": 5,
+      "COP": 5,
+      "coolingWPerKgS": 20000,
+      "avoidedWFull": 4000,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.062458245337983664,
+      "grossOnlyBreakEvenFraction": 0.06946538819512652
+    },
+    {
+      "dT": 5,
+      "COP": 10,
+      "coolingWPerKgS": 20000,
+      "avoidedWFull": 2000,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.12491649067596733,
+      "grossOnlyBreakEvenFraction": 0.13893077639025303
+    },
+    {
+      "dT": 5,
+      "COP": 20,
+      "coolingWPerKgS": 20000,
+      "avoidedWFull": 1000,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.24983298135193466,
+      "grossOnlyBreakEvenFraction": 0.27786155278050606
+    },
+    {
+      "dT": 8,
+      "COP": 3,
+      "coolingWPerKgS": 32000,
+      "avoidedWFull": 10666.666666666666,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.023421842001743874,
+      "grossOnlyBreakEvenFraction": 0.026049520573172447
+    },
+    {
+      "dT": 8,
+      "COP": 5,
+      "coolingWPerKgS": 32000,
+      "avoidedWFull": 6400,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.03903640333623979,
+      "grossOnlyBreakEvenFraction": 0.043415867621954075
+    },
+    {
+      "dT": 8,
+      "COP": 10,
+      "coolingWPerKgS": 32000,
+      "avoidedWFull": 3200,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.07807280667247958,
+      "grossOnlyBreakEvenFraction": 0.08683173524390815
+    },
+    {
+      "dT": 8,
+      "COP": 20,
+      "coolingWPerKgS": 32000,
+      "avoidedWFull": 1600,
+      "directPump": 28.028571428571432,
+      "breakEvenUsefulFraction": 0.15614561334495916,
+      "grossOnlyBreakEvenFraction": 0.1736634704878163
+    }
+  ]
+}
