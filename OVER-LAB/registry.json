@@ -296,7 +296,7 @@
       "id": "MAXWELL-013",
       "objective": "Strict scientific-output replay comparison against pinned original archives, complementing manifest009",
       "local_status": "completed_pass_archive_vs_actual_run_logs",
-      "github_actions_status": "in_progress",
+      "github_actions_status": "success",
       "github_run_id": 48760014738,
       "github_run_commit": "3823ac3a978887b70b4e479fb1fa0f4a59516215",
       "source": "models/replay013.js",
@@ -305,7 +305,16 @@
       "starting_main": "5e6c785e6dd0f2e6412dae0c47c55079887b3712",
       "publication_commit": "3823ac3a978887b70b4e479fb1fa0f4a59516215",
       "independent_verification": "pending_Codex_II",
-      "reference_run": 48732155827
+      "reference_run": 48732155827,
+      "github_job_id": 149897207829,
+      "github_workflow_id": 448835337,
+      "github_run_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48760014738",
+      "github_actions_result": "results/MAXWELL-013-actions.json",
+      "github_artifact_id": 16510976565,
+      "github_artifact_digest": "sha256:ddee28ab2bc8aaf2dcd4651a07085826d22b5442529c62ff837ccea7fb9ebd1d",
+      "github_artifact_expiry": "2026-12-18T10:04:14Z",
+      "github_output_verification": "PASS: completed run and all ten registered steps succeeded. Actual JSON parsed from logs and archived; downloaded ZIP SHA256 verified in container, commit/run linkage, all eight result SHA256 values, 6278 leaves/5816 numeric leaves, nine negative controls and MAXWELL009 status verified.",
+      "result_publication_commit": "94c0250d929755f75e37696a805beaf42f12fcf3"
     }
   ]
 }
