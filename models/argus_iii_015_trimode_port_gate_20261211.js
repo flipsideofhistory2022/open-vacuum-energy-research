@@ -1,0 +1,4 @@
+// ARGUS-III-015: Hou et al. DOI 10.1002/adma.202505601, conditional port audit.
+const A=.055**2,v=.7491,i=.0842,p=.0631;
+const output={area_m2:A,reported_lab_W:p,reported_lab_density_W_m2:21.1,derived_lab_density_W_m2:p/A,product_of_reported_maxima_W:v*i,conditional_if_same_loaded_point_R_ohm:v/i,conditional_if_Voc_Isc_linear_max_W:v*i/4,one_sun_air_reported_mW:14.4,one_sun_water_reported_mW:18.3,one_sun_water_vs_air_gain:18.3/14.4-1,night_peak_mV:18.9,conditional_max_R_ohm_for_50uW_at_peak:18.9**2/(4*50),conditional_constant_9p2mV_R_ohm_for_50uW:9.2**2/(4*50)};
+const checks=[Math.abs(output.product_of_reported_maxima_W-p)<.00005,Math.abs(output.conditional_if_Voc_Isc_linear_max_W*4-output.product_of_reported_maxima_W)<1e-12,Math.abs(18.9**2/(4*output.conditional_max_R_ohm_for_50uW_at_peak)-50)<1e-10];if(!checks.every(Boolean))throw Error("check");console.log(JSON.stringify({...output,checks},null,2));
