@@ -1,0 +1,18 @@
+{
+  "reported_mechanical_characterization_W": 0.0001,
+  "actual_outdoor_plate_m2": 0.09,
+  "conditional_mechanical_density_using_actual_plate_W_m2": 0.0011111111111111111,
+  "author_idealized_required_plate_m2": 0.00025,
+  "area_normalization_ratio": 360,
+  "author_idealized_density_W_m2": 0.4,
+  "conditional_8h_mechanical_J": 2.8800000000000003,
+  "conditional_ideal_electrical_conversion_required_for_H006_50uW": 0.5,
+  "required_heat_rejection_W_if_eta_hot_efficiency": 0.024900000000000002,
+  "cold_flux_if_eta_hot_efficiency_and_actual_area_W_m2": 0.27666666666666667,
+  "conditional_density_if_cold_flux_100_and_eta_hot_efficiency_W_m2": 0.40160642570281124,
+  "checks": [
+    true,
+    true,
+    true
+  ]
+}
