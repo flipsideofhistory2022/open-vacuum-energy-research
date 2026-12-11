@@ -1,0 +1,53 @@
+{
+  "reported_endpoint_product_W": 104,
+  "conditional_load_ohm": 61.53846153846153,
+  "peak_per_pond_surface_W_m2": 16.64,
+  "conditional_hot_heat_W": 1168.5393258426966,
+  "conditional_water_temperature_drop_K": 8.41188152382528,
+  "conditional_power_if_17p32kW_and_27p5percent_incident_kW": 62.98181818181818,
+  "conditional_incident_kW_per_pond_m2": 10.077090909090908,
+  "reported_pond_efficiency_ratio": 2.6699029126213594,
+  "thermoelectric_scenarios": [
+    {
+      "hot_C": 60,
+      "cold_C": 23.8,
+      "carnot_fraction": 0.10865976286957824,
+      "eta_fraction_of_Carnot": 0.8190704419889505,
+      "conditional_ZT_required": 90.43417025983256,
+      "conditional_eta_ZT1": 0.019521707745234994
+    },
+    {
+      "hot_C": 60,
+      "cold_C": 0,
+      "carnot_fraction": 0.180099054479964,
+      "eta_fraction_of_Carnot": 0.49417249999999996,
+      "conditional_ZT_required": 6.71710501705608,
+      "conditional_eta_ZT1": 0.03339106866394357
+    },
+    {
+      "hot_C": 80,
+      "cold_C": 20,
+      "carnot_fraction": 0.16989947614328194,
+      "eta_fraction_of_Carnot": 0.5238391666666665,
+      "conditional_ZT_required": 8.08027720415033,
+      "conditional_eta_ZT1": 0.031356870988076706
+    }
+  ],
+  "ma2024_bench": [
+    {
+      "cold_C": 10,
+      "reported_W": 0.223,
+      "recalc_W": 0.22200999999999999
+    },
+    {
+      "cold_C": 24,
+      "reported_W": 0.254,
+      "recalc_W": 0.25281000000000003
+    },
+    {
+      "cold_C": 38,
+      "reported_W": 0.154,
+      "recalc_W": 0.15376
+    }
+  ]
+}

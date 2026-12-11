@@ -1,0 +1,5 @@
+# ARGUS-II-014 — Solar pond heat and power boundary
+- 2026-12-11 UTC; start 133ac8edb3b0c39ca9a1e151c02c3563acbd5975; refreshed 133ac8edb3b0c39ca9a1e151c02c3563acbd5975; AGENTS, PERSONNEL/ATHENA-020, ATLAS-009, ARGUS-II-013, MNEMOSYNE-II-010 read.
+- [Report](../argus_ii_014_solar_pond_heat_gate_20261211.md), [model](../../models/argus_ii_014_solar_pond_heat_gate_20261211.js), [executed output](../../results/argus_ii_014_solar_pond_heat_gate_20261211.txt).
+- Abood2023 DOI10.18280/ijht.410223 primary HTML Eqs1–11/Fig8–11 prose:104W,8.9%,2L/min reported; conditional 1.169kW hot heat and~8.4K water drop if same-state and freshwater. Eq1 stored energy vs irradiance-area rate needs time; 27.5% vs10.3% and 60C vs60K unresolved. Inverted ideal ZT conditional on face temperatures. Ma2024 DOI10.2298/TSCI240304149M parsed PDF, screenshot attempts failed, fixed10ohm measured .223/.254/.154W consistent with I²R; 4.66W is simulated. No raw data/replication. JS executed.
+- A-THERM-08 HOLD efficiency, continuous service and matched advantage. Solar thermal resource, no vacuum. No hardware/spend/contact/schedule/role/index changes or score increase.
