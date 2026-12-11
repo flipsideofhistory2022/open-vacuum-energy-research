@@ -1,0 +1,7 @@
+JANUS-II-011 synthetic one-frequency equal-mode resource comparator; not device prediction.
+{"Th":300,"Ts":250,"E":0.095,"Q0":50,"modeRate":2.3966353775913306e+23,"ideal":{"T":275.2402217849956,"P":2.050266958729634,"Qrad":22.79163922789976},"mu_eV":-0.008545912785460658}
+{"frac":1,"K":0,"TEG":{"T":275.2402219048374,"P":2.0502669587296296,"Qrad":22.791639348139086},"diodeRetainedFractionToBeat":0.9999999999999978}
+{"frac":0.5,"K":0,"TEG":{"T":275.82766890388166,"P":0.981555566148577,"Qrad":23.382389199762677},"diodeRetainedFractionToBeat":0.4787452492317189}
+{"frac":0.5,"K":0.5,"TEG":{"T":284.2018302115665,"P":0.6543538093560313,"Qrad":32.09648865370687},"diodeRetainedFractionToBeat":0.3191554185516775}
+{"frac":0.25,"K":0.5,"TEG":{"T":284.3114046501089,"P":0.32282745158128906,"Qrad":32.21411690446026},"diodeRetainedFractionToBeat":0.1574563010961832}
+PASS 10000 seeded exact-mode equivalence, sign and entropy checks; max normalized eV/mode error=3.25260652e-18
