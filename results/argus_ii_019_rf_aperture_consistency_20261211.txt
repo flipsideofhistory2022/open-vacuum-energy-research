@@ -1,0 +1,18 @@
+{
+  "load_power_from_mean_voltage_uW": 44.520999999999994,
+  "conditional_mean_trial_power_uW": 44.637966666666664,
+  "stated_aperture_incident_uW": 5,
+  "conditional_ratio_output_to_stated_input": 8.9,
+  "conditional_output_at_stated_efficiency_uW": 0.44999999999999996,
+  "required_terminal_input_at_9pct_uW": 494.44444444444446,
+  "required_effective_aperture_at_unity_cm2": 89,
+  "required_effective_aperture_at_9pct_cm2": 988.8888888888889,
+  "required_density_at_9pct_uW_cm2": 49.44444444444445,
+  "conditional_ratio_required_to_stated_input": 98.8888888888889,
+  "upper_lab_density_5_times_10_uW": 50,
+  "conditional_max_control_overhead_at_10uW_service_and_80pct_downstream_uW": 25.6,
+  "jung_reported_on_s": 1000,
+  "jung_reported_off_s": 1600,
+  "jung_conditional_on_fraction": 0.38461538461538464,
+  "jung_conditional_on_hours_per_day": 9.23076923076923
+}
