@@ -1,0 +1,88 @@
+{
+  "assumptions": {
+    "rho": 1000,
+    "cp": 4180,
+    "beta": 0.00025,
+    "g": 9.81,
+    "H": 0.5,
+    "D": 20,
+    "mu": 0.001,
+    "L": 2,
+    "rad": 0.00125,
+    "R": 2086075670.0940907,
+    "B": 24.525000000000002,
+    "warning": "illustrative water-like single-phase loop; total hydraulic R ideal tube only, not a measured thermocell"
+  },
+  "q0_mL_min": 0.7053914779292879,
+  "critical_UA_W_K": 0.04914227296240706,
+  "target_mL_min": 0.6,
+  "maximum_UA_for_target_W_K": 0.007342272962407054,
+  "maximum_recuperation_at_target": 0.1494084933357429,
+  "required_R_for_target_90pct_Pa_s_m3": 245250000.00000006,
+  "required_R_ratio": 0.117565246321548,
+  "cases": [
+    {
+      "UA_W_K": 0,
+      "flow_mL_min": 0.7053914779292879,
+      "epsilon": 0,
+      "sensible_heat_W": 0.9828454592481412,
+      "hydraulic_dissipation_W": 2.8832876660359643e-7
+    },
+    {
+      "UA_W_K": 0.02457113648120353,
+      "flow_mL_min": 0.35269573896464396,
+      "epsilon": 0.5,
+      "sensible_heat_W": 0.2457113648120353,
+      "hydraulic_dissipation_W": 7.208219165089911e-8
+    },
+    {
+      "UA_W_K": 0.04422804566616635,
+      "flow_mL_min": 0.0705391477929288,
+      "epsilon": 0.9,
+      "sensible_heat_W": 0.009828454592481412,
+      "hydraulic_dissipation_W": 2.883287666035966e-9
+    },
+    {
+      "UA_W_K": 0.04914227296240706,
+      "flow_mL_min": 0,
+      "epsilon": null,
+      "sensible_heat_W": 0,
+      "hydraulic_dissipation_W": 0
+    },
+    {
+      "UA_W_K": 0.05405650025864777,
+      "flow_mL_min": 0,
+      "epsilon": null,
+      "sensible_heat_W": 0,
+      "hydraulic_dissipation_W": 0
+    }
+  ],
+  "assist": [
+    {
+      "eps": 0,
+      "required_pump_head_Pa": 0,
+      "minimum_hydraulic_pump_W": 0,
+      "sensible_heat_W": 0.8360000000000001
+    },
+    {
+      "eps": 0.9,
+      "required_pump_head_Pa": 18.408256700940907,
+      "minimum_hydraulic_pump_W": 1.8408256700940907e-7,
+      "sensible_heat_W": 0.0836
+    }
+  ],
+  "reported_1987": {
+    "power_W_m2": 2.6,
+    "eta": 0.000067,
+    "heat_flux_inferred_W_m2": 38805.97014925373,
+    "area_for_1W_m2": 0.3846153846153846,
+    "heat_for_1W_W": 14925.373134328358
+  },
+  "checks": {
+    "cases": 1000,
+    "max_pressure_residual": 1.4210854715202004e-14,
+    "max_heat_identity_residual": 1.4551915228366852e-11,
+    "max_flow_excess": 0,
+    "status": "PASS"
+  }
+}
