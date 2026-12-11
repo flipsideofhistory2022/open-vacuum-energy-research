@@ -1,0 +1,34 @@
+{
+  "storage_swing_J": 0.12993749999999996,
+  "field_net_charge_mW": 0.8121093749999997,
+  "post_exposure_lab_net_charge_mW": 0.23120551601423478,
+  "post_to_initial_rate_ratio": 0.2846975088967972,
+  "relative_rate_reduction": 0.7153024911032029,
+  "conditional_166s_storage_throughput_mW": 0.7827560240963852,
+  "conditional_166s_cycles_per_day": 520.4819277108434,
+  "conditional_166s_two_transmission_events_per_day": 1040.9638554216867,
+  "conditional_six_s_mean_storage_depletion_mW": 21.65624999999999,
+  "low_power_node_mW": 7.919999999999998,
+  "peak_node_mW": 132,
+  "conditional_sleep_time_s": 16.406249999999996,
+  "conditional_peak_time_s": 0.9843749999999997,
+  "conditional_max_peak_seconds_in_6s_at_otherwise_sleep": 0.664228723404255,
+  "conditional_full_time_sleep_to_storage_throughput_ratio": 10.11809523809524,
+  "cycle_duration_reported_text_s": [
+    64.9,
+    74,
+    196
+  ],
+  "cycle_duration_figure5e_s": [
+    69.4,
+    75,
+    196
+  ],
+  "conditional_cycle_rate_retention_text": 0.33112244897959187,
+  "conditional_cycle_rate_retention_figure": 0.35408163265306125,
+  "field_to_lab_wind_speed_ratio": 1.0329411764705883,
+  "initial_supplementary_units": 40,
+  "conditional_total_units_if_all_original_four_active": 44,
+  "conditional_single_upper_unit_net_storage_mW": 0.20608200000000002,
+  "conditional_single_unit_power_density_mW_m2_if_contact_area_150x90mm": 15.265333333333334
+}
