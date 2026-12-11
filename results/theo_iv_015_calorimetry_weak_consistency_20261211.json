@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "T": 275,
+      "target": -0.8900181373209195,
+      "raw": 0.4039389407453739,
+      "converted": 0.4475996878374107,
+      "correction": 0.04366074709203683,
+      "residualIntrinsic": 1.2939570780662935,
+      "residualRelabel": 1.3376178251583302,
+      "minNodePotentialCorrectionIntrinsic": 1.6174463475828667,
+      "minNodePotentialCorrectionRelabel": 1.6720222814479127
+    },
+    {
+      "T": 280,
+      "target": 2.8068194949140417,
+      "raw": 2.521289936466073,
+      "converted": 2.6556690455995344,
+      "correction": 0.1343791091334614,
+      "residualIntrinsic": -0.2855295584479687,
+      "residualRelabel": -0.15115044931450727,
+      "minNodePotentialCorrectionIntrinsic": 0.38935848879268453,
+      "minNodePotentialCorrectionRelabel": 0.20611424906523718
+    },
+    {
+      "T": 286,
+      "target": 1.6315703040830938,
+      "raw": 1.38362381782215,
+      "converted": 1.4545712543259293,
+      "correction": 0.07094743650377923,
+      "residualIntrinsic": -0.24794648626094373,
+      "residualRelabel": -0.17699904975716452,
+      "minNodePotentialCorrectionIntrinsic": 0.2975357835131325,
+      "minNodePotentialCorrectionRelabel": 0.21239885970859743
+    }
+  ],
+  "coarse": [
+    {
+      "T": 275,
+      "target": -0.8900181373209195,
+      "raw": 0.4039389232473968,
+      "converted": 0.4475996703896495,
+      "correction": 0.0436607471422527,
+      "residualIntrinsic": 1.2939570605683164,
+      "residualRelabel": 1.337617807710569,
+      "minNodePotentialCorrectionIntrinsic": 1.6174463257103955,
+      "minNodePotentialCorrectionRelabel": 1.672022259638211
+    },
+    {
+      "T": 280,
+      "target": 2.8068194949140417,
+      "raw": 2.521289865872607,
+      "converted": 2.655668975084935,
+      "correction": 0.13437910921232815,
+      "residualIntrinsic": -0.28552962904143486,
+      "residualRelabel": -0.15115051982910677,
+      "minNodePotentialCorrectionIntrinsic": 0.38935858505650206,
+      "minNodePotentialCorrectionRelabel": 0.2061143452215092
+    },
+    {
+      "T": 286,
+      "target": 1.6315703040830938,
+      "raw": 1.3836238455744054,
+      "converted": 1.4545712820732304,
+      "correction": 0.07094743649882494,
+      "residualIntrinsic": -0.24794645850868835,
+      "residualRelabel": -0.1769990220098634,
+      "minNodePotentialCorrectionIntrinsic": 0.29753575021042605,
+      "minNodePotentialCorrectionRelabel": 0.21239882641183608
+    }
+  ],
+  "maxDiff": 7.059346618376594e-8,
+  "rmsRaw": 0.7783164542083766,
+  "rmsRelabel": 0.7838785127225217,
+  "analyticControls": 6,
+  "status": "PASS",
+  "startingCommit": "2a8fd601485b172e4515c850b0bf905f5e023516",
+  "source": {
+    "repo": "LTFUNISA/ANNMagnetocaloricProperties",
+    "ref": "54c74ea709b30583b27f44681eaf05e860c2c882",
+    "magBlob": "66ebd733652d1311a4f3b9ffbb57442e0e0dd4a8",
+    "cpBlob": "afd89492c3396fdc35c027f56a939317f5054d4c"
+  },
+  "runtime": "ECMAScript isolate; Node CLI not run",
+  "publicationParent": "2a8fd601485b172e4515c850b0bf905f5e023516"
+}
