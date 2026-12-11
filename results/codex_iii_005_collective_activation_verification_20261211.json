@@ -1,0 +1,113 @@
+{
+  "start": "7785fe11e90f0154b6b59816907b688980367139",
+  "refresh": "7785fe11e90f0154b6b59816907b688980367139",
+  "original_result_blob": "1fea4c37fb143c7ca5b49b5df0d108927b820850",
+  "execution": "actual ECMAScript isolate; Node wrapper not separately executed",
+  "status": "PASS_SCOPED",
+  "cases": [
+    {
+      "n": 1,
+      "eta": 0.5,
+      "k": 1,
+      "exact_sign": true,
+      "ratio": 1.857142857142857,
+      "log10_work_gap": -2.0001809183454213,
+      "exact_work_gap": "24/2401",
+      "single_copy_r2": 0.7142857142857143,
+      "prepared_pair_energy_gap": 2,
+      "received_pair_energy_gap": 1,
+      "recovery_fraction_of_preparation": 0.004997917534360682,
+      "battery": {
+        "up_probability": 0.0216576426488963,
+        "down_probability": 0.011661807580174923,
+        "entropy_nats": 0.16767056056356544,
+        "critical_kBT_over_gap": 0.059615922050501244
+      }
+    },
+    {
+      "n": 1,
+      "eta": 0.25,
+      "k": 4,
+      "exact_sign": true,
+      "ratio": 1.0831764969392246,
+      "log10_work_gap": -5.884379953946297,
+      "exact_work_gap": "54062784/41426511213649",
+      "single_copy_r2": 0.36231884057971014,
+      "prepared_pair_energy_gap": 2,
+      "received_pair_energy_gap": 0.5,
+      "recovery_fraction_of_preparation": 6.525143249594671e-7,
+      "battery": {
+        "up_probability": 0.00001699490136567515,
+        "down_probability": 0.000015689872715756227,
+        "entropy_nats": 0.0003929015358126058,
+        "critical_kBT_over_gap": 0.003321515776770512
+      }
+    },
+    {
+      "n": 1,
+      "eta": 0.1,
+      "k": 14,
+      "exact_sign": true,
+      "ratio": 1.0092706006181729,
+      "log10_work_gap": -23.76151363397996,
+      "exact_work_gap": "2687498598248456783436786569158791000/1551893379447586817664432488771725562672945751134436436909079",
+      "single_copy_r2": 0.16900093370681607,
+      "prepared_pair_energy_gap": 2,
+      "received_pair_energy_gap": 0.2,
+      "recovery_fraction_of_preparation": 8.658773321157893e-25,
+      "battery": {
+        "up_probability": 1.8853245243506423e-22,
+        "down_probability": 1.8680069777083176e-22,
+        "entropy_nats": 1.9152261553126457e-20,
+        "critical_kBT_over_gap": 0.00009042037460839102
+      }
+    },
+    {
+      "n": 0.1,
+      "eta": 0.25,
+      "k": 41,
+      "exact_sign": true,
+      "ratio": 1.0004268072342788,
+      "log10_work_gap": -88.65212822372892,
+      "exact_work_gap": "113777229047187982514038041238655835861156846808938880672088940999045401139536476635202409990444160/5107208361931606050888573255660043514515554874335714460714116872182596241397216195892044929195920165495331715563259844964915084215149988646058725861963322329510145855847591808701581466721",
+      "single_copy_r2": 0.1936127744510978,
+      "prepared_pair_energy_gap": 0.2,
+      "received_pair_energy_gap": 0.05,
+      "recovery_fraction_of_preparation": 1.1138886548595026e-88,
+      "battery": {
+        "up_probability": 5.221861210700378e-86,
+        "down_probability": 5.2196334333908945e-86,
+        "entropy_nats": 2.06083442966541e-83,
+        "critical_kBT_over_gap": 0.0000010810074199316924
+      }
+    },
+    {
+      "n": 5,
+      "eta": 0.1,
+      "k": 3,
+      "exact_sign": true,
+      "ratio": 1.1663216922828512,
+      "log10_work_gap": -3.873707324779466,
+      "exact_work_gap": "226600/1694209959",
+      "single_copy_r2": 0.4017094017094017,
+      "prepared_pair_energy_gap": 10,
+      "received_pair_energy_gap": 1,
+      "recovery_fraction_of_preparation": 0.000013374965646746038,
+      "battery": {
+        "up_probability": 0.0009379120879078729,
+        "down_probability": 0.0008041624314404114,
+        "entropy_nats": 0.01400977038310137,
+        "critical_kBT_over_gap": 0.009546884267909889
+      }
+    }
+  ],
+  "max_ratio_relative_error": 4.707345624410664e-14,
+  "max_log10_work_error": 3.531397396727698e-11,
+  "controls": {
+    "gibbs_exact_cases": 32,
+    "janus_exact_work_gap": "24/2401",
+    "ground_no_work": true,
+    "lossless_single_active": true
+  },
+  "scope": "independent direct positive binomial coefficient extraction; battery marginal entropy conditional on Janus ideal three-level permutation; no physical validation"
+}
