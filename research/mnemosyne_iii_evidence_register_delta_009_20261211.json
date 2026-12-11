@@ -1,0 +1,50 @@
+{
+  "iteration": "MNEMOSYNE-III-009",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+  "scope": "non-destructive history-preserving index of III001–008; no new original dataset or replication",
+  "index": "results/mnemosyne_iii_009_evidence_consolidation_20261211.json",
+  "index_blob": "2d9bf9b800c9f0e2342fe1ddd98f6875374d30e2",
+  "stats": {
+    "input_files": 8,
+    "unique_record_ids": 56,
+    "event_count": 60,
+    "records_with_multiple_events": 3,
+    "correction_entries": 8,
+    "distinct_reported_publication_ids": 50,
+    "records_with_checksum_claim": 5,
+    "checksum_claims": 5,
+    "explicit_verified_checksum_claims": 1,
+    "records_with_missingness_or_next_step": 56
+  },
+  "source_rechecks": [
+    {
+      "record_ids": [
+        "ALT01-TEG-MASSAGUER-2020-CAL",
+        "ALT01-TEG-MASSAGUER-2020-FIELD"
+      ],
+      "source": "https://www.mdpi.com/1996-1073/13/13/3407",
+      "source_access": "actual direct HTML in this iteration; sections 2.4, 3.1–3.3, Eq13, lines 328–374",
+      "supported": "laboratory maximum-power regression coefficients and open-circuit field temperature summaries, instrument current uncertainty; no measured outdoor load power"
+    },
+    {
+      "record_ids": [
+        "ALT01-TEG-MASSAGUER-2020-CAL",
+        "ALT01-TEG-MASSAGUER-2020-FIELD"
+      ],
+      "source": "https://zenodo.org/records/3883750",
+      "source_access": "actual direct catalogue lines 19–33,101–106; no download attempted this iteration",
+      "supported": "catalogue filenames, size, listed MD5 and CC BY 4.0; bytes not acquired or independently hash checked"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "III008 historical source access",
+      "status": "Current direct retrieval corroborates specific Massaguer article and Zenodo catalogue details; not retrospective proof of historical access. Prior Ji/Lv and other historical claims not reauthenticated."
+    },
+    {
+      "target": "PYRO-2026-JOULE-102340",
+      "status": "Manuscript listed MD5 and raw archive missing checksum refer to different assets. Null raw-archive checksum must not erase the historical manuscript claim. Neither checksum verified."
+    }
+  ],
+  "decision_after": "All prior scientific holds unchanged; GAP08 index delivered, no physical milestone."
+}
