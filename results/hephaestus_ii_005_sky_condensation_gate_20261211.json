@@ -1,0 +1,42 @@
+{
+  "assumptions": "dry fixed net cooling, linear effective loaded thermal resistance, same electrical load coefficient, full latent heat coupling to cold node; illustrative only",
+  "dry_deltaT_K": 0.5590169943749475,
+  "dry_net_cooling_W": 0.223606797749979,
+  "area_m2": 0.0121,
+  "latent_heat_J_kg": 2450000,
+  "rows": [
+    {
+      "fraction_power_reduction": 0,
+      "latent_heat_W": 0,
+      "water_g_per_hour": 0,
+      "water_g_4h": 0,
+      "water_flux_g_m2_h": 0,
+      "remaining_power_uW": 50.000000000000014
+    },
+    {
+      "fraction_power_reduction": 0.1,
+      "latent_heat_W": 0.01147476339401472,
+      "water_g_per_hour": 0.016860876823858367,
+      "water_g_4h": 0.06744350729543347,
+      "water_flux_g_m2_h": 1.3934608945337494,
+      "remaining_power_uW": 45.00000000000001
+    },
+    {
+      "fraction_power_reduction": 0.5,
+      "latent_heat_W": 0.06549291474156,
+      "water_g_per_hour": 0.0962344869671902,
+      "water_g_4h": 0.3849379478687608,
+      "water_flux_g_m2_h": 7.9532633857181985,
+      "remaining_power_uW": 25.00000000000001
+    },
+    {
+      "fraction_power_reduction": 1,
+      "latent_heat_W": 0.223606797749979,
+      "water_g_per_hour": 0.32856509057139766,
+      "water_g_4h": 1.3142603622855906,
+      "water_flux_g_m2_h": 27.154139716644433,
+      "remaining_power_uW": 0
+    }
+  ],
+  "checks": 8
+}
