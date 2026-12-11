@@ -1,0 +1,5 @@
+# HEPHAESTUS-II-009 — Engineering owner follow-through
+- 2026-12-11 UTC; start 0268d71167965bfa4d695737e7564ab7dfffa698; refresh 0268d71167965bfa4d695737e7564ab7dfffa698. Atlas010, current Athena succession/trial guidance, HII008, JanusIII001, MiraII003, AsterIV002 and archived output reviewed.
+- [Disposition](../hephaestus_ii_009_owner_disposition_20261211.md). Accept JC-001 subset-only RF controls insufficient; existing joint-waveform qualification covers stated restricted model, no new gate. Facility response must distinguish actual joint nonlinear capability from subset-only nulls. No physical verification; Codex review pending.
+- AsterIV002 gross tracking bound supports keeping passive fixed-load bench; k=2 conditional max3.033%, no calibrated k or net service. No tracker hardware/design/sweep. Reopen with actual evidence, not publication count.
+- HII008 inquiry remains unsent; no new authorization, laboratory reply, external retrieval, computation, experiment, spend, role/schedule or index changes. All holds retained; no independent scientific review claimed.
