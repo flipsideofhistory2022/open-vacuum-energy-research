@@ -1,0 +1,236 @@
+{
+  "status": "PASS",
+  "startingCommit": "3823ac3a978887b70b4e479fb1fa0f4a59516215",
+  "runtime": "ECMAScript isolate; version unavailable",
+  "cases": [
+    {
+      "n": 0.000001,
+      "threshold": 0.6666665925926337,
+      "below": {
+        "n": 0.000001,
+        "eta": 0.6666655925926337,
+        "passive": true,
+        "r2": 0.9999955000159997,
+        "witness": 0,
+        "maxRatio": 0.9999955000159996,
+        "maxBoundSlack": 0
+      },
+      "above": {
+        "n": 0.000001,
+        "eta": 0.6666675925926338,
+        "passive": false,
+        "r2": 1.000004500011,
+        "witness": 9.999997222257433e-13,
+        "maxRatio": 1.000004500011,
+        "maxBoundSlack": 0
+      },
+      "half": {
+        "n": 0.000001,
+        "eta": 0.5,
+        "passive": true,
+        "r2": 0.5000003749997187,
+        "witness": 0,
+        "maxRatio": 0.5000003749997187,
+        "maxBoundSlack": 0
+      }
+    },
+    {
+      "n": 0.01,
+      "threshold": 0.6659300148184873,
+      "below": {
+        "n": 0.01,
+        "eta": 0.6659290148184873,
+        "passive": true,
+        "r2": 0.9999955247932284,
+        "witness": 0,
+        "maxRatio": 0.9999955247932286,
+        "maxBoundSlack": 0
+      },
+      "above": {
+        "n": 0.01,
+        "eta": 0.6659310148184874,
+        "passive": false,
+        "r2": 1.0000044752335644,
+        "witness": 9.824699316203675e-9,
+        "maxRatio": 1.0000044752335644,
+        "maxBoundSlack": 0
+      },
+      "half": {
+        "n": 0.01,
+        "eta": 0.5,
+        "passive": true,
+        "r2": 0.5037220843672456,
+        "witness": 0,
+        "maxRatio": 0.5037220843672456,
+        "maxBoundSlack": 0
+      }
+    },
+    {
+      "n": 0.1,
+      "threshold": 0.6596460097781873,
+      "below": {
+        "n": 0.1,
+        "eta": 0.6596450097781873,
+        "passive": true,
+        "r2": 0.9999957296837773,
+        "witness": 0,
+        "maxRatio": 0.9999957296837774,
+        "maxBoundSlack": 0
+      },
+      "above": {
+        "n": 0.1,
+        "eta": 0.6596470097781874,
+        "passive": false,
+        "r2": 1.0000042703413223,
+        "witness": 8.44328387144931e-8,
+        "maxRatio": 1.000004270341322,
+        "maxBoundSlack": 0
+      },
+      "half": {
+        "n": 0.1,
+        "eta": 0.5,
+        "passive": true,
+        "r2": 0.5348837209302325,
+        "witness": 0,
+        "maxRatio": 0.5348837209302325,
+        "maxBoundSlack": 0
+      }
+    },
+    {
+      "n": 1,
+      "threshold": 0.6180339887498949,
+      "below": {
+        "n": 1,
+        "eta": 0.6180329887498949,
+        "passive": true,
+        "r2": 0.9999968426297257,
+        "witness": 0,
+        "maxRatio": 0.9999968426297255,
+        "maxBoundSlack": 0
+      },
+      "above": {
+        "n": 1,
+        "eta": 0.6180349887498949,
+        "passive": false,
+        "r2": 1.0000031573870292,
+        "witness": 2.9523223572777567e-7,
+        "maxRatio": 1.0000031573870292,
+        "maxBoundSlack": 0
+      },
+      "half": {
+        "n": 1,
+        "eta": 0.5,
+        "passive": true,
+        "r2": 0.7142857142857143,
+        "witness": 0,
+        "maxRatio": 0.7142857142857143,
+        "maxBoundSlack": 0
+      }
+    },
+    {
+      "n": 5,
+      "threshold": 0.5582575694955839,
+      "below": {
+        "n": 5,
+        "eta": 0.5582565694955839,
+        "passive": true,
+        "r2": 0.9999979352744786,
+        "witness": 0,
+        "maxRatio": 0.9999979352744786,
+        "maxBoundSlack": 0
+      },
+      "above": {
+        "n": 5,
+        "eta": 0.558258569495584,
+        "passive": false,
+        "r2": 1.0000020647357442,
+        "witness": 2.2605897007018136e-7,
+        "maxRatio": 1.0000020647357442,
+        "maxBoundSlack": 0
+      },
+      "half": {
+        "n": 5,
+        "eta": 0.5,
+        "passive": true,
+        "r2": 0.8947368421052633,
+        "witness": 0,
+        "maxRatio": 0.8947368421052633,
+        "maxBoundSlack": 0
+      }
+    },
+    {
+      "n": 100,
+      "threshold": 0.5048094546523247,
+      "below": {
+        "n": 100,
+        "eta": 0.5048084546523247,
+        "passive": true,
+        "r2": 0.9999986147430412,
+        "witness": 0,
+        "maxRatio": 0.9999986147430412,
+        "maxBoundSlack": 0
+      },
+      "above": {
+        "n": 100,
+        "eta": 0.5048104546523248,
+        "passive": false,
+        "r2": 1.0000013852642469,
+        "witness": 5.177515644087165e-8,
+        "maxRatio": 1.0000013852642469,
+        "maxBoundSlack": 0
+      },
+      "half": {
+        "n": 100,
+        "eta": 0.5,
+        "passive": true,
+        "r2": 0.993421052631579,
+        "witness": 0,
+        "maxRatio": 0.993421052631579,
+        "maxBoundSlack": 0
+      }
+    },
+    {
+      "n": 1000000,
+      "threshold": 0.500000499998,
+      "below": {
+        "n": 1000000,
+        "eta": 0.49999949999800003,
+        "passive": true,
+        "r2": 0.9999986666648889,
+        "witness": 0,
+        "maxRatio": 0.9999986666648888,
+        "maxBoundSlack": 0
+      },
+      "above": {
+        "n": 1000000,
+        "eta": 0.500001499998,
+        "passive": false,
+        "r2": 1.0000013333422222,
+        "witness": 5.132010946060786e-10,
+        "maxRatio": 1.0000013333422222,
+        "maxBoundSlack": 0
+      },
+      "half": {
+        "n": 1000000,
+        "eta": 0.5,
+        "passive": true,
+        "r2": 0.9999993333342222,
+        "witness": 0,
+        "maxRatio": 0.9999993333342222,
+        "maxBoundSlack": 0
+      }
+    }
+  ],
+  "checks": 10000,
+  "passive": 5914,
+  "active": 4086,
+  "janus": {
+    "n": 1,
+    "eta": 0.5,
+    "passive": true,
+    "r2": 0.7142857142857143,
+    "witness": 0,
+    "maxRatio": 0.7142857142857143,
+    "maxBoundSlack": 0
+  }
+}
