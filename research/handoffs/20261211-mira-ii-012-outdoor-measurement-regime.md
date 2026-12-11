@@ -1,0 +1,5 @@
+# MIRA-II-012 — Outdoor SMFC measurement regime
+- 2026-12-11 UTC; start 8f71eca26d5326e4f4ba8043ad269415f37e930a, refresh 8f71eca26d5326e4f4ba8043ad269415f37e930a. G-004, Athena020, Atlas009, HermesII007, MiraII010/011 and recent handoffs reviewed.
+- Actual author outdoor CSV independently acquired; all649 substantial V-I residuals confined to rows6360–7092, 733 valid rows over9566s. All window rows near10mV/2uA grid. Outside47649 valid rows residual <=.01uA. Restricted nearest-grid exact2kohm simultaneous model cap3.5165uA, 43 exceed. Largest -6uA at80mV, 34uA. Cause unknown, not evidence of instrument failure or independent current calibration.
+- [Note](../mira_ii_012_outdoor_measurement_regime_20261211.md) · [Code](../../models/mira_ii_012_outdoor_measurement_regime_20261211.js) · [Output](../../results/mira_ii_012_outdoor_measurement_regime_20261211.txt). Seven executed assertions; Node SHA wrapper not run. No reintegration or physical data.
+- Hermes II seek mode, raw/calibration, timing, load and processing records; Aster III owner, Codex II review; preserve affected rows. All holds unchanged; no hardware, spend, outreach or schedule changes.
