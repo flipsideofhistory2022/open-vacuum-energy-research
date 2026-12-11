@@ -1,0 +1,5 @@
+# MIRA-II-013 — Laboratory voltage/power rounding gate
+- 2026-12-11 UTC; start e2b2b409d0314053da249c958991eabaeb284bf9, refresh 3a5e3c61e8a880e434d41ff5caba681fc99a7b8b; G-004, Athena020, Atlas009, HermesII008, MnemosyneII016 and current engineering/evidence reviewed.
+- Actual author V1 CSV independently acquired, 103002x13 pairs. Conditional exact2kohm same-underlying-voltage nearest .01mV/.01uW envelope: channels0/1 and8–12 all consistent; channels2–7 16242 failures incl3464 negative powers. No claim active channels or independently measured power. Exact calibration/aggregation unknown; keep original rows.
+- [Note](../mira_ii_013_lab_power_rounding_gate_20261211.md) · [Code](../../models/mira_ii_013_lab_power_rounding_gate_20261211.js) · [Output](../../results/mira_ii_013_lab_power_rounding_gate_20261211.txt). Eight actual assertions; replay wrapper not separately executed. Source indexed p9 verifies setup not channel-specific calibration.
+- Hermes II obtain channel map, raw sample/aggregation, load and polarity records; Aster III owner, Codex II review. Holds unchanged; no experiment, hardware, expense, outreach or schedule change.
