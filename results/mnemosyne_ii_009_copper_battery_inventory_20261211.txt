@@ -1,0 +1,45 @@
+{
+  "peaks": [
+    {
+      "W_m2": 115,
+      "mW": 18.400000000000002
+    },
+    {
+      "W_m2": 61.7,
+      "mW": 9.872
+    },
+    {
+      "W_m2": 55.9,
+      "mW": 8.944
+    },
+    {
+      "W_m2": 61.4,
+      "mW": 9.824000000000002
+    },
+    {
+      "W_m2": 60,
+      "mW": 9.600000000000001
+    },
+    {
+      "W_m2": 126,
+      "mW": 20.16
+    }
+  ],
+  "acid_peak_ratio": 2.1,
+  "energy_density_ratio": 2.326710816777042,
+  "first_J": 97.848,
+  "fourth_J": 227.66400000000002,
+  "model_heat_J": 26460,
+  "estimated_thermal_eff_pct": 0.8604081632653062,
+  "wrong_equal_volume_eff_pct": 0.43020408163265306,
+  "charge_ratio": 2.0793950850661624,
+  "total_initial_dissolved_Cu_charge_C": 1157.82398544,
+  "first_catholyte_charge_C": 578.91199272,
+  "charge1_Cu_equivalent_g": 0.1742017841540493,
+  "charge2_Cu_equivalent_g": 0.36223433377968667,
+  "nominal_initial_total_Cu_equivalent_g": 0.3806753544084706,
+  "conditional_anode_mass_loss_g": 0.4708156328487819,
+  "reported_initial_mesh_mass_g": 0.2365,
+  "conditional_mass_ratio": 1.9907637752591203,
+  "conditional_aux_energy_budget_J": 227.66400000000002
+}
