@@ -1,0 +1,424 @@
+{
+  "status": "PASS",
+  "runtime_ms": 264,
+  "environment": "ECMAScript isolate exact BigInt rational arithmetic",
+  "examples": {
+    "exact_boundary": {
+      "id": "fixed",
+      "status": "FEASIBLE",
+      "rows": [
+        {
+          "id": "A",
+          "status": "FEASIBLE",
+          "complete": true,
+          "reason": [
+            "all ledger-consistent completions meet exact limits"
+          ],
+          "input_W": [
+            "1/1",
+            "1/1"
+          ],
+          "output_W": [
+            "1/5",
+            "1/5"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": true,
+          "possible": true
+        }
+      ],
+      "worst_W": [
+        "1/5",
+        "1/5"
+      ],
+      "paired_lower_bound_W": "0/1",
+      "difference_of_minima_bounds_W": [
+        "0/1",
+        "0/1"
+      ]
+    },
+    "tiny_shortfall": {
+      "id": "fixed",
+      "status": "INFEASIBLE",
+      "rows": [
+        {
+          "id": "A",
+          "status": "INFEASIBLE",
+          "complete": true,
+          "reason": [
+            "no jointly feasible restored completion"
+          ],
+          "input_W": [
+            "1/1",
+            "1/1"
+          ],
+          "output_W": [
+            "19999999999/100000000000",
+            "19999999999/100000000000"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": false,
+          "possible": false
+        }
+      ],
+      "worst_W": null,
+      "paired_lower_bound_W": null,
+      "difference_of_minima_bounds_W": null
+    },
+    "tiny_storage": {
+      "id": "fixed",
+      "status": "INFEASIBLE",
+      "rows": [
+        {
+          "id": "A",
+          "status": "INFEASIBLE",
+          "complete": true,
+          "reason": [
+            "no jointly feasible restored completion"
+          ],
+          "input_W": [
+            "1/1",
+            "1/1"
+          ],
+          "output_W": [
+            "1/5",
+            "1/5"
+          ],
+          "storage_delta_W": [
+            "1/100000000000",
+            "1/100000000000"
+          ],
+          "all": false,
+          "possible": false
+        }
+      ],
+      "worst_W": null,
+      "paired_lower_bound_W": null,
+      "difference_of_minima_bounds_W": null
+    },
+    "null_with_known_failure": {
+      "id": "fixed",
+      "status": "INFEASIBLE",
+      "rows": [
+        {
+          "id": "A",
+          "status": "INFEASIBLE",
+          "reason": [
+            "storage cannot be restored"
+          ],
+          "complete": false
+        }
+      ],
+      "worst_W": null,
+      "paired_lower_bound_W": null,
+      "difference_of_minima_bounds_W": null
+    },
+    "null_only": {
+      "id": "fixed",
+      "status": "HOLD",
+      "rows": [
+        {
+          "id": "A",
+          "status": "HOLD",
+          "reason": [
+            "missing physical input"
+          ],
+          "complete": false
+        }
+      ],
+      "worst_W": null,
+      "paired_lower_bound_W": null,
+      "difference_of_minima_bounds_W": null
+    },
+    "overlapping_uncertainty": {
+      "id": "fixed",
+      "status": "HOLD",
+      "rows": [
+        {
+          "id": "A",
+          "status": "HOLD",
+          "complete": true,
+          "reason": [
+            "mixed feasible and infeasible completions"
+          ],
+          "input_W": [
+            "1/1",
+            "1/1"
+          ],
+          "output_W": [
+            "19/100",
+            "21/100"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": false,
+          "possible": true
+        }
+      ],
+      "worst_W": null,
+      "paired_lower_bound_W": null,
+      "difference_of_minima_bounds_W": null
+    },
+    "ledger_tightens": {
+      "id": "fixed",
+      "status": "FEASIBLE",
+      "rows": [
+        {
+          "id": "A",
+          "status": "FEASIBLE",
+          "complete": true,
+          "reason": [
+            "all ledger-consistent completions meet exact limits"
+          ],
+          "input_W": [
+            "1/1",
+            "1/1"
+          ],
+          "output_W": [
+            "1/5",
+            "1/5"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": true,
+          "possible": true
+        }
+      ],
+      "worst_W": [
+        "1/5",
+        "1/5"
+      ],
+      "paired_lower_bound_W": "0/1",
+      "difference_of_minima_bounds_W": [
+        "0/1",
+        "0/1"
+      ]
+    },
+    "external_joint_failure": {
+      "id": "fixed",
+      "status": "INFEASIBLE",
+      "rows": [
+        {
+          "id": "A",
+          "status": "INFEASIBLE",
+          "complete": true,
+          "reason": [
+            "no jointly feasible restored completion"
+          ],
+          "input_W": [
+            "1/1",
+            "6/5"
+          ],
+          "output_W": [
+            "1/10",
+            "3/10"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": false,
+          "possible": false
+        }
+      ],
+      "worst_W": null,
+      "paired_lower_bound_W": null,
+      "difference_of_minima_bounds_W": null
+    },
+    "external_joint_possible": {
+      "id": "fixed",
+      "status": "HOLD",
+      "rows": [
+        {
+          "id": "A",
+          "status": "HOLD",
+          "complete": true,
+          "reason": [
+            "mixed feasible and infeasible completions"
+          ],
+          "input_W": [
+            "9/10",
+            "11/10"
+          ],
+          "output_W": [
+            "1/10",
+            "3/10"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": false,
+          "possible": true
+        }
+      ],
+      "worst_W": null,
+      "paired_lower_bound_W": null,
+      "difference_of_minima_bounds_W": null
+    },
+    "internal_joint_failure": {
+      "id": "fixed",
+      "status": "INFEASIBLE",
+      "rows": [
+        {
+          "id": "A",
+          "status": "INFEASIBLE",
+          "complete": true,
+          "reason": [
+            "no jointly feasible restored completion"
+          ],
+          "input_W": [
+            "1/1",
+            "11/10"
+          ],
+          "output_W": [
+            "1/20",
+            "3/20"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": false,
+          "possible": false
+        }
+      ],
+      "worst_W": null,
+      "paired_lower_bound_W": null,
+      "difference_of_minima_bounds_W": null
+    }
+  },
+  "malformed_rejected": 6,
+  "paired": [
+    {
+      "id": "fixed",
+      "status": "FEASIBLE",
+      "rows": [
+        {
+          "id": "A",
+          "status": "FEASIBLE",
+          "complete": true,
+          "reason": [
+            "all ledger-consistent completions meet exact limits"
+          ],
+          "input_W": [
+            "1/1",
+            "1/1"
+          ],
+          "output_W": [
+            "1/10",
+            "1/10"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": true,
+          "possible": true
+        },
+        {
+          "id": "B",
+          "status": "FEASIBLE",
+          "complete": true,
+          "reason": [
+            "all ledger-consistent completions meet exact limits"
+          ],
+          "input_W": [
+            "1/1",
+            "1/1"
+          ],
+          "output_W": [
+            "1/5",
+            "1/5"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": true,
+          "possible": true
+        }
+      ],
+      "worst_W": [
+        "1/10",
+        "1/10"
+      ],
+      "paired_lower_bound_W": "0/1",
+      "difference_of_minima_bounds_W": [
+        "0/1",
+        "0/1"
+      ]
+    },
+    {
+      "id": "candidate",
+      "status": "FEASIBLE",
+      "rows": [
+        {
+          "id": "A",
+          "status": "FEASIBLE",
+          "complete": true,
+          "reason": [
+            "all ledger-consistent completions meet exact limits"
+          ],
+          "input_W": [
+            "1/1",
+            "1/1"
+          ],
+          "output_W": [
+            "3/20",
+            "3/20"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": true,
+          "possible": true
+        },
+        {
+          "id": "B",
+          "status": "FEASIBLE",
+          "complete": true,
+          "reason": [
+            "all ledger-consistent completions meet exact limits"
+          ],
+          "input_W": [
+            "1/1",
+            "1/1"
+          ],
+          "output_W": [
+            "19/100",
+            "19/100"
+          ],
+          "storage_delta_W": [
+            "0/1",
+            "0/1"
+          ],
+          "all": true,
+          "possible": true
+        }
+      ],
+      "worst_W": [
+        "3/20",
+        "3/20"
+      ],
+      "paired_lower_bound_W": "-1/100",
+      "difference_of_minima_bounds_W": [
+        "1/20",
+        "1/20"
+      ]
+    }
+  ],
+  "assertions": 12,
+  "exhaustive_grid_cases": 7776
+}
