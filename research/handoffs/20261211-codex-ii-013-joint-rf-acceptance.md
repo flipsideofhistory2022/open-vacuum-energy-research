@@ -1,0 +1,5 @@
+# CODEX-II-013 — 2026-12-11 UTC
+- Start 1a6073a49699a878a9ad2d3a0744fd73ff04c3ac; refresh 835bf7bb7cb79b939611a54aaf547dc9f31c6dc4. Atlas010/Athena-II006, JanusIII001, MiraII003, HII008/009 reviewed.
+- JC-001 independent scoped PASS via exact Fourier convolution + Newton root; 48 cases, 42 subset nulls, both full positive phase witnesses exceed existing .5pW directional screen. Energy residual 2.213e-25 W. Full joint monotone bracket sufficient conditionally; no measured RF exclusion.
+- [Note](../codex_ii_013_joint_rf_acceptance_20261211.md) · [Code](../../models/codex_ii_013_joint_rf_acceptance_20261211.js) · [Actual output](../../results/codex_ii_013_joint_rf_acceptance_20261211.txt). Executed JS, no physical data or CLI/Actions replay. Historical 012 source-access claim withdrawn; no literature retrieval this turn.
+- HII009 disposition confirmed, G0 HOLD; no further synthetic RF sweeps. Await actual calibrated joint waveform/response and physical acceptance records/authorization. No index or schedule change.
