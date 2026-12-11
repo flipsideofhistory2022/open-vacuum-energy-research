@@ -1,0 +1,247 @@
+{
+  "total_rows": 90,
+  "summaries": [
+    {
+      "date": "2024-04-16",
+      "all": {
+        "n": 30,
+        "mean_speed": 2.744666666666667,
+        "mean_an4_mV": 50.516666666666666,
+        "min_an4_mV": 34.3,
+        "max_an4_mV": 86.6,
+        "mean_horizontal_vector_ratio": 0.7355692394042851,
+        "mean_u": -1.7869999999999997
+      },
+      "bins": [
+        {
+          "lo": 0,
+          "hi": 1
+        },
+        {
+          "lo": 1,
+          "hi": 2,
+          "n": 1,
+          "mean_speed": 1.99,
+          "mean_an4_mV": 39.6,
+          "min_an4_mV": 39.6,
+          "max_an4_mV": 39.6,
+          "mean_horizontal_vector_ratio": 0.6834355599040038,
+          "mean_u": -1.16
+        },
+        {
+          "lo": 2,
+          "hi": 2.5,
+          "n": 11,
+          "mean_speed": 2.3627272727272732,
+          "mean_an4_mV": 41.5,
+          "min_an4_mV": 34.3,
+          "max_an4_mV": 48.2,
+          "mean_horizontal_vector_ratio": 0.6948495616381815,
+          "mean_u": -1.4072727272727272
+        },
+        {
+          "lo": 2.5,
+          "hi": 3,
+          "n": 10,
+          "mean_speed": 2.6119999999999997,
+          "mean_an4_mV": 53.970000000000006,
+          "min_an4_mV": 39.7,
+          "max_an4_mV": 59.8,
+          "mean_horizontal_vector_ratio": 0.6927495666230594,
+          "mean_u": -1.4030000000000002
+        },
+        {
+          "lo": 3,
+          "hi": 4,
+          "n": 6,
+          "mean_speed": 3.293333333333333,
+          "mean_an4_mV": 54.51666666666667,
+          "min_an4_mV": 43,
+          "max_an4_mV": 65.4,
+          "mean_horizontal_vector_ratio": 0.8270287895524042,
+          "mean_u": -2.558333333333333
+        },
+        {
+          "lo": 4,
+          "hi": null,
+          "n": 2,
+          "mean_speed": 4.24,
+          "mean_an4_mV": 76.3,
+          "min_an4_mV": 66,
+          "max_an4_mV": 86.6,
+          "mean_horizontal_vector_ratio": 0.9253140203297674,
+          "mean_u": -3.795
+        }
+      ]
+    },
+    {
+      "date": "2024-05-01",
+      "all": {
+        "n": 30,
+        "mean_speed": 1.4316666666666669,
+        "mean_an4_mV": 22.45666666666667,
+        "min_an4_mV": 0.2,
+        "max_an4_mV": 143.3,
+        "mean_horizontal_vector_ratio": 0.7828688568176323,
+        "mean_u": 1.0906666666666667
+      },
+      "bins": [
+        {
+          "lo": 0,
+          "hi": 1,
+          "n": 9,
+          "mean_speed": 0.6844444444444444,
+          "mean_an4_mV": 4.266666666666667,
+          "min_an4_mV": 0.2,
+          "max_an4_mV": 10.7,
+          "mean_horizontal_vector_ratio": 0.5082469496516181,
+          "mean_u": 0.18444444444444447
+        },
+        {
+          "lo": 1,
+          "hi": 2,
+          "n": 14,
+          "mean_speed": 1.3892857142857145,
+          "mean_an4_mV": 17.77857142857143,
+          "min_an4_mV": 7.3,
+          "max_an4_mV": 45.4,
+          "mean_horizontal_vector_ratio": 0.8798431115955899,
+          "mean_u": 1.1199999999999999
+        },
+        {
+          "lo": 2,
+          "hi": 2.5,
+          "n": 5,
+          "mean_speed": 2.1580000000000004,
+          "mean_an4_mV": 30.839999999999996,
+          "min_an4_mV": 21.3,
+          "max_an4_mV": 43.6,
+          "mean_horizontal_vector_ratio": 0.9426801890090829,
+          "mean_u": 1.86
+        },
+        {
+          "lo": 2.5,
+          "hi": 3,
+          "n": 1,
+          "mean_speed": 2.78,
+          "mean_an4_mV": 88.9,
+          "min_an4_mV": 88.9,
+          "max_an4_mV": 88.9,
+          "mean_horizontal_vector_ratio": 0.9343728576040022,
+          "mean_u": 2.52
+        },
+        {
+          "lo": 3,
+          "hi": 4,
+          "n": 1,
+          "mean_speed": 3.77,
+          "mean_an4_mV": 143.3,
+          "min_an4_mV": 143.3,
+          "max_an4_mV": 143.3,
+          "mean_horizontal_vector_ratio": 0.9462657926767397,
+          "mean_u": 3.56
+        },
+        {
+          "lo": 4,
+          "hi": null
+        }
+      ]
+    },
+    {
+      "date": "2024-05-14",
+      "all": {
+        "n": 30,
+        "mean_speed": 2.482666666666667,
+        "mean_an4_mV": 61.43666666666666,
+        "min_an4_mV": 14.7,
+        "max_an4_mV": 172.3,
+        "mean_horizontal_vector_ratio": 0.9314657800475631,
+        "mean_u": 2.2550000000000003
+      },
+      "bins": [
+        {
+          "lo": 0,
+          "hi": 1
+        },
+        {
+          "lo": 1,
+          "hi": 2,
+          "n": 5,
+          "mean_speed": 1.686,
+          "mean_an4_mV": 28.82,
+          "min_an4_mV": 14.7,
+          "max_an4_mV": 48.7,
+          "mean_horizontal_vector_ratio": 0.9221475465753173,
+          "mean_u": 1.536
+        },
+        {
+          "lo": 2,
+          "hi": 2.5,
+          "n": 10,
+          "mean_speed": 2.232,
+          "mean_an4_mV": 37.68,
+          "min_an4_mV": 28.2,
+          "max_an4_mV": 49,
+          "mean_horizontal_vector_ratio": 0.925732063702705,
+          "mean_u": 1.9990000000000006
+        },
+        {
+          "lo": 2.5,
+          "hi": 3,
+          "n": 11,
+          "mean_speed": 2.69,
+          "mean_an4_mV": 68.61818181818181,
+          "min_an4_mV": 42.8,
+          "max_an4_mV": 92.6,
+          "mean_horizontal_vector_ratio": 0.9413845771666248,
+          "mean_u": 2.4854545454545454
+        },
+        {
+          "lo": 3,
+          "hi": 4,
+          "n": 4,
+          "mean_speed": 3.535,
+          "mean_an4_mV": 141.85000000000002,
+          "min_an4_mV": 120.4,
+          "max_an4_mV": 172.3,
+          "mean_horizontal_vector_ratio": 0.9301711706725941,
+          "mean_u": 3.16
+        },
+        {
+          "lo": 4,
+          "hi": null
+        }
+      ]
+    }
+  ],
+  "speed_only_fit": {
+    "slope_mV_per_m_s": 13.93645175233946,
+    "intercept_mV": 12.265752090412292,
+    "training_support": [
+      1.99,
+      4.38
+    ],
+    "same_support_errors": [
+      {
+        "date": "2024-04-16",
+        "n": 30,
+        "bias_mV": 3.552713678800501e-15,
+        "MAE_mV": 6.34140924275691
+      },
+      {
+        "date": "2024-05-01",
+        "n": 7,
+        "bias_mV": 8.411665997363963,
+        "MAE_mV": 25.153158130739765
+      },
+      {
+        "date": "2024-05-14",
+        "n": 25,
+        "bias_mV": 18.874142379906854,
+        "MAE_mV": 24.543725018821583
+      }
+    ]
+  },
+  "conditional_voltage_divider_factor": 3,
+  "conditional_squared_voltage_factor": 9
+}

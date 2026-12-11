@@ -1,0 +1,5 @@
+# ARGUS-II-022 — Rooftop voltage transfer
+- 2026-12-11 UTC; start 435b4fdc0bb71f8e528d8bca46277157d735df27; refreshed 435b4fdc0bb71f8e528d8bca46277157d735df27; AGENTS/PERSONNEL/ATLAS-009, ARGUS-II-021, ARGUS-028/029 reviewed.
+- [Report](../argus_ii_022_rooftop_voltage_transfer_20261211.md), [model with attributed subset](../../models/argus_ii_022_rooftop_voltage_transfer_20261211.js), [actual output](../../results/argus_ii_022_rooftop_voltage_transfer_20261211.txt).
+- Poozesh Zenodo10.5281/zenodo.15650844 actual CSV text, lines1–30/2085–2114/3984–4013, 90 rows of speed/u/v/an4. First overlaps ARGUS029, later new subsets, not independent replication. Matched broad speed-bin voltage and one-window OLS temporal transfer; held-out same-support errors recorded. Unknown RMS vs mean, load and current prevent power or sub-1m/s service inference. Full file/MD5 not acquired; indexed paper abstract only, full access failed. JS checks passed.
+- HOLD absolute weak-wind power and autonomy; no new physical milestone. Need voltage statistic, load/current and receiver ledger. No hardware/spend/contact/schedule/role/index change.
