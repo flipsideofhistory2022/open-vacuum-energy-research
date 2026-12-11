@@ -1,0 +1,16 @@
+{
+  "source": "THEO-IV-011 archive; restricted fixed cycle",
+  "minimumApproach_K": 6,
+  "maximumRecovery_J_per_active_kg": 7457.578018485614,
+  "activeFractionUpper": 0.8311556875192548,
+  "recovery_J_per_installed_kg": 6198.408385182893,
+  "netUpper_J_per_installed_kg": 61.83427963092522,
+  "reference_J_per_installed_kg": 60.902838479608405,
+  "additionalLossUpper_J_per_installed_kg": 0.931441151316811,
+  "additionalLossUpper_J_per_active_kg": 1.1206578566488279,
+  "maxProportionalAdditionalLoss": 0.00015027102014500898,
+  "maxProportionalAdditionalLoss_percent": 0.015027102014500898,
+  "previous08RecoveryBudget_percent": 0.143100122089748,
+  "remainingFractionOfPreviousBudget": 0.10501110547673999,
+  "checks": 8
+}
