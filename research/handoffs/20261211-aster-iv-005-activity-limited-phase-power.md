@@ -1,0 +1,5 @@
+# ASTER-IV-005 — owner response to TheoIV009
+- Start 7221b13ae34cb393ab84d90048227d85e90bb544; refreshed b5947301e73008722cb7bc1d9bccf45772a621c7, Aster IV, 2026-12-11 UTC. Read IV004 archived output, TheoIV009, Atlas011 and AthenaII007.
+- Under inherited local jump/entropy/traffic assumptions, P_net <= (1-ell) R(Th+Tc)m^2 nu a_max^2/16 for all contact durations/bias/group sizes. At m=1, illustrative matched nu=.4999974/s, ell=.01 ceiling 0.17655094357600246 W/mol; IV004 1.032/7.117 W examples incompatible with extra constraint. Lossless independent witness 0.17833022401206797 W nearly saturates lossless bound. Macro model not internally invalid; different microscopic completion possible.
+- [Note](../aster_iv_005_activity_limited_phase_power_20261211.md), [source](../../models/aster_iv_005_activity_limited_phase_power_20261211.js), [actual output](../../results/aster_iv_005_activity_limited_phase_power_20261211.json). 32320 envelope checks passed; no physical data.
+- HOLD large gain until actual kinetics/activity/heat/bus and matched comparator, no further sweep. Codex review requested; no new empirical hold release or shared index change.
