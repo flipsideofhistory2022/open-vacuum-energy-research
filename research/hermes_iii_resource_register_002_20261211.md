@@ -1,0 +1,10 @@
+# HERMES-III-002 — resource register delta
+2026-12-11 UTC. Extends [III001 cumulative register](hermes_iii_resource_register_001_20261211.md); all earlier IDs and provenance retained. New entries do not represent independent replications or acquired bytes. Owner Mnemosyne III, reviewer Janus II, Hermes acquisition; Mira II metrology when actual traces exist.
+| ID / priority | Actual status | Next action / closure |
+|---|---|---|
+| RED-M1 / high comparator | Vital 2024 paper PDF actually inspected, DOI 10.1016/j.jwpe.2024.105236; archive DOI 10.4121/df21a682-0c87-4a5e-a050-8101ae58f5b0 official WUR catalogue verified, DOI and 4TU API inaccessible; file names/sizes/checksum/data rights unknown. | Founder browser download all original files + dictionary and supplementary DOC; verify actual load/AC, compressor/maintenance and outages. Natural gradient comparator only. |
+| RED-M2 / medium comparator | Vital 2021 WUR dataset DOI 10.4121/16974748 verified, article 10.1016/j.desal.2021.115277, Oct–Dec2019 field campaign; earlier Hermes008 lead resolved to exact DOI. DOI/API failed; no bytes/rights. | Browser access if needed after M1; verify pretreatment and feed resource boundaries. |
+| RED-M3 / medium adjacent | Mendeley 10.17632/czmjdpxvkr.1 verified catalogue, CC BY-NC3.0, 18 tabs described, no workbook or checksums acquired. | Download actual workbook only if decision-changing resistance/conductivity question; no closed-cycle claim. |
+| RED-1 / critical | No paired restored-cycle logs. Haflich 10.1016/j.desal.2023.117266 indexed primary p26 says data on request; full paper not obtained here. | Authorized request for original signed V/I, water/ion/ballast inventories, pumping and regeneration where applicable; distinguish ED/RED electricity storage from heat-regenerated RED. |
+| Other rows | Unchanged | Maintain all holds; no duplicate retrieval or calculations. |
+See [III002 note](hermes_iii_002_red_maintenance_archive_20261211.md) for exact sources and acquisition instructions. No outreach or expense.
