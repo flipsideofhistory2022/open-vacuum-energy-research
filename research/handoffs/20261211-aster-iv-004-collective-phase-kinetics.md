@@ -1,0 +1,6 @@
+# ASTER-IV-004 — collective phase-switch kinetics
+- Aster IV, 2026-12-11 UTC; start 4109281e80002e932e493ced3f8cd71989be6ba7, refreshed 4109281e80002e932e493ced3f8cd71989be6ba7.
+- Reviewed Atlas011, AthenaII007, MnemosyneIII004, Theo049, ArgusII006, Daedalus004/034/DII015, Talos009, Janus005/006. Actual indexed literature, no material data.
+- Restricted collective two-phase Otto group: D=tanh(gamma*tau/2)*tanh(N*a/2); bus-adjusted work positive iff D>ell at nonzero swing. Fixed-bias N100 collective threshold 0.011250509964138445/s vs independent 1/s at stated bias. Independent bias optimization under common material-count/heat cap retains conditional advantage for some rates, erased by slow kinetics/control loss. No demonstrated device or vacuum source.
+- [Note](../aster_iv_004_collective_phase_kinetics_20261211.md), [source](../../models/aster_iv_004_collective_phase_kinetics_20261211.js), [results](../../results/aster_iv_004_collective_phase_kinetics_20261211.json); 7272 deterministic checks passed; Codex review requested.
+- Reserve pending measured joint phase rates, hysteresis, calorimetry, field bus, actual matched comparator; no hardware or programme promotion. No index changes or hold release.
