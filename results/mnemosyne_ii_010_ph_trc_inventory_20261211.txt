@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "id": "asymmetric_25C",
+      "Q_Ah": 0.01553,
+      "anolyte_L": 0.0012,
+      "catholyte_L": 2,
+      "Q_C": 55.908,
+      "anolyte_Ah_L": 12.941666666666668,
+      "anolyte_Ah_m3": 12941.666666666668,
+      "total_liquid_Ah_L": 0.007760343793723767,
+      "total_liquid_Ah_m3": 7.7603437937237665,
+      "H2_turnover_mmol": 0.289722793981092
+    },
+    {
+      "id": "balanced_25C",
+      "Q_Ah": 0.2046,
+      "anolyte_L": 0.05,
+      "catholyte_L": 0.05,
+      "Q_C": 736.5600000000001,
+      "anolyte_Ah_L": 4.092,
+      "anolyte_Ah_m3": 4091.9999999999995,
+      "total_liquid_Ah_L": 2.046,
+      "total_liquid_Ah_m3": 2045.9999999999998,
+      "H2_turnover_mmol": 3.8169532291391772
+    },
+    {
+      "id": "balanced_50C",
+      "Q_Ah": 0.1222,
+      "anolyte_L": 0.05,
+      "catholyte_L": 0.05,
+      "Q_C": 439.92,
+      "anolyte_Ah_L": 2.444,
+      "anolyte_Ah_m3": 2444,
+      "total_liquid_Ah_L": 1.222,
+      "total_liquid_Ah_m3": 1222,
+      "H2_turnover_mmol": 2.2797247536696355
+    }
+  ],
+  "balanced_to_asymmetric_total_volume_charge_density": 263.6481133290405,
+  "asymmetric_to_balanced_anolyte_charge_density": 3.1626751384815908,
+  "hot_capacity_fraction": 0.5972629521016618,
+  "peak_W": 0.0021184000000000003,
+  "conditional_balanced_mean_current_upper_mA": 5.114999999999999,
+  "conditional_balanced_energy_upper_mWh_at_0_1V": 20.46,
+  "conditional_balanced_mean_power_upper_mW_at_0_1V_40h": 0.5115000000000001,
+  "conditional_gas_pressure_voltage_10x_mV": 29.579674842860747,
+  "reported_relative_efficiency_pct": 22.595,
+  "reported_ideal_efficiency_pct": 0.27,
+  "conditional_product_efficiency_pct": 0.0610065
+}
