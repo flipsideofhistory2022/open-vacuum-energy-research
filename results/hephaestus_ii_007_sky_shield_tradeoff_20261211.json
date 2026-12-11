@@ -1,0 +1,33 @@
+{
+  "assumptions": "H006 scalar model; identical aperture and thermal path; effective radiation drive proportional to dry published band-average transmission; h is combined linear return-loss coefficient, not measured convection alone",
+  "A_m2": 0.0121,
+  "R_K_W": 3.1,
+  "hA_W_m2K": 11,
+  "rows": [
+    {
+      "state": "fresh",
+      "LDPE60": 0.7917,
+      "PP35": 0.7597,
+      "equal_h_power_ratio": 0.9207950223878412,
+      "break_even_hB_W_m2K": 9.477825137750312,
+      "required_h_reduction_W_m2K": 1.5221748622496882
+    },
+    {
+      "state": "90d uncovered",
+      "LDPE60": 0.7403,
+      "PP35": 0.7359,
+      "equal_h_power_ratio": 0.9881482528166666,
+      "break_even_hB_W_m2K": 10.776169049323348,
+      "required_h_reduction_W_m2K": 0.2238309506766516
+    },
+    {
+      "state": "90d glass-protected aging",
+      "LDPE60": 0.7627,
+      "PP35": 0.7462,
+      "equal_h_power_ratio": 0.9572006759573121,
+      "break_even_hB_W_m2K": 10.185285567133585,
+      "required_h_reduction_W_m2K": 0.8147144328664151
+    }
+  ],
+  "checks": 7
+}
