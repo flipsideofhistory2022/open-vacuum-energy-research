@@ -1,0 +1,56 @@
+{
+  "source": "https://github.com/zhangsl1993/thermoelectric-generator-system/tree/44dba45331f3f18cc6d9bff9c2dc230727c14196",
+  "doi": "10.1016/j.isci.2024.110022",
+  "archive": {
+    "path": "data.zip",
+    "bytes": 1357391,
+    "blob": "e3996820a1b1a99f10d6192bf4433792fb56b87b",
+    "members": [
+      {
+        "name": "0917-4.mat",
+        "bytes": 467812,
+        "crc32": 4165583146
+      },
+      {
+        "name": "0917-4_r1.mat",
+        "bytes": 522480,
+        "crc32": 3778416116
+      },
+      {
+        "name": "0917-4_r2.mat",
+        "bytes": 554147,
+        "crc32": 3308414538
+      }
+    ],
+    "crc_and_length_verified": true,
+    "inner_adler32_verified": true
+  },
+  "matrix_rows": {
+    "T1": 2410,
+    "T2": 2443,
+    "T3": 2411,
+    "T4": 3075,
+    "T5": 3080,
+    "T6": 2313,
+    "T7": 2373,
+    "T8": 2901,
+    "T9": 3169,
+    "T10": 3218
+  },
+  "columns": 8,
+  "all_values_finite": true,
+  "unique_named_matrix_rows": 27393,
+  "unique_named_matrix_values": 219144,
+  "naive_three_copy_rows": 82179,
+  "redundant_rows": 54786,
+  "exact_compressed_block_comparisons": 20,
+  "all_equal": true,
+  "min_native_value": 26.8,
+  "max_native_value": 80.2,
+  "scope": "Temperature-like matrices; exact channel/time/units not authenticated. Not distinct physical samples, loaded electrical trace or system net output. Opaque MCOS objects not semantically decoded.",
+  "conditional_topology": {
+    "reported_approx_total_ohm": 15,
+    "three_series_per_module_ohm": 5,
+    "four_series_per_module_ohm": 3.75
+  }
+}
