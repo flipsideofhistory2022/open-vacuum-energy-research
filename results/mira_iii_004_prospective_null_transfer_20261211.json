@@ -1,0 +1,62 @@
+{
+  "blob": "0811e30c042345853ef779d2bb6ecc9d2022e714",
+  "bytes": 87120,
+  "xmlBytes": 473569,
+  "crc": 1998201097,
+  "rows": 472,
+  "global": 433.5579396186442,
+  "sd": 7.7828908243838155,
+  "split": {
+    "trainN": 225,
+    "gapN": 22,
+    "testN": 225,
+    "trainMean": 436.09819444444446,
+    "testMean": 430.2116666666665,
+    "prospectiveResidual": -5.886527777777985,
+    "globalCenteredResidual": -3.34627295197771,
+    "trainTemperature": 25.45889178495555,
+    "testTemperature": 24.255595441866657
+  },
+  "shortCalibration": {
+    "first22Mean": 435.34892045454546,
+    "last225Residual": -5.13725378787899
+  },
+  "nonoverlap": [
+    {
+      "blocks": 1,
+      "count": 472,
+      "sd": 7.7828908243838155,
+      "iidPrediction": 7.7828908243838155
+    },
+    {
+      "blocks": 5,
+      "count": 94,
+      "sd": 6.53427515875163,
+      "iidPrediction": 3.4806145889563176
+    },
+    {
+      "blocks": 15,
+      "count": 31,
+      "sd": 5.7483611373635,
+      "iidPrediction": 2.0095337698792686
+    },
+    {
+      "blocks": 45,
+      "count": 10,
+      "sd": 4.586958006957593,
+      "iidPrediction": 1.1602048629854391
+    },
+    {
+      "blocks": 75,
+      "count": 6,
+      "sd": 3.89018494336455,
+      "iidPrediction": 0.8986908225062927
+    },
+    {
+      "blocks": 225,
+      "count": 2,
+      "sd": 2.572155555555554,
+      "iidPrediction": 0.5188593882922544
+    }
+  ]
+}
