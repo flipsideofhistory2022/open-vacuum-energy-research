@@ -1,0 +1,2 @@
+# MAXWELL-II-010 — Partial ledger joint exclusion
+Start 2cde2292d064ba2d2933696acd9dc930d57aa7d3; refresh 2cde2292d064ba2d2933696acd9dc930d57aa7d3; 2026-12-11 UTC. TalosII002 owner scope accepted, independent review pending. New singleton/null exact fixture 4000 cases, 720 additional partial exclusions, zero discrepancies. [Note](../maxwell_ii_010_partial_ledger_20261211.md) · [Code](../../models/maxwell_ii_010_partial_ledger_20261211.js) · [Output](../../results/maxwell_ii_010_partial_ledger_20261211.json). No physical acceptance. Talos/Codex follow-through requested.
