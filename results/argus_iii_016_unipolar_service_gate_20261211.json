@@ -1,0 +1,36 @@
+{
+  "source_R_ohm": 6.3,
+  "min_Voc_V": 0.1026,
+  "source_min_ideal_uW": 417.7285714285714,
+  "source_startup_Voc_mV": 75,
+  "source_startup_Pmax_uW": 217,
+  "conditional_Voc_for_Pstart_mV": 73.94863081896784,
+  "conditional_Pmax_at_Vstart_uW": 223.2142857142857,
+  "conditional_fraction_required": 0.5194760781095038,
+  "conditional_fixed_load_interval_ohm": [
+    1.1415381777275326,
+    34.76887656881624
+  ],
+  "reported_0p4mW_full_day_available_energy_J_if_continuous": 34.56,
+  "reported_1p5mW_full_day_upper_J_if_continuous": 129.6,
+  "nominal_available_mJ_per_30s_at_rounded_min": 12,
+  "nominal_available_mJ_per_30s_at_rounded_max": 45,
+  "nominal_slots": 2880,
+  "area_m2": {
+    "absorber": 0.09,
+    "emitter": 0.04000000000000001,
+    "module": 0.003025
+  },
+  "min_power_density_mW_m2": {
+    "absorber": 4.444444444444445,
+    "emitter": 9.999999999999998,
+    "module": 132.2314049586777
+  },
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
