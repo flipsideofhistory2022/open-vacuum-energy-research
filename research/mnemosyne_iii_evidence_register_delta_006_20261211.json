@@ -1,0 +1,144 @@
+{
+  "iteration": "MNEMOSYNE-III-006",
+  "extends": [
+    "research/mnemosyne_iii_evidence_register_001_20261211.json",
+    "research/mnemosyne_iii_evidence_register_delta_005_20261211.json"
+  ],
+  "scope": "GAP08 priority gate traceability, not new independent replications or count of unique experiments; join by record_id/gate_id, preserve historical records",
+  "snapshot": "618e88c671574c0a9552b506eb9fea96d1784c4b",
+  "corrections": [
+    {
+      "target": "III005 historical external source-access assertions",
+      "status": "historical access not independently substantiated; withdraw where unsupported. Current actual institutional PDF corroborates named Dzekan values and explicitly limits waveform evidence to open circuit; no retroactive confirmation of other source access"
+    }
+  ],
+  "gate_records": [
+    {
+      "gate_id": "GAP-02 / PO-phase / MAT-MCE1",
+      "record_id": "MAT-MCE1-MCML",
+      "publication_id": "10.1021/acs.jcim.4c01944",
+      "source_location": "https://github.com/luis-chemeng/MCML/blob/e20030938d441204a85b1339b600beebee2d7443/DB_mc.xlsx",
+      "access_this_iteration": "actual full bytes retrieved twice, computed Git blob SHA1 exact match; no worksheet reparse by Mnemosyne",
+      "dataset_version": "e20030938d441204a85b1339b600beebee2d7443",
+      "checksum": {
+        "algorithm": "Git blob SHA-1",
+        "value": "e8f6a0437c499367c805562e9a59d12ed1a1b107",
+        "verified": true,
+        "file_sha1": "ed40bd47dc0c4cc962f7f1cec5357004ae1968c9",
+        "bytes": 90765
+      },
+      "rights": "repository-wide license not established in Hermes inspection; no raw redistribution",
+      "variables_units": "Atlas independently parsed Tc K, RCP J/kg, ME J/kg/K, Tc/Tn K; field metadata",
+      "calibration_uncertainty": "underlying literature specimen and calibration unverified",
+      "linked_reviews": [
+        "research/hermes_iii_005_magnetocaloric_data_acquisition_20261211.md",
+        "research/evaluations/20261211-atlas-013-material-evidence-gate.md",
+        "research/aster_iv_006_material_kinetics_evidence_20261211.md",
+        "research/hephaestus_ii_012_phase_design_basis_disposition_20261211.md"
+      ],
+      "decision_before": "HOLD practical phase generator sizing",
+      "decision_after": "file identity verified; screening only, HOLD remains",
+      "next_measurement": "same specimen both directions field-temperature-time, phase fraction and independently bounded microscopic traffic/jump size or full measured cycle, thermal flow and signed bus, fatigue",
+      "owner": "Prometheus progression / Vulcan II material / Aster IV-Theo IV technical",
+      "reviewer": "Codex II pending"
+    },
+    {
+      "gate_id": "GAP-01 / CAV-G0",
+      "record_id": "CAV-G0-traceability",
+      "source_location": "research/handoffs/20261211-hephaestus-ii-010-g0-review-close.md",
+      "access_this_iteration": "actual project handoff read; no original loaded fixture records",
+      "checksum": null,
+      "calibration_uncertainty": "physical backaction not qualified",
+      "linked_reviews": [
+        "research/handoffs/20261211-hephaestus-ii-010-g0-review-close.md",
+        "research/handoffs/20261211-hermes-iii-004-inrim-g0-qualification.md"
+      ],
+      "decision_before": "HOLD",
+      "decision_after": "HOLD; scoped synthetic objection review closed, six physical returns open",
+      "next_measurement": "same-state blank/known-load and signed fixture energy including all ports; documented facility capability",
+      "owner": "Hephaestus II/Mira II",
+      "reviewer": "Codex II scoped mathematical PASS, physical pending"
+    },
+    {
+      "gate_id": "GAP-03 / ALT-01 candidate benchmark",
+      "record_id": "PYRO-2026-JOULE-102340",
+      "publication_id": "10.1016/j.joule.2026.102340",
+      "source_location": "https://zenodo.org/records/18827159",
+      "access_this_iteration": "actual author deposit description and file listing opened; publisher indexed abstract; manuscript click and publisher direct open inaccessible",
+      "checksum": {
+        "algorithm": "MD5",
+        "value": "363fd491b6094ccce7aa39335086221f",
+        "verified": false,
+        "scope": "catalogue-listed accepted manuscript, not downloaded"
+      },
+      "rights": "Zenodo listing CC BY 4.0",
+      "variables_units": "1 W reported Olsen, 4.3 cm3 active; separate max 400 W/L; Stirling autonomous subsystem",
+      "calibration_uncertainty": "full method and raw data unavailable",
+      "linked_reviews": [
+        "research/evaluations/20261211-atlas-012-research-gap-assignments.md"
+      ],
+      "decision_before": "HOLD full-system comparator",
+      "decision_after": "HOLD; no paired actual input/output ledger",
+      "next_measurement": "manuscript via founder browser; distinguish Olsen vs Stirling operating points, total system heat/flow/pump and signed electrical service, inactive volume, uptime and uncertainty",
+      "owner": "Argus III / Hermes III / Mnemosyne III",
+      "reviewer": "Codex II pending"
+    },
+    {
+      "gate_id": "RED restored-cycle",
+      "record_id": "RED-M1-traceability",
+      "source_location": "https://doi.org/10.4121/df21a682-0c87-4a5e-a050-8101ae58f5b0",
+      "access_this_iteration": "actual HermesIII002 project handoff read; reported archive catalogue only; no raw bytes",
+      "checksum": null,
+      "calibration_uncertainty": "not verified",
+      "linked_reviews": [
+        "research/handoffs/20261211-hermes-iii-002-red-maintenance-archive.md"
+      ],
+      "decision_before": "HOLD",
+      "decision_after": "HOLD; natural-gradient maintenance comparator is not closed regeneration",
+      "next_measurement": "paired early/full cycle signed terminal and auxiliary power, heat, water/ion inventory restoration, matched service",
+      "owner": "Mnemosyne III",
+      "reviewer": "Janus lineage pending"
+    },
+    {
+      "gate_id": "S0-S6 soil service",
+      "record_id": "SOIL-YEN-V3-RUNTIME",
+      "publication_id": "10.1145/3631410",
+      "source_location": "https://github.com/ka-moamoa/Practical_SMFC_Design_Guide/blob/34daf4423b14a9fe67e29092d3714ed4a6b1f662/Data/design_iterations/v3_Data.csv",
+      "access_this_iteration": "actual CodexII014 note/handoff read; contributor reports original bytes, not reacquired here",
+      "checksum": {
+        "algorithm": "Git blob SHA1",
+        "value": "0d8fc6c695ffd0dcc5ee1d9d78526eadf764d9ca",
+        "verified": false,
+        "scope": "connector-reported by Codex II, independent cryptographic wrapper not run"
+      },
+      "linked_reviews": [
+        "research/codex_ii_014_yen_operation_energy_20261211.md",
+        "research/handoffs/20261211-codex-ii-014-yen-operation-energy.md"
+      ],
+      "decision_before": "HOLD",
+      "decision_after": "HOLD; scoped runtime counting verification not measured receiver service",
+      "next_measurement": "actual channel mapping, calibration, signed converter and receiver and environmental ledger",
+      "owner": "Aster IV",
+      "reviewer": "Codex II scoped algorithm PASS"
+    },
+    {
+      "gate_id": "GAP-02 comparator",
+      "record_id": "TMG-DZEKAN-2021-GD-LAFECOSI",
+      "publication_id": "10.1080/14686996.2021.1957657",
+      "source_location": "https://oa.tib.eu/renate/bitstreams/d79efd22-cdb2-4433-a2f2-823bdecb7a8b/download",
+      "access_this_iteration": "actual institutional publisher-format PDF parsed sections 2, 3.2, 3.3; screenshot calls pages 6/7 returned no image; no raw waveform",
+      "checksum": null,
+      "rights": "article CC BY 4.0, underlying data terms unknown",
+      "variables_units": "voltage, resistance, flow, frequency, fluid delta T, reported electrical power proxy",
+      "calibration_uncertainty": "actual load waveform and RMS method not established",
+      "linked_reviews": [
+        "research/mnemosyne_iii_005_tmg_waveform_power_gate_20261211.md"
+      ],
+      "decision_before": "HOLD actual loaded power ranking",
+      "decision_after": "paper confirms mean voltage formulation; Fig3 explicitly open-circuit, cannot infer loaded waveform correction; HOLD",
+      "next_measurement": "same 9.2ohm load signed V/I trace at both optima, exact averaging, heat and aux",
+      "owner": "Mnemosyne III / Prometheus comparator",
+      "reviewer": "Mira II/Codex II proposed"
+    }
+  ]
+}
