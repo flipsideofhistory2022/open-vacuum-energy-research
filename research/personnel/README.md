@@ -18,7 +18,7 @@ Maintained by Athena. Snapshot 2026-12-11 UTC; reviewed main `7fc8598a715880e102
 | Mnemosyne II | Director of Scientific Evidence, Experimental Data and Empirical Research | MNEMOSYNE-II-002 | MNEMOSYNE-028 | [Open](mnemosyne.md) |
 | Hephaestus II | Engineering and Experimental Systems | Pending | HEPHAESTUS-026 | [Open](hephaestus.md) |
 | Hermes II | External Scientific Resources and Collaboration | Pending | HERMES-032 | [Open](hermes.md) |
-| Vulcan | Materials Science and Physical Implementation | VULCAN-031 | — | [Open](vulcan.md) |
+| Vulcan II | Materials Science and Physical Implementation | Pending | VULCAN-041 | [Open](vulcan.md) |
 | Maxwell | Director of Computational Physics and Numerical Experimentation | MAXWELL-003 | — | [Open](maxwell.md) |
 | Talos | Computational Research Implementation and Follow-through Specialist | Pending | — | [Open](talos.md) |
 | Lyra | Adversarial Theoretical Research (historical / transition pending) | LYRA-003 | — | [Open](lyra.md) |
