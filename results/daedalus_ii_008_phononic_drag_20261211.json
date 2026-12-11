@@ -1,0 +1,89 @@
+{
+  "inputs": {
+    "baseline_zT": 0.1,
+    "assumed_thermal_conductance_retention": 0.79,
+    "assumed_drag_fraction": 0.34,
+    "electrical_conductivity_retention": 1,
+    "warning": "21% thermal conductivity change and 34% drag fraction are separate experimental systems, combined only as illustrative stress test"
+  },
+  "baseline": {
+    "u": 0.9534625892455922,
+    "m": 1.0488088481701516,
+    "p": 0.023823036596969056,
+    "closed": 0.023823036596969056
+  },
+  "cases": [
+    {
+      "drag_retention": 0,
+      "power_factor_retention": 0.4355999999999999,
+      "zT": 0.055139240506329096,
+      "normalized_max_power": 0.013417379689061535,
+      "optimized_power_ratio": 0.5632103042132166,
+      "optimal_contact_ratio": 0.9735205257814342,
+      "optimal_load_ratio": 1.0271997081903446
+    },
+    {
+      "drag_retention": 0.5,
+      "power_factor_retention": 0.6889,
+      "zT": 0.08720253164556961,
+      "normalized_max_power": 0.020898934669156027,
+      "optimized_power_ratio": 0.8772573800190923,
+      "optimal_contact_ratio": 0.9590577794540871,
+      "optimal_load_ratio": 1.042690045816862
+    },
+    {
+      "drag_retention": 0.7,
+      "power_factor_retention": 0.8064039999999998,
+      "zT": 0.10207645569620251,
+      "normalized_max_power": 0.024294240577485374,
+      "optimized_power_ratio": 1.019779341672013,
+      "optimal_contact_ratio": 0.9525639418536834,
+      "optimal_load_ratio": 1.049798292862111
+    },
+    {
+      "drag_retention": 1,
+      "power_factor_retention": 1,
+      "zT": 0.12658227848101267,
+      "normalized_max_power": 0.02978831379877901,
+      "optimized_power_ratio": 1.2503995314589282,
+      "optimal_contact_ratio": 0.9421467239438888,
+      "optimal_load_ratio": 1.061405802924128
+    }
+  ],
+  "geometry_optimized_drag_retention_threshold": 0.672998358033997,
+  "fixed_geometry": [
+    {
+      "baseline_contact_ratio": 0.01,
+      "required_power_factor_retention": 0.9958438571982159,
+      "fixed_geometry_power_ratio_if_full_PF": 1.004169351743587
+    },
+    {
+      "baseline_contact_ratio": 0.1,
+      "required_power_factor_retention": 0.9620156832285303,
+      "fixed_geometry_power_ratio_if_full_PF": 1.0391215210492317
+    },
+    {
+      "baseline_contact_ratio": 1,
+      "required_power_factor_retention": 0.7968415816960955,
+      "fixed_geometry_power_ratio_if_full_PF": 1.241464928615766
+    },
+    {
+      "baseline_contact_ratio": 10,
+      "required_power_factor_retention": 0.6434606011372869,
+      "fixed_geometry_power_ratio_if_full_PF": 1.4981273408239704
+    }
+  ],
+  "checks": {
+    "seeded_cases": 1000,
+    "load_grid_comparisons": 101000,
+    "geometry_grid_comparisons": 101000,
+    "max_load_grid_excess": 0,
+    "max_geometry_grid_excess": 0,
+    "max_closed_form_error": 1.6653345369377348e-16,
+    "max_fixed_threshold_error": 2.220446049250313e-16,
+    "max_second_order_energy_residual": 1.0841525416487513e-19,
+    "min_leading_order_entropy_normalized": 1.4509322990868674e-8,
+    "max_entropy_decomposition_residual": 3.1763735522036263e-22,
+    "status": "PASS"
+  }
+}
