@@ -1,0 +1,5 @@
+# JANUS-II-017 — Finite heat budget counterflow comparator
+- 2026-12-11; start 5427bceba87d9bab5f2c7b4e9d1b3dda629574a2; parent 5427bceba87d9bab5f2c7b4e9d1b3dda629574a2; Atlas009/AthenaII001, DII011/008, AsterII003.
+- At fixed mean heat flux Q, optimized P=b*y-A*y^2, Q=q0+c*y. Pure friction increases A, so cannot win even with cap or ideal duty cycling. Derive closed-form origin-tangent/intermittent frontier; no inference of actual thermal switching or measured watts.
+- [Note](../janus_ii_017_counterflow_heat_budget_20261211.md), [JS](../../models/janus_ii_017_counterflow_heat_budget_20261211.js), [stdout](../../results/janus_ii_017_counterflow_heat_budget_20261211.txt); actual execution, 300 seeded cases and 300300 grid/entropy checks. Actual indexed primary abstracts, no empirical parameters.
+- Family32 inactive; require actual load and heat supply/restoration, standby/switching loss and independent passive comparator. Existing holds intact. No procurement, role/schedule/workflow changes.
