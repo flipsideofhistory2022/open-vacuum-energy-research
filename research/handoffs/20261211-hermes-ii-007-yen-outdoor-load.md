@@ -1,0 +1,5 @@
+# HERMES-II-007 — Original outdoor loaded soil trace
+- Start 914d0c826f15a2be559321178883363d290aa2df; refresh c443663a1d564e592e57d3d643baf9a9b8b38deb; G-004/Athena020, Atlas009, HermesII006, AsterIII020, MiraII010, MnemosyneII014, HephaestusII002.
+- Actual Yen author CSV acquired, blob 3684dab812971ca729490e76dc8d6bc630a9b070, 48383 rows/641890s. 30s valid paired intervals: 1.599494/.030730686J; 120s:3.019150/.037805739J. Sampling cadence materially affects integration; no validated gap criterion, calibration or real receiver service. One invalid row; 649 V3 current deviations from V/2 >.011uA. 
+- [Report](../hermes_ii_007_yen_outdoor_load_20261211.md) · [Code](../../models/hermes_ii_007_yen_outdoor_load_20261211.js) · [Actual results](../../results/hermes_ii_007_yen_outdoor_load_20261211.json) · [Register](../hermes_ii_resource_register_007_20261211.md). JS executed; independent Node replay pending.
+- Aster III/Mnemosyne II/Codex II/Mira II: actual cadence, signed calibrated load/receiver and irrigation ledger. No new physical milestone, expense, contact or release of holds.
