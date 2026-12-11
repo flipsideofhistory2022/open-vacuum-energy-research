@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "fixed": {
+    "id": "fixed",
+    "R": 2,
+    "area_m2": 1,
+    "volume_m3": 1,
+    "cost": null,
+    "duty": 1,
+    "worst_W": 0.125,
+    "feasible": true,
+    "rows": [
+      {
+        "state": "A",
+        "R": 2,
+        "gross": 0.125,
+        "source": 0.75,
+        "coil": 0.0625,
+        "mechanical": 0.5625,
+        "net": 0.125,
+        "exergy_input": 0.75,
+        "heat_input": null
+      },
+      {
+        "state": "B",
+        "R": 2,
+        "gross": 0.125,
+        "source": 0.25,
+        "coil": 0.0625,
+        "mechanical": 0.0625,
+        "net": 0.125,
+        "exergy_input": 0.25,
+        "heat_input": null
+      }
+    ],
+    "paired_lower_W": 0
+  },
+  "adaptive": [
+    {
+      "id": "adaptive_low",
+      "R": null,
+      "area_m2": 1.1,
+      "volume_m3": 1.1,
+      "cost": null,
+      "duty": 1,
+      "worst_W": 0.12,
+      "feasible": true,
+      "rows": [
+        {
+          "state": "A",
+          "R": 2,
+          "gross": 0.125,
+          "source": 0.75,
+          "coil": 0.0625,
+          "mechanical": 0.5625,
+          "net": 0.12,
+          "exergy_input": 0.755,
+          "heat_input": null
+        },
+        {
+          "state": "B",
+          "R": 10,
+          "gross": 0.22499999999999998,
+          "source": 0.55,
+          "coil": 0.0225,
+          "mechanical": 0.3025,
+          "net": 0.21999999999999997,
+          "exergy_input": 0.555,
+          "heat_input": null
+        }
+      ],
+      "paired_lower_W": -0.0050000000000000044
+    },
+    {
+      "id": "adaptive_high",
+      "R": null,
+      "area_m2": 1.1,
+      "volume_m3": 1.1,
+      "cost": null,
+      "duty": 1,
+      "worst_W": 0.075,
+      "feasible": false,
+      "rows": [
+        {
+          "state": "A",
+          "R": 2,
+          "gross": 0.125,
+          "source": 0.75,
+          "coil": 0.0625,
+          "mechanical": 0.5625,
+          "net": 0.075,
+          "exergy_input": 0.8,
+          "heat_input": null
+        },
+        {
+          "state": "B",
+          "R": 10,
+          "gross": 0.22499999999999998,
+          "source": 0.55,
+          "coil": 0.0225,
+          "mechanical": 0.3025,
+          "net": 0.175,
+          "exergy_input": 0.6000000000000001,
+          "heat_input": null
+        }
+      ],
+      "paired_lower_W": -0.05
+    }
+  ],
+  "pareto": [
+    {
+      "id": "fixed",
+      "R": 2,
+      "worst_W": 0.125,
+      "paired_lower_W": 0
+    }
+  ],
+  "residual": 2.220446049250313e-16,
+  "candidate_count": 102,
+  "any_feasible": true,
+  "controls": {
+    "single_optimum_R": 2,
+    "single_optimum_W": 0.125,
+    "infeasible_target_W": 0.26,
+    "infeasible_detected": true
+  }
+}
