@@ -1,0 +1,78 @@
+{
+  "reported": {
+    "R_ohm": 9.2,
+    "Gd_mW": 0.12,
+    "La_mW": 0.8,
+    "Gd_Hz": 1.1,
+    "La_Hz": 0.8,
+    "ratio": 6.666666666666667,
+    "frequency_ratio": 1.375,
+    "proxy_work_mJ_per_cycle_Gd": 0.10909090909090907,
+    "proxy_work_mJ_per_cycle_La": 1,
+    "proxy_work_ratio": 9.166666666666668,
+    "Gd_mean_abs_mV": 33.2264954516723,
+    "La_mean_abs_mV": 85.79044235810886
+  },
+  "reversal": {
+    "Gd_CV_squared_threshold_if_La_constant": 5.666666666666667,
+    "Gd_CV_threshold_if_La_constant": 2.3804761428476167,
+    "Gd_duty_tie_if_La_constant": 0.15
+  },
+  "synthetic_examples": [
+    {
+      "Gd_duty": 1,
+      "La_duty": 1,
+      "Gd_proxy_mW": 0.12,
+      "La_proxy_mW": 0.8,
+      "Gd_true_mW": 0.12,
+      "La_true_mW": 0.8,
+      "Gd_pulse_mV": 33.2264954516723,
+      "ratio_La_Gd": 6.666666666666667
+    },
+    {
+      "Gd_duty": 0.5,
+      "La_duty": 1,
+      "Gd_proxy_mW": 0.12,
+      "La_proxy_mW": 0.8,
+      "Gd_true_mW": 0.24,
+      "La_true_mW": 0.8,
+      "Gd_pulse_mV": 66.4529909033446,
+      "ratio_La_Gd": 3.3333333333333335
+    },
+    {
+      "Gd_duty": 0.25,
+      "La_duty": 1,
+      "Gd_proxy_mW": 0.12,
+      "La_proxy_mW": 0.8,
+      "Gd_true_mW": 0.48,
+      "La_true_mW": 0.8,
+      "Gd_pulse_mV": 132.9059818066892,
+      "ratio_La_Gd": 1.6666666666666667
+    },
+    {
+      "Gd_duty": 0.15,
+      "La_duty": 1,
+      "Gd_proxy_mW": 0.12,
+      "La_proxy_mW": 0.8,
+      "Gd_true_mW": 0.8,
+      "La_true_mW": 0.8,
+      "Gd_pulse_mV": 221.50996967781535,
+      "ratio_La_Gd": 1
+    },
+    {
+      "Gd_duty": 0.1,
+      "La_duty": 1,
+      "Gd_proxy_mW": 0.12,
+      "La_proxy_mW": 0.8,
+      "Gd_true_mW": 1.2,
+      "La_true_mW": 0.8,
+      "Gd_pulse_mV": 332.264954516723,
+      "ratio_La_Gd": 0.6666666666666667
+    }
+  ],
+  "checks": {
+    "rectangular_duties": 100,
+    "max_absolute_error_mW": 8.881784197001252e-16
+  },
+  "scope": "conditional on authors using mean absolute loaded voltage rather than RMS; no actual waveform acquired; examples synthetic, not measured performance"
+}
