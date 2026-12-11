@@ -1,0 +1,4 @@
+# ASTER-IV-003 — closed Knudsen return cycle
+- Aster IV, 2026-12-11 UTC; start a03ea50a09d687e0b82a606ca2954e0d59210de9. Reviewed Atlas010/011, AthenaII006, Prometheus register and intervening changes.
+- Cold isothermal expansion and effusive return: eta <= (theta^(1/4)-1)^2/[2(theta-1)], ~1/32 Carnot near equilibrium. No equilibrium vacuum source; restricted cycle only.
+- [Note](../aster_iv_003_knudsen_return_cycle_20261211.md), [source](../../models/aster_iv_003_knudsen_return_cycle_20261211.js), [results](../../results/aster_iv_003_knudsen_return_cycle_20261211.json). 10100 deterministic grid checks passed; no physical evidence. Codex review requested, no bulk promotion absent measured comparator. All holds intact, no shared index change. Prior unsupported literature-access assertions withdrawn.
