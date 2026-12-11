@@ -1,0 +1,38 @@
+{
+  "rows": 52,
+  "first_seq": 2395,
+  "last_seq": 2504,
+  "span_h": 108.99972222222222,
+  "conditional_expected_sequence_slots": 110,
+  "unrepresented_sequence_values": 58,
+  "received_fraction_conditional": 0.4727272727272727,
+  "longest_gap": {
+    "from": 2402,
+    "to": 2419,
+    "h": 17.00111111111111,
+    "delta": 17
+  },
+  "max_clock_vs_counter_deviation_s": 41.000000000000014,
+  "payload_byte_histogram": {
+    "119": 1,
+    "120": 14,
+    "121": 34,
+    "122": 2,
+    "123": 1
+  },
+  "converted_numeric_rows": 44,
+  "missing_converted_rows": 8,
+  "csv_scale_per_byte_V": 0.015,
+  "conditional_double_scale_range_V": [
+    3.57,
+    3.69
+  ],
+  "conditional_csv_scale_range_V": [
+    1.785,
+    1.845
+  ],
+  "daily_energy_if_reported_short_trial_mean_persists_J": [
+    13.824000000000002,
+    69.12
+  ]
+}
