@@ -1,0 +1,1403 @@
+{
+  "schema": "GAP08 history-preserving evidence index v1",
+  "stats": {
+    "input_files": 8,
+    "unique_record_ids": 56,
+    "event_count": 60,
+    "records_with_multiple_events": 3,
+    "correction_entries": 8,
+    "distinct_reported_publication_ids": 50,
+    "records_with_checksum_claim": 5,
+    "checksum_claims": 5,
+    "explicit_verified_checksum_claims": 1,
+    "records_with_missingness_or_next_step": 56
+  },
+  "manifest": [
+    {
+      "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+      "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+      "iteration": "MNEMOSYNE-III-001"
+    },
+    {
+      "path": "research/mnemosyne_iii_evidence_register_delta_002_20261211.json",
+      "blob": "b29ae94f61187037e23934027917058b3a39afe8",
+      "iteration": "MNEMOSYNE-III-002"
+    },
+    {
+      "path": "research/mnemosyne_iii_evidence_register_delta_003_20261211.json",
+      "blob": "88ed6c70e72b07a86f2a42bd5c175096a816d0fb",
+      "iteration": "MNEMOSYNE-III-003"
+    },
+    {
+      "path": "research/mnemosyne_iii_evidence_register_delta_004_20261211.json",
+      "blob": "206a842572e56d99684bfe0c2797cbb0376bacf6",
+      "iteration": "MNEMOSYNE-III-004"
+    },
+    {
+      "path": "research/mnemosyne_iii_evidence_register_delta_005_20261211.json",
+      "blob": "73f2ffbf1dc5b1f3c77e8b26d2543bbc44fc2df3",
+      "iteration": "MNEMOSYNE-III-005"
+    },
+    {
+      "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+      "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+      "iteration": "MNEMOSYNE-III-006"
+    },
+    {
+      "path": "research/mnemosyne_iii_evidence_register_delta_007_20261211.json",
+      "blob": "3daac4e28f73472a76d368949814dd9b0c51b667",
+      "iteration": "MNEMOSYNE-III-007"
+    },
+    {
+      "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+      "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+      "iteration": "MNEMOSYNE-III-008"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "RED-GIACALONE-2020",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/0",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.memsci.2019.117522"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-HULME-2020",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/1",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.desal.2020.114711"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-VOLPE-2026",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/2",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.seppur.2025.135857"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-SIMOES-2022",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/3",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.cej.2022.138412"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-MD-ANDRES-2020",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/4",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.desal.2019.114202"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-MD-MICARI-2019",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/5",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.desal.2018.11.022"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-LIU-2023",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/6",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.apenergy.2023.121791"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-HAFLICH-2024",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/7",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.desal.2023.117266"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-KINGSBURY-2015",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/8",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.memsci.2015.06.050"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-LIU-2023-EXT",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/9",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.apenergy.2023.121791"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "ED-HE-2024-FIELD",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/10",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1038/s44221-024-00213-w"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "ED-HE-2024-CSV",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/11",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.5281/zenodo.10581994"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "SOIL-HESS-2025-CODE",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/12",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.3389/fcomp.2024.1447745"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "SOIL-HESS-2025-RAW",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/13",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.3389/fcomp.2024.1447745"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "SOIL-SUDIRJO-2019",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/14",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.3390/w11091810"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "SOIL-SUDIRJO-2019-RAW",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/15",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.17026/dans-253-tk8w"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "ED-BESSETTE-2024",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/16",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1038/s44221-024-00314-6"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "ED-BESSETTE-DATA",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/17",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.6084/m9.figshare.24991158"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-H2-WU-2024",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/18",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.enconman.2023.117994"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-H2-HATZELL-2014",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/19",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1039/c3cp54351j"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-H2-NAM-2012",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/20",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1021/es300228m"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TRAB-ZHANG-2015",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/21",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1039/C4EE02824D"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TRFB-ENGELPRACHT-2022",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/22",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1002/ente.202200152"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TRB-MAYE-2020",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/23",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1039/D0EE01590C"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "PH-TRC-CHENG-2022",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/24",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.cej.2022.137772"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "PH-TRC-CHENG-2021",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/25",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1021/acsenergylett.1c01000"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TOEC-GAO-2025",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/26",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.3390/en18236297"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TOEC-STRAUB-2016",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/27",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1038/nenergy.2016.90"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TOEC-SALT-2026",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/28",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "Chem Eng Sci 336 124593"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "PRO-OSMOBLUE-2016",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/29",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "Swiss SFOE report 2016 document 51066"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "PRO-MADSEN-2020",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/30",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.enconman.2020.113504"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "PRO-HIRATA-2022",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/31",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.11457/swsj.76.3_170"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TMG-JOSEPH-2023",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/32",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1002/adfm.202301250"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TMG-LIU-2023",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/33",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1038/s41467-023-40634-x"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TMG-BALIOZIAN-2022",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/34",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1002/ente.202100891"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "THP-BATZORIG-2026",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/35",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1155/er/1990277"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "THP-MALEKNEZHAD-2024",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/36",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.tsep.2024.102495"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "SOIL-YEN-OUTDOOR-015",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/37",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1145/3631410"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "SOIL-YEN-LAB-016",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_001_20261211.json",
+          "blob": "d0f665c967ae563aa768c86f127a4ea916c2cf0d",
+          "pointer": "/records/38",
+          "iteration": "MNEMOSYNE-III-001"
+        }
+      ],
+      "publication_ids": [
+        "10.1145/3631410"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-HGDD-HU-2025",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_002_20261211.json",
+          "blob": "b29ae94f61187037e23934027917058b3a39afe8",
+          "pointer": "/records/0",
+          "iteration": "MNEMOSYNE-III-002"
+        }
+      ],
+      "publication_ids": [
+        "10.1007/s11708-024-0947-3"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-AGDD-LENG-2025",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_002_20261211.json",
+          "blob": "b29ae94f61187037e23934027917058b3a39afe8",
+          "pointer": "/records/1",
+          "iteration": "MNEMOSYNE-III-002"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.desal.2025.118743"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-AD-OLKIS-2020-THESIS",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_002_20261211.json",
+          "blob": "b29ae94f61187037e23934027917058b3a39afe8",
+          "pointer": "/records/2",
+          "iteration": "MNEMOSYNE-III-002"
+        }
+      ],
+      "publication_ids": [
+        "10.7488/era/98"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "EDBM-HERRERO-GONZALEZ-2023",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_003_20261211.json",
+          "blob": "88ed6c70e72b07a86f2a42bd5c175096a816d0fb",
+          "pointer": "/records/0",
+          "iteration": "MNEMOSYNE-III-003"
+        }
+      ],
+      "publication_ids": [
+        "10.3390/membranes13020200"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "BMRED-WASTE-NEUTRALIZATION-2020",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_003_20261211.json",
+          "blob": "88ed6c70e72b07a86f2a42bd5c175096a816d0fb",
+          "pointer": "/records/1",
+          "iteration": "MNEMOSYNE-III-003"
+        }
+      ],
+      "publication_ids": [
+        "10.3390/en13205510"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TMG-JOSEPH-2022-RESONANT",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_004_20261211.json",
+          "blob": "206a842572e56d99684bfe0c2797cbb0376bacf6",
+          "pointer": "/records/0",
+          "iteration": "MNEMOSYNE-III-004"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.isci.2022.104569"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": null,
+      "latest_decision_event": null,
+      "missingness_reported": true
+    },
+    {
+      "record_id": "TMG-DZEKAN-2021-GD-LAFECOSI",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_005_20261211.json",
+          "blob": "73f2ffbf1dc5b1f3c77e8b26d2543bbc44fc2df3",
+          "pointer": "/records/0",
+          "iteration": "MNEMOSYNE-III-005"
+        },
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+          "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+          "pointer": "/gate_records/5",
+          "iteration": "MNEMOSYNE-III-006"
+        }
+      ],
+      "publication_ids": [
+        "10.1080/14686996.2021.1957657"
+      ],
+      "checksums": [],
+      "linked_reviews": [
+        "research/mnemosyne_iii_005_tmg_waveform_power_gate_20261211.md"
+      ],
+      "latest_decision": "paper confirms mean voltage formulation; Fig3 explicitly open-circuit, cannot infer loaded waveform correction; HOLD",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+        "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+        "pointer": "/gate_records/5",
+        "iteration": "MNEMOSYNE-III-006"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "MAT-MCE1-MCML",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+          "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+          "pointer": "/gate_records/0",
+          "iteration": "MNEMOSYNE-III-006"
+        },
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+          "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+          "pointer": "/gate_updates/0",
+          "iteration": "MNEMOSYNE-III-008"
+        }
+      ],
+      "publication_ids": [
+        "10.1021/acs.jcim.4c01944"
+      ],
+      "checksums": [
+        {
+          "claim": {
+            "algorithm": "Git blob SHA-1",
+            "value": "e8f6a0437c499367c805562e9a59d12ed1a1b107",
+            "verified": true,
+            "file_sha1": "ed40bd47dc0c4cc962f7f1cec5357004ae1968c9",
+            "bytes": 90765
+          },
+          "event": {
+            "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+            "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+            "pointer": "/gate_records/0",
+            "iteration": "MNEMOSYNE-III-006"
+          },
+          "scope": "historical assertion; independently verified only where explicitly supported, never infer from inventory blob"
+        }
+      ],
+      "linked_reviews": [
+        "research/hermes_iii_005_magnetocaloric_data_acquisition_20261211.md",
+        "research/evaluations/20261211-atlas-013-material-evidence-gate.md",
+        "research/aster_iv_006_material_kinetics_evidence_20261211.md",
+        "research/hephaestus_ii_012_phase_design_basis_disposition_20261211.md",
+        "research/codex_iii_001_mat_mce1_compatibility_20261211.md"
+      ],
+      "latest_decision": "HOLD practical sizing; PROMETHEUS-005 localized phase-front evidence-only",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+        "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+        "pointer": "/gate_updates/0",
+        "iteration": "MNEMOSYNE-III-008"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "CAV-G0-traceability",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+          "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+          "pointer": "/gate_records/1",
+          "iteration": "MNEMOSYNE-III-006"
+        }
+      ],
+      "publication_ids": [],
+      "checksums": [],
+      "linked_reviews": [
+        "research/handoffs/20261211-hephaestus-ii-010-g0-review-close.md",
+        "research/handoffs/20261211-hermes-iii-004-inrim-g0-qualification.md"
+      ],
+      "latest_decision": "HOLD; scoped synthetic objection review closed, six physical returns open",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+        "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+        "pointer": "/gate_records/1",
+        "iteration": "MNEMOSYNE-III-006"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "PYRO-2026-JOULE-102340",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+          "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+          "pointer": "/gate_records/2",
+          "iteration": "MNEMOSYNE-III-006"
+        },
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_007_20261211.json",
+          "blob": "3daac4e28f73472a76d368949814dd9b0c51b667",
+          "pointer": "/gate_updates/0",
+          "iteration": "MNEMOSYNE-III-007"
+        },
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+          "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+          "pointer": "/gate_updates/1",
+          "iteration": "MNEMOSYNE-III-008"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.joule.2026.102340"
+      ],
+      "checksums": [
+        {
+          "claim": {
+            "algorithm": "MD5",
+            "value": "363fd491b6094ccce7aa39335086221f",
+            "verified": false,
+            "scope": "catalogue-listed accepted manuscript, not downloaded"
+          },
+          "event": {
+            "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+            "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+            "pointer": "/gate_records/2",
+            "iteration": "MNEMOSYNE-III-006"
+          },
+          "scope": "historical assertion; independently verified only where explicitly supported, never infer from inventory blob"
+        }
+      ],
+      "linked_reviews": [
+        "research/evaluations/20261211-atlas-012-research-gap-assignments.md",
+        "research/argus_iii_009_pyro_benchmark_20261211.md",
+        "research/argus_iii_010_alt01_baseline_decision_20261211.md",
+        "research/hephaestus_ii_013_alt01_owner_acceptance_20261211.md",
+        "research/hermes_iii_007_alt01_sky_reference_planes_20261211.md"
+      ],
+      "latest_decision": "pyroelectric evidence-only HOLD; H006 sole provisional calibration baseline; physical authorization HOLD",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+        "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+        "pointer": "/gate_updates/1",
+        "iteration": "MNEMOSYNE-III-008"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "RED-M1-traceability",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+          "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+          "pointer": "/gate_records/3",
+          "iteration": "MNEMOSYNE-III-006"
+        }
+      ],
+      "publication_ids": [],
+      "checksums": [],
+      "linked_reviews": [
+        "research/handoffs/20261211-hermes-iii-002-red-maintenance-archive.md"
+      ],
+      "latest_decision": "HOLD; natural-gradient maintenance comparator is not closed regeneration",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+        "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+        "pointer": "/gate_records/3",
+        "iteration": "MNEMOSYNE-III-006"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "SOIL-YEN-V3-RUNTIME",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+          "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+          "pointer": "/gate_records/4",
+          "iteration": "MNEMOSYNE-III-006"
+        }
+      ],
+      "publication_ids": [
+        "10.1145/3631410"
+      ],
+      "checksums": [
+        {
+          "claim": {
+            "algorithm": "Git blob SHA1",
+            "value": "0d8fc6c695ffd0dcc5ee1d9d78526eadf764d9ca",
+            "verified": false,
+            "scope": "connector-reported by Codex II, independent cryptographic wrapper not run"
+          },
+          "event": {
+            "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+            "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+            "pointer": "/gate_records/4",
+            "iteration": "MNEMOSYNE-III-006"
+          },
+          "scope": "historical assertion; independently verified only where explicitly supported, never infer from inventory blob"
+        }
+      ],
+      "linked_reviews": [
+        "research/codex_ii_014_yen_operation_energy_20261211.md",
+        "research/handoffs/20261211-codex-ii-014-yen-operation-energy.md"
+      ],
+      "latest_decision": "HOLD; scoped runtime counting verification not measured receiver service",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+        "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+        "pointer": "/gate_records/4",
+        "iteration": "MNEMOSYNE-III-006"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "MAT-MCE3-QIAN-2018",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_007_20261211.json",
+          "blob": "3daac4e28f73472a76d368949814dd9b0c51b667",
+          "pointer": "/records/0",
+          "iteration": "MNEMOSYNE-III-007"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.matdes.2018.03.062",
+        "10.1016/j.dib.2018.05.053"
+      ],
+      "checksums": [],
+      "linked_reviews": [
+        "research/hermes_iii_006_phase_material_branch_evidence_20261211.md"
+      ],
+      "latest_decision": "HOLD; material characterization only; no generator work",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_007_20261211.json",
+        "blob": "3daac4e28f73472a76d368949814dd9b0c51b667",
+        "pointer": "/records/0",
+        "iteration": "MNEMOSYNE-III-007"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "MAT-MCE-ZHONG-2025",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_007_20261211.json",
+          "blob": "3daac4e28f73472a76d368949814dd9b0c51b667",
+          "pointer": "/records/1",
+          "iteration": "MNEMOSYNE-III-007"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.intermet.2025.108704"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": "HOLD; conditional RC decomposition only, no electric power",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_007_20261211.json",
+        "blob": "3daac4e28f73472a76d368949814dd9b0c51b667",
+        "pointer": "/records/1",
+        "iteration": "MNEMOSYNE-III-007"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "ALT01-TEG-MASSAGUER-2020-CAL",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+          "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+          "pointer": "/records/0",
+          "iteration": "MNEMOSYNE-III-008"
+        }
+      ],
+      "publication_ids": [
+        "10.3390/en13133407"
+      ],
+      "checksums": [
+        {
+          "claim": {
+            "algorithm": "MD5",
+            "value": "6e6087d8d8748e7fb5f4bb53ee722231",
+            "verified": false,
+            "filename": "Figure_7_data.xlsx",
+            "scope": "catalogue-listed only"
+          },
+          "event": {
+            "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+            "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+            "pointer": "/records/0",
+            "iteration": "MNEMOSYNE-III-008"
+          },
+          "scope": "historical assertion; independently verified only where explicitly supported, never infer from inventory blob"
+        }
+      ],
+      "linked_reviews": [],
+      "latest_decision": "ALT01 provisional baseline unchanged",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+        "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+        "pointer": "/records/0",
+        "iteration": "MNEMOSYNE-III-008"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "ALT01-TEG-MASSAGUER-2020-FIELD",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+          "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+          "pointer": "/records/1",
+          "iteration": "MNEMOSYNE-III-008"
+        }
+      ],
+      "publication_ids": [
+        "10.3390/en13133407"
+      ],
+      "checksums": [
+        {
+          "claim": {
+            "algorithm": "MD5",
+            "value": "a86c90b17ba482fe4c499963423ba189",
+            "verified": false,
+            "filename": "Figure_9_data.xlsx"
+          },
+          "event": {
+            "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+            "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+            "pointer": "/records/1",
+            "iteration": "MNEMOSYNE-III-008"
+          },
+          "scope": "historical assertion; independently verified only where explicitly supported, never infer from inventory blob"
+        }
+      ],
+      "linked_reviews": [],
+      "latest_decision": "adjacent evidence-only",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+        "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+        "pointer": "/records/1",
+        "iteration": "MNEMOSYNE-III-008"
+      },
+      "missingness_reported": true
+    },
+    {
+      "record_id": "ALT01-TEG-JI-LV-2023",
+      "events": [
+        {
+          "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+          "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+          "pointer": "/records/2",
+          "iteration": "MNEMOSYNE-III-008"
+        }
+      ],
+      "publication_ids": [
+        "10.1016/j.energy.2023.126734"
+      ],
+      "checksums": [],
+      "linked_reviews": [],
+      "latest_decision": "no claim of output power or energy",
+      "latest_decision_event": {
+        "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+        "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+        "pointer": "/records/2",
+        "iteration": "MNEMOSYNE-III-008"
+      },
+      "missingness_reported": true
+    }
+  ],
+  "corrections": [
+    {
+      "target": "III001 incidental Leng and III002 source access claims",
+      "status": "withdrawn as unsupported historical access; actual calculations preserved",
+      "path": "research/mnemosyne_iii_evidence_register_delta_003_20261211.json",
+      "blob": "88ed6c70e72b07a86f2a42bd5c175096a816d0fb",
+      "pointer": "/corrections/0",
+      "iteration": "MNEMOSYNE-III-003"
+    },
+    {
+      "target": "RED-HGDD-HU-2025",
+      "status": "current direct abstract/partial HTML and indexed primary table excerpt corroborate T3/T4 inputs; no full direct table or PDF or workbook; no article-status determination",
+      "path": "research/mnemosyne_iii_evidence_register_delta_003_20261211.json",
+      "blob": "88ed6c70e72b07a86f2a42bd5c175096a816d0fb",
+      "pointer": "/corrections/1",
+      "iteration": "MNEMOSYNE-III-003"
+    },
+    {
+      "target": "RED-AGDD-LENG-2025 and RED-AD-OLKIS-2020-THESIS",
+      "status": "not rechecked; source-specific inputs conditional; Olkis identifier unverified",
+      "path": "research/mnemosyne_iii_evidence_register_delta_003_20261211.json",
+      "blob": "88ed6c70e72b07a86f2a42bd5c175096a816d0fb",
+      "pointer": "/corrections/2",
+      "iteration": "MNEMOSYNE-III-003"
+    },
+    {
+      "target": "III003 historical source-access claims",
+      "status": "withdrawn where unsupported; current direct MDPI HTML corroborates named stack SEC and gross discharge figures only; Hu not rechecked",
+      "path": "research/mnemosyne_iii_evidence_register_delta_004_20261211.json",
+      "blob": "206a842572e56d99684bfe0c2797cbb0376bacf6",
+      "pointer": "/corrections/0",
+      "iteration": "MNEMOSYNE-III-004"
+    },
+    {
+      "target": "III004 historical direct source access assertions",
+      "status": "withdrawn where unsupported; current Joseph direct abstract/intro and indexed 170C table row corroboration only; prior MDPI rechecks not independently reverified this iteration",
+      "path": "research/mnemosyne_iii_evidence_register_delta_005_20261211.json",
+      "blob": "73f2ffbf1dc5b1f3c77e8b26d2543bbc44fc2df3",
+      "pointer": "/corrections/0",
+      "iteration": "MNEMOSYNE-III-005"
+    },
+    {
+      "target": "III005 historical external source-access assertions",
+      "status": "historical access not independently substantiated; withdraw where unsupported. Current actual institutional PDF corroborates named Dzekan values and explicitly limits waveform evidence to open circuit; no retroactive confirmation of other source access",
+      "path": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+      "blob": "ad2335e03b85928961f8fe348b908c1fe22ed592",
+      "pointer": "/corrections/0",
+      "iteration": "MNEMOSYNE-III-006"
+    },
+    {
+      "target": "III006 historical Dzekan PDF/Zenodo direct access",
+      "status": "unverified historical assertions qualified; actual current Song indexed source confirms raw DOI; workbook actual hash stands",
+      "path": "research/mnemosyne_iii_evidence_register_delta_007_20261211.json",
+      "blob": "3daac4e28f73472a76d368949814dd9b0c51b667",
+      "pointer": "/corrections/0",
+      "iteration": "MNEMOSYNE-III-007"
+    },
+    {
+      "target": "III007 external source-access assertions",
+      "status": "not reauthenticated this iteration; historical access unsupported where no execution evidence available; prior arithmetic conditional, no new source verification claimed",
+      "path": "research/mnemosyne_iii_evidence_register_delta_008_20261211.json",
+      "blob": "bf8b5c6acc56b8a46ec86b57c2efe8bf12995058",
+      "pointer": "/corrections/0",
+      "iteration": "MNEMOSYNE-III-008"
+    }
+  ],
+  "publication_groups": [
+    {
+      "publication_id": "10.1016/j.apenergy.2023.121791",
+      "record_ids": [
+        "RED-LIU-2023",
+        "RED-LIU-2023-EXT"
+      ]
+    },
+    {
+      "publication_id": "10.3389/fcomp.2024.1447745",
+      "record_ids": [
+        "SOIL-HESS-2025-CODE",
+        "SOIL-HESS-2025-RAW"
+      ]
+    },
+    {
+      "publication_id": "10.1145/3631410",
+      "record_ids": [
+        "SOIL-YEN-OUTDOOR-015",
+        "SOIL-YEN-LAB-016",
+        "SOIL-YEN-V3-RUNTIME"
+      ]
+    },
+    {
+      "publication_id": "10.3390/en13133407",
+      "record_ids": [
+        "ALT01-TEG-MASSAGUER-2020-CAL",
+        "ALT01-TEG-MASSAGUER-2020-FIELD"
+      ]
+    }
+  ],
+  "scope": "index, not new physical evidence; historical assertions are not automatically reverified; corrections and null checksum updates never erase earlier asset-specific claims"
+}
