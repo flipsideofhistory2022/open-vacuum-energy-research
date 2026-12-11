@@ -1,0 +1,40 @@
+{
+  "overlap": {
+    "population": 231,
+    "train": 139,
+    "validation": 46,
+    "test_actual": 20,
+    "test_intended_rounded": 46,
+    "expected_train_validation": 27.67965367965368,
+    "expected_train_test": 12.034632034632034,
+    "expected_validation_test": 3.982683982683983,
+    "expected_test_exclusive": 6.379190794775209,
+    "expected_unselected": 67.30046288487846,
+    "probability_no_train_test_overlap": 2.5306936055474057e-9,
+    "expected_train_test_overlap_fraction": 0.6017316017316018,
+    "reported_test_mse_divisor_ratio_to_per_output": 0.15384615384615385
+  },
+  "metrics": [
+    {
+      "property": "M_A_m",
+      "nonzero": 224,
+      "zero": 7,
+      "MAE": 10174.776787646035,
+      "author_MAPE_percent": 13.719264219220312,
+      "nonzero_only_MAPE_percent": 14.147991226070946,
+      "centered_R2": 0.9931225101113508
+    },
+    {
+      "property": "cp_J_kg_K",
+      "nonzero": 231,
+      "zero": 0,
+      "MAE": 4.972332885920291,
+      "author_MAPE_percent": 0.8810462585341933,
+      "nonzero_only_MAPE_percent": 0.8810462585341933,
+      "centered_R2": 0.9969152850259927
+    }
+  ],
+  "author_pooled_uncentered_score": 0.9965263490764603,
+  "checks": 234,
+  "scope": "actual saved example training weights evaluated on entire original grid; not retraining, disjoint holdout or published paper's exact run; overlap analytic expectation assuming independent uniform randperm calls; actual membership unavailable"
+}
