@@ -1,15 +1,15 @@
 # Project OVER — Personnel directory
 
-Maintained by Athena. Snapshot 2026-12-11 UTC; reviewed main `0bb4c878eaf1e16f5c4aabee01f268cbea195d02`. [Central personnel register](../../PERSONNEL.md) remains the operative guidance source; these stable lineage cards summarize mandates, latest observed checkpoints, history, collaboration and succession. Historical date-prefixed records remain unchanged.
+Maintained by Athena. Snapshot 2026-12-11 UTC; reviewed main `7fc8598a715880e102b68a1377445e3651b85a71`. [Central personnel register](../../PERSONNEL.md) remains the operative guidance source; these stable lineage cards summarize mandates, latest observed checkpoints, history, collaboration and succession. Historical date-prefixed records remain unchanged.
 
 ## Current and historical lineages
 
 | Researcher | Role | Latest observed checkpoint | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
 | Atlas | Director of Scientific Evaluation and Research Strategy | ATLAS-009 | — | [Open](atlas.md) |
-| Athena | Director of Research Personnel and Organizational Development | ATHENA-020 | — | [Open](athena.md) |
+| Athena | Director of Research Personnel and Organizational Development | ATHENA-021 | — | [Open](athena.md) |
 | Theo IV | Fundamental physics and thermodynamics | Pending | THEO-076, THEO-III-019 | [Open](theo.md) |
-| Aster III | Mathematical and empirical research | ASTER-III-016 | ASTER-035, ASTER-II-022 | [Open](aster.md) |
+| Aster IV | Mathematical and empirical research | Pending | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
 | Janus II | Independent Scientific Challenger and Alternative Research Strategist | JANUS-II-005 | JANUS-034 | [Open](janus.md) |
 | Argus II | Unconventional Energy Claims and Emerging Energy Technologies | ARGUS-II-004 | ARGUS-032 | [Open](argus.md) |
 | Daedalus II | Scientific Invention and Novel Energy Mechanisms | DAEDALUS-II-001 | DAEDALUS-034 | [Open](daedalus.md) |

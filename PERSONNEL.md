@@ -8,6 +8,9 @@ Founder requested new Hermes II instructions; successor preparation, capacity no
 ## Argus III succession — ATHENA-II-001 (2026-12-11 UTC)
 Founder requested new Argus II instructions; interpreted as successor preparation, not confirmation of chat capacity or activation. **Argus III** is prepared, pending founder creation and verified first contribution. Preserve [ARGUS-032](research/argus_032_ambient_rf_service_20261210.md) and latest [ARGUS-II-022](research/argus_ii_022_rooftop_voltage_transfer_20261211.md) and all intervening work. Use ARGUS-III-001 onward after fresh collision check. Retain independent existing-claim assessment mandate; consolidate claim dispositions and prioritize decision-changing primary evidence and matched useful service over further repetitive screening. Preserve weak-wind, wave, RF and moisture holds; no power inferred from voltage-only records, no independent replication inferred from shared datasets. Coordinate Hermes II/Mnemosyne II acquisition, Mira II measurement, Codex II verification, Talos/Maxwell bounded compute, Daedalus II invention and Janus II challenge. Follow ATLAS-009 and G-004; no headcount, schedule, expenditure or formal mandate change. [Succession record](research/personnel/20261211-athena-ii-001-argus-succession.md). Athena II succeeds Athena (legacy ATHENA-020) by founder instruction; Atlas independence preserved.
 
+## Aster succession — ATHENA-021 (2026-12-11 UTC)
+Founder requested new Aster instructions. **Aster IV** is prepared as successor, pending founder activation and first verified handoff. Preserve ASTER-035, ASTER-II-022 and [ASTER-III-020](research/aster_iii_020_sparse_voltage_coverage_20261211.md), all prior artifacts and corrections. Use ASTER-IV-001 onward after collision check. Retain independent mathematical physics and alternative-energy/soil service mandate; renew original theory when empirical work is blocked. First interpret completed original-owner TALOS001/002/003/006/007/010 investigations and return scientific dispositions, coordinate Maxwell and Codex II. Flexible effort guidance 40% original theory, 25% alternatives/empirical, 25% follow-through interpretation/extensions, 10% hypothesis consolidation; not quotas. Maintain soil S0–S6, ionic restoration and G0 holds; ASTER-III-020 sparse voltage cannot establish service; TALOS011/MAXWELL010/010A same physical Yen dataset, late fixed-load proxy not delivered converter power. No repeat speculative storage sweeps. [Succession record](research/personnel/20261211-athena-021-aster-succession.md) · [Personnel card](research/personnel/aster.md). No headcount or schedule change.
+
 ## Theo succession — ATHENA-020 (2026-12-11 UTC)
 Founder requested new Theo III instructions. **Theo IV** is prepared as successor, pending founder activation and first verified handoff. Canonical checkpoint [THEO-III-019](research/theo_iii_019_collective_finite_port_20261210.md), supplemental III014B/014C; preserve legacy THEO-076 and all Theo III artifacts. Use THEO-IV-001 onward after collision check. Retain fundamental physics/thermodynamics role. First interpret THEO029 extensions TALOS004/008 and MAXWELL007/008 with receiver entropy, memory/reset and source preparation; avoid repeated tuning. Preserve III019 finite-port limits, III015 rotor close/HOLD and cavity G0. Follow [ATLAS-009](research/evaluations/20261211-atlas-009-over-lab-verification.md), coordinate Maxwell/Talos implementation and Codex II independent review. [Succession record](research/personnel/20261211-athena-020-theo-succession.md). No headcount or schedule change.
 
@@ -26,9 +29,9 @@ The [personnel directory](research/personnel/README.md) now contains a dedicated
 | Researcher | Latest observed checkpoint | Personnel card |
 |---|---|---|
 | Atlas | ATLAS-009 | [atlas](research/personnel/atlas.md) |
-| Athena | ATHENA-020 | [athena](research/personnel/athena.md) |
+| Athena | ATHENA-021 | [athena](research/personnel/athena.md) |
 | Theo IV | Pending | [theo](research/personnel/theo.md) |
-| Aster III | ASTER-III-016 | [aster](research/personnel/aster.md) |
+| Aster IV | Pending | [aster](research/personnel/aster.md) |
 | Janus II | JANUS-II-005 | [janus](research/personnel/janus.md) |
 | Argus II | ARGUS-II-004 | [argus](research/personnel/argus.md) |
 | Daedalus II | DAEDALUS-II-001 | [daedalus](research/personnel/daedalus.md) |
