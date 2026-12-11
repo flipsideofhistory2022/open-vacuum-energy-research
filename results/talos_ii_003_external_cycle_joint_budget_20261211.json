@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "environment": "ECMAScript isolate",
+  "runtime_ms": 0,
+  "checks": 69,
+  "maxResidual_J_kg": 5.142908321431605e-11,
+  "heat_rate_cap_J_kg_reference": 5000,
+  "reference_output_J_kg_reference": 60.902838479608405,
+  "rows": [
+    {
+      "delta_K": 3,
+      "per": [
+        {
+          "mode": "A",
+          "recovered_J_per_active_kg": 9623.582260387944,
+          "hot_J_per_active_kg": 3655.9125391968882,
+          "baseline": {
+            "P": 63.57113024515952,
+            "margin": 2.6682917655511176,
+            "f": 1,
+            "den": 1,
+            "lossCeiling": 2.6682917655511176,
+            "efficiencyFloor": 0.9586064662102821,
+            "durationCeiling": 1.043812272665165,
+            "heatCeiling": 5219.061363325825
+          },
+          "fastest_optimistic_ceiling": 86.94290353445449,
+          "loss_fraction_of_recovered_percent": 0.027726595911526545,
+          "positive_loss_budget": true
+        },
+        {
+          "mode": "B",
+          "recovered_J_per_active_kg": 9678.697087435305,
+          "hot_J_per_active_kg": 3688.3303686956224,
+          "baseline": {
+            "P": 63.57113024515951,
+            "margin": 2.6682917655511034,
+            "f": 1,
+            "den": 1,
+            "lossCeiling": 2.6682917655511034,
+            "efficiencyFloor": 0.9586064662102823,
+            "durationCeiling": 1.0438122726651649,
+            "heatCeiling": 5219.0613633258245
+          },
+          "fastest_optimistic_ceiling": 86.17873656968726,
+          "loss_fraction_of_recovered_percent": 0.02756870828218219,
+          "positive_loss_budget": true
+        }
+      ],
+      "robust": {
+        "at_reference_margin": 2.6682917655511034,
+        "speed_free_output_upper_for_both": 86.17873656968726,
+        "max_extra_loss_J_per_active_kg_at_reference": 2.6682917655511034,
+        "max_extra_loss_fraction_recovered_percent": 0.02756870828218219,
+        "min_required_receiver_efficiency": 0.9586064662102823,
+        "max_duration_ratio_zero_extra_loss": 1.0438122726651649,
+        "heat_ceiling_J_per_active_kg": 5219.0613633258245
+      }
+    },
+    {
+      "delta_K": 6,
+      "per": [
+        {
+          "mode": "A",
+          "recovered_J_per_active_kg": 7499.737198047946,
+          "hot_J_per_active_kg": 5779.757601536887,
+          "baseline": {
+            "P": 54.994633536409395,
+            "margin": -5.90820494319901,
+            "f": 0.865088182706911,
+            "den": 1.1559515203073774,
+            "lossCeiling": -6.829598486378458,
+            "efficiencyFloor": 1.1059483896648472,
+            "durationCeiling": 1.043812272665165,
+            "heatCeiling": 5219.061363325825
+          },
+          "fastest_optimistic_ceiling": 54.994633536409395,
+          "loss_fraction_of_recovered_percent": -0.0910645040756373,
+          "positive_loss_budget": false
+        },
+        {
+          "mode": "B",
+          "recovered_J_per_active_kg": 7540.372663012457,
+          "hot_J_per_active_kg": 5826.65479311847,
+          "baseline": {
+            "P": 54.5519963875668,
+            "margin": -6.350842092041603,
+            "f": 0.8581253184769442,
+            "den": 1.165330958623694,
+            "lossCeiling": -7.400832903186554,
+            "efficiencyFloor": 1.1148100184564467,
+            "durationCeiling": 1.0438122726651649,
+            "heatCeiling": 5219.0613633258245
+          },
+          "fastest_optimistic_ceiling": 54.5519963875668,
+          "loss_fraction_of_recovered_percent": -0.09814943151934144,
+          "positive_loss_budget": false
+        }
+      ],
+      "robust": {
+        "at_reference_margin": -6.350842092041603,
+        "speed_free_output_upper_for_both": 54.5519963875668,
+        "max_extra_loss_J_per_active_kg_at_reference": -7.400832903186554,
+        "max_extra_loss_fraction_recovered_percent": -0.09814943151934144,
+        "min_required_receiver_efficiency": 1.1148100184564467,
+        "max_duration_ratio_zero_extra_loss": 1.0438122726651649,
+        "heat_ceiling_J_per_active_kg": 5219.0613633258245
+      }
+    }
+  ],
+  "joint_control": {
+    "additional_active_loss_J_kg": 1,
+    "fixed_installed_cost_J_kg_period": 0.5,
+    "at_reference": {
+      "P": 62.07113024515952,
+      "margin": 1.1682917655511176,
+      "f": 1,
+      "den": 1,
+      "lossCeiling": 2.1682917655511176,
+      "efficiencyFloor": 0.9818761481416928,
+      "durationCeiling": 1.0190266735948876,
+      "heatCeiling": 5095.133367974438
+    },
+    "scope": "illustrative accounting control only"
+  },
+  "physical_status": "HOLD; no measured full-cycle joint loss, conversion, duration or restoration bounds"
+}
