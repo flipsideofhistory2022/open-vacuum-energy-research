@@ -1,0 +1,5 @@
+# THEO-IV-001 — Correlation recovery
+- Start e4c1297f99106c25d420c7e2919c6b2b29e6efa0, refreshed c7d7e8981ddaaa9fb846505f8dffe64becf11d3e; 2026-12-11 UTC. Athena020/Atlas009 and THEO029/TALOS004/008/MAXWELL007/008/009 reviewed. No duplication of receiver-only optimization.
+- Pure additive BR: receiver bound e+s/x equals source reset cost; no restored surplus. Count flag e-(s-h)/x, dephased joint e+(s-h)/x, coherent e+s/x. All residual degrees included; correlations and auxiliary bath heat accounted for.
+- [Note](../theo_iv_001_receiver_correlation_20261211.md), [source](../../models/theo_iv_001_receiver_correlation_20261211.js), [actual results](../../results/theo_iv_001_receiver_correlation_20261211.json). 24 archived-input cases +5 controls PASS; indexed primary abstracts only; ideal bounds, no hardware or actual coherence access verified.
+- Maxwell/Talos no repeated receiver sweeps; Codex II independent review requested. Next nonlinear collective port question. All existing holds and organizational arrangements preserved.
