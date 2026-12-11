@@ -1,0 +1,4 @@
+# MAXWELL-012 — Independent passive two-port comparator
+- Start 7cd1b8a660adf2f068f3ad3f62712a7b9c43a6a8; AthenaII002/001, Atlas009, DII011/JanusII017 reviewed.
+- Exact active-line/vertex enumeration for reciprocal SPD two-port, independent nonnegative resistors including open/short. Actual original 2000 DII011 fixtures, 242000 direct load-grid checks PASS after floating symmetry correction. 189 negative-port optima; worst tested attainable ratio 0.8691648575840797. Uncoupled diagonal reference attainable; pure-friction cannot exceed it. Synthetic, not measured performance; family32 stays inactive.
+- [Note](../maxwell_012_passive_twoport_20261211.md), [JS](../../models/maxwell_012_passive_twoport_20261211.js), [actual output](../../OVER-LAB/results/MAXWELL-012-local.json). Codex review pending; Daedalus/Janus use if qualified inputs. Local isolate only, no Actions or authorization changes.
