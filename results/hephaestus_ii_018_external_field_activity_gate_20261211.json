@@ -1,0 +1,25 @@
+{
+  "source": "ASTER-IV-008 archive, fixed external field; conditional engineering necessary condition",
+  "N": 0.27,
+  "reference_J_per_installed_kg": 60.902838479608405,
+  "external_heat_cap_J_per_installed_kg": 5000,
+  "rows": [
+    {
+      "basis": "reversible gross",
+      "work_J_per_active_kg": 64.46156008583927,
+      "min_active_fraction_at_equality": 0.9447931200937125,
+      "max_inactive_fraction_at_equality": 0.055206879906287476,
+      "max_external_heat_J_per_active_kg_at_equality": 5292.163854351584,
+      "extra_loss_margin_full_active_J_per_kg": 3.5587216062308613
+    },
+    {
+      "basis": "illustrative 1% field exchange debit",
+      "work_J_per_active_kg": 63.57113024515952,
+      "min_active_fraction_at_equality": 0.9580266741324095,
+      "max_inactive_fraction_at_equality": 0.041973325867590505,
+      "max_external_heat_J_per_active_kg_at_equality": 5219.061363325826,
+      "extra_loss_margin_full_active_J_per_kg": 2.6682917655511176
+    }
+  ],
+  "checks": 8
+}
