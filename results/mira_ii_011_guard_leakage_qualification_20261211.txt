@@ -1,0 +1,87 @@
+{
+  "rows": [
+    {
+      "R": 680,
+      "full_2uV_current_nA": 2.941176470588235,
+      "min_Rins_at_3p3V_ohm": 1121999320,
+      "entries": [
+        {
+          "label": "published static insulation scale, illustrative 100 V guard",
+          "Rins": 10000000000000,
+          "Vg": 100,
+          "v_nV": 6.7999999995376,
+          "i_pA": 9.99999999932,
+          "p_W": 6.7999999990752e-20,
+          "source_W": 9.99999999932e-10,
+          "voltage_budget_fraction": 0.0033999999997688
+        },
+        {
+          "label": "published bypass effective resistance scale, illustrative 100 V guard",
+          "Rins": 3000000000000,
+          "Vg": 100,
+          "v_nV": 22.66666666152889,
+          "i_pA": 33.33333332577778,
+          "p_W": 7.555555552130371e-19,
+          "source_W": 3.3333333325777784e-9,
+          "voltage_budget_fraction": 0.011333333330764446
+        },
+        {
+          "label": "illustrative unqualified leakage path at 3.3 V",
+          "Rins": 1000000000,
+          "Vg": 3.3,
+          "v_nV": 2243.9984740810373,
+          "i_pA": 3299.997756001526,
+          "p_W": 7.405189928938272e-15,
+          "source_W": 1.0889992594805034e-8,
+          "voltage_budget_fraction": 1.1219992370405187
+        }
+      ]
+    },
+    {
+      "R": 2200,
+      "full_2uV_current_nA": 0.9090909090909091,
+      "min_Rins_at_3p3V_ohm": 3629997800,
+      "entries": [
+        {
+          "label": "published static insulation scale, illustrative 100 V guard",
+          "Rins": 10000000000000,
+          "Vg": 100,
+          "v_nV": 21.99999999516,
+          "i_pA": 9.9999999978,
+          "p_W": 2.199999999032e-19,
+          "source_W": 9.9999999978e-10,
+          "voltage_budget_fraction": 0.01099999999758
+        },
+        {
+          "label": "published bypass effective resistance scale, illustrative 100 V guard",
+          "Rins": 3000000000000,
+          "Vg": 100,
+          "v_nV": 73.33333327955555,
+          "i_pA": 33.33333330888889,
+          "p_W": 2.444444440859259e-18,
+          "source_W": 3.3333333308888885e-9,
+          "voltage_budget_fraction": 0.03666666663977778
+        },
+        {
+          "label": "illustrative unqualified leakage path at 3.3 V",
+          "Rins": 1000000000,
+          "Vg": 3.3,
+          "v_nV": 7259.984028035138,
+          "i_pA": 3299.9927400159722,
+          "p_W": 2.395789458514787e-14,
+          "source_W": 1.0889976042052707e-8,
+          "voltage_budget_fraction": 3.6299920140175694
+        }
+      ]
+    }
+  ],
+  "tracking_example": {
+    "R": 2200,
+    "Rins": 1000000000,
+    "b": 3.3,
+    "a": 1,
+    "v_uV": 7.26
+  },
+  "checks": 15,
+  "scope": "conditional circuit calculation; not actual OVER measurement, specification or approved allocation"
+}
