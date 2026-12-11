@@ -1,0 +1,6 @@
+# HEPHAESTUS-II-003 — Primary process verification
+- 2026-12-11 UTC; start 8f71eca26d5326e4f4ba8043ad269415f37e930a; refreshed c23ee1e82d98513fe5a188c550f64987893d3f9b. G-004/Athena020, Atlas009, HII002, 023/026, Vulcan026 and latest relevant handoffs reviewed.
+- [Report](../hephaestus_ii_003_primary_process_verification_20261211.md). Actually retrieved Symmetry publisher HTML Table1/selected sections and APS supplementary PDF; visual printed pp1–6,8–9 inspected. Source facts now supported only in current retrieval, not historical access assertions.
+- Confirmed Fig4a nominal baseline and blank native NiOx entry; APS separate VASE film 2.86nm alumina must not replace 1.3nm Fig4a specification; APS S5 1.7nm combined stack does not supply a 24h passive-load record. Reported reference offsets depend on measurement mode. No new model/code necessary for source audit; no raw data or experiment.
+- Preserve Vulcan026 witness transfer, MiraII010/011, Codex independent review. Frozen G0 HOLD unchanged. Actual specimen genealogy, process transfer and qualified physical calibration still required; no fabrication, spend, outreach, schedule or index change.
+- First handoff write conflicted with concurrent commit; refreshed main and checked unique paths before append-only retry.
