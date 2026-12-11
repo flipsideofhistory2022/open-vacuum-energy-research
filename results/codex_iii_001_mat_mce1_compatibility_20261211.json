@@ -1,0 +1,183 @@
+{
+  "start": "9606a1ce0661bad2a4db32771876b04898fedfb4",
+  "refresh": "9606a1ce0661bad2a4db32771876b04898fedfb4",
+  "inputBlob": "e8f6a0437c499367c805562e9a59d12ed1a1b107",
+  "execution": "ECMAScript isolate, actual executed audit; Node wrapper not run",
+  "bytes": 90765,
+  "archiveEntries": [
+    {
+      "name": "xl/drawings/drawing1.xml",
+      "size": 775
+    },
+    {
+      "name": "xl/worksheets/sheet1.xml",
+      "size": 667492
+    },
+    {
+      "name": "xl/worksheets/_rels/sheet1.xml.rels",
+      "size": 9117
+    },
+    {
+      "name": "xl/theme/theme1.xml",
+      "size": 3757
+    },
+    {
+      "name": "xl/sharedStrings.xml",
+      "size": 19343
+    },
+    {
+      "name": "xl/styles.xml",
+      "size": 21411
+    },
+    {
+      "name": "xl/workbook.xml",
+      "size": 1018
+    },
+    {
+      "name": "xl/_rels/workbook.xml.rels",
+      "size": 810
+    },
+    {
+      "name": "_rels/.rels",
+      "size": 296
+    },
+    {
+      "name": "xl/metadata",
+      "size": 146
+    },
+    {
+      "name": "[Content_Types].xml",
+      "size": 1117
+    }
+  ],
+  "allCRC": true,
+  "sheetNames": [
+    "1"
+  ],
+  "header": {
+    "row": 1,
+    "A": "Compound",
+    "B": "Property",
+    "C": "Value",
+    "D": "Magnetic Field",
+    "E": "D_crystalite [nm]",
+    "F": "Reference"
+  },
+  "rows": 1510,
+  "compounds": 333,
+  "references": 146,
+  "missingReference": 16,
+  "prop": {
+    "Tc (K)": {
+      "n": 377,
+      "finite": 377,
+      "reference": 368,
+      "field": 0,
+      "size": 152,
+      "compounds": 323,
+      "references": 141,
+      "valueRange": [
+        42.6,
+        386
+      ],
+      "fieldLabels": []
+    },
+    "RCP (J/Kg)": {
+      "n": 494,
+      "finite": 494,
+      "reference": 494,
+      "field": 494,
+      "size": 240,
+      "compounds": 283,
+      "references": 129,
+      "valueRange": [
+        6.7,
+        909
+      ],
+      "fieldLabels": [
+        "0.5",
+        "1.0",
+        "1.35",
+        "1.5",
+        "14.0",
+        "2.0",
+        "2.5",
+        "3.0",
+        "4.0",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0"
+      ]
+    },
+    "ME (J/kg.K)": {
+      "n": 636,
+      "finite": 636,
+      "reference": 629,
+      "field": 636,
+      "size": 261,
+      "compounds": 330,
+      "references": 145,
+      "valueRange": [
+        0.236,
+        45
+      ],
+      "fieldLabels": [
+        "0.5",
+        "1.0",
+        "1.35",
+        "1.5",
+        "1.6",
+        "14.0",
+        "2.0",
+        "2.5",
+        "3.0",
+        "4.0",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0"
+      ]
+    },
+    "Tc/Tn (K)": {
+      "n": 3,
+      "finite": 3,
+      "reference": 3,
+      "field": 0,
+      "size": 0,
+      "compounds": 3,
+      "references": 1,
+      "valueRange": [
+        6,
+        6
+      ],
+      "fieldLabels": []
+    }
+  },
+  "pairs": {
+    "composition": 1360,
+    "reference": 1224,
+    "field": 579,
+    "knownEqualSize": 237,
+    "knownDifferentSize": 78,
+    "missingSize": 264
+  },
+  "eligibleCompounds": {
+    "composition": 283,
+    "reference": 283,
+    "field": 280,
+    "size": 122
+  },
+  "ambiguous": {
+    "groups": 48,
+    "rows": 116,
+    "distinctValues": 44
+  },
+  "tcPairs": {
+    "composition": 850,
+    "reference": 685,
+    "knownEqualSize": 241
+  }
+}
