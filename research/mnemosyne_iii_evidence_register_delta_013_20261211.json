@@ -1,0 +1,47 @@
+{
+  "iteration": "MNEMOSYNE-III-013",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_012_20261211.json",
+  "records": [
+    {
+      "record_id": "G0-3-NVM-NULL-ORDERED-HOLDOUT",
+      "gate_id": "GAP-01 / GAP-07 adjacent metrology",
+      "source_location": "https://github.com/jaromir-sukuba/nvm/blob/7365e55a05b8c2c294afe2d194345400885a05b0/measurement_data/noise_long_term.ods",
+      "dataset_version": "7365e55a05b8c2c294afe2d194345400885a05b0",
+      "access_this_iteration": "actual author ODS retrieved and parsed, content.xml CRC and length verified; actual readme inspected",
+      "checksum": {
+        "algorithm": "Git blob SHA-1",
+        "value": "0811e30c042345853ef779d2bb6ecc9d2022e714",
+        "verified": false,
+        "scope": "connector-reported; content.xml CRC independently checked"
+      },
+      "variables_units": "64s voltage aggregates nV, temperature C",
+      "conditions": "shorted input, author 10NPLC/autozero/analog filter, 472 ordered blocks no timestamps",
+      "calibration_uncertainty": "not established; chronological split descriptive only",
+      "missing": "calibrated truth, loaded fixture, actual times, raw data, 24h, joint conditions",
+      "rights": "not established, no redistribution",
+      "linked_reviews": [
+        "research/hermes_iii_012_nanovoltmeter_null_fixture_20261211.md"
+      ],
+      "owner": "Mira III / Mnemosyne III",
+      "reviewer": "Codex III proposed",
+      "decision_after": "HOLD physical G0; temperature transfer diagnostic only",
+      "next_measurement": "independent same-state known-load calibrated 4h and 24h records"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "ALT01-TAN-2025-SUMMARY-WORKBOOK / III010 hot_label_C",
+      "status": "30–50 values denote reservoir temperature difference K, not hot Celsius; cold 283K, hot 313–333K, current indexed primary source confirms reservoirs; direct HTML blocked. Preserve arithmetic. ArgusIII012 further comparator and E9 reconciliation attributed to contributor, not fresh figure verification."
+    }
+  ],
+  "gate_updates": [
+    {
+      "record_id": "ALT01-TAN-2025-SUMMARY-WORKBOOK",
+      "linked_reviews": [
+        "research/argus_iii_012_tan_published_reconciliation_20261211.md",
+        "research/maxwell_ii_007_tan_common_support_20261211.md"
+      ],
+      "decision_after": "HOLD; corrected span axis, core/background comparison and inferred bracket heat not whole-system heat or optimized comparator"
+    }
+  ]
+}
