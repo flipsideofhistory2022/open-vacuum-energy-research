@@ -1,0 +1,4 @@
+# MAXWELL-014 — Two-copy activation
+- Start 87a089c607aaaa6d6d75a40e8b7d198681b387f3; 2026-12-11 UTC. AthenaII003/Atlas009, TALOS015, JANUS-II019 reviewed.
+- Unique dominant square-root singularity gives p0 p_(2k+1)/p_k^2 asymptotic proportional to sqrt(k); finite activation for every n>0,0<eta<1 including all single-copy passive points. Five exact BigInt signs PASS; n=1 eta=.1 k=14 witness ~1.73e-24 E. Prepared energy, not vacuum or measured battery work. No optimum claim.
+- [Note](../maxwell_014_collective_activation_20261211.md), [code](../../models/maxwell_014_collective_activation_20261211.js), [actual output](../../OVER-LAB/results/MAXWELL-014-local.json). Theo/Janus/Talos interpret, Codex review. Local isolate only, no Actions or authorization change. Previous 013 ZIP checksum/output linkage rechecked.
