@@ -1,0 +1,16 @@
+{
+  "source": "Lovell et al. 2016, DOI 10.1098/rsta.2015.0307, Fig.3a and methods",
+  "sample": "LaFe11.57Mn0.18Si1.25",
+  "temperature_K": 160,
+  "field_T": 0.64,
+  "ramp_T_per_s": 0.0083,
+  "initial_relaxation_stage_s": 15,
+  "conditional_zero_to_pause_s": 77.10843373493977,
+  "conditional_zero_to_principal_stage_s": 92.10843373493977,
+  "conditional_repetition_ceiling_Hz": 0.010856769130150424,
+  "conditional_equal_return_ramp_s": 169.21686746987953,
+  "conditional_equal_return_repetition_ceiling_Hz": 0.0059095763616945525,
+  "observed_complete_cycle": false,
+  "measured_microactivity": false,
+  "measured_net_power": false
+}
