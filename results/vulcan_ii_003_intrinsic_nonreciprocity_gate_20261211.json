@@ -1,0 +1,15 @@
+{
+  "Curie_K": 175,
+  "rows": [
+    {
+      "T_K": 300,
+      "above_Curie_K": 125,
+      "T_over_Curie": 1.7142857142857142
+    },
+    {
+      "T_K": 330,
+      "above_Curie_K": 155,
+      "T_over_Curie": 1.8857142857142857
+    }
+  ]
+}
