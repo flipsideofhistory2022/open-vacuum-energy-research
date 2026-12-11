@@ -1,0 +1,51 @@
+{
+  "reported_sequence_C_approximate": {
+    "cooling_kWh_day": 20000,
+    "primary_pump_kWh_day": 190,
+    "distribution_pump_kWh_day": 1100,
+    "reported_primary_COP": 105,
+    "reported_global_COP": 15.5
+  },
+  "derived": {
+    "total_pump_kWh_day": 1290,
+    "primary_COP": 105.26315789473684,
+    "global_pump_COP": 15.503875968992247,
+    "distribution_share_percent": 85.27131782945736,
+    "primary_to_global_COP_ratio": 6.7894736842105265,
+    "average_cooling_kW": 833.3333333333334,
+    "average_pumps_kW": 53.75,
+    "distribution_average_kW": 45.833333333333336,
+    "extra_distribution_kWh_per_kWh_cooling": 0.055
+  },
+  "comparisons": [
+    {
+      "assumed_reference_COP": 3.5,
+      "reference_kWh_day": 5714.285714285715,
+      "avoided_electricity_kWh_day": 4424.285714285715,
+      "primary_only_apparent_saving_kWh_day": 5524.285714285715,
+      "overstatement_kWh_day": 1100,
+      "overstatement_percent_of_saving": 24.86277042298999,
+      "conditional_saving_percent": 77.425
+    },
+    {
+      "assumed_reference_COP": 5,
+      "reference_kWh_day": 4000,
+      "avoided_electricity_kWh_day": 2710,
+      "primary_only_apparent_saving_kWh_day": 3810,
+      "overstatement_kWh_day": 1100,
+      "overstatement_percent_of_saving": 40.59040590405904,
+      "conditional_saving_percent": 67.75
+    },
+    {
+      "assumed_reference_COP": 12,
+      "reference_kWh_day": 1666.6666666666667,
+      "avoided_electricity_kWh_day": 376.66666666666674,
+      "primary_only_apparent_saving_kWh_day": 1476.6666666666667,
+      "overstatement_kWh_day": 1100,
+      "overstatement_percent_of_saving": 292.03539823008845,
+      "conditional_saving_percent": 22.6
+    }
+  ],
+  "scope": "approximate published sequence C daily aggregate, no raw samples or measured comparator; global COP is paper's two-pump boundary, not necessarily whole building; baseline COP12 hypothetical arithmetic only, not matched to distributed service",
+  "checks": 10
+}
