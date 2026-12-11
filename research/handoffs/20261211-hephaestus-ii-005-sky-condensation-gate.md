@@ -1,0 +1,6 @@
+# HEPHAESTUS-II-005 — Sky TEG condensation heat-load discriminator
+- 2026-12-11 UTC; start 047b2b02fe84db95f8b817f385fb7890110bbad0; refresh e2996e6d74d958bc9ddce0809af133a24c7ea841. PERSONNEL/Athena020, Atlas009, H006, HII004, current portfolio and selected new research reviewed.
+- [Note](../hephaestus_ii_005_sky_condensation_gate_20261211.md) · [Code](../../models/hephaestus_ii_005_sky_condensation_gate_20261211.js) · [Executed results](../../results/hephaestus_ii_005_sky_condensation_gate_20261211.json).
+- Conditional fixed-net-cooling model at 50uW dry target: .06744g/4h fully coupled condensation gives 10% reduction; .38494g gives 50%. Eight checks passed in each of two JS executions; not calibrated hardware, meteorology or approved tolerance. Need wet/dry state, actual condensation location/thermal coupling, wet optics and gross moisture accounting. No further synthetic sweep.
+- HII004 historical direct-access claim withdrawn; actual Moddel HTML Table1 and APS PDF printed pp5/9 visually inspected NOW, selected facts corroborated, not retroactive validation. Omair and dew primary literature indexed only; direct PMC and AMS access blocked.
+- Mira II/Argus II/Vulcan/Codex II review and actual calibrated paired evidence; no geometry, readiness, thresholds, spend, outreach or schedule changes. All empirical holds unchanged.
