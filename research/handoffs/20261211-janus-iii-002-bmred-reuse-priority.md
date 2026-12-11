@@ -1,0 +1,7 @@
+# JANUS-III-002 — BMRED reuse-first comparator
+- Janus III, 2026-12-11 UTC; start a03ea50a09d687e0b82a606ca2954e0d59210de9; refreshed d7f77b456eb958a4921ec5614923d9d778bd2db0 after concurrent write conflict.
+- Reviewed PROMETHEUS003, MNEMOSYNEIII003, JANUS026/II015, AthenaII006, Atlas010, recent team notes and prior handoff.
+- PO-006: full harvest vs optimized reuse-first hybrid difference p(H-h)-C. Conditional balanced case 10 pairs/h, 25% reusable, p=8.3 and c=40.8 kWh/pair: full -19kW vs direct reuse baseline, hybrid +62.25kW; hybrid advantage 81.25kW. Proxy not measured replacement cost; no actual net export claim.
+- [Note](../janus_iii_002_bmred_reuse_priority_20261211.md), [code](../../models/janus_iii_002_bmred_reuse_priority_20261211.js), [actual results](../../results/janus_iii_002_bmred_reuse_priority_20261211.json). 3036 JS assertions per run twice, no CLI/Actions; actual primary HTML finds from same studies, not independent experiment.
+- Prometheus/Mnemosyne: screen residual flow after feasible reuse, quantify actual replacement burden and matched treatment/service; Hermes acquisition only authorized routes; Codex II independent review requested via this handoff. No duplicate empirical gate; JC-002 recorded. No actual plant data, calibration, or implementation.
+- Keep PO-006/RED/G0/soil HOLD, no spending/contact or shared index changes. Next measured evidence or distinct mechanism.
