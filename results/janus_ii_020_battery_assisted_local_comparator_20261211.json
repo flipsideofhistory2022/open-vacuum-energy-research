@@ -1,0 +1,94 @@
+{
+  "units": "E=hbar omega; theta=kBT/E",
+  "theta0": 0.9102392266268373,
+  "pair": {
+    "up": 0.02165764264889629,
+    "down": 0.011661807580174927,
+    "energyGain": 0.009995835068721362,
+    "entropy": 0.16767056056356539,
+    "freeEnergyAtPoint1": -0.006771220987635178,
+    "freeEnergyAtMatchedGibbs": -0.14262448630674668
+  },
+  "one": {
+    "up": 0.02165764264889629,
+    "down": 0,
+    "energyGain": 0.02165764264889629,
+    "entropy": 0.10442208629621345,
+    "freeEnergyAtPoint1": 0.011215434019274943,
+    "freeEnergyAtMatchedGibbs": -0.07339143642412992
+  },
+  "local": {
+    "up": 0.10798984943120778,
+    "down": 0,
+    "energyGain": 0.10798984943120778,
+    "entropy": 0.34229188440637304,
+    "freeEnergyAtPoint1": 0.07376066099057046,
+    "freeEnergyAtMatchedGibbs": -0.20357765071149203
+  },
+  "all": {
+    "up": 0.2440710539815456,
+    "down": 0,
+    "energyGain": 0.2440710539815456,
+    "entropy": 0.5557272909750637,
+    "freeEnergyAtPoint1": 0.18849832488403923,
+    "freeEnergyAtMatchedGibbs": -0.26177372557102374
+  },
+  "thermal": {
+    "up": 0.2222222222222222,
+    "down": 0,
+    "energyGain": 0.2222222222222222,
+    "entropy": 0.5297061990576545,
+    "freeEnergyAtPoint1": 0.16925160231645675,
+    "freeEnergyAtMatchedGibbs": -0.2599371387474588
+  },
+  "global": {
+    "up": 0.32058730621582104,
+    "down": 0,
+    "energyGain": 0.32058730621582104,
+    "entropy": 0.6273113601187519,
+    "freeEnergyAtPoint1": 0.25785617020394586,
+    "freeEnergyAtMatchedGibbs": -0.2504161010729011
+  },
+  "tests": [
+    {
+      "name": "pair",
+      "states": 12288,
+      "swaps": 2,
+      "db": 0.009995835068721362,
+      "df": -0.009995835068721362,
+      "up": 0.02165764264889629,
+      "down": 0.011661807580174927
+    },
+    {
+      "name": "local",
+      "states": 12288,
+      "swaps": 64,
+      "db": 0.10798984943120776,
+      "df": -0.10798984943120776,
+      "up": 0.10798984943120776,
+      "down": 0
+    },
+    {
+      "name": "all-local",
+      "states": 12288,
+      "swaps": 4032,
+      "db": 0.24407105398154436,
+      "df": -0.24407105398154436,
+      "up": 0.24407105398154436,
+      "down": 0
+    },
+    {
+      "name": "global truncated shell optimum",
+      "states": 12288,
+      "swaps": 2016,
+      "db": 0.32058730621581877,
+      "df": -0.32058730621581877,
+      "up": 0.32058730621581877,
+      "down": 0
+    }
+  ],
+  "globalTailDifference": 2.1094237467877974e-15,
+  "sourcePreparation": 2,
+  "received": 1,
+  "checks": "PASS energy-conserving bijections and shell-rank bounds"
+}
