@@ -1,0 +1,154 @@
+{
+  "rows": [
+    {
+      "T_K": 272.5,
+      "b_T": 0.525,
+      "cell": [
+        270,
+        275,
+        0.5,
+        0.55
+      ],
+      "M_T_A_m_K": -32487.21377000001,
+      "M_b_A_m_T": 204534.81899999763,
+      "table_cp_J_kg_K": 763.6149999999999,
+      "offsets": [
+        {
+          "N": 0,
+          "delta_cp_J_kg_K": 0,
+          "conditional_percent_of_table": 0,
+          "external_field_T": 0.525,
+          "db_dT_fixed_external_T_K": 0
+        },
+        {
+          "N": 0.14,
+          "delta_cp_J_kg_K": 6.997147304652839,
+          "conditional_percent_of_table": 0.9163187345262782,
+          "external_field_T": 0.6250332338739075,
+          "db_dT_fixed_external_T_K": 0.005516929912400533
+        },
+        {
+          "N": 0.27,
+          "delta_cp_J_kg_K": 13.072861834865046,
+          "conditional_percent_of_table": 1.7119702775436636,
+          "external_field_T": 0.7179212367568215,
+          "db_dT_fixed_external_T_K": 0.010307352319064062
+        }
+      ],
+      "delta_between_geometries_J_kg_K": 6.075714530212207
+    },
+    {
+      "T_K": 277.5,
+      "b_T": 0.525,
+      "cell": [
+        275,
+        280,
+        0.5,
+        0.55
+      ],
+      "M_T_A_m_K": -41548.743409999995,
+      "M_b_A_m_T": 279135.07099999906,
+      "table_cp_J_kg_K": 718.2724999999999,
+      "offsets": [
+        {
+          "N": 0,
+          "delta_cp_J_kg_K": 0,
+          "conditional_percent_of_table": 0,
+          "external_field_T": 0.525,
+          "db_dT_fixed_external_T_K": 0
+        },
+        {
+          "N": 0.14,
+          "delta_cp_J_kg_K": 11.50909169832238,
+          "conditional_percent_of_table": 1.6023294360179987,
+          "external_field_T": 0.5924705191889628,
+          "db_dT_fixed_external_T_K": 0.00696747777146761
+        },
+        {
+          "N": 0.27,
+          "delta_cp_J_kg_K": 21.271522234377116,
+          "conditional_percent_of_table": 2.961483592143249,
+          "external_field_T": 0.6551217155787139,
+          "db_dT_fixed_external_T_K": 0.01287754604952059
+        }
+      ],
+      "delta_between_geometries_J_kg_K": 9.762430536054737
+    },
+    {
+      "T_K": 283,
+      "b_T": 0.525,
+      "cell": [
+        280,
+        286,
+        0.5,
+        0.55
+      ],
+      "M_T_A_m_K": -22940.77454166667,
+      "M_b_A_m_T": 260902.7929999997,
+      "table_cp_J_kg_K": 571.605,
+      "offsets": [
+        {
+          "N": 0,
+          "delta_cp_J_kg_K": 0,
+          "conditional_percent_of_table": 0,
+          "external_field_T": 0.525,
+          "db_dT_fixed_external_T_K": 0
+        },
+        {
+          "N": 0.14,
+          "delta_cp_J_kg_K": 3.589175793619775,
+          "conditional_percent_of_table": 0.6279118960855441,
+          "external_field_T": 0.5620885718471951,
+          "db_dT_fixed_external_T_K": 0.0038588299484767414
+        },
+        {
+          "N": 0.27,
+          "delta_cp_J_kg_K": 6.650947060760627,
+          "conditional_percent_of_table": 1.1635564875675732,
+          "external_field_T": 0.596527959991019,
+          "db_dT_fixed_external_T_K": 0.007150631559874861
+        }
+      ],
+      "delta_between_geometries_J_kg_K": 3.0617712671408523
+    },
+    {
+      "T_K": 288,
+      "b_T": 0.525,
+      "cell": [
+        286,
+        290,
+        0.5,
+        0.55
+      ],
+      "M_T_A_m_K": -10803.854825000002,
+      "M_b_A_m_T": 196464.10400000034,
+      "table_cp_J_kg_K": 501.2225,
+      "offsets": [
+        {
+          "N": 0,
+          "delta_cp_J_kg_K": 0,
+          "conditional_percent_of_table": 0,
+          "external_field_T": 0.525,
+          "db_dT_fixed_external_T_K": 0
+        },
+        {
+          "N": 0.14,
+          "delta_cp_J_kg_K": 0.8189835501271517,
+          "conditional_percent_of_table": 0.16339720386198778,
+          "external_field_T": 0.5461792894679603,
+          "db_dT_fixed_external_T_K": 0.001837212424691562
+        },
+        {
+          "N": 0.27,
+          "delta_cp_J_kg_K": 1.5319433047976478,
+          "conditional_percent_of_table": 0.30564136781522133,
+          "external_field_T": 0.5658457725453521,
+          "db_dT_fixed_external_T_K": 0.0034365834003141135
+        }
+      ],
+      "delta_between_geometries_J_kg_K": 0.7129597546704961
+    }
+  ],
+  "checks": 41,
+  "scope": "conditional homogeneous reversible scalar model, local bilinear secants, not measured cp correction or calibrated uncertainty; actual original DSC derivative processing unknown"
+}
