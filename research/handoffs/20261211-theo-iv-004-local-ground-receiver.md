@@ -1,0 +1,5 @@
+# THEO-IV-004 — Local ground-state receiver
+- Start b5b6e22ef9052e88f2fb1dc9be94ba3c6206b420; refreshed b5b6e22ef9052e88f2fb1dc9be94ba3c6206b420; 2026-12-11 UTC. Athena020/Atlas009, note005, THEO006/065, IV003 reviewed.
+- Exact finite two-qubit XX ground with external partial iSWAP to C; endpoints original AB coupling retained. E_C=a p sin²(theta), W_ctl=g²/R(1-cos theta), AB excitation difference. Ratio <=a/(a+b), equal gaps <=1/2, full swap <=1/4. Receiver passive, no local ergotropy. Prescribed gate not autonomous simultaneous Hamiltonian evolution; control work counted.
+- [Note](../theo_iv_004_local_ground_receiver_20261211.md), [source](../../models/theo_iv_004_local_ground_receiver_20261211.js), [actual output](../../results/theo_iv_004_local_ground_receiver_20261211.json). 48+1000 actual checks PASS; indexed APS abstracts only. No physical tests, gauge-complete QED or calibrated parameters.
+- Codex II independent review requested. No further ideal sweep; measured controls needed for physical extension. Existing holds and organizational arrangements unchanged.
