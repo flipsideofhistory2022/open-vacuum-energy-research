@@ -1,0 +1,251 @@
+{
+  "status": "PASS",
+  "config": {
+    "states": [
+      {
+        "id": "A",
+        "budget_W": 1,
+        "service": "synthetic restored electrical output",
+        "provenance": "TALOS-II-001 declared synthetic tuple"
+      },
+      {
+        "id": "B",
+        "budget_W": 1,
+        "service": "synthetic restored electrical output",
+        "provenance": "TALOS-II-001 declared synthetic tuple"
+      }
+    ],
+    "designs": [
+      {
+        "id": "fixed",
+        "rows": [
+          {
+            "id": "A",
+            "service": "synthetic restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.17307692307692307,
+            "loss_W": 0.8269230769230769,
+            "aux_W": 0,
+            "storage_delta_W": 0,
+            "exact_output": "9/52",
+            "exact_force2": "16/13"
+          },
+          {
+            "id": "B",
+            "service": "synthetic restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.25,
+            "loss_W": 0.75,
+            "aux_W": 0,
+            "storage_delta_W": 0,
+            "exact_output": "1/4",
+            "exact_force2": "3/2"
+          }
+        ]
+      },
+      {
+        "id": "internal",
+        "rows": [
+          {
+            "id": "A",
+            "service": "synthetic restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.3333333333333333,
+            "loss_W": 0.6666666666666666,
+            "aux_W": 0.02,
+            "storage_delta_W": 0,
+            "exact_output": "47/150",
+            "exact_force2": "2/1"
+          },
+          {
+            "id": "B",
+            "service": "synthetic restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.25,
+            "loss_W": 0.75,
+            "aux_W": 0.02,
+            "storage_delta_W": 0,
+            "exact_output": "23/100",
+            "exact_force2": "3/2"
+          }
+        ]
+      },
+      {
+        "id": "external",
+        "rows": [
+          {
+            "id": "A",
+            "service": "synthetic restored electrical output",
+            "plane": "external",
+            "mechanical_W": 0.98,
+            "gross_W": 0.32666660916620266,
+            "loss_W": 0.6533333908337974,
+            "aux_W": 0.02,
+            "storage_delta_W": 0,
+            "exact_output": "6369474048/19498393375",
+            "exact_force2": "731353/373250"
+          },
+          {
+            "id": "B",
+            "service": "synthetic restored electrical output",
+            "plane": "external",
+            "mechanical_W": 0.98,
+            "gross_W": 0.2496,
+            "loss_W": 0.7304,
+            "aux_W": 0.02,
+            "storage_delta_W": 0,
+            "exact_output": "156/625",
+            "exact_force2": "3/2"
+          }
+        ]
+      }
+    ],
+    "baseline": "fixed",
+    "target_W": 0.1
+  },
+  "result": {
+    "rows": [
+      {
+        "id": "fixed",
+        "status": "FEASIBLE",
+        "worst_W": 0.17307692307692307,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.17307692307692307,
+            "efficiency": 0.17307692307692307
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.25,
+            "efficiency": 0.25
+          }
+        ],
+        "paired_lower_W": 0,
+        "difference_of_minima_W": 0
+      },
+      {
+        "id": "internal",
+        "status": "FEASIBLE",
+        "worst_W": 0.23,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.3133333333333333,
+            "efficiency": 0.3133333333333333
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.23,
+            "efficiency": 0.23
+          }
+        ],
+        "paired_lower_W": -0.01999999999999999,
+        "difference_of_minima_W": 0.05692307692307694
+      },
+      {
+        "id": "external",
+        "status": "FEASIBLE",
+        "worst_W": 0.2496,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.32666660916620266,
+            "efficiency": 0.32666660916620266
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.2496,
+            "efficiency": 0.2496
+          }
+        ],
+        "paired_lower_W": -0.00040000000000001146,
+        "difference_of_minima_W": 0.07652307692307692
+      }
+    ],
+    "winner": "external",
+    "scope": "finite declared states; numerical tolerance, not exact interval certificate"
+  },
+  "target_240mW": {
+    "rows": [
+      {
+        "id": "fixed",
+        "status": "INFEASIBLE",
+        "worst_W": 0.17307692307692307,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.17307692307692307,
+            "efficiency": 0.17307692307692307
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.25,
+            "efficiency": 0.25
+          }
+        ],
+        "paired_lower_W": null,
+        "difference_of_minima_W": null
+      },
+      {
+        "id": "internal",
+        "status": "INFEASIBLE",
+        "worst_W": 0.23,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.3133333333333333,
+            "efficiency": 0.3133333333333333
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.23,
+            "efficiency": 0.23
+          }
+        ],
+        "paired_lower_W": null,
+        "difference_of_minima_W": null
+      },
+      {
+        "id": "external",
+        "status": "FEASIBLE",
+        "worst_W": 0.2496,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.32666660916620266,
+            "efficiency": 0.32666660916620266
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.2496,
+            "efficiency": 0.2496
+          }
+        ],
+        "paired_lower_W": null,
+        "difference_of_minima_W": null
+      }
+    ],
+    "winner": "external",
+    "scope": "finite declared states; numerical tolerance, not exact interval certificate"
+  },
+  "exact_witness_checks": 6,
+  "tampered_archives_rejected": 3,
+  "scope": "archive witness bridge; not live solver invocation or independent global optimality proof"
+}
