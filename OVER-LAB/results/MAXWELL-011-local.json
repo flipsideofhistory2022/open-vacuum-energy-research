@@ -1,0 +1,64 @@
+{
+  "experiment": "MAXWELL-011",
+  "runtime": "ECMAScript isolate; Node wrapper not executed",
+  "source_blob": "3684dab812971ca729490e76dc8d6bc630a9b070",
+  "source_ref": "34daf4423b14a9fe67e29092d3714ed4a6b1f662",
+  "status": "PASS",
+  "row_count": 48383,
+  "window_count": 733,
+  "anomaly_count": 649,
+  "rounding_half_widths": {
+    "mV": 5.011,
+    "uA": 1.011
+  },
+  "nominal_compatible": 690,
+  "intersection": {
+    "lower_kohm": 2.1418696980948844,
+    "upper_kohm": 1.9700900027273556,
+    "lower_witness": {
+      "row": 6512,
+      "t": 1691160882,
+      "v": 80,
+      "i": 34,
+      "p": 2.72,
+      "lo": 2.1418696980948844,
+      "hi": 2.576949892388372
+    },
+    "upper_witness": {
+      "row": 6690,
+      "t": 1691163234,
+      "v": 60,
+      "i": 34.01,
+      "p": 2.0406,
+      "lo": 1.5701721824048427,
+      "hi": 1.9700900027273556
+    }
+  },
+  "best_consensus": {
+    "n": 710,
+    "R": 1.9687074005634486
+  },
+  "min_additional_current_slack": {
+    "uA": 1.550824312500005,
+    "R_kohm": 2.0510191001153704,
+    "positive_witness": {
+      "row": 6372,
+      "t": 1691158975,
+      "v": 80,
+      "i": 44.01,
+      "p": 3.5208
+    },
+    "negative_witness": {
+      "row": 6512,
+      "t": 1691160882,
+      "v": 80,
+      "i": 34,
+      "p": 2.72
+    },
+    "nominal_slack_uA": 2.483500000000002
+  },
+  "controls": {
+    "exact_R_2_accepts_boundary": true,
+    "disjoint_pair": true
+  }
+}

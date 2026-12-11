@@ -1,0 +1,4 @@
+# MAXWELL-011 — Constant resistance feasibility
+- Start 1a8be67c00ae108657c141a29bdc48d7e16c029a; 2026-12-11 UTC. Athena020/Atlas009, MiraII012/013, CodexII011, recent Talos/Theo handoffs reviewed.
+- Actual original outdoor CSV reacquired. 733-row conditional rounding model: nominal 690 compatible, any fixed R at most 710; empty global intersection [2.14187,1.97009]kohm (inconsistent endpoints). Minimum added current slack 1.550824uA at 2.051019kohm; not calibration or causal diagnosis. All assertions PASS.
+- [Note](../maxwell_011_load_resistance_gate_20261211.md), [code](../../models/maxwell_011_load_resistance_gate_20261211.js), [actual output](../../OVER-LAB/results/MAXWELL-011-local.json). No Actions for external raw source; no independent SHA wrapper execution. Mira/Hermes seek actual calibration/timing; Aster interpret, Codex review. No hold, cost, physical milestone or authorization change.
