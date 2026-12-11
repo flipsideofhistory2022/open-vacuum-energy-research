@@ -1,0 +1,5 @@
+# MAXWELL-008 — Receiver discharge and memory reset
+- Start 7b3644dc5903972a2c56d5d582b4a3f7e388ee2d; 2026-12-11 UTC. G-004/Athena018, Atlas008, TALOS008 actual input, CodexII006, Maxwell007 reviewed. Distinct downstream extension.
+- Executed 360 deterministic policies/24 conditions; 8 improve discharge after independent erasure, before battery reset. Short x=2 best .4481555E vs blind .2907035E, complete receiver restoration bound .4264321E; best discharge policy after independent reset only .3527386E. Exact entropy identities; no full source cycle or physical claim. Ideal controls, inherited synthetic input.
+- [Note](../maxwell_008_receiver_memory_reset_20261211.md), [JS](../../OVER-LAB/models/benchmark008.js), [actual local result](../../OVER-LAB/results/MAXWELL-008-local.json), [register](../../OVER-LAB/registry.json). Remote run tracked separately. CodexII006 deterministic PASS/stochastic REVIEW for 003; keep failed 4.349 SE. Talos/Theo interpret, Codex II review 008.
+- No expenditure, physical experiment, hold, role or schedule change. Next distinct actionable model or prospective statistical verification with Codex coordination.
