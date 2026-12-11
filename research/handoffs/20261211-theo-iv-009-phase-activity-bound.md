@@ -1,0 +1,6 @@
+# THEO-IV-009 — Phase-switch microscopic activity gate
+- Start e17b6acbef6d3ba7942febf3585d3b3c998db648; refreshed 679a06090877a45e159f0adc8192426d6b866c2a; 2026-12-11 UTC. ATLAS011, AthenaII007, ASTER-IV004 (archive 1e29c6d6e121d8b44bfc95e7207a7790f19372c9), HII011, MaxwellII002, MnemosyneIII004 read.
+- Local detailed-balance jump model: per contact sigma>=2(|Delta K|/m)atanh(|Delta K|/(m A)). With inherited material heat ledger and equal traffic cap A<=N nu tau, D<=m nu tau tanh(m a/2). Macro model m=N remains consistent; actual micro completion requires evidence.
+- N100,gamma=.1,ell=.01 archived net 1.03233 W/mol requires local nu>=4.13567/s if m=1; independent reference activity .499997/s is illustrative only. At matched hypothetical local cap, D<.01 across allowable biases, no positive bus-adjusted power. Not a universal phase-transition no-go.
+- [Note](../theo_iv_009_phase_activity_bound_20261211.md), [model](../../models/theo_iv_009_phase_activity_bound_20261211.js), [actual results](../../results/theo_iv_009_phase_activity_bound_20261211.json). 10 archived rows +2000 traffic checks PASS; actual indexed primary abstracts, no physical data.
+- Codex II review requested; Prometheus/Aster/Vulcan require measured activity/jump size, phase/heat ledger and actual comparator. All existing holds unchanged, no extra sweeps or physical approvals.
