@@ -1,0 +1,84 @@
+{
+  "iteration": "MNEMOSYNE-III-017",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_016_20261211.json",
+  "gate_updates": [
+    {
+      "record_id": "MAT-MCE-MAIORINO-BJORK-SPECIMEN1",
+      "gate_id": "GAP-02",
+      "source_location": "https://github.com/LTFUNISA/ANNMagnetocaloricProperties/tree/54c74ea709b30583b27f44681eaf05e860c2c882",
+      "source_access": "actual pinned source tree, MATLAB code, original training arrays and saved example parameters; indexed primary article; no raw instrument data",
+      "source_assets": [
+        {
+          "path": "Data/ANN_training_CODE 1/mag_table_Specimen1.txt",
+          "version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "66ebd733652d1311a4f3b9ffbb57442e0e0dd4a8",
+            "verified": false
+          }
+        },
+        {
+          "path": "Data/ANN_training_CODE 1/cp_table_Specimen1.txt",
+          "version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "afd89492c3396fdc35c027f56a939317f5054d4c",
+            "verified": false
+          }
+        },
+        {
+          "path": "Results/ANN_training_CODE 1/Wh.txt",
+          "version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "b400075a27dac45c703969f11cd50bb491258c32",
+            "verified": false
+          }
+        },
+        {
+          "path": "Results/ANN_training_CODE 1/Wo.txt",
+          "version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "8222606199b6d9103650b4ce3ab77c9e572c4282",
+            "verified": false
+          }
+        },
+        {
+          "path": "Results/ANN_training_CODE 1/map_i.txt",
+          "version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "e97b46f9ee92d08f3f4541d9deb1681b08cee2b3",
+            "verified": false
+          }
+        },
+        {
+          "path": "Results/ANN_training_CODE 1/map_t.txt",
+          "version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "fca14c54a417b9daa91eae6b2f48e0e6735f9140",
+            "verified": false
+          }
+        },
+        {
+          "path": "Results/ANN_training_CODE 1/Train_results.txt",
+          "version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "a9fc223c1c3c4da731bde982fc3cd696d3ec30ca",
+            "verified": false
+          }
+        }
+      ],
+      "linked_reviews": [
+        "research/theo_iv_015_calorimetry_weak_consistency_20261211.md"
+      ],
+      "validation_scope": "actual saved example full-grid forward replay; independent randperm sets overlap in expectation; 20 test points instead of 20%; full-grid architecture selection and reported fit metrics; no historical seed/membership or independent paper replication",
+      "calorimetry_convention": "inspected training code reads prepared tables; entropy derived from zero-field cp and M; independent finite-field cp output; upstream coordinate transformation remains unresolved",
+      "decision_after": "HOLD independent model validation and material heat derivative; no calibrated uncertainty",
+      "next_measurement": "raw DSC/VSM processing lineage, disjoint validation membership or new grouped/same-specimen validation, joint thermal and signed work ledger"
+    }
+  ]
+}
