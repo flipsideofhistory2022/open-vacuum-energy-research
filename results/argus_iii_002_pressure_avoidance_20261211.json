@@ -1,0 +1,20 @@
+{
+  "baseline_kWh_per_year": 32420,
+  "direct_kWh_per_year": 22327,
+  "recovery_kWh_per_year": 2234,
+  "available_valve_hydraulic_kWh_per_year": 5075,
+  "indirect_net_kWh_per_year": 30186,
+  "ideal_recovery_indirect_net_kWh_per_year": 27345,
+  "direct_savings_kWh_per_year": 10093,
+  "pat_savings_pct_baseline": 6.89080814312153,
+  "direct_savings_pct_baseline": 31.132017273288096,
+  "direct_advantage_vs_pat_kWh_per_year": 7859,
+  "direct_advantage_vs_pat_pct_pat_net": 26.035248128271384,
+  "minimum_required_recovery_fraction": 1.988768472906404,
+  "modeled_hydraulic_recovery_fraction": 0.44019704433497536,
+  "ideal_remaining_gap_kWh_per_year": 5018,
+  "extra_direct_resilience_energy_break_even_actual_kWh_per_year": 7859,
+  "extra_direct_resilience_energy_break_even_ideal_kWh_per_year": 5018,
+  "tested_efficiency_grid_points": 1001,
+  "max_identity_residual_kWh": 1.8189894035458565e-12
+}
