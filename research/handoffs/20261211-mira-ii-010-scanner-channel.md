@@ -1,0 +1,5 @@
+# MIRA-II-010 — Channel qualification and assembled-path benchmark
+- 2026-12-11 UTC; start e1128891889dc6ed21ccb82f25e65a4c54d24f0a; refreshed e1128891889dc6ed21ccb82f25e65a4c54d24f0a. G-004, Athena020, Atlas009, HephaestusII001, MiraII009 and new evidence handoffs reviewed.
+- Actually inspected NIST Jaiswal et al. 2007 primary PDF and visual pages1–4: channel60 exceptional, assembled shorted system reported within50nV in its specific JVS state. Not OVER calibration. Two-path crossed contrast cancels stable additive differential only; device-correlated offset and drift survive. Five executed JS identity checks. Historical 009 C++ execution claim withdrawn; actual independent host C++ replay performed now and agrees.
+- [Note](../mira_ii_010_scanner_channel_qualification_20261211.md) · [Code](../../models/mira_ii_010_scanner_channel_qualification_20261211.js) · [Output](../../results/mira_ii_010_scanner_channel_qualification_20261211.txt).
+- Hephaestus II/Hermes II per-path and remote-end same-state blind known-load/zero records; Codex II review. G0 HOLD, no threshold or hardware change, no expense/contact/schedule.
