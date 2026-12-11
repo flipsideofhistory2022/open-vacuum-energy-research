@@ -1,0 +1,59 @@
+{
+  "assumptions": {
+    "rho_kg_m3": 1.225,
+    "area_m2": 100,
+    "reference_net_fraction": 0.35,
+    "charge_collection_efficiency": 0.9,
+    "charge_supply_fraction_of_precursor_power": 0.1,
+    "fixed_aux_W": 100
+  },
+  "rows": [
+    {
+      "v_m_s": 4,
+      "wind_W": 3920.0000000000005,
+      "reference_net_W": 1372,
+      "assumed_capture_fraction": 0.5,
+      "escape_min_to_beat_reference": 0.9455782312925168,
+      "net_at_escape_0_8_W": 1115.2000000000003,
+      "net_at_escape_0_95_W": 1379.8000000000002
+    },
+    {
+      "v_m_s": 6,
+      "wind_W": 13230.000000000002,
+      "reference_net_W": 4630.5,
+      "assumed_capture_fraction": 0.5,
+      "escape_min_to_beat_reference": 0.9056857310825563,
+      "net_at_escape_0_8_W": 4001.300000000001,
+      "net_at_escape_0_95_W": 4894.325000000001
+    },
+    {
+      "v_m_s": 8,
+      "wind_W": 31360.000000000004,
+      "reference_net_W": 10976,
+      "assumed_capture_fraction": 0.5,
+      "escape_min_to_beat_reference": 0.8959750566893423,
+      "net_at_escape_0_8_W": 9621.600000000002,
+      "net_at_escape_0_95_W": 11738.400000000001
+    },
+    {
+      "v_m_s": 10,
+      "wind_W": 61250.00000000001,
+      "reference_net_W": 21437.5,
+      "assumed_capture_fraction": 0.5,
+      "escape_min_to_beat_reference": 0.892517006802721,
+      "net_at_escape_0_8_W": 18887.500000000007,
+      "net_at_escape_0_95_W": 23021.875000000004
+    },
+    {
+      "v_m_s": 12,
+      "wind_W": 105840.00000000001,
+      "reference_net_W": 37044,
+      "assumed_capture_fraction": 0.5,
+      "escape_min_to_beat_reference": 0.8909884941630972,
+      "net_at_escape_0_8_W": 32710.40000000001,
+      "net_at_escape_0_95_W": 39854.600000000006
+    }
+  ],
+  "checks": 101,
+  "status": "hypothetical upper-level budget; no measured EWICON parameters"
+}
