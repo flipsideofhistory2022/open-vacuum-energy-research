@@ -1,0 +1,42 @@
+{
+  "description": "Synthetic Janus coefficients; not calibration or RF allocation",
+  "rows": [
+    {
+      "R": 680,
+      "phaseError_deg": 0,
+      "absDC_uV": 8.470329472543003e-19,
+      "phaseAt2uV_deg": 3.027653760027946
+    },
+    {
+      "R": 680,
+      "phaseError_deg": 1,
+      "absDC_uV": 0.6608516080538505,
+      "phaseAt2uV_deg": 3.027653760027946
+    },
+    {
+      "R": 680,
+      "phaseError_deg": 3,
+      "absDC_uV": 1.9817493290231627,
+      "phaseAt2uV_deg": 3.027653760027946
+    },
+    {
+      "R": 2200,
+      "phaseError_deg": 0,
+      "absDC_uV": 8.470329472543003e-19,
+      "phaseAt2uV_deg": 2.509580934571273
+    },
+    {
+      "R": 2200,
+      "phaseError_deg": 1,
+      "absDC_uV": 0.7971603739104494,
+      "phaseAt2uV_deg": 2.509580934571273
+    },
+    {
+      "R": 2200,
+      "phaseError_deg": 3,
+      "absDC_uV": 2.390509165167619,
+      "phaseAt2uV_deg": 2.509580934571273
+    }
+  ],
+  "checks": 17
+}
