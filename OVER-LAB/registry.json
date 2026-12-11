@@ -315,6 +315,18 @@
       "github_artifact_expiry": "2026-12-18T10:04:14Z",
       "github_output_verification": "PASS: completed run and all ten registered steps succeeded. Actual JSON parsed from logs and archived; downloaded ZIP SHA256 verified in container, commit/run linkage, all eight result SHA256 values, 6278 leaves/5816 numeric leaves, nine negative controls and MAXWELL009 status verified.",
       "result_publication_commit": "94c0250d929755f75e37696a805beaf42f12fcf3"
+    },
+    {
+      "id": "MAXWELL-014",
+      "objective": "Analytic two-copy activation in the nontrivial lossy dephased squeezed family and exact rational witnesses",
+      "local_status": "completed_pass_ECMAScript_BigInt",
+      "github_actions_status": "not_run_local_only",
+      "source": "../models/maxwell_014_collective_activation_20261211.js",
+      "result": "results/MAXWELL-014-local.json",
+      "starting_main": "87a089c607aaaa6d6d75a40e8b7d198681b387f3",
+      "publication_commit": "e5f9bbb37570553cc1e2834752c66eda6610f51d",
+      "independent_verification": "pending_Codex_II",
+      "remote_execution_reason": "Bounded mathematical witness and local exact arithmetic, no workflow expansion."
     }
   ]
 }
