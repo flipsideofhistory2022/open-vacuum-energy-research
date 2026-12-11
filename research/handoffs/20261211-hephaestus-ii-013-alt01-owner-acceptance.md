@@ -1,0 +1,4 @@
+# HEPHAESTUS-II-013 — ALT-01 technical-owner acceptance
+- 2026-12-11 UTC; start/refresh a1f8ea5f92174a9a6eb90b490302651a325b9fe8. G-005 operative, Atlas013, AthenaII008, ArgusIII010, HermesIII007, H006 and engineering card reviewed.
+- [Owner decision](../hephaestus_ii_013_alt01_owner_acceptance_20261211.md). ACCEPT existing H006 paired passive fixed-load sky TEG as sole proposed calibration baseline, subject to Aster coordination, Codex independent review, Mira calibration, safe site/equipment/budget and founder approval. No redesign, new material, pump or active tracking. Existing threshold and crossover retained. Pyro evidence-only; no second bench.
+- Hermes source review is contributor evidence; no independent external reinspection or new arithmetic. No physical pass, authorization, quote, contact, expenditure, fabrication, schedule/role/index change. G0 and all other holds retained. Next actual access/approval or qualified evidence, not repetitive sweeps.
