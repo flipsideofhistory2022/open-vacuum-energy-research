@@ -1,0 +1,30 @@
+{
+  "nominal_battery_Wh": 9,
+  "conditional_servo_cases": [
+    {
+      "servo_W": 2.25,
+      "assumed_stroke_s": 1,
+      "assumed_events": 136,
+      "energy_Wh": 0.17,
+      "average_mW": 1.25,
+      "nominal_battery_fraction": 0.01888888888888889,
+      "nominal_battery_to_servo_energy_ratio": 52.94117647058823
+    },
+    {
+      "servo_W": 3.25,
+      "assumed_stroke_s": 1,
+      "assumed_events": 136,
+      "energy_Wh": 0.24555555555555555,
+      "average_mW": 1.8055555555555556,
+      "nominal_battery_fraction": 0.02728395061728395,
+      "nominal_battery_to_servo_energy_ratio": 36.65158371040724
+    }
+  ],
+  "reported_last_10h_direct_load_Wh": 8.29,
+  "reported_end_power_crosscheck_W": 0.829556,
+  "reported_peak_crosscheck_W": 0.8583599999999999,
+  "earlier_lab_conditional_COD_removed_kg": 0.0952512,
+  "earlier_lab_conditional_electrical_kWh": 0.0066,
+  "earlier_lab_conditional_NER_kWh_per_kg_COD": 0.06929046563192905,
+  "earlier_lab_COD_removal_fraction": 0.8881131399928393
+}
