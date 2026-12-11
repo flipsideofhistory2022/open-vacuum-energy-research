@@ -1,0 +1,44 @@
+{
+  "iteration": "MNEMOSYNE-III-019",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_018_20261211.json",
+  "records": [
+    {
+      "record_id": "ALT01-RCE-2024-02-28-THERMAL",
+      "gate_id": "GAP-03 adjacent thermal service",
+      "publication_id": "10.5281/zenodo.23529834",
+      "source_location": "https://github.com/SEMBAC/rce-dataset/tree/62654ae465110f3a121d5b70d0621370e2360ae4",
+      "dataset_version": "62654ae465110f3a121d5b70d0621370e2360ae4",
+      "source_assets": [
+        {
+          "path": "harmonized/rce_2024.csv",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "c302f2ab0e5c0be1140f335bb274ef6d1529dea3",
+            "verified": false
+          }
+        },
+        {
+          "path": "quality/cell_flags.csv",
+          "checksum": {
+            "algorithm": "Git blob SHA-1",
+            "value": "c68f74f61a9f40db159a5462aafed9c3b99da980",
+            "verified": false
+          }
+        }
+      ],
+      "access_this_iteration": "actual full harmonized CSV and cell flags, source docs labels lineage; original workbook/raw archive not obtained",
+      "variables_units": "5-minute T2/T4 C, flow L/min, IR W/m2, ambient/tank C",
+      "conditions": "nominal Feb28–29 2024 19–07 local, type2 label, 144 one-reading bins, no flagged cells",
+      "calibration_uncertainty": "nominal instrument specs only, 30% glycol actual heat capacity unknown",
+      "missing": "actual valve/cover commands, precise test interval, raw calibration, heat capacity, radiative/convective partition, auxiliary and restored storage/actual service",
+      "supported_scope": "signed sampled fluid thermal proxy and temperature observations; conditional conversion",
+      "decision_after": "HOLD net service and radiative attribution; no below-ambient fluid observations in selected window",
+      "linked_reviews": [
+        "research/argus_iii_017_rce_coverage_gate_20261211.md"
+      ],
+      "owner": "Argus III / Mnemosyne III evidence",
+      "reviewer": "Codex III proposed",
+      "next_measurement": "actual matched cooling service and calibrated auxiliary/heat ledger"
+    }
+  ]
+}
