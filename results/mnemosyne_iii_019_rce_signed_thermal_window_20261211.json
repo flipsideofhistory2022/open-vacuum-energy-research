@@ -1,0 +1,118 @@
+{
+  "window": {
+    "start": "2024-02-28T19:00:00",
+    "end": "2024-02-29T07:00:00",
+    "rows": 144,
+    "flagged_cells": 0,
+    "nominal_hours": 12,
+    "source_samples_per_bin": 1
+  },
+  "flow_L_min": {
+    "min": 2.846643,
+    "max": 3.445313,
+    "mean": 3.076859069444446
+  },
+  "delta_K": {
+    "min": 0.39999999999999947,
+    "max": 1.7000000000000028,
+    "mean": 0.7777777777777778
+  },
+  "integral_L_K": 1761.0431024999993,
+  "product_means_L_K": 1723.0410788888896,
+  "product_means_relative_error_percent": -2.1579269443866345,
+  "conditional_nominal_sensor_bound_L_K": [
+    1499.1961294079993,
+    2038.840513008
+  ],
+  "illustrative_volumetric_capacity_J_L_K": 3800,
+  "conditional_thermal_kWh": 1.858878830416666,
+  "conditional_mean_thermal_W": 154.90656920138883,
+  "nominal_tank": {
+    "first_C": 41.09881,
+    "last_C": 4.470486,
+    "observation_span_hours": 11.916666666666666,
+    "delta_K": 36.628324,
+    "nominal_50L_inventory_L_K": 1831.4162
+  },
+  "ambient": {
+    "inlet_above_ambient": 144,
+    "outlet_above_ambient": 144,
+    "net_IR_negative": 144
+  },
+  "blocks": [
+    {
+      "hour": 0,
+      "mean_flow_L_min": 3.3945795000000003,
+      "mean_delta_K": 1.5749999999999993,
+      "integral_L_K": 320.97273149999984
+    },
+    {
+      "hour": 1,
+      "mean_flow_L_min": 3.298611083333333,
+      "mean_delta_K": 1.2416666666666665,
+      "integral_L_K": 245.86761949999993
+    },
+    {
+      "hour": 2,
+      "mean_flow_L_min": 3.224018583333333,
+      "mean_delta_K": 1.0416666666666667,
+      "integral_L_K": 201.53746899999993
+    },
+    {
+      "hour": 3,
+      "mean_flow_L_min": 3.1603851666666674,
+      "mean_delta_K": 0.8916666666666663,
+      "integral_L_K": 169.13851899999995
+    },
+    {
+      "hour": 4,
+      "mean_flow_L_min": 3.1018275833333333,
+      "mean_delta_K": 0.7833333333333338,
+      "integral_L_K": 145.81799000000007
+    },
+    {
+      "hour": 5,
+      "mean_flow_L_min": 3.0503955,
+      "mean_delta_K": 0.7000000000000001,
+      "integral_L_K": 128.13129549999996
+    },
+    {
+      "hour": 6,
+      "mean_flow_L_min": 3.017433416666666,
+      "mean_delta_K": 0.6250000000000001,
+      "integral_L_K": 113.16934200000003
+    },
+    {
+      "hour": 7,
+      "mean_flow_L_min": 2.9919705833333334,
+      "mean_delta_K": 0.5666666666666669,
+      "integral_L_K": 101.73951450000003
+    },
+    {
+      "hour": 8,
+      "mean_flow_L_min": 2.97093225,
+      "mean_delta_K": 0.5249999999999999,
+      "integral_L_K": 93.58876049999999
+    },
+    {
+      "hour": 9,
+      "mean_flow_L_min": 2.9391035,
+      "mean_delta_K": 0.45,
+      "integral_L_K": 79.37319200000002
+    },
+    {
+      "hour": 10,
+      "mean_flow_L_min": 2.897979416666667,
+      "mean_delta_K": 0.5,
+      "integral_L_K": 86.93938250000001
+    },
+    {
+      "hour": 11,
+      "mean_flow_L_min": 2.8750722500000006,
+      "mean_delta_K": 0.4333333333333334,
+      "integral_L_K": 74.76728650000001
+    }
+  ],
+  "checks": 8,
+  "scope": "harmonized observations, sampled product held over nominal 5-min bins; not exact integral, no raw waveform, no separation of radiative and convective flux or pump electricity; assumed volumetric heat capacity, nominal sensor specifications not calibrated bounds"
+}
