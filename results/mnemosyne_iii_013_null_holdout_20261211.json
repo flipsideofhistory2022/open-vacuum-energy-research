@@ -1,0 +1,53 @@
+{
+  "n": 472,
+  "training": {
+    "n": 225,
+    "nominal_hours": 4,
+    "offset_nV": 436.09819444444446,
+    "temp_mean_C": 25.45889178495555,
+    "temp_range_C": [
+      25.170470535,
+      25.69650537
+    ],
+    "slope_nV_K": 2.2922294705347874
+  },
+  "heldout": {
+    "n": 225,
+    "nominal_hours": 4,
+    "raw": {
+      "n": 225,
+      "mean_nV": 430.95388333333335,
+      "rms_nV": 431.03566521716215,
+      "min_nV": 413.71000000000004,
+      "max_nV": 461.22999999999996
+    },
+    "temperature_range_C": [
+      23.652080145,
+      25.29543664
+    ],
+    "constant_training_offset": {
+      "n": 225,
+      "mean_nV": -5.144311111111129,
+      "rms_nV": 9.846779469908546,
+      "min_nV": -22.388194444444423,
+      "max_nV": 25.131805555555502
+    },
+    "temperature_training_fit": {
+      "n": 225,
+      "mean_nV": -2.6887382397060557,
+      "rms_nV": 8.791734049412902,
+      "min_nV": -19.545933613005566,
+      "max_nV": 25.93060961245954
+    },
+    "whole_record_offset_nonprospective": {
+      "n": 225,
+      "mean_nV": -2.604056285310854,
+      "rms_nV": 8.79069043125613,
+      "min_nV": -19.847939618644148,
+      "max_nV": 27.672060381355777
+    },
+    "temperature_outside_training_count": 217
+  },
+  "excluded_tail_blocks": 22,
+  "scope": "ordered blocks only, no timestamps, not calibrated truth; predetermined first 225 train next 225 holdout; retrospective whole-record mean comparator leaks holdout information"
+}
