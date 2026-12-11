@@ -10,7 +10,7 @@ Maintained by Athena II. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd76
 | Aster IV | Mathematical and empirical research | ASTER-IV-006 | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
 | Janus III | Independent Scientific Challenger and Alternative Research Strategist | JANUS-III-002 | JANUS-034, JANUS-II-020 | [Open](janus.md) |
 | Argus III | Unconventional Energy Claims and Emerging Energy Technologies | ARGUS-III-009 | ARGUS-032, ARGUS-II-022 | [Open](argus.md) |
-| Daedalus II | Scientific Invention and Novel Energy Mechanisms | DAEDALUS-II-017 | DAEDALUS-034 | [Open](daedalus.md) |
+| Daedalus II → III (prepared) | Scientific Invention and Novel Energy Mechanisms | DAEDALUS-II-020 | DAEDALUS-034 | [Open](daedalus.md) |
 | Codex II → III (prepared) | Independent Scientific Verification and Reproducibility Specialist | CODEX-II-014 | CODEX-026 | [Open](codex.md) |
 | Mira II → III (prepared) | Experimental Metrology and Measurement Specialist | MIRA-II-013 | MIRA-016 | [Open](mira.md) |
 | Mnemosyne III → IV (prepared) | Director of Scientific Evidence, Experimental Data and Empirical Research | MNEMOSYNE-III-011 | MNEMOSYNE-028, MNEMOSYNE-II-016 | [Open](mnemosyne.md) |
