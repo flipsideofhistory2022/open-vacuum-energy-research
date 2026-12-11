@@ -1,0 +1,107 @@
+{
+  "rows": [
+    {
+      "electrode": "Al",
+      "Voc_V": 0.55,
+      "Isc_uA": 74,
+      "affine_R_ohm": 7432.432432432433,
+      "endpoint_product_uW": 40.7,
+      "affine_MPP_uW": 10.175,
+      "affine_MPP_fraction_of_Al": 1
+    },
+    {
+      "electrode": "Pt",
+      "Voc_V": 0.02,
+      "Isc_uA": 13,
+      "affine_R_ohm": 1538.4615384615386,
+      "endpoint_product_uW": 0.26,
+      "affine_MPP_uW": 0.065,
+      "affine_MPP_fraction_of_Al": 0.006388206388206388
+    },
+    {
+      "electrode": "C",
+      "Voc_V": 0.048,
+      "Isc_uA": 23,
+      "affine_R_ohm": 2086.9565217391305,
+      "endpoint_product_uW": 1.104,
+      "affine_MPP_uW": 0.276,
+      "affine_MPP_fraction_of_Al": 0.027125307125307127
+    }
+  ],
+  "inferred_area_cm2": 2.835249042145594,
+  "reported_power_density_uW_cm2": 3.582,
+  "conditional_loaded_power_uW": 10.155862068965517,
+  "conditional_affine_power_density_uW_cm2": 3.58875,
+  "conditional_mass_inventory": [
+    {
+      "assumed_constant_current_uA": 74,
+      "charge_C": 191.808,
+      "al_equivalent_mg": 17.87931499671351
+    },
+    {
+      "assumed_constant_current_uA": 37,
+      "charge_C": 95.904,
+      "al_equivalent_mg": 8.939657498356755
+    }
+  ],
+  "conditional_mass_detection": [
+    {
+      "max_total_oxidized_Al_mg": 0.1,
+      "charge_equivalent_C": 1.0727927777728465,
+      "conditional_max_fraction_of_30day_74uA_charge": 0.00559305543967325
+    },
+    {
+      "max_total_oxidized_Al_mg": 1,
+      "charge_equivalent_C": 10.727927777728466,
+      "conditional_max_fraction_of_30day_74uA_charge": 0.055930554396732494
+    },
+    {
+      "max_total_oxidized_Al_mg": 5,
+      "charge_equivalent_C": 53.639638888642324,
+      "conditional_max_fraction_of_30day_74uA_charge": 0.27965277198366245
+    }
+  ],
+  "nonidentifiability_examples": [
+    {
+      "assumed_chemical_emf_fraction": 0,
+      "chemical_emf_V": 0,
+      "moisture_emf_V": 0.55,
+      "current_uA": 37,
+      "load_power_uW": 10.175,
+      "chemical_source_power_uW": 0
+    },
+    {
+      "assumed_chemical_emf_fraction": 0.1,
+      "chemical_emf_V": 0.05500000000000001,
+      "moisture_emf_V": 0.49500000000000005,
+      "current_uA": 37,
+      "load_power_uW": 10.175,
+      "chemical_source_power_uW": 2.035
+    },
+    {
+      "assumed_chemical_emf_fraction": 0.5,
+      "chemical_emf_V": 0.275,
+      "moisture_emf_V": 0.275,
+      "current_uA": 37,
+      "load_power_uW": 10.175,
+      "chemical_source_power_uW": 10.175
+    },
+    {
+      "assumed_chemical_emf_fraction": 0.9,
+      "chemical_emf_V": 0.49500000000000005,
+      "moisture_emf_V": 0.05499999999999999,
+      "current_uA": 37,
+      "load_power_uW": 10.175,
+      "chemical_source_power_uW": 18.315
+    },
+    {
+      "assumed_chemical_emf_fraction": 1,
+      "chemical_emf_V": 0.55,
+      "moisture_emf_V": 0,
+      "current_uA": 37,
+      "load_power_uW": 10.175,
+      "chemical_source_power_uW": 20.35
+    }
+  ],
+  "independent_Pi_affine_power_density_uW_cm2": 22
+}
