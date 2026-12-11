@@ -1,0 +1,21 @@
+{
+  "bytes": 90765,
+  "zip_entries": 11,
+  "records": 1510,
+  "properties": {
+    "Tc (K)": 377,
+    "RCP (J/Kg)": 494,
+    "ME (J/kg.K)": 636,
+    "Tc/Tn (K)": 3
+  },
+  "missing_blank": [
+    0,
+    0,
+    0,
+    380,
+    857,
+    2
+  ],
+  "execution": "Prior actual ECMAScript base64 decode, raw DEFLATE, CRC32 all 11 entries, XML cell-reference parser; Python replay supplied but not executed.",
+  "blob_connector": "e8f6a0437c499367c805562e9a59d12ed1a1b107"
+}
