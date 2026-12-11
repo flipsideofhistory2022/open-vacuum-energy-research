@@ -1,0 +1,8 @@
+THEO-III-014C / OVER-ROT-002 supplementary cross-check
+Hypothetical units W, order rotor field work out, actuator work in, load dissipation, winding heat, closure residual
+static full [-1.25,0,0.9375,0.3125,4.00721122951e-16]
+modulated no phase lag [-0.262957317073,0.525914634146,0.591653963415,0.197217987805,-5.06539254985e-16]
+forward torque [0.674542682927,1.15091463415,0.357278963415,0.119092987805,1.52655665886e-16]
+opposite phase [-1.20045731707,-0.724085365854,0.357278963415,0.119092987805,1.1622647289e-16]
+forward actuator fraction to load=0.310430463576; shaft output=0.674542682927 W; net load after ideal actuator=-0.793635670732 W; load minus net external input if shaft work perfectly recycled=-0.119092987805 W
+2000 seeded cases: positive mean rotor torque=352; max normalized analytic/ledger residual=1.731254029e-15; no positive net electrical output after net external work; 360 phase sample max rotor mechanical output=0.674542682927 W (not global optimization)
