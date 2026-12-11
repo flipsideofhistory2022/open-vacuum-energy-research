@@ -1,4 +1,7 @@
 # PROMETHEUS opportunity register — initial version (PROMETHEUS-001)
+
+> **Current priority correction (PROMETHEUS-001-S1, 2026-12-11):** Concurrent [ARGUS-III-003](argus_iii_003_gravity_water_20261211.md) adds operator-reported gravity-conduit output; original Argus owner closes pressure literature-only branch pending real synchronized system records. Accordingly **PO-001 is now an existing A-FLOW-01 evidence HOLD, not a separate Prometheus active pursuit**. The original rank table below is preserved as the initial screen, not the current action order. For rationale and G-004 scope see [supplement](prometheus_001s1_argus_overlap_20261211.md). **PO-002 surplus industrial heat** is next distinct resource screen; ALT-01 PO-004 remains a separate proposed Hephaestus/Aster benchmark. No new physical or external work authorized.
+
 2026-12-11 UTC. Cross-linked selection register, **not** a replacement for Argus claims, Daedalus inventions, Hephaestus designs or Mnemosyne source inventory. Ranks reflect a *decision-first project workflow*, not novel-physics likelihood or expected site-level profit. Only PO-001 is proposed for specific additional evidence; existing ALT-01 sky-TEG ownership unchanged. No more than two candidate promotions; no new formal workstream authorized.
 
 | ID / rank | Physical supply and potential electrical useful output | Control, auxiliaries, reset and total resource boundary | Evidence / scale / optimized conventional comparator | Main uncertainty, next work and independent review | Disposition and stop/reopen |
