@@ -1,0 +1,57 @@
+{
+  "inputs": {
+    "D_m2_s": 0.00011,
+    "tau_s": 4e-10,
+    "model_length_nm": 209.76176963403032,
+    "contact_width_nm": 100,
+    "assumptions": "uniform generation in unshaded gap, 1D diffusion with linear lifetime, perfect sink upper bound, no collection below opaque stripe"
+  },
+  "optimum": {
+    "x": 0.6877773864831782,
+    "F": 0.6441254049949253,
+    "clear_gap_nm": 288.5388034059597,
+    "pitch_nm": 388.5388034059597,
+    "shaded_fraction": 0.2573745508129243
+  },
+  "reported_length_sensitivity": [
+    {
+      "published_nm": 250,
+      "model_length_nm": 176.77669529663686,
+      "max_fraction": 0.6151723699213659
+    },
+    {
+      "published_nm": 350,
+      "model_length_nm": 247.48737341529161,
+      "max_fraction": 0.6709539366136431
+    }
+  ],
+  "contact_cases": [
+    {
+      "dimensionless_contact_resistance": 0,
+      "x": 0.6877773864831782,
+      "F": 0.6441254049949253
+    },
+    {
+      "dimensionless_contact_resistance": 0.1,
+      "x": 0.6416704347098643,
+      "F": 0.6087393639828189
+    },
+    {
+      "dimensionless_contact_resistance": 1,
+      "x": 0.4201383463618956,
+      "F": 0.4315910887925722
+    }
+  ],
+  "max_width_nm_for_80_percent": 32.641100004523814,
+  "max_width_nm_for_90_percent": 10.032500276624937,
+  "checks": {
+    "cases": 1000,
+    "grid_comparisons": 500000,
+    "max_grid_excess": 0,
+    "max_optimality_residual": 4.440892098500626e-15,
+    "max_population_and_loaded_flux_residual": 3.552713678800501e-15,
+    "min_contact_or_recombination_entropy_proxy": 1.3892354498380052e-7,
+    "zero_drive_residual": 0,
+    "status": "PASS"
+  }
+}
