@@ -1,0 +1,60 @@
+{
+  "pump_total_W": 7.68,
+  "rounded_net_W": 3.4399999999999995,
+  "reported_net_W": 3.43,
+  "rounding_difference_W": 0.009999999999999343,
+  "hydraulic_proxy_W": 12.355555555555554,
+  "implied_flow_L_min": 0.7413333333333333,
+  "break_even_efficiency": 0.6215827338129497,
+  "break_even_with_extra_1W": 0.7025179856115108,
+  "pump_share_of_gross": 0.6906474820143885,
+  "reported_thermal_pct": 0.13557312252964426,
+  "carnot_pct": 19.255273962905285,
+  "reported_fraction_of_carnot": 0.007040830620785863,
+  "conditional_cases": [
+    {
+      "overall_conversion_efficiency": 0.5,
+      "conditional_net_W": -1.5022222222222226,
+      "conditional_net_thermal_pct": -0.05937637241985069
+    },
+    {
+      "overall_conversion_efficiency": 0.6,
+      "conditional_net_W": -0.2666666666666675,
+      "conditional_net_thermal_pct": -0.010540184453227965
+    },
+    {
+      "overall_conversion_efficiency": 0.7,
+      "conditional_net_W": 0.9688888888888876,
+      "conditional_net_thermal_pct": 0.038296003513394766
+    },
+    {
+      "overall_conversion_efficiency": 0.8,
+      "conditional_net_W": 2.2044444444444444,
+      "conditional_net_thermal_pct": 0.08713219148001757
+    },
+    {
+      "overall_conversion_efficiency": 0.9,
+      "conditional_net_W": 3.4399999999999995,
+      "conditional_net_thermal_pct": 0.13596837944664028
+    },
+    {
+      "overall_conversion_efficiency": 1,
+      "conditional_net_W": 4.675555555555555,
+      "conditional_net_thermal_pct": 0.184804567413263
+    }
+  ],
+  "membrane_area_m2": 60,
+  "reported_net_per_membrane_W_m2": 0.05716666666666667,
+  "thermal_kWh_per_equivalent_net_kWh": 737.6093294460641,
+  "reported_purity_power_remaining": [
+    {
+      "feed_pct": 0.5,
+      "fraction": 0.73
+    },
+    {
+      "feed_pct": 4.5,
+      "fraction": 0.26
+    }
+  ],
+  "open_loop_reported_gross_700h_conditional_kWh": 4900
+}
