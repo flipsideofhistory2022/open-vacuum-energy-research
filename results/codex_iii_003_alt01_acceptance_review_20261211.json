@@ -1,0 +1,72 @@
+{
+  "start": "7b8d395022b929ff85c1413def55c21ca87549bb",
+  "refresh": "7b8d395022b929ff85c1413def55c21ca87549bb",
+  "execution": "actual ECMAScript isolate; standalone Node not run",
+  "status": "PASS_SCOPED",
+  "checks": 10,
+  "mira": {
+    "minE": 12.453570908106746,
+    "maxB": 5.274486277268397,
+    "q": 2.929999999999996,
+    "flatPower": 8.333333333333334,
+    "fluctuatingPower": 16.666666666666668
+  },
+  "wallClock": {
+    "sameCovered": {
+      "elo": 47.5,
+      "ehi": 50,
+      "blo": 9.5,
+      "bhi": 14.500000000000004,
+      "margin": -5.0000000000000036,
+      "status": "INCONCLUSIVE"
+    },
+    "unknown": {
+      "elo": 57,
+      "ehi": null,
+      "blo": 4.75,
+      "bhi": null,
+      "margin": null,
+      "status": "INCONCLUSIVE"
+    },
+    "noGap": {
+      "elo": 50,
+      "ehi": 50,
+      "blo": 10,
+      "bhi": 10,
+      "margin": 0,
+      "status": "PASS_SUFFICIENT"
+    },
+    "injected": {
+      "elo": 49,
+      "ehi": 50,
+      "blo": 10,
+      "bhi": 10,
+      "margin": -0.1999999999999993,
+      "status": "INCONCLUSIVE"
+    },
+    "bounded": {
+      "elo": 57,
+      "ehi": 60,
+      "blo": 4.75,
+      "bhi": 11.400000000000006,
+      "margin": -5.329070518200751e-15,
+      "status": "PASS_SUFFICIENT"
+    },
+    "requiredCoveredExposed_uW": 52.631578947368425,
+    "maxMissingBlocked_uW": 133
+  },
+  "injection": {
+    "R": 3,
+    "vs": 10,
+    "vi": 1,
+    "loaded": 40.333333333333336,
+    "sourceOnly": 33.333333333333336,
+    "injectOnly": 0.3333333333333333,
+    "naive": 40,
+    "naiveOverstatement": 6.666666666666664,
+    "illustrativeMeasuredRMS_mV": 12.5,
+    "illustrativeInjectionRMS_mV": 0.3,
+    "withoutInjectionLower_uW": 50.379620379620384,
+    "withInjectionLower_uW": 47.95204795204795
+  }
+}
