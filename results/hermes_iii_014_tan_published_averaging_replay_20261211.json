@@ -1,0 +1,107 @@
+{
+  "source": "tanhaohan/Experimental-data@65d21211a4dfa730cb3bb44bbcbdbb6daa89ea0e",
+  "published_method": "last 20 temperatures per measurement, then mean over three repetitions",
+  "doi": "10.1073/pnas.2424421122",
+  "prior_workbook_targets": {
+    "path": "results/hermes_iii_009_tan_trace_summary_reconciliation_20261211.json",
+    "blob": "15418f5c757ff199805f58bf90d4d54e35e12f83",
+    "original_workbook_blob": "16c376fc69774c3d4e6d4b23db41a886a7eda318"
+  },
+  "rows": [
+    {
+      "file": "4001.csv",
+      "blob": "e8bf14f8b302094531473b29e660af23d59b3a83",
+      "n": 212,
+      "expected_c": 29.15,
+      "expected_h": 29.5,
+      "last20_c": 29.149090965000006,
+      "last20_h": 29.50330859,
+      "round_match": true
+    },
+    {
+      "file": "4002.csv",
+      "blob": "e77e5e730741f4987ef9ff49008e09960c7990b0",
+      "n": 271,
+      "expected_c": 29.04,
+      "expected_h": 29.39,
+      "last20_c": 29.035328,
+      "last20_h": 29.385555650000004,
+      "round_match": true
+    },
+    {
+      "file": "4003.csv",
+      "blob": "ef7fe6280ee4e529c9371777f6bd4239e2f77a15",
+      "n": 209,
+      "expected_c": 28.95,
+      "expected_h": 29.29,
+      "last20_c": 28.945044615,
+      "last20_h": 29.287802879999997,
+      "round_match": true
+    },
+    {
+      "file": "4011.csv",
+      "blob": "6b7283246b8152ddab0dfd6b004ca804fb69b126",
+      "n": 279,
+      "expected_c": 29.96,
+      "expected_h": 30.42,
+      "last20_c": 29.957010365000002,
+      "last20_h": 30.418019390000005,
+      "round_match": true
+    },
+    {
+      "file": "4012.csv",
+      "blob": "823eb065716292f0c7dccb60453e39a55c9b5303",
+      "n": 218,
+      "expected_c": 29.89,
+      "expected_h": 30.34,
+      "last20_c": 29.890206915,
+      "last20_h": 30.344091600000013,
+      "round_match": true
+    },
+    {
+      "file": "4013.csv",
+      "blob": "d4aabcedaf6ea4ab9946c5a4ba8d9c736404f55f",
+      "n": 209,
+      "expected_c": 29.81,
+      "expected_h": 30.28,
+      "last20_c": 29.814405445000006,
+      "last20_h": 30.278822140000006,
+      "round_match": true
+    },
+    {
+      "file": "6001.csv",
+      "blob": "1783c878b48499d057458fb3536c60ab0f92c515",
+      "n": 327,
+      "expected_c": 41.38,
+      "expected_h": 42.2,
+      "last20_c": 41.384763325,
+      "last20_h": 42.20365399000001,
+      "round_match": true
+    },
+    {
+      "file": "6011.csv",
+      "blob": "7f341d9d80662b4576a8b0f4a9ac14768cda5194",
+      "n": 275,
+      "expected_c": 43.36,
+      "expected_h": 44.37,
+      "last20_c": 43.36151105,
+      "last20_h": 44.365080835,
+      "round_match": true
+    }
+  ],
+  "totals": {
+    "full": {
+      "rmse_K": 0.062024891077225176,
+      "pair_matches": 0
+    },
+    "last10": {
+      "rmse_K": 0.004720059971983046,
+      "pair_matches": 4
+    },
+    "last20": {
+      "rmse_K": 0.0034973071973317116,
+      "pair_matches": 8
+    }
+  },
+  "scope": "actual JS reanalysis of eight previously acquired traces against archived rounded workbook targets; no new independent physical data, no proof of synchronized channels or energy output"
+}
