@@ -219,7 +219,7 @@
       "id": "MAXWELL-009",
       "objective": "Automated case inventory, run metadata, source/input/result hash verification and negative controls",
       "local_status": "completed_pass_archive_based_validation",
-      "github_actions_status": "in_progress",
+      "github_actions_status": "success",
       "github_run_id": 48732155827,
       "github_run_commit": "5d0186cb6cdaf37757413f37d915b7c01c02123c",
       "independent_verification": "pending_Codex_II",
@@ -227,7 +227,15 @@
       "config": "config/acceptance-v1.json",
       "result": "results/MAXWELL-009-local.json",
       "starting_main": "9b8a40adf7ca43f8fa3dbde69a2c6e72cfe62814",
-      "publication_commit": "ef074663b9a6be0f038423e27a60bc2bd4f3e32c"
+      "publication_commit": "ef074663b9a6be0f038423e27a60bc2bd4f3e32c",
+      "github_job_id": 149803828026,
+      "github_workflow_id": 448835337,
+      "github_run_url": "https://github.com/flipsideofhistory2022/open-vacuum-energy-research/actions/runs/48732155827",
+      "github_actions_result": "results/MAXWELL-009-actions-summary.json",
+      "github_artifact_id": 16495475566,
+      "github_artifact_digest": "sha256:95ab046405f079c1df17fa55acd393d726c9d30dcf062d49c2542840338e4f0d",
+      "github_output_verification": "PASS: all eight benchmark steps and manifest succeeded; actual stdout parsed; downloaded ZIP digest, commit/run IDs, all eight result hashes, 495 case inventory and ten expected-reject controls independently inspected. Compact verification summary archived, full manifest in Actions ZIP.",
+      "result_publication_commit": "8ea0ace7ae4d97715eb5541346f86ff6aa341b08"
     }
   ]
 }
