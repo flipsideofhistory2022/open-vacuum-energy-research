@@ -1,0 +1,60 @@
+{
+  "iteration": "MNEMOSYNE-III-011",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_010_20261211.json",
+  "records": [
+    {
+      "record_id": "MAT-MCE-MAIORINO-BJORK-SPECIMEN1",
+      "gate_id": "GAP-02",
+      "publication_id": "10.3390/en12101871",
+      "companion_publication_id": "10.1016/j.jmmm.2010.08.013",
+      "source_location": "https://github.com/LTFUNISA/ANNMagnetocaloricProperties/tree/54c74ea709b30583b27f44681eaf05e860c2c882",
+      "dataset_version": "54c74ea709b30583b27f44681eaf05e860c2c882",
+      "access_this_iteration": "actual pinned training arrays twice, primary HTML and original institutional abstract; no raw instrument traces",
+      "assets": [
+        {
+          "path": "Data/ANN_training_CODE 1/mag_table_Specimen1.txt",
+          "checksum": {
+            "algorithm": "Git blob SHA1",
+            "value": "66ebd733652d1311a4f3b9ffbb57442e0e0dd4a8",
+            "verified": false,
+            "scope": "connector reported"
+          }
+        },
+        {
+          "path": "Data/ANN_training_CODE 1/cp_table_Specimen1.txt",
+          "checksum": {
+            "algorithm": "Git blob SHA1",
+            "value": "afd89492c3396fdc35c027f56a939317f5054d4c",
+            "verified": false,
+            "scope": "connector reported"
+          }
+        }
+      ],
+      "variables_units": "internal field T; temperature K; magnetization A/m; cp J/kg/K",
+      "conditions": "0–1T, 252–311K, 21x11 each; fixed cycle 270/290K modeled",
+      "calibration_uncertainty": "not validated; fit-choice sensitivity not confidence interval",
+      "missing": "same-specimen dynamic heat, field/actuation, receiver, regeneration, uncertainty/covariance",
+      "rights": "raw data terms not checked; no redistribution",
+      "linked_reviews": [
+        "research/aster_iv_007_data_driven_magnetic_regeneration_20261211.md",
+        "research/theo_iv_011_regenerator_pinch_gate_20261211.md",
+        "research/hephaestus_ii_016_joint_regenerator_margin_20261211.md"
+      ],
+      "owner": "Aster IV / Vulcan II; Mnemosyne III evidence",
+      "reviewer": "Codex III pending",
+      "decision_after": "HOLD; fitting dependence exceeds original margin; no physical net power",
+      "next_measurement": "actual specimen-linked property calibration covariance and complete restored cycle ledger"
+    }
+  ],
+  "gate_updates": [
+    {
+      "record_id": "ALT01-TAN-2025-SUMMARY-WORKBOOK",
+      "linked_reviews": [
+        "research/argus_iii_011_tan_load_audit_20261211.md",
+        "research/hermes_iii_009_tan_trace_summary_reconciliation_20261211.md"
+      ],
+      "decision_after": "HOLD; contributor-reported E9 mean discrepancy and row50 variance label, provisional raw-summary map only; best tested 7ohm not H006 selection",
+      "source_status": "contributor reports directly read, not new raw acquisition or independent reanalysis"
+    }
+  ]
+}
