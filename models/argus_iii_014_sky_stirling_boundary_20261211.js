@@ -1,0 +1,6 @@
+// ARGUS-III-014 — Deppe and Munday, Sci Adv 2025, DOI 10.1126/sciadv.adw6833.
+// Conditional comparison of reported laboratory mechanical power with actual outdoor radiator geometry.
+// No field-loaded electrical power or measured calorimetry inferred.
+const p=.0001,area=.3*.3,q=100,eta=.004,ainferred=p/(q*eta),density=p/area;
+const x={reported_mechanical_characterization_W:p,actual_outdoor_plate_m2:area,conditional_mechanical_density_using_actual_plate_W_m2:density,author_idealized_required_plate_m2:ainferred,area_normalization_ratio:area/ainferred,author_idealized_density_W_m2:q*eta,conditional_8h_mechanical_J:p*8*3600,conditional_ideal_electrical_conversion_required_for_H006_50uW:.00005/p,required_heat_rejection_W_if_eta_hot_efficiency:p*(1/eta-1),cold_flux_if_eta_hot_efficiency_and_actual_area_W_m2:p*(1/eta-1)/area,conditional_density_if_cold_flux_100_and_eta_hot_efficiency_W_m2:q*eta/(1-eta)};
+const checks=[Math.abs(x.area_normalization_ratio-360)<1e-9,Math.abs(density*x.area_normalization_ratio-x.author_idealized_density_W_m2)<1e-12,Math.abs(x.required_heat_rejection_W_if_eta_hot_efficiency+p-p/eta)<1e-12];if(!checks.every(Boolean))throw Error("arithmetic");console.log(JSON.stringify({...x,checks},null,2));
