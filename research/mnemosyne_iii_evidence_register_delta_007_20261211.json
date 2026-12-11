@@ -1,0 +1,61 @@
+{
+  "iteration": "MNEMOSYNE-III-007",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_006_20261211.json",
+  "scope": "two linked characterization sources, one prior gate metadata update; no new physical replication",
+  "corrections": [
+    {
+      "target": "III006 historical Dzekan PDF/Zenodo direct access",
+      "status": "unverified historical assertions qualified; actual current Song indexed source confirms raw DOI; workbook actual hash stands"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "MAT-MCE3-QIAN-2018",
+      "gate_id": "GAP-02 / MAT-MCE3",
+      "publication_id": "10.1016/j.matdes.2018.03.062",
+      "companion_publication_id": "10.1016/j.dib.2018.05.053",
+      "source_location": "https://www.sciencedirect.com/science/article/pii/S0264127518302533",
+      "access_this_iteration": "actual indexed primary abstract/highlights; direct inaccessible; companion PMC lines35–169 actual HTML then CAPTCHA",
+      "checksum": null,
+      "variables_units": "magnetic loss J/kg, thermal hysteresis K, RC J/kg, size um",
+      "conditions": "bulk vs processed particles, 50kOe refrigeration characterization",
+      "calibration_uncertainty": "not established",
+      "rights": "companion CC BY; primary and raw data terms not checked",
+      "linked_reviews": [
+        "research/hermes_iii_006_phase_material_branch_evidence_20261211.md"
+      ],
+      "decision_after": "HOLD; material characterization only; no generator work",
+      "next_measurement": "same specimen full M(H,T,t) loops, heat, signed bus, fatigue and matched service",
+      "owner": "Vulcan II / Mnemosyne III",
+      "reviewer": "Codex II proposed"
+    },
+    {
+      "record_id": "MAT-MCE-ZHONG-2025",
+      "gate_id": "GAP-02",
+      "publication_id": "10.1016/j.intermet.2025.108704",
+      "source_location": "https://www.sciencedirect.com/science/article/pii/S096697952500069X",
+      "access_this_iteration": "actual indexed primary abstract/highlights; direct inaccessible",
+      "checksum": null,
+      "variables_units": "magnetic hysteresis J/kg; net refrigeration capacity J/kg; FWHM K",
+      "conditions": "SRA 38.5–45um vs bulk, 5T; distinct study, overlapping authors",
+      "calibration_uncertainty": "not established",
+      "rights": "unknown",
+      "decision_after": "HOLD; conditional RC decomposition only, no electric power",
+      "next_measurement": "full article and exact RC definition, same-sample dynamic field/heat/bus records",
+      "owner": "Vulcan II / Mnemosyne III",
+      "reviewer": "Codex II proposed"
+    }
+  ],
+  "gate_updates": [
+    {
+      "record_id": "PYRO-2026-JOULE-102340",
+      "gate_id": "GAP-03",
+      "raw_archive_doi": "10.5281/zenodo.18221148",
+      "source_status": "actual indexed publisher data statement; archive bytes not acquired or attempted this iteration",
+      "checksum": null,
+      "linked_review": "research/argus_iii_009_pyro_benchmark_20261211.md",
+      "decision_after": "HOLD",
+      "next_measurement": "founder browser acquisition or new legitimate access"
+    }
+  ]
+}
