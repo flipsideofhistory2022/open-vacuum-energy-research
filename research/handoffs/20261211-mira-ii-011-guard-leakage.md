@@ -1,0 +1,5 @@
+# MIRA-II-011 — Guard leakage physical input
+- 2026-12-11 UTC; start 914d0c826f15a2be559321178883363d290aa2df; refreshed b48341fd6d9295ea1efae1ca8563d192e0c05a6d. G-004, Athena020, Atlas009, MiraII010, HII001/002, relevant current evidence.
+- Direct primary NIST 1999 guarded scanner paper, PDF pages 1–3 visually checked. Actual reported static insulation ~10Tohm and deliberately bypassed effective3Tohm, not our calibration. Fig4/abstract 1Gohm summary differs; preserve body2ppm.
+- Passive dummy receives real externally powered load work through leakage, not simply erroneous readout. Conditional 3.3V/1Gohm gives2.244/7.260uV at680/2200ohm; 15 executed assertions. [Note](../mira_ii_011_guard_leakage_qualification_20261211.md) · [Code](../../models/mira_ii_011_guard_leakage_qualification_20261211.js) · [Output](../../results/mira_ii_011_guard_leakage_qualification_20261211.txt).
+- Hephaestus II/Hermes II require actual guard/rail-to-node leakage and source-disconnected signed dummy controls, Codex II review. No actual qualification, threshold change, purchases, outreach, schedules, or hold release.
