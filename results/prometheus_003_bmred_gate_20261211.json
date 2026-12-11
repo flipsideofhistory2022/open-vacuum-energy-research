@@ -1,0 +1,94 @@
+{
+  "status": "conditional, not measured",
+  "rows": [
+    {
+      "name": "salted conservative",
+      "q_acid_m3_h": 1,
+      "q_base_m3_h": 1,
+      "gross_kW": 4.6,
+      "aux_kW": 2,
+      "net_kW": 2.5999999999999996,
+      "break_even_kWh_combined_m3": 2.3
+    },
+    {
+      "name": "clean conservative",
+      "q_acid_m3_h": 1,
+      "q_base_m3_h": 1,
+      "gross_kW": 5.8,
+      "aux_kW": 2,
+      "net_kW": 3.8,
+      "break_even_kWh_combined_m3": 2.9
+    },
+    {
+      "name": "clean high current",
+      "q_acid_m3_h": 1,
+      "q_base_m3_h": 1,
+      "gross_kW": 10.3,
+      "aux_kW": 2,
+      "net_kW": 8.3,
+      "break_even_kWh_combined_m3": 5.15
+    },
+    {
+      "name": "salted conservative",
+      "q_acid_m3_h": 10,
+      "q_base_m3_h": 10,
+      "gross_kW": 46,
+      "aux_kW": 20,
+      "net_kW": 26,
+      "break_even_kWh_combined_m3": 2.3
+    },
+    {
+      "name": "clean conservative",
+      "q_acid_m3_h": 10,
+      "q_base_m3_h": 10,
+      "gross_kW": 58,
+      "aux_kW": 20,
+      "net_kW": 38,
+      "break_even_kWh_combined_m3": 2.9
+    },
+    {
+      "name": "clean high current",
+      "q_acid_m3_h": 10,
+      "q_base_m3_h": 10,
+      "gross_kW": 103,
+      "aux_kW": 20,
+      "net_kW": 83,
+      "break_even_kWh_combined_m3": 5.15
+    },
+    {
+      "name": "salted conservative",
+      "q_acid_m3_h": 100,
+      "q_base_m3_h": 100,
+      "gross_kW": 459.99999999999994,
+      "aux_kW": 200,
+      "net_kW": 259.99999999999994,
+      "break_even_kWh_combined_m3": 2.3
+    },
+    {
+      "name": "clean conservative",
+      "q_acid_m3_h": 100,
+      "q_base_m3_h": 100,
+      "gross_kW": 580,
+      "aux_kW": 200,
+      "net_kW": 380,
+      "break_even_kWh_combined_m3": 2.9
+    },
+    {
+      "name": "clean high current",
+      "q_acid_m3_h": 100,
+      "q_base_m3_h": 100,
+      "gross_kW": 1030,
+      "aux_kW": 200,
+      "net_kW": 830,
+      "break_even_kWh_combined_m3": 5.15
+    }
+  ],
+  "ideal_dilute_kWh_acid_m3": 20.82061638191872,
+  "modeled_area_m2": 7518.248175182483,
+  "peak_area_m2": 5919.540229885058,
+  "pure_equivalent_kg_h": {
+    "HCl": 364.6,
+    "NaOH": 400
+  },
+  "checks": "9 ledgers and 101 auxiliary sensitivity checks passed"
+}
