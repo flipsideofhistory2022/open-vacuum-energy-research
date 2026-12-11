@@ -1,0 +1,75 @@
+{
+  "nominal_mV_per_code": 3.22265625,
+  "actual_before_truncation_mV_per_code": 3.22581,
+  "relative_gain_percent": 0.09786181818181028,
+  "maxNomError_mV": 3.22265625,
+  "maxNomErrorCode": 1023,
+  "maxFloatDifference_mV": 0,
+  "maxChangeIfFloatAndRetainK_mV": 245,
+  "negative": 0,
+  "zero": 1,
+  "monotone": true,
+  "rows": [
+    {
+      "code": 0,
+      "logged_mV": 0,
+      "nominal_mV": 0,
+      "naive_float_same_cal_mV": 0
+    },
+    {
+      "code": 1,
+      "logged_mV": 3,
+      "nominal_mV": 3.22265625,
+      "naive_float_same_cal_mV": 3
+    },
+    {
+      "code": 10,
+      "logged_mV": 32,
+      "nominal_mV": 32.2265625,
+      "naive_float_same_cal_mV": 34
+    },
+    {
+      "code": 100,
+      "logged_mV": 322,
+      "nominal_mV": 322.265625,
+      "naive_float_same_cal_mV": 346
+    },
+    {
+      "code": 200,
+      "logged_mV": 645,
+      "nominal_mV": 644.53125,
+      "naive_float_same_cal_mV": 693
+    },
+    {
+      "code": 256,
+      "logged_mV": 825,
+      "nominal_mV": 825,
+      "naive_float_same_cal_mV": 887
+    },
+    {
+      "code": 512,
+      "logged_mV": 1651,
+      "nominal_mV": 1650,
+      "naive_float_same_cal_mV": 1774
+    },
+    {
+      "code": 1023,
+      "logged_mV": 3300,
+      "nominal_mV": 3296.77734375,
+      "naive_float_same_cal_mV": 3544
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
+
+Actual independent compiled host C++ output:
+max_nominal_error_mV=3.22265625 code=1023 negative_codes=0 max_change_naive_fix_mV=245 max_float_double_difference_mV=0
+g++ (Debian 14.2.0-19) 14.2.0
