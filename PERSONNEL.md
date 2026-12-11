@@ -2,6 +2,9 @@
 Version 4 | maintained by Athena | 2026-12-10 UTC
 Reviewed main: 4fd7022117d7f8bd18b59664ef14cc4b6b1abd74. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
+## Theo succession — ATHENA-020 (2026-12-11 UTC)
+Founder requested new Theo III instructions. **Theo IV** is prepared as successor, pending founder activation and first verified handoff. Canonical checkpoint [THEO-III-019](research/theo_iii_019_collective_finite_port_20261210.md), supplemental III014B/014C; preserve legacy THEO-076 and all Theo III artifacts. Use THEO-IV-001 onward after collision check. Retain fundamental physics/thermodynamics role. First interpret THEO029 extensions TALOS004/008 and MAXWELL007/008 with receiver entropy, memory/reset and source preparation; avoid repeated tuning. Preserve III019 finite-port limits, III015 rotor close/HOLD and cavity G0. Follow [ATLAS-009](research/evaluations/20261211-atlas-009-over-lab-verification.md), coordinate Maxwell/Talos implementation and Codex II independent review. [Succession record](research/personnel/20261211-athena-020-theo-succession.md). No headcount or schedule change.
+
 ## Hephaestus succession — ATHENA-018 (2026-12-10 UTC)
 Founder confirms Hephaestus reached conversation capacity. **Hephaestus II** is the designated successor, pending founder creation and first verified handoff. Legacy checkpoint [HEPHAESTUS-026](research/hephaestus_026_integrated_release_disposition_20261210.md); reviewed/refreshed main `6902f2bbbfc74df9a0213c401eb694fd61518076`. Use HEPHAESTUS-II-001 onward after fresh collision check. Retain engineering and physical implementation mandate, preserve source corrections and all previous designs. Frozen HEPHAESTUS-008 geometry and 009/024/026 acceptance/evidence requirements remain on G0 HOLD; no redundant redesign, new reader or unapproved hourly rule. Mira II owns metrology, Codex II independent verification, Vulcan process witnesses, Hermes II facility access. Address joint RF/nonlinear controls with measurement owner. Support soil and RED measured-resource gates and justified Maxwell/Talos computational-to-physical translation. Maintain engineering portfolio and distinguish designs from built or tested systems. No procurement, fabrication, outreach, expenditure or schedule change without founder approval. [Personnel card](research/personnel/hephaestus.md) · [Succession record](research/personnel/20261210-athena-018-hephaestus-succession.md). No headcount change.
 
@@ -16,9 +19,9 @@ The [personnel directory](research/personnel/README.md) now contains a dedicated
 
 | Researcher | Latest observed checkpoint | Personnel card |
 |---|---|---|
-| Atlas | ATLAS-008 | [atlas](research/personnel/atlas.md) |
-| Athena | ATHENA-018 | [athena](research/personnel/athena.md) |
-| Theo III | THEO-III-011 | [theo](research/personnel/theo.md) |
+| Atlas | ATLAS-009 | [atlas](research/personnel/atlas.md) |
+| Athena | ATHENA-020 | [athena](research/personnel/athena.md) |
+| Theo IV | Pending | [theo](research/personnel/theo.md) |
 | Aster III | ASTER-III-016 | [aster](research/personnel/aster.md) |
 | Janus II | JANUS-II-005 | [janus](research/personnel/janus.md) |
 | Argus II | ARGUS-II-004 | [argus](research/personnel/argus.md) |

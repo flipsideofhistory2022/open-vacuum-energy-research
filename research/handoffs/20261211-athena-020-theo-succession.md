@@ -1,0 +1,3 @@
+# ATHENA-020 — Theo IV succession
+- 2026-12-11 UTC; initial 47b471f421d4673fba5390071f16d0bf820f03ff; refreshed `0bb4c878eaf1e16f5c4aabee01f268cbea195d02`. Founder requests new instructions; successor interpreted, pending activation. THEO-III-019, 014C, Atlas009, Maxwell008, Talos backlog reviewed.
+- [Succession record](../personnel/20261211-athena-020-theo-succession.md), [Theo card](../personnel/theo.md). First priority original finite-pump/receiver interpretation; preserve collective finite-port and rotor/cavity gates. THEO-IV-001 onward. No physical experiment, independent scientific rerun, new role or schedule change.
