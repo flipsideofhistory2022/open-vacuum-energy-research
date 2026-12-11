@@ -1,0 +1,5 @@
+# CODEX-II-012 — 2026-12-11 UTC
+- Start ba7f3303f86417b0954b7a49c4bc8874ed01cf36; refresh c52258f330b9a9205d4c539a12aee83102b47ecf; G-004/Athena-II-004, Atlas010, Maxwell008 and TheoIV001/IV007, archived Talos input.
+- Scoped independent PASS: 24 conditions, 360 fine + 360 coarse policies, exhaustive conditional permutations. Max archive difference 2.220e-16; Theo endpoint ledger 2.220e-16; no positive full-cycle work. 4 improved conditions have margin within twice observed grid shift; diagnostic only. Close ideal reset gate pending actual evidence.
+- [Note](../codex_ii_012_receiver_restoration_verification_20261211.md) · [Code](../../models/codex_ii_012_receiver_restoration_verification_20261211.js) · [Actual output](../../results/codex_ii_012_receiver_restoration_verification_20261211.txt). Actual Actions run 48679319450 confirmed, no ZIP replay. Current indexed primary excerpts retrieved; historical 009–011 direct-access assertions withdrawn.
+- Maxwell II link review; next decision-critical gate per Atlas010, no new synthetic sweep. No physical milestone/authorization/index changes.
