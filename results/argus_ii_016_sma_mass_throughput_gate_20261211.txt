@@ -1,0 +1,53 @@
+{
+  "density": {
+    "inferred_density_from_2019_rounded_active_metrics_kg_m3": 6500,
+    "conditional_wire_length_m": 13.169556403848414,
+    "printed_linear_density_kg_m": 0.000455,
+    "conditional_1p5mm_wire_linear_density_kg_m": 0.011486448139687683,
+    "conditional_diameter_for_printed_density_mm": 0.29854106607209235,
+    "conditional_mass_printed_density_kg": 0.0059921481637510285,
+    "conditional_mass_1p5mm_kg": 0.15127142665549664,
+    "ratio": 25.244940966346558,
+    "conditional_shaft_specific_W_kg": [
+      1919.1781787987545,
+      76.02228824211419
+    ]
+  },
+  "projection": {
+    "projected_gross_W": 100,
+    "projected_W_per_m": 0.2,
+    "active_mass_kg_if_continuous_36Wkg": 2.7777777777777777,
+    "conditional_active_mass_kg_if_duty_0p5_and_10W_aux_per_installed_100W_gross_capacity": 6.172839506172839,
+    "conditional_2019_active_mass_kg_from_separate_shaft_metrics": 0.0005,
+    "conditional_electric_W_from_same_mass_at_36Wkg": 0.018
+  },
+  "carnot": [
+    {
+      "hot_C": 60,
+      "assumed_cold_C": 20,
+      "reported_shaft_W": 3.5,
+      "Carnot_fraction": 0.12006603631997603,
+      "conditional_minimum_hot_heat_W": 29.150624999999987
+    },
+    {
+      "hot_C": 80,
+      "assumed_cold_C": 20,
+      "reported_shaft_W": 8.5,
+      "Carnot_fraction": 0.16989947614328194,
+      "conditional_minimum_hot_heat_W": 50.02958333333332
+    },
+    {
+      "hot_C": 90,
+      "assumed_cold_C": 20,
+      "reported_shaft_W": 11.5,
+      "Carnot_fraction": 0.19275781357565747,
+      "conditional_minimum_hot_heat_W": 59.66035714285714
+    }
+  ],
+  "conditional_generator_examples": {
+    "eta": 0.8,
+    "shaft_W": 11.5,
+    "gross_electric_W": 9.200000000000001,
+    "auxiliary_break_even_W": 9.200000000000001
+  }
+}
