@@ -1,0 +1,143 @@
+{
+  "q": 10,
+  "a": 1,
+  "c": 40.8,
+  "checks": 3036,
+  "rows": [
+    {
+      "gross_kWh_per_pair": 4.6,
+      "net_kWh_per_pair": 2.5999999999999996,
+      "replacement_kWh_per_pair": 40.8,
+      "full_break_even_reuse_fraction": 0.06372549019607843,
+      "full_net_kW": 25.999999999999996,
+      "rows": [
+        {
+          "f": 0,
+          "full_vs_reuse_baseline_kW": 25.999999999999996,
+          "hybrid_vs_reuse_baseline_kW": 25.999999999999996,
+          "hybrid_minus_full_kW": 0
+        },
+        {
+          "f": 0.1,
+          "full_vs_reuse_baseline_kW": -14.800000000000004,
+          "hybrid_vs_reuse_baseline_kW": 23.4,
+          "hybrid_minus_full_kW": 38.199999999999996
+        },
+        {
+          "f": 0.2,
+          "full_vs_reuse_baseline_kW": -55.60000000000001,
+          "hybrid_vs_reuse_baseline_kW": 20.799999999999997,
+          "hybrid_minus_full_kW": 76.39999999999999
+        },
+        {
+          "f": 0.25,
+          "full_vs_reuse_baseline_kW": -76,
+          "hybrid_vs_reuse_baseline_kW": 19.499999999999996,
+          "hybrid_minus_full_kW": 95.49999999999999
+        },
+        {
+          "f": 0.5,
+          "full_vs_reuse_baseline_kW": -177.99999999999997,
+          "hybrid_vs_reuse_baseline_kW": 12.999999999999998,
+          "hybrid_minus_full_kW": 190.99999999999997
+        },
+        {
+          "f": 1,
+          "full_vs_reuse_baseline_kW": -381.99999999999994,
+          "hybrid_vs_reuse_baseline_kW": 0,
+          "hybrid_minus_full_kW": 381.99999999999994
+        }
+      ]
+    },
+    {
+      "gross_kWh_per_pair": 5.8,
+      "net_kWh_per_pair": 3.8,
+      "replacement_kWh_per_pair": 40.8,
+      "full_break_even_reuse_fraction": 0.09313725490196079,
+      "full_net_kW": 38,
+      "rows": [
+        {
+          "f": 0,
+          "full_vs_reuse_baseline_kW": 38,
+          "hybrid_vs_reuse_baseline_kW": 38,
+          "hybrid_minus_full_kW": 0
+        },
+        {
+          "f": 0.1,
+          "full_vs_reuse_baseline_kW": -2.8000000000000025,
+          "hybrid_vs_reuse_baseline_kW": 34.199999999999996,
+          "hybrid_minus_full_kW": 37
+        },
+        {
+          "f": 0.2,
+          "full_vs_reuse_baseline_kW": -43.6,
+          "hybrid_vs_reuse_baseline_kW": 30.4,
+          "hybrid_minus_full_kW": 74
+        },
+        {
+          "f": 0.25,
+          "full_vs_reuse_baseline_kW": -63.99999999999999,
+          "hybrid_vs_reuse_baseline_kW": 28.5,
+          "hybrid_minus_full_kW": 92.5
+        },
+        {
+          "f": 0.5,
+          "full_vs_reuse_baseline_kW": -165.99999999999997,
+          "hybrid_vs_reuse_baseline_kW": 19,
+          "hybrid_minus_full_kW": 185
+        },
+        {
+          "f": 1,
+          "full_vs_reuse_baseline_kW": -370,
+          "hybrid_vs_reuse_baseline_kW": 0,
+          "hybrid_minus_full_kW": 370
+        }
+      ]
+    },
+    {
+      "gross_kWh_per_pair": 10.3,
+      "net_kWh_per_pair": 8.3,
+      "replacement_kWh_per_pair": 40.8,
+      "full_break_even_reuse_fraction": 0.20343137254901963,
+      "full_net_kW": 83,
+      "rows": [
+        {
+          "f": 0,
+          "full_vs_reuse_baseline_kW": 83,
+          "hybrid_vs_reuse_baseline_kW": 83,
+          "hybrid_minus_full_kW": 0
+        },
+        {
+          "f": 0.1,
+          "full_vs_reuse_baseline_kW": 42.2,
+          "hybrid_vs_reuse_baseline_kW": 74.7,
+          "hybrid_minus_full_kW": 32.5
+        },
+        {
+          "f": 0.2,
+          "full_vs_reuse_baseline_kW": 1.4000000000000057,
+          "hybrid_vs_reuse_baseline_kW": 66.4,
+          "hybrid_minus_full_kW": 65
+        },
+        {
+          "f": 0.25,
+          "full_vs_reuse_baseline_kW": -18.999999999999986,
+          "hybrid_vs_reuse_baseline_kW": 62.25000000000001,
+          "hybrid_minus_full_kW": 81.25
+        },
+        {
+          "f": 0.5,
+          "full_vs_reuse_baseline_kW": -120.99999999999997,
+          "hybrid_vs_reuse_baseline_kW": 41.5,
+          "hybrid_minus_full_kW": 162.5
+        },
+        {
+          "f": 1,
+          "full_vs_reuse_baseline_kW": -325,
+          "hybrid_vs_reuse_baseline_kW": 0,
+          "hybrid_minus_full_kW": 325
+        }
+      ]
+    }
+  ]
+}
