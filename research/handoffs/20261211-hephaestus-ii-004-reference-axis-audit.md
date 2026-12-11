@@ -1,0 +1,5 @@
+# HEPHAESTUS-II-004 — Reference curve and source audit
+- 2026-12-11 UTC; start 8a73cd272a4282c9b8fe72069f86a0ea5ad8fcdd; refresh 8a73cd272a4282c9b8fe72069f86a0ea5ad8fcdd; G-004/Athena020, Atlas009, HII003, Mnemosyne002 and recent evidence handoffs reviewed.
+- [Report](../hephaestus_ii_004_reference_axis_audit_20261211.md). HII003 historical direct-access assertion withdrawn; THIS run actually retrieved Symmetry HTML and APS supplemental PDF with visual printed pp2,4–9. Supports scoped nominal baseline without validating prior retrieval.
+- Corroborated Mnemosyne002's S4a axis ambiguity: literal mV/nA versus numeric V/A interpretation changes resistance by 10^6. No fitted slope or source data correction. S4b group means and S6 conductance are not paired loaded work. Request original raw units, specimen IDs and independent calibration.
+- No new computation necessary for unit/source audit, no physical test or hardware release. Mira II/Codex II/Hermes II follow-through; G0 and other holds unchanged. No expenditure, contact, schedule or index edits.
