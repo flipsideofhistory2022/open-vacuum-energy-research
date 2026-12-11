@@ -1,0 +1,207 @@
+{
+  "experiment": "MAXWELL-013",
+  "status": "PASS",
+  "commit": "3823ac3a978887b70b4e479fb1fa0f4a59516215",
+  "run": "48760014738",
+  "config_sha256": "ceda771afe457c12f0a98387b96b7cbce458fd38db88ed8cb2d8fa47e6b4ab3a",
+  "validator_sha256": "f69833c6d722d16d940f256c2d3056be067f0fbb76ca9fa418078ee5ab0ad0f7",
+  "baseline_blobs": {
+    "MAXWELL-001": "1b43b1683b0da9a013d7a31d8ce6e2489c388c6e",
+    "MAXWELL-002": "6f5af6a92381a4a41bb085fb2ca271a6378b6b38",
+    "MAXWELL-003": "60106eefa25a5163b333f18ddfb018b2d2a4cdc2",
+    "MAXWELL-004": "5b244eb3c51112e36c949d8b5676ddfe6b1d2520",
+    "MAXWELL-005": "565c11a875759ecafd7d807bb56a08a4346e02c5",
+    "MAXWELL-006": "9c75adcc8a3362cb987013969160ee17f80674c4",
+    "MAXWELL-007": "c1dc0386664cc56222c52bd174011621e695151b",
+    "MAXWELL-008": "7d0e40eb71596118832f8661fe2e9fc44a5a84a9"
+  },
+  "observed_sha256": {
+    "MAXWELL-001": "778a4713717d17f4e6a4ead33605b8fd1c16e10a09f4a57b12c01a0f9732cc3d",
+    "MAXWELL-002": "3a665abd82e427b90a00258de285de91a6e388045d3f277f66cd5dd7d17e04eb",
+    "MAXWELL-003": "466e5da22d42eaa0d2d854814d873aaec5f806d75c223e13aa0a199ff631cb74",
+    "MAXWELL-004": "c7ccb3230e36cd684e9208625537e8cbea70d5bda0a683380874dff5e40400a4",
+    "MAXWELL-005": "5a792dce366eb69e0dd02b6b1d633dfa34e15c538f96627987a698d2ff812311",
+    "MAXWELL-006": "74b3e5a0706bc11cf15459bff6941b15eafbebd5747aa6d7e6c286f0a58eb7be",
+    "MAXWELL-007": "4fd47854d2a543e45bc71b1647ae2573d96385a13e9f3d32e15d98f964d67eee",
+    "MAXWELL-008": "aea66d63918413aa7a8a0304b08256df3981dc682c2ddea3f76e3231f6654091"
+  },
+  "comparison": {
+    "status": "PASS",
+    "benchmark_count": 8,
+    "compared_leaves": 6278,
+    "numeric_leaves": 5816,
+    "records": [
+      {
+        "id": "MAXWELL-001",
+        "status": "PASS",
+        "compared_leaves": 101,
+        "numeric_leaves": 92,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-002",
+        "status": "PASS",
+        "compared_leaves": 658,
+        "numeric_leaves": 602,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-003",
+        "status": "PASS",
+        "compared_leaves": 532,
+        "numeric_leaves": 514,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-004",
+        "status": "PASS",
+        "compared_leaves": 812,
+        "numeric_leaves": 794,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-005",
+        "status": "PASS",
+        "compared_leaves": 654,
+        "numeric_leaves": 598,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-006",
+        "status": "PASS",
+        "compared_leaves": 3056,
+        "numeric_leaves": 2797,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-007",
+        "status": "PASS",
+        "compared_leaves": 121,
+        "numeric_leaves": 104,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-008",
+        "status": "PASS",
+        "compared_leaves": 344,
+        "numeric_leaves": 315,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "v22.23.5",
+        "observed_runtime": "v22.23.5"
+      }
+    ]
+  },
+  "controls": {
+    "status": "PASS",
+    "negative_controls": [
+      {
+        "name": "finite scientific mutation",
+        "detected": true,
+        "first_fault": {
+          "path": "/cases/1/fine/probability",
+          "kind": "value_mismatch",
+          "expected": 0.5203489847075075,
+          "actual": 0.5213489847075075
+        }
+      },
+      {
+        "name": "null replacement",
+        "detected": true,
+        "first_fault": {
+          "path": "/cases/0/ergotropy",
+          "kind": "value_mismatch",
+          "expected": 0,
+          "actual": null
+        }
+      },
+      {
+        "name": "missing scientific result",
+        "detected": true,
+        "first_fault": {
+          "path": "/cycles",
+          "kind": "key_mismatch"
+        }
+      },
+      {
+        "name": "status spoof with changed count",
+        "detected": true,
+        "first_fault": {
+          "path": "/improved",
+          "kind": "value_mismatch",
+          "expected": 8,
+          "actual": 9
+        }
+      },
+      {
+        "name": "added field",
+        "detected": true,
+        "first_fault": {
+          "path": "",
+          "kind": "key_mismatch"
+        }
+      },
+      {
+        "name": "changed seed",
+        "detected": true,
+        "first_fault": {
+          "path": "/marked_runs/0/seeds/0",
+          "kind": "value_mismatch",
+          "expected": 5100,
+          "actual": 5101
+        }
+      },
+      {
+        "name": "runtime change",
+        "detected": true,
+        "first_fault": {
+          "path": "/python",
+          "kind": "value_mismatch",
+          "expected": "3.12.3",
+          "actual": "0.0.0"
+        }
+      },
+      {
+        "name": "invalid duration",
+        "detected": true,
+        "first_fault": {
+          "path": "/elapsed_s",
+          "kind": "invalid_runtime"
+        }
+      },
+      {
+        "name": "nonfinite result",
+        "detected": true,
+        "first_fault": {
+          "path": "/cases/0/wa",
+          "kind": "value_mismatch",
+          "expected": 0.8,
+          "actual": null
+        }
+      }
+    ],
+    "duration_variation_accepted": true
+  },
+  "errors": []
+}
