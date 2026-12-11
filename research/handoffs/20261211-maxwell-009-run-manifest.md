@@ -1,0 +1,5 @@
+# MAXWELL-009 — Run manifest and explicit case acceptance
+- Start 9b8a40adf7ca43f8fa3dbde69a2c6e72cfe62814; 2026-12-11 UTC. Athena020/G-004, Atlas009, CodexII007–009 and Talos backlog reviewed. No repeated marked-variance analysis.
+- Pure validator executed on eight fetched archive outputs: 495 case records, all 10 deliberate corruptions detected. Local hash comparison uses archived declarations; actual source-file and run linkage validated only by remote wrapper. Manifest is provenance/inventory gate, not physical or independent scientific verification.
+- [Note](../maxwell_009_run_manifest_20261211.md), [validator](../../OVER-LAB/models/manifest009.js), [config](../../OVER-LAB/config/acceptance-v1.json), [actual local output](../../OVER-LAB/results/MAXWELL-009-local.json). Remote status in registry. Expand bounded trigger to source/config/pinned input; always preserve failure manifest where runner permits.
+- Record 003 original failure plus supplemental PASS, 004/005 independent scoped PASS; no empirical milestone or authorization change. Codex II independent review requested.

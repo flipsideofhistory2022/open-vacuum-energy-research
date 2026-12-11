@@ -1,0 +1,61 @@
+{
+  "experiment": "MAXWELL-009",
+  "runtime": "ECMAScript isolate",
+  "scope": "Structural checks on eight fetched Actions archives; expected source hashes from archived self-reports, not current file bytes. Current file hashing and run linkage are remote wrapper checks.",
+  "starting_main": "9b8a40adf7ca43f8fa3dbde69a2c6e72cfe62814",
+  "status": "PASS",
+  "baseline_experiments": 8,
+  "baseline_cases": 495,
+  "negative_controls": [
+    {
+      "name": "missing_output",
+      "expected": "missing_or_invalid_output",
+      "detected": true
+    },
+    {
+      "name": "wrong_experiment",
+      "expected": "wrong_experiment",
+      "detected": true
+    },
+    {
+      "name": "failed_status",
+      "expected": "benchmark_not_PASS",
+      "detected": true
+    },
+    {
+      "name": "duplicate_case",
+      "expected": "duplicate_case:cases",
+      "detected": true
+    },
+    {
+      "name": "wrong_case",
+      "expected": "case_inventory_mismatch:cases",
+      "detected": true
+    },
+    {
+      "name": "wrong_source",
+      "expected": "source_hash_mismatch:benchmark006.py",
+      "detected": true
+    },
+    {
+      "name": "nonfinite",
+      "expected": "nonfinite_value",
+      "detected": true
+    },
+    {
+      "name": "wrong_input",
+      "expected": "input_blob_mismatch",
+      "detected": true
+    },
+    {
+      "name": "missing_source",
+      "expected": "source_set_mismatch",
+      "detected": true
+    },
+    {
+      "name": "missing_group",
+      "expected": "missing_group:marked_runs",
+      "detected": true
+    }
+  ]
+}
