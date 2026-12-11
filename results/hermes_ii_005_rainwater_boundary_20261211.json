@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "case": "winter 30C",
+      "pd_mW_m2": 7,
+      "j_mA_m2": 44,
+      "peak_uW": 4.375,
+      "current_uA": 27.5,
+      "impliedV": 0.1590909090909091,
+      "impliedR_ohm": 5785.123966942148,
+      "geometryAlternative_uW": 4.032
+    },
+    {
+      "case": "summer ambient",
+      "pd_mW_m2": 7.2,
+      "j_mA_m2": 26,
+      "peak_uW": 4.500000000000001,
+      "current_uA": 16.25,
+      "impliedV": 0.27692307692307694,
+      "impliedR_ohm": 17041.420118343194,
+      "geometryAlternative_uW": 4.1472
+    }
+  ],
+  "normalizationCm2": 6.25,
+  "geometricCm2": 5.76,
+  "geometryRelativeDifferencePct": 7.8400000000000025
+}
