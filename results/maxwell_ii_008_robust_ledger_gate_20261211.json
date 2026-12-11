@@ -1,0 +1,300 @@
+{
+  "status": "PASS",
+  "config": {
+    "states": [
+      {
+        "id": "A",
+        "budget_W": 1,
+        "service": "restored electrical output",
+        "provenance": "synthetic joint fixture"
+      },
+      {
+        "id": "B",
+        "budget_W": 1,
+        "service": "restored electrical output",
+        "provenance": "synthetic joint fixture"
+      }
+    ],
+    "target_W": 0.1,
+    "baseline": "fixed",
+    "designs": [
+      {
+        "id": "fixed",
+        "rows": [
+          {
+            "id": "A",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.1,
+            "loss_W": 0.9,
+            "aux_W": 0,
+            "storage_delta_W": 0
+          },
+          {
+            "id": "B",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.2,
+            "loss_W": 0.8,
+            "aux_W": 0,
+            "storage_delta_W": 0
+          }
+        ]
+      },
+      {
+        "id": "adaptive",
+        "rows": [
+          {
+            "id": "A",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.17,
+            "loss_W": 0.83,
+            "aux_W": 0.02,
+            "storage_delta_W": 0
+          },
+          {
+            "id": "B",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.21,
+            "loss_W": 0.79,
+            "aux_W": 0.02,
+            "storage_delta_W": 0
+          }
+        ]
+      },
+      {
+        "id": "external",
+        "rows": [
+          {
+            "id": "A",
+            "service": "restored electrical output",
+            "plane": "external",
+            "mechanical_W": 0.98,
+            "gross_W": 0.15,
+            "loss_W": 0.83,
+            "aux_W": 0.02,
+            "storage_delta_W": 0
+          },
+          {
+            "id": "B",
+            "service": "restored electrical output",
+            "plane": "external",
+            "mechanical_W": 0.98,
+            "gross_W": 0.19,
+            "loss_W": 0.79,
+            "aux_W": 0.02,
+            "storage_delta_W": 0
+          }
+        ]
+      },
+      {
+        "id": "depletion",
+        "rows": [
+          {
+            "id": "A",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.5,
+            "loss_W": 0.7,
+            "aux_W": 0,
+            "storage_delta_W": -0.2
+          },
+          {
+            "id": "B",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.5,
+            "loss_W": 0.7,
+            "aux_W": 0,
+            "storage_delta_W": -0.2
+          }
+        ]
+      },
+      {
+        "id": "unknown",
+        "rows": [
+          {
+            "id": "A",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.3,
+            "loss_W": 0.7,
+            "aux_W": null,
+            "storage_delta_W": 0
+          },
+          {
+            "id": "B",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.3,
+            "loss_W": 0.7,
+            "aux_W": 0,
+            "storage_delta_W": 0
+          }
+        ]
+      },
+      {
+        "id": "negative",
+        "rows": [
+          {
+            "id": "A",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.01,
+            "loss_W": 0.99,
+            "aux_W": 0.02,
+            "storage_delta_W": 0
+          },
+          {
+            "id": "B",
+            "service": "restored electrical output",
+            "plane": "internal",
+            "mechanical_W": 1,
+            "gross_W": 0.3,
+            "loss_W": 0.7,
+            "aux_W": 0,
+            "storage_delta_W": 0
+          }
+        ]
+      }
+    ]
+  },
+  "result": {
+    "rows": [
+      {
+        "id": "fixed",
+        "status": "FEASIBLE",
+        "worst_W": 0.1,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.1,
+            "efficiency": 0.1
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.2,
+            "efficiency": 0.2
+          }
+        ],
+        "paired_lower_W": 0,
+        "difference_of_minima_W": 0
+      },
+      {
+        "id": "adaptive",
+        "status": "FEASIBLE",
+        "worst_W": 0.15000000000000002,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.15000000000000002,
+            "efficiency": 0.15000000000000002
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.19,
+            "efficiency": 0.19
+          }
+        ],
+        "paired_lower_W": -0.010000000000000009,
+        "difference_of_minima_W": 0.05000000000000002
+      },
+      {
+        "id": "external",
+        "status": "FEASIBLE",
+        "worst_W": 0.15,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.15,
+            "efficiency": 0.15
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.19,
+            "efficiency": 0.19
+          }
+        ],
+        "paired_lower_W": -0.010000000000000009,
+        "difference_of_minima_W": 0.04999999999999999
+      },
+      {
+        "id": "depletion",
+        "status": "INFEASIBLE",
+        "worst_W": 0.5,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": 0.5,
+            "efficiency": 0.5
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.5,
+            "efficiency": 0.5
+          }
+        ],
+        "paired_lower_W": null,
+        "difference_of_minima_W": null
+      },
+      {
+        "id": "unknown",
+        "status": "HOLD",
+        "worst_W": null,
+        "values": [
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.3,
+            "efficiency": 0.3
+          }
+        ],
+        "paired_lower_W": null,
+        "difference_of_minima_W": null
+      },
+      {
+        "id": "negative",
+        "status": "INFEASIBLE",
+        "worst_W": -0.01,
+        "values": [
+          {
+            "id": "A",
+            "input_W": 1,
+            "output_W": -0.01,
+            "efficiency": -0.01
+          },
+          {
+            "id": "B",
+            "input_W": 1,
+            "output_W": 0.3,
+            "efficiency": 0.3
+          }
+        ],
+        "paired_lower_W": null,
+        "difference_of_minima_W": null
+      }
+    ],
+    "winner": "adaptive",
+    "scope": "finite declared states; numerical tolerance, not exact interval certificate"
+  },
+  "negative_controls_rejected": 5
+}
