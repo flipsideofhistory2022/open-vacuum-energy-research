@@ -1,0 +1,146 @@
+{
+  "source": "https://github.com/watertap-org/Electrodialysis_Experiment",
+  "ref": "cc0fb1a88912916b84403a67f647c418578e6898",
+  "blob": "37df4a77821cd7bb1cfa538d3481acc21fa198c9",
+  "bytes": 9630,
+  "decodedColumnChecks": 16,
+  "method": "Actual JS data decoder followed by arithmetic on decimal-transcribed decoded data; results reproduced here by executing same arithmetic; no time integration.",
+  "rows": [
+    {
+      "row": 1,
+      "flow_Lmin": 1,
+      "power_W": 1.835,
+      "feed_basis_kWh_m3": 0.03058333333333333,
+      "Na_conc_reduction_pct": -0.4233925860822829,
+      "Ca_conc_reduction_pct": -1.2062581474577172,
+      "Mg_conc_reduction_pct": -2.0246965205682033,
+      "current_density_ratio_m2": 0.21999999997359998
+    },
+    {
+      "row": 2,
+      "flow_Lmin": 1,
+      "power_W": 5.753000000000001,
+      "feed_basis_kWh_m3": 0.09588333333333335,
+      "Na_conc_reduction_pct": 14.474728637529488,
+      "Ca_conc_reduction_pct": 15.358892147273629,
+      "Mg_conc_reduction_pct": 14.518522750500228,
+      "current_density_ratio_m2": 0.22000000000000003
+    },
+    {
+      "row": 3,
+      "flow_Lmin": 1,
+      "power_W": 11.700000000000001,
+      "feed_basis_kWh_m3": 0.19500000000000003,
+      "Na_conc_reduction_pct": 19.02619741702428,
+      "Ca_conc_reduction_pct": 23.277202665930265,
+      "Mg_conc_reduction_pct": 17.975305879925617,
+      "current_density_ratio_m2": 0.2199999999951111
+    },
+    {
+      "row": 4,
+      "flow_Lmin": 1.5,
+      "power_W": 1.655,
+      "feed_basis_kWh_m3": 0.01838888888888889,
+      "Na_conc_reduction_pct": 2.355120271504363,
+      "Ca_conc_reduction_pct": 5.386363197934941,
+      "Mg_conc_reduction_pct": 6.271602194003356,
+      "current_density_ratio_m2": 0.21999999997359998
+    },
+    {
+      "row": 5,
+      "flow_Lmin": 1.5,
+      "power_W": 5.4670000000000005,
+      "feed_basis_kWh_m3": 0.060744444444444455,
+      "Na_conc_reduction_pct": 25.191849746557416,
+      "Ca_conc_reduction_pct": 29.654843378057027,
+      "Mg_conc_reduction_pct": 28.493825749833256,
+      "current_density_ratio_m2": 0.22000000000000003
+    },
+    {
+      "row": 6,
+      "flow_Lmin": 1.5,
+      "power_W": 11.052,
+      "feed_basis_kWh_m3": 0.12279999999999999,
+      "Na_conc_reduction_pct": 10.71712110902794,
+      "Ca_conc_reduction_pct": 16.529320986989482,
+      "Mg_conc_reduction_pct": 14.419754431881726,
+      "current_density_ratio_m2": 0.2199999999951111
+    },
+    {
+      "row": 7,
+      "flow_Lmin": 1,
+      "power_W": 1.6935,
+      "feed_basis_kWh_m3": 0.028225,
+      "Na_conc_reduction_pct": -2.7381229514598315,
+      "Ca_conc_reduction_pct": -3.510437626830476,
+      "Mg_conc_reduction_pct": -6.959003212360937,
+      "current_density_ratio_m2": 0.21999999997359998
+    },
+    {
+      "row": 8,
+      "flow_Lmin": 1,
+      "power_W": 5.236,
+      "feed_basis_kWh_m3": 0.08726666666666666,
+      "Na_conc_reduction_pct": 4.052025629556111,
+      "Ca_conc_reduction_pct": 8.771930030163123,
+      "Mg_conc_reduction_pct": 8.14393577587843,
+      "current_density_ratio_m2": 0.22000000000000003
+    },
+    {
+      "row": 9,
+      "flow_Lmin": 1,
+      "power_W": 11.016,
+      "feed_basis_kWh_m3": 0.18359999999999999,
+      "Na_conc_reduction_pct": -16.936884536952036,
+      "Ca_conc_reduction_pct": -7.829306197901387,
+      "Mg_conc_reduction_pct": -9.424373388439289,
+      "current_density_ratio_m2": 0.2199999999951111
+    },
+    {
+      "row": 10,
+      "flow_Lmin": 1,
+      "power_W": 30.062999999999995,
+      "feed_basis_kWh_m3": 0.50105,
+      "Na_conc_reduction_pct": 4.8750616709571375,
+      "Ca_conc_reduction_pct": 13.570858406731778,
+      "Mg_conc_reduction_pct": 7.556675340551622,
+      "current_density_ratio_m2": 0.22
+    }
+  ],
+  "rangePower": [
+    1.655,
+    30.062999999999995
+  ],
+  "rangeFeed": [
+    0.01838888888888889,
+    0.50105
+  ],
+  "allIonEnrichment": [
+    1,
+    7,
+    9
+  ],
+  "sameFeedComparison": [
+    {
+      "row": 5,
+      "flow_Lmin": 1.5,
+      "power_W": 5.4670000000000005,
+      "feed_basis_kWh_m3": 0.060744444444444455,
+      "Na_conc_reduction_pct": 25.191849746557416,
+      "Ca_conc_reduction_pct": 29.654843378057027,
+      "Mg_conc_reduction_pct": 28.493825749833256,
+      "current_density_ratio_m2": 0.22000000000000003
+    },
+    {
+      "row": 6,
+      "flow_Lmin": 1.5,
+      "power_W": 11.052,
+      "feed_basis_kWh_m3": 0.12279999999999999,
+      "Na_conc_reduction_pct": 10.71712110902794,
+      "Ca_conc_reduction_pct": 16.529320986989482,
+      "Mg_conc_reduction_pct": 14.419754431881726,
+      "current_density_ratio_m2": 0.2199999999951111
+    }
+  ],
+  "powerIncreasePct": 102.15840497530637
+}

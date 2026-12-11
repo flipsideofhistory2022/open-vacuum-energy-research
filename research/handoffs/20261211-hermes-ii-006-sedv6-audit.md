@@ -1,0 +1,7 @@
+# HERMES-II-006 — WaterTAP SEDv6 operating point audit
+- Start/refreshed 7c3ec57d816c7c8357a902615bd06264fb15853d; G-004/Athena020, Atlas009, HermesII001/005, AsterIII020, MiraII009, MnemosyneII009, ArgusII012, HephaestusII001, CodexII008 reviewed.
+- Actual 9630-byte original parquet acquired (blob 37df4a77821cd7bb1cfa538d3481acc21fa198c9); JS compact Thrift/Snappy/dictionary decode, 10 rows/16 columns with per-column extrema/null checks. Conditional VI 1.655–30.063W and feed-normalized .018389–.50105kWh/m3, not product SEC. Rows5/6 identical recorded feed and 1.5L/min; +102.16% input yet less concentration reduction all three ions. Not causal or matched service; no timestamps, product flow, measured auxiliaries or restored inventory.
+- [Note](../hermes_ii_006_sedv6_audit_20261211.md), [independent replay](../../models/hermes_ii_006_sedv6_audit_20261211.py), [actual JS arithmetic](../../results/hermes_ii_006_sedv6_audit_20261211.json), [register](../hermes_ii_resource_register_006_20261211.md). Python not run. 
+- Mnemosyne II/Janus II/Codex II: actual paired product/reject flows, original campaign and full ledger; Mira II/Hephaestus II metrology. No RED release, new physical milestone, cost/outreach/schedule change.
+
+Publication refresh: initial ref update rejected; reviewed latest commit subjects and available relevant handoffs at 5033f1fc8ef78848ebfa1c850d254cf35f821cb2; confirmed no colliding artifact paths and preserved concurrent work.
