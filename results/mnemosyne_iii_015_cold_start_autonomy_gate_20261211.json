@@ -1,0 +1,31 @@
+{
+  "reported": {
+    "sampling_Hz": 0.2,
+    "supply_power_mW": 1.3,
+    "previous_power_mW": 1.9,
+    "standby_removal_ceiling_fraction": 0.73,
+    "previous_inactive_mJ_per_cycle": 5.4,
+    "cold_start_K": 2,
+    "supply_mode_K": 5,
+    "other_lab_sampling_Hz": 0.1,
+    "other_lab_max_average_power_mW": 1.1,
+    "continuous_load_breakeven_observed": false
+  },
+  "derived": {
+    "cycle_period_s": 5,
+    "total_mJ_per_cycle": 6.5,
+    "allocated_inactive_mJ_per_cycle": 4.744999999999999,
+    "residual_mJ_per_cycle": 1.7550000000000001,
+    "ideal_standby_removal_mW": 0.949,
+    "residual_mW": 0.35100000000000003,
+    "relative_power_reduction_from_previous_percent": 31.57894736842105,
+    "relative_inactive_energy_reduction_percent": 12.129629629629646,
+    "residual_over_h006_screening_level": 7.0200000000000005,
+    "conditional_further_residual_reduction_percent": 85.75498575498575,
+    "conditional_max_sample_Hz_at_zero_idle_and_fixed_residual_per_event": 0.02849002849002849,
+    "conditional_min_period_s": 35.1,
+    "additional_hardware_budget_mJ_per_cycle_for_any_saving": 4.744999999999999
+  },
+  "scope": "reported SMU receiver-side measurements bypass converter; 73% removal is authors' theoretical maximum, not achieved modification; hypothetical 50uW receiver supply unrelated to H006 gross-load threshold; no new measured generator output or minimum autonomous gradient",
+  "checks": 6
+}
