@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "source": {
+    "H": 315,
+    "C": 285,
+    "nominal": 801,
+    "P": 0.00046,
+    "K": 26.7,
+    "flowPerSideLmin": 0.4
+  },
+  "equalFiniteStreams": {
+    "Tf": 299.6247653315727,
+    "wrev": 20.03753129401868,
+    "reportedFraction": 0.000022956919854558763,
+    "entropyMix": 0.06683357682376327
+  },
+  "infiniteCold": 39.41492211064071,
+  "carnotThroughput": 76.28571428571428,
+  "comparator": {
+    "stop": 307.5,
+    "lower": 1.6759740619305108,
+    "convergence": [
+      {
+        "n": 100,
+        "hotOut": 307.5,
+        "coldOut": 292.4035799194059,
+        "heat": 200.25,
+        "work": 2.5744161518622426,
+        "entropy": 0.041337986089634335,
+        "residual": 2.3936408410918375e-13,
+        "ratioToReported": 5596.55685187444
+      },
+      {
+        "n": 1000,
+        "hotOut": 307.5,
+        "coldOut": 292.4038644826039,
+        "heat": 200.25,
+        "work": 2.566818314475851,
+        "entropy": 0.04136397015485013,
+        "residual": -5.608846720406291e-13,
+        "ratioToReported": 5580.039814077937
+      },
+      {
+        "n": 10000,
+        "hotOut": 307.5,
+        "coldOut": 292.4038929401582,
+        "heat": 200.25,
+        "work": 2.5660584977764027,
+        "entropy": 0.04136656867270332,
+        "residual": 1.021405182655144e-14,
+        "ratioToReported": 5578.388038644353
+      },
+      {
+        "n": 100000,
+        "hotOut": 307.5,
+        "coldOut": 292.40389578592595,
+        "heat": 200.25,
+        "work": 2.5659825157768585,
+        "entropy": 0.04136682852560097,
+        "residual": 1.7008616737257398e-13,
+        "ratioToReported": 5578.222860384475
+      }
+    ]
+  },
+  "halfDutyIllustration": {
+    "wrev": 10.01876564700934,
+    "comparatorLower": 0.8379870309652554
+  },
+  "qualification": "nominal inferred capacity rate, conditional simultaneous equal streams, unconstrained outlets, ideal continuous cascade; not physical output or validated time-average",
+  "startingCommit": "6ecc9ccf4b378381dd29258e56bbba84985b9f6a",
+  "runtime": "ECMAScript isolate; Node CLI not run",
+  "publicationParent": "6ecc9ccf4b378381dd29258e56bbba84985b9f6a"
+}
