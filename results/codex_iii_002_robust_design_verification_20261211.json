@@ -1,0 +1,186 @@
+{
+  "start": "37c5ae10e6fdeb78897700071e27750ad2714809",
+  "refresh": "37c5ae10e6fdeb78897700071e27750ad2714809",
+  "original_result_blob": "ffd1787e867cef44e02a01fe1487b28ad720a878",
+  "execution": "actual ECMAScript isolate, independent exact rational implementation; Node wrapper not run",
+  "status": "PASS_SCOPED",
+  "exact_ledger_points": 200,
+  "candidate_count": 102,
+  "archive_field_checks": 77,
+  "max_archive_absolute_error_W": 1.1102230246251565e-16,
+  "fixed": {
+    "id": "fixed",
+    "R": 2,
+    "worst_W": 0.125,
+    "worst_exact": "1/8",
+    "paired_lower_W": 0,
+    "paired_exact": "0/1",
+    "feasible": true,
+    "rows": [
+      {
+        "state": "A",
+        "R": 2,
+        "gross": 0.125,
+        "source": 0.75,
+        "coil": 0.0625,
+        "mechanical": 0.5625,
+        "net": 0.125,
+        "exergy_input": 0.75,
+        "heat_input": null
+      },
+      {
+        "state": "B",
+        "R": 2,
+        "gross": 0.125,
+        "source": 0.25,
+        "coil": 0.0625,
+        "mechanical": 0.0625,
+        "net": 0.125,
+        "exergy_input": 0.25,
+        "heat_input": null
+      }
+    ]
+  },
+  "adaptive": [
+    {
+      "id": "adaptive_low",
+      "R": null,
+      "worst_W": 0.12,
+      "worst_exact": "3/25",
+      "paired_lower_W": -0.005,
+      "paired_exact": "-1/200",
+      "feasible": true,
+      "rows": [
+        {
+          "state": "A",
+          "R": 2,
+          "gross": 0.125,
+          "source": 0.75,
+          "coil": 0.0625,
+          "mechanical": 0.5625,
+          "net": 0.12,
+          "exergy_input": 0.755,
+          "heat_input": null
+        },
+        {
+          "state": "B",
+          "R": 10,
+          "gross": 0.225,
+          "source": 0.55,
+          "coil": 0.0225,
+          "mechanical": 0.3025,
+          "net": 0.22,
+          "exergy_input": 0.555,
+          "heat_input": null
+        }
+      ]
+    },
+    {
+      "id": "adaptive_high",
+      "R": null,
+      "worst_W": 0.075,
+      "worst_exact": "3/40",
+      "paired_lower_W": -0.05,
+      "paired_exact": "-1/20",
+      "feasible": false,
+      "rows": [
+        {
+          "state": "A",
+          "R": 2,
+          "gross": 0.125,
+          "source": 0.75,
+          "coil": 0.0625,
+          "mechanical": 0.5625,
+          "net": 0.075,
+          "exergy_input": 0.8,
+          "heat_input": null
+        },
+        {
+          "state": "B",
+          "R": 10,
+          "gross": 0.225,
+          "source": 0.55,
+          "coil": 0.0225,
+          "mechanical": 0.3025,
+          "net": 0.175,
+          "exergy_input": 0.6,
+          "heat_input": null
+        }
+      ]
+    }
+  ],
+  "feasible_counts": {
+    "fixed": 9,
+    "adaptive": 1
+  },
+  "pareto": [
+    {
+      "id": "fixed",
+      "R": 2,
+      "worst_W": 0.125,
+      "worst_exact": "1/8",
+      "paired_lower_W": 0,
+      "paired_exact": "0/1",
+      "feasible": true,
+      "rows": [
+        {
+          "state": "A",
+          "R": 2,
+          "gross": 0.125,
+          "source": 0.75,
+          "coil": 0.0625,
+          "mechanical": 0.5625,
+          "net": 0.125,
+          "exergy_input": 0.75,
+          "heat_input": null
+        },
+        {
+          "state": "B",
+          "R": 2,
+          "gross": 0.125,
+          "source": 0.25,
+          "coil": 0.0625,
+          "mechanical": 0.0625,
+          "net": 0.125,
+          "exergy_input": 0.25,
+          "heat_input": null
+        }
+      ]
+    }
+  ],
+  "controls": {
+    "single_optimum_R": 2,
+    "single_optimum_W": 0.125,
+    "impossible_target_W": 0.26,
+    "impossible_detected": true,
+    "paired_regression": {
+      "baseline": [
+        0.1,
+        0.2
+      ],
+      "candidate": [
+        0.15,
+        0.19
+      ],
+      "difference_of_minima": 0.05,
+      "paired_lower": -0.01
+    }
+  },
+  "state_B": {
+    "extra_mechanical_input_W": 0.3,
+    "extra_gross_output_W": 0.1,
+    "fixed_gross_efficiency": 0.5,
+    "adaptive_gross_efficiency": 0.4090909090909091,
+    "adaptive_low_internal_aux_efficiency": 0.4,
+    "adaptive_low_external_aux_efficiency": 0.40540540540540543
+  },
+  "analytic": {
+    "R_A_ohm": 2,
+    "R_B_ohm": 10,
+    "P_A_W": 0.125,
+    "P_B_W": 0.225,
+    "continuous_fixed_maximin_W": 0.125,
+    "zero_overhead_adaptive_maximin_W": 0.125,
+    "mechanical_available_power_ceiling_W": 0.25
+  }
+}
