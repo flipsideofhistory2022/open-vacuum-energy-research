@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "seed": 20261211,
+  "random_trace_cases": 1000,
+  "thermal_cases": 100,
+  "rows": [
+    {
+      "k": 1,
+      "fixed_floor": 1,
+      "max_relative_gain": 0,
+      "max_avoidable_loss_uW_at_50uW_ideal": 0,
+      "max_gain_uW_at_50uW_fixed": 0
+    },
+    {
+      "k": 1.1,
+      "fixed_floor": 0.9994324629272994,
+      "max_relative_gain": 0.0005678593539359955,
+      "max_avoidable_loss_uW_at_50uW_ideal": 0.028376853635031507,
+      "max_gain_uW_at_50uW_fixed": 0.028392967696799776
+    },
+    {
+      "k": 1.25,
+      "fixed_floor": 0.9968943799848582,
+      "max_relative_gain": 0.0031152949374526617,
+      "max_avoidable_loss_uW_at_50uW_ideal": 0.1552810007570904,
+      "max_gain_uW_at_50uW_fixed": 0.1557647468726331
+    },
+    {
+      "k": 1.5,
+      "fixed_floor": 0.989794855663562,
+      "max_relative_gain": 0.010310363079828688,
+      "max_avoidable_loss_uW_at_50uW_ideal": 0.5102572168219022,
+      "max_gain_uW_at_50uW_fixed": 0.5155181539914344
+    },
+    {
+      "k": 2,
+      "fixed_floor": 0.9705627484771407,
+      "max_relative_gain": 0.030330085889910485,
+      "max_avoidable_loss_uW_at_50uW_ideal": 1.4718625761429627,
+      "max_gain_uW_at_50uW_fixed": 1.5165042944955243
+    },
+    {
+      "k": 3,
+      "fixed_floor": 0.9282032302755091,
+      "max_relative_gain": 0.07735026918962595,
+      "max_avoidable_loss_uW_at_50uW_ideal": 3.5898384862245445,
+      "max_gain_uW_at_50uW_fixed": 3.8675134594812977
+    },
+    {
+      "k": 4,
+      "fixed_floor": 0.8888888888888888,
+      "max_relative_gain": 0.125,
+      "max_avoidable_loss_uW_at_50uW_ideal": 5.555555555555558,
+      "max_gain_uW_at_50uW_fixed": 6.25
+    },
+    {
+      "k": 10,
+      "fixed_floor": 0.7301261363877615,
+      "max_relative_gain": 0.3696263565463045,
+      "max_avoidable_loss_uW_at_50uW_ideal": 13.493693180611926,
+      "max_gain_uW_at_50uW_fixed": 18.481317827315223
+    }
+  ],
+  "necessary_span_for_10_percent_gain": 3.471979899370592,
+  "maxIdentity": 1.1102230246251565e-16,
+  "minimumSlack": 2.72904168818755e-7,
+  "maxThermalResidual": 3.885780586188048e-16,
+  "maxEntropyViolation": 0
+}
