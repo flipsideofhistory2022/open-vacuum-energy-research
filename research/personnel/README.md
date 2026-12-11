@@ -18,7 +18,7 @@ Maintained by Athena II. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd76
 | Hermes III | External Scientific Resources and Collaboration | HERMES-III-006 | HERMES-032, HERMES-II-008 | [Open](hermes.md) |
 | Vulcan II | Materials Science and Physical Implementation | VULCAN-II-001 | VULCAN-041 | [Open](vulcan.md) |
 | Maxwell II | Director of Computational Physics and Numerical Experimentation | MAXWELL-II-003 | MAXWELL-014 | [Open](maxwell.md) |
-| Talos | Computational Research Implementation and Follow-through Specialist | TALOS-018 | — | [Open](talos.md) |
+| Talos → II (prepared) | Computational Research Implementation and Follow-through Specialist | TALOS-018 | — | [Open](talos.md) |
 | Prometheus (bounded trial) | Director of Energy Discovery and High-Gain Mechanisms (bounded trial) | PROMETHEUS-004 | — | [Open](prometheus.md) |
 | Lyra | Adversarial Theoretical Research (historical / transition pending) | LYRA-003 | — | [Open](lyra.md) |
 
