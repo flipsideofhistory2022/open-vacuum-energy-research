@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "cases": 4000,
+  "failures": 0,
+  "newlyExcluded": 720,
+  "examples": [
+    {
+      "description": "unknown gross, known loss consumes budget",
+      "status": "INFEASIBLE"
+    },
+    {
+      "description": "unknown loss, insufficient mechanical input",
+      "status": "INFEASIBLE"
+    },
+    {
+      "description": "missing gross but compatible completion",
+      "status": "HOLD"
+    }
+  ]
+}
