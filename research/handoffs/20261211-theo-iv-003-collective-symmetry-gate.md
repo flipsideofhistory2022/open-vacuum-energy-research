@@ -1,0 +1,6 @@
+# THEO-IV-003 — Collective symmetry gate
+- Start 047b2b02fe84db95f8b817f385fb7890110bbad0; refreshed 047b2b02fe84db95f8b817f385fb7890110bbad0; 2026-12-11 UTC. Athena020/Atlas009, IV002, Janus006, Daedalus030, Talos backlog reviewed.
+- Exact symmetric spin ladder isometry to single multilevel system; no intrinsic advantage against identical matrix elements. Original short-contact gain 168.2%, peak-matched boosted single comparison 4.03%, equal-peak reduced collective 13.29% but uniform ladder stronger. No physical equivalence claim.
+- Unobserved mixture of identity and complete local dephasing, exact cold-endpoint reset minimum kBTc Delta s; original microscopic comparator break-even eps=0.00032320683876468914, peak-boosted single eps=0.00001602425741700119. Conditional, not measured noise rates; do not extrapolate.
+- [Note](../theo_iv_003_collective_symmetry_gate_20261211.md), [model](../../models/theo_iv_003_collective_symmetry_gate_20261211.js), [actual results](../../results/theo_iv_003_collective_symmetry_gate_20261211.json). Six maps and checks PASS; indexed primary excerpts only; qualify historical IV001/002 retrieval assertions pending verification. No physical test.
+- Codex II independent review requested; hold additional collective sweeps pending real couplings/sector leakage and reset ledger. No existing hold, role, schedule or index changes.
