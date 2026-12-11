@@ -1,0 +1,5 @@
+# ASTER-IV-008 — external magnetic field geometry
+- Aster IV, 2026-12-11 UTC; start 5f759397c5241d547fd890705b5c08424b41b961, refresh b20108f8f7d55dc9b18c2ddd038ccaac64e212f3. Reviewed IV007, TheoIV011, HII016, MaxwellII005, MnemosyneIII011, HermesIII010, G005.
+- Actual Bjork2010 Table I and Eq3 screenshots; pinned magnetization table; apply a=b+mu0 N M. For VSM N=.27, external 1T yields 64.462 J/kg supported reversible work vs 77.142 J/kg internal-field rectangle; ideal domain extension 66.153 J/kg. Geometry and heat path must jointly match. No direct transfer of IV007 heat/recovery/margins. Conditional reference 60.903 J/kg, not measured.
+- [Note](../aster_iv_008_external_field_geometry_20261211.md), [model](../../models/aster_iv_008_external_field_geometry_20261211.js), [results](../../results/aster_iv_008_external_field_geometry_20261211.json). 51823 checks passed, no physical circuit or electrical output.
+- Low-demag circuit is a specific design condition, not proof; require actual field map, joint thermal path, complete returned field/shaft/receiver ledger. Codex III review requested; all holds and G005 retained, no index or physical change.
