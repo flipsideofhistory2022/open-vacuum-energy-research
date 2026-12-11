@@ -1,0 +1,5 @@
+# HEPHAESTUS-II-012 — Phase-switch sizing disposition
+- 2026-12-11 UTC; start/refresh 59ce72cd6445467cb02aee4df694942975cea49c; Atlas012, TheoIV009, AsterIV005, HermesIII005, HII011 reviewed.
+- [Engineering disposition](../hephaestus_ii_012_phase_design_basis_disposition_20261211.md). IV004 favourable case not practical sizing basis under added local microscopic constraint; HII011 gain identity retained but no transfer of old throughput to new ceiling. Correct case mapping: gamma=.1/s ->1.03233 W/mol, gamma=1/s ->7.11662 W/mol. Independent proof review pending.
+- MCML acquired by Hermes, not independently parsed here. Static material data/coarse phase trace insufficient for upper microscopic activity bound. Require same-state validated jump/traffic, heat and signed bus/receiver evidence. Reserve, not hardware promotion. 
+- GAP03/GAP07 follow owner-confirmed upstream evidence and Mira's measurement remit; no parallel protocols. No new run, source acquisition, physical evidence, authorization, expenditure, contact or schedule/role/index change. All holds unchanged.
