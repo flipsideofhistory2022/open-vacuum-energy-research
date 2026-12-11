@@ -1,0 +1,337 @@
+{
+  "snapshot": "06ab424ebbf228a4baa22f261efedb96a660379d",
+  "status_definitions": {
+    "P": "evidence acquisition priority, not physical release",
+    "R": "conditional reserve; reopen on named evidence",
+    "I": "inactive for specified model and current evidence"
+  },
+  "counts": {
+    "P": 2,
+    "R": 14,
+    "I": 23
+  },
+  "rows": [
+    {
+      "id": "D-F01",
+      "family": "Hygro-pyroelectric snap",
+      "iterations": "001–002",
+      "status": "I",
+      "gate": "Measured net mechanical/thermal cycle and leakage/reset vs sensor control"
+    },
+    {
+      "id": "D-F02",
+      "family": "Mixed-pressure thermo-osmotic bus",
+      "iterations": "003",
+      "status": "I",
+      "gate": "Constrained inventory/heat and site comparator"
+    },
+    {
+      "id": "D-F03",
+      "family": "Ferroic cascade/charge packet",
+      "iterations": "004,026",
+      "status": "R",
+      "gate": "Actual nonlinear Q-V-T, matched existing recovery; retire linear sizing proxy"
+    },
+    {
+      "id": "D-F04",
+      "family": "Brownian gyrator/RC rotor",
+      "iterations": "005–006",
+      "status": "I",
+      "gate": "Actual bath isolation and load"
+    },
+    {
+      "id": "D-F05",
+      "family": "Humidity array bypass",
+      "iterations": "007–008",
+      "status": "R",
+      "gate": "Joint mixed-RH loaded IV, replenishment and net converter service; existing Guo access gate"
+    },
+    {
+      "id": "D-F06",
+      "family": "Bulk spin Seebeck",
+      "iterations": "009",
+      "status": "I",
+      "gate": "Improved measured coefficients and contacts"
+    },
+    {
+      "id": "D-F07",
+      "family": "Rain plug flow",
+      "iterations": "010",
+      "status": "I",
+      "gate": "Natural-feed service beating ordinary hydro"
+    },
+    {
+      "id": "D-F08",
+      "family": "Residual CO2 mixing",
+      "iterations": "011",
+      "status": "I",
+      "gate": "Site/capture-preserving exergy and fan power"
+    },
+    {
+      "id": "D-F09",
+      "family": "Optical quantum battery",
+      "iterations": "012–013",
+      "status": "R",
+      "gate": "Absolute input/load, delayed extraction vs direct PV and reset; no passive-source claim"
+    },
+    {
+      "id": "D-F10",
+      "family": "SMA cooling",
+      "iterations": "014",
+      "status": "I",
+      "gate": "Actual net site work and fatigue"
+    },
+    {
+      "id": "D-F11",
+      "family": "Cooperative hydration/redox",
+      "iterations": "015–018",
+      "status": "P",
+      "gate": "Same-material controlled vapor redox potential, reversible water/electron and counterion inventory"
+    },
+    {
+      "id": "D-F12",
+      "family": "Molecular spin-transition",
+      "iterations": "019–020",
+      "status": "R",
+      "gate": "Joint charge-resolved rates and reverse channels"
+    },
+    {
+      "id": "D-F13",
+      "family": "Dual donor/acceptor pooling",
+      "iterations": "021–022",
+      "status": "R",
+      "gate": "Measured target meV forward/reverse transfer, losses and matched extra storage; prior P now R"
+    },
+    {
+      "id": "D-F14",
+      "family": "Fractionated ice",
+      "iterations": "023",
+      "status": "I",
+      "gate": "Actual gravity-fed process and heat/load"
+    },
+    {
+      "id": "D-F15",
+      "family": "Magnetic thermal bridge",
+      "iterations": "024",
+      "status": "I",
+      "gate": "Measured magnetic/auxiliary work and matched converter"
+    },
+    {
+      "id": "D-F16",
+      "family": "Dark-resonance impedance",
+      "iterations": "025",
+      "status": "R",
+      "gate": "Measured narrow source, direct matched port, Codex022 retuned comparator"
+    },
+    {
+      "id": "D-F17",
+      "family": "Liquid demixing/quench",
+      "iterations": "027",
+      "status": "I",
+      "gate": "Joint fluid and recuperation/auxiliary ledger"
+    },
+    {
+      "id": "D-F18",
+      "family": "Thermostrain electrochemical",
+      "iterations": "028",
+      "status": "I",
+      "gate": "Measured actuator/net service superiority"
+    },
+    {
+      "id": "D-F19",
+      "family": "Bright/dark split extraction",
+      "iterations": "029",
+      "status": "R",
+      "gate": "Joint optical/relaxation/contact rates, same resources"
+    },
+    {
+      "id": "D-F20",
+      "family": "Symmetry-selective cold contact",
+      "iterations": "030",
+      "status": "I",
+      "gate": "Physical work-port calibration"
+    },
+    {
+      "id": "D-F21",
+      "family": "Salt crystal pressure",
+      "iterations": "032",
+      "status": "I",
+      "gate": "Measured loaded restored cycle and matched comparator"
+    },
+    {
+      "id": "D-F22",
+      "family": "Bidirectional crystal",
+      "iterations": "033",
+      "status": "I",
+      "gate": "Joint hysteresis, switching and return work; Prometheus ownership overlap only by coordination"
+    },
+    {
+      "id": "D-F23",
+      "family": "Phase contact potential",
+      "iterations": "034",
+      "status": "I",
+      "gate": "Same-device loaded voltage and thermal restoration; disparate film shifts not matched"
+    },
+    {
+      "id": "D-F24",
+      "family": "Dissolution bellows",
+      "iterations": "II001",
+      "status": "I",
+      "gate": "Actual complex compliance and pressure work; prior source qualification"
+    },
+    {
+      "id": "D-F25",
+      "family": "Surface area exchange",
+      "iterations": "II002",
+      "status": "I",
+      "gate": "Measured full surface/thermal loop and regeneration"
+    },
+    {
+      "id": "D-F26",
+      "family": "Oxygen carrier film",
+      "iterations": "II003",
+      "status": "R",
+      "gate": "Same-state binding, reversible diffusion, gas exchange, load and regeneration"
+    },
+    {
+      "id": "D-F27",
+      "family": "Molecular motor bus",
+      "iterations": "II004",
+      "status": "I",
+      "gate": "Net overhead reduction vs independently geared/electrochemical reference"
+    },
+    {
+      "id": "D-F28",
+      "family": "Singlet fission sidecar",
+      "iterations": "II005",
+      "status": "P",
+      "gate": "Same-state signed spectral/loaded/dark IV and optimized tandem; prior R now P"
+    },
+    {
+      "id": "D-F29",
+      "family": "Escape-selective luminescence",
+      "iterations": "II006",
+      "status": "R",
+      "gate": "Measured reciprocal escape substitution vs self-recycling and independent load"
+    },
+    {
+      "id": "D-F30",
+      "family": "Hot carrier segments",
+      "iterations": "II007,II007A",
+      "status": "R",
+      "gate": "Joint carrier-resolved signed IV, matched spectral comparator, corrected no-bracket result"
+    },
+    {
+      "id": "D-F31",
+      "family": "Phononic energy conversion",
+      "iterations": "II008–010",
+      "status": "R",
+      "gate": "Joint S/sigma/kappa or mode-resolved rates/heat and actual load; distinct variants not separate families"
+    },
+    {
+      "id": "D-F32",
+      "family": "Electronic counterflow",
+      "iterations": "II011",
+      "status": "I",
+      "gate": "Same-state measured S,R,K and load; pure friction cannot improve"
+    },
+    {
+      "id": "D-F33",
+      "family": "Electronic entropy shuttle",
+      "iterations": "II012",
+      "status": "I",
+      "gate": "Measured mu, heat, charge restoration and actual stage costs per JanusII018"
+    },
+    {
+      "id": "D-F34",
+      "family": "Plasmonic sidecar",
+      "iterations": "II013",
+      "status": "I",
+      "gate": "Same-aperture measured IV/heat vs low-gap and nonplasmonic controls"
+    },
+    {
+      "id": "D-F35",
+      "family": "Exciton stripe collection",
+      "iterations": "II014",
+      "status": "I",
+      "gate": "Measured collection and IV superiority vs optimized planar/BHJ control"
+    },
+    {
+      "id": "D-F36",
+      "family": "Pressure-staged electrochemical hydrogen letdown",
+      "iterations": "II018",
+      "status": "R",
+      "gate": "Actual joint pressure-dependent membrane ASR/crossover and matched downstream flow/purity/temperature, optimized mechanical or hybrid baseline; no extra pressure manufactured for recovery",
+      "source": "research/daedalus_ii_018_hydrogen_stage_20261211.md"
+    },
+    {
+      "id": "D-F37",
+      "family": "Passive recuperative thermocell",
+      "iterations": "II019, II019A",
+      "status": "R",
+      "gate": "Same-state electrical transport, joint hydraulic resistance and recuperator UA, heat/return ledger, comparison at matched heat and useful service including conventional pumped/passive thermocell",
+      "source": "research/daedalus_ii_019a_thermocell_heat_cap_20261211.md"
+    },
+    {
+      "id": "D-F38",
+      "family": "Domain-wall source/conduction separation",
+      "iterations": "II020",
+      "status": "I",
+      "gate": "Reopen conductivity-only disposition only on same-state independent source and conductivity tensor, optical input, contact/load and optimized PV comparison",
+      "source": "research/daedalus_ii_020_domain_wall_gate_20261211.md"
+    },
+    {
+      "id": "D-F39",
+      "family": "Shared-copper differential/common-mode kinetic transducer",
+      "iterations": "III002",
+      "status": "R",
+      "reservoir": "Replenished external mechanical vibration; no magnet or vacuum fuel",
+      "equations": "P_mode=A(1±rho) gamma*x*f/(1+gamma*x*f); robust optimum f_minus=gamma_plus/(gamma_minus+gamma_plus)",
+      "evidence": "Single-coil ReVibe model-D characterization DOI 10.3390/app12031166; indexed anti-phase and tandem-cylinder prior art; no actual candidate geometry or joint vibration data",
+      "computed": "Fixed total copper and force budget: conditional 86.089mW worst vs 76.156mW optimized separate at gamma_minus=2,gamma_plus=1; strongest same-coupling fixed modal comparator equivalent",
+      "comparator": "Independently optimized equal total copper separate generators; optimized stationary dual-modal flux topology and practical single/shared generator at matched installed mass/volume, force and service",
+      "limitations": "Measured joint signed force/velocity, geometry-dependent g^2/R, moving mass and damping, reactive tuning, strain/fatigue, copper thermal constraints, converter and source service; scale unestablished",
+      "verification": "Executed analytic vs finite grid and reciprocal energy ledger; independent review pending",
+      "gate": "Reopen only on actual matched two-port electromechanical impedance/coupling matrix and copper/total-material budget, paired loaded mechanical input and net DC service; reject if best fixed equivalent or upper paired margin <=0; no physical promotion",
+      "source": "research/daedalus_iii_002_modal_copper_20261211.md"
+    }
+  ],
+  "ranked": [
+    {
+      "id": "D-F28",
+      "rank": 1,
+      "decision": "promote R to P",
+      "evidence": "fresh MIT final version catalog abstract DOI10.1016/j.joule.2025.101965, 138% +/-6% peak absorbed-photon charge yield; no raw or loaded system data",
+      "gate": "joint same-state spectral/dark/loaded IV and realistic optics/auxiliary/lifetime vs optimized split ordinary, common fission and tandem"
+    },
+    {
+      "id": "D-F11",
+      "rank": 2,
+      "decision": "retain P",
+      "evidence": "indexed EQCM in aqueous and acetonitrile, not vapor differential coupling",
+      "gate": "controlled vapor redox potential and same-material reversible uptake/ion closure"
+    },
+    {
+      "id": "D-F13",
+      "rank": 3,
+      "decision": "demote P to R",
+      "evidence": "indexed optical pooling precedent not 10meV thermal calibration",
+      "gate": "target-regime measured reversible rates and equal-resource loaded comparator"
+    }
+  ],
+  "arithmetic": {
+    "total": 39,
+    "P": 2,
+    "R": 14,
+    "I": 23
+  },
+  "previous_register": "research/daedalus_iii_portfolio_register_002_20261211.json",
+  "current_iteration": "DAEDALUS-III-003",
+  "iteration_note": "D-F39 and all inherited classifications unchanged. Passive local H2 gas bridge evaluated as a variant within Prometheus PO-006 residual waste neutralization HOLD, not a new invention family or programme promotion. Prior art H2 neutralization cells and gas transport already documented; no evidence of superiority over optimized shared gas manifold.",
+  "cross_portfolio_variant": {
+    "owner": "Prometheus PO-006",
+    "disposition": "evidence-only HOLD",
+    "source": "research/daedalus_iii_003_passive_hydrogen_bridge_20261211.md",
+    "stop": "No verified residual waste site, mean voltage/charge-efficiency pair, leak rate, complete aux or optimized comparator advantage. Do not repeat synthetic sweep."
+  }
+}
