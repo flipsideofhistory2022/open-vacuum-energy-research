@@ -1,0 +1,21 @@
+{
+  "checks": 5,
+  "illustrative_uV": {
+    "trueContrast": 2.2,
+    "first": 2.2769999999999975,
+    "swapped": 2.123000000000001,
+    "crossed": 2.1999999999999993,
+    "interactionBias": 0.4,
+    "driftingCrossed": 2.169999999999998
+  },
+  "conditional_scale": {
+    "single_path_nV": 50,
+    "relative_to_2uV_percent": 5,
+    "two_path_worst_case_nV": 100
+  },
+  "scope": "illustrative algebra only; 50 nV from distinct NIST configuration is NOT a bound for OVER"
+}
+
+Actual host C++ recheck of MIRA-II-009 expression, executed 2026-12-11 in this iteration:
+g++ (Debian 14.2.0-19) 14.2.0
+max_nominal_error_mV=3.22265625 code=1023 negative_codes=0 max_change_naive_fix_mV=245 max_float_double_difference_mV=0
