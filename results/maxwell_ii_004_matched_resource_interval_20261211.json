@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "interval": {
+    "c_ohm": [
+      1,
+      9
+    ],
+    "b_Ns_m": 1,
+    "k": 3,
+    "source_W": 1,
+    "provenance": "synthetic correlated family g^2=3bc"
+  },
+  "grid_states": 8001,
+  "fixed_R_ohm": 6,
+  "certified_fixed_worst_W": 0.2571428571428571,
+  "adaptive_gross_W": 0.3333333333333333,
+  "break_even_worst_service_aux_W": 0.0761904761904762,
+  "adaptive": [
+    {
+      "aux_W": 0.04,
+      "worst_net_W": 0.29333333333333333,
+      "worst_service_increment_W": 0.036190476190476197,
+      "paired_lower_W": -0.04,
+      "internal_efficiency": 0.29333333333333333,
+      "external_efficiency": 0.3205128205128205
+    },
+    {
+      "aux_W": 0.08,
+      "worst_net_W": 0.2533333333333333,
+      "worst_service_increment_W": -0.0038095238095238043,
+      "paired_lower_W": -0.08,
+      "internal_efficiency": 0.2533333333333333,
+      "external_efficiency": 0.30864197530864196
+    }
+  ],
+  "grid": {
+    "minFixed": 0.25714285714285706,
+    "maxFixed": 0.33333333333333337,
+    "minAdaptive": 0.3333333333333331,
+    "minPaired": -0.03999999999999998,
+    "maxAnalyticError": 3.3306690738754696e-16,
+    "residual": 6.106226635438361e-16
+  },
+  "controls": {
+    "unequal_baseline": {
+      "difference_of_minima": 0.04999999999999999,
+      "paired_lower": -0.010000000000000009
+    },
+    "impossible_target_W": 0.34,
+    "impossible": true,
+    "zero_coupling_formula": 0
+  }
+}
