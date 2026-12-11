@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "comparison": "exact parsed JSON scientific fields; top-level elapsed_s excluded, runtime versions reported and required unchanged",
+  "experiments": [
+    {
+      "id": "MAXWELL-001",
+      "path": "OVER-LAB/results/MAXWELL-001-actions.json",
+      "git_blob": "1b43b1683b0da9a013d7a31d8ce6e2489c388c6e"
+    },
+    {
+      "id": "MAXWELL-002",
+      "path": "OVER-LAB/results/MAXWELL-002-actions.json",
+      "git_blob": "6f5af6a92381a4a41bb085fb2ca271a6378b6b38"
+    },
+    {
+      "id": "MAXWELL-003",
+      "path": "OVER-LAB/results/MAXWELL-003-actions.json",
+      "git_blob": "60106eefa25a5163b333f18ddfb018b2d2a4cdc2"
+    },
+    {
+      "id": "MAXWELL-004",
+      "path": "OVER-LAB/results/MAXWELL-004-actions.json",
+      "git_blob": "5b244eb3c51112e36c949d8b5676ddfe6b1d2520"
+    },
+    {
+      "id": "MAXWELL-005",
+      "path": "OVER-LAB/results/MAXWELL-005-actions.json",
+      "git_blob": "565c11a875759ecafd7d807bb56a08a4346e02c5"
+    },
+    {
+      "id": "MAXWELL-006",
+      "path": "OVER-LAB/results/MAXWELL-006-actions.json",
+      "git_blob": "9c75adcc8a3362cb987013969160ee17f80674c4"
+    },
+    {
+      "id": "MAXWELL-007",
+      "path": "OVER-LAB/results/MAXWELL-007-actions.json",
+      "git_blob": "c1dc0386664cc56222c52bd174011621e695151b"
+    },
+    {
+      "id": "MAXWELL-008",
+      "path": "OVER-LAB/results/MAXWELL-008-actions.json",
+      "git_blob": "7d0e40eb71596118832f8661fe2e9fc44a5a84a9"
+    }
+  ]
+}

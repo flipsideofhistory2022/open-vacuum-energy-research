@@ -1,0 +1,4 @@
+# MAXWELL-013 — Scientific output replay gate
+- Start 5e6c785e6dd0f2e6412dae0c47c55079887b3712; 2026-12-11 UTC. AthenaII003/Atlas009, latest Talos/Theo/Janus and MAXWELL009/012 reviewed.
+- Actual original eight archive JSONs vs run48732155827 job149803828026 parsed outputs: 6278 scalar leaves, 5816 numeric, exact agreement excluding elapsed_s. Nine fault injections rejected, valid duration variation accepted. Strict replay, not independent scientific verification. Runtime drift requires review.
+- [Note](../maxwell_013_scientific_replay_gate_20261211.md), [code](../../OVER-LAB/models/replay013.js), [config](../../OVER-LAB/config/replay-v1.json), [actual local result](../../OVER-LAB/results/MAXWELL-013-local.json). Remote status in registry; no physical/hold/authorization change. Codex independent review pending.

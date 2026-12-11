@@ -1,0 +1,184 @@
+{
+  "experiment": "MAXWELL-013",
+  "runtime": "ECMAScript isolate; Node wrapper not executed locally",
+  "reference_run": 48732155827,
+  "reference_job": 149803828026,
+  "comparison": {
+    "status": "PASS",
+    "benchmark_count": 8,
+    "compared_leaves": 6278,
+    "numeric_leaves": 5816,
+    "records": [
+      {
+        "id": "MAXWELL-001",
+        "status": "PASS",
+        "compared_leaves": 101,
+        "numeric_leaves": 92,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-002",
+        "status": "PASS",
+        "compared_leaves": 658,
+        "numeric_leaves": 602,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-003",
+        "status": "PASS",
+        "compared_leaves": 532,
+        "numeric_leaves": 514,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-004",
+        "status": "PASS",
+        "compared_leaves": 812,
+        "numeric_leaves": 794,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-005",
+        "status": "PASS",
+        "compared_leaves": 654,
+        "numeric_leaves": 598,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-006",
+        "status": "PASS",
+        "compared_leaves": 3056,
+        "numeric_leaves": 2797,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-007",
+        "status": "PASS",
+        "compared_leaves": 121,
+        "numeric_leaves": 104,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "3.12.3",
+        "observed_runtime": "3.12.3"
+      },
+      {
+        "id": "MAXWELL-008",
+        "status": "PASS",
+        "compared_leaves": 344,
+        "numeric_leaves": 315,
+        "fault_count": 0,
+        "faults": [],
+        "expected_runtime": "v22.23.5",
+        "observed_runtime": "v22.23.5"
+      }
+    ]
+  },
+  "selftest": {
+    "status": "PASS",
+    "negative_controls": [
+      {
+        "name": "finite scientific mutation",
+        "detected": true,
+        "first_fault": {
+          "path": "/cases/1/fine/probability",
+          "kind": "value_mismatch",
+          "expected": 0.5203489847075075,
+          "actual": 0.5213489847075075
+        }
+      },
+      {
+        "name": "null replacement",
+        "detected": true,
+        "first_fault": {
+          "path": "/cases/0/ergotropy",
+          "kind": "value_mismatch",
+          "expected": 0,
+          "actual": null
+        }
+      },
+      {
+        "name": "missing scientific result",
+        "detected": true,
+        "first_fault": {
+          "path": "/cycles",
+          "kind": "key_mismatch"
+        }
+      },
+      {
+        "name": "status spoof with changed count",
+        "detected": true,
+        "first_fault": {
+          "path": "/improved",
+          "kind": "value_mismatch",
+          "expected": 8,
+          "actual": 9
+        }
+      },
+      {
+        "name": "added field",
+        "detected": true,
+        "first_fault": {
+          "path": "",
+          "kind": "key_mismatch"
+        }
+      },
+      {
+        "name": "changed seed",
+        "detected": true,
+        "first_fault": {
+          "path": "/marked_runs/0/seeds/0",
+          "kind": "value_mismatch",
+          "expected": 5100,
+          "actual": 5101
+        }
+      },
+      {
+        "name": "runtime change",
+        "detected": true,
+        "first_fault": {
+          "path": "/python",
+          "kind": "value_mismatch",
+          "expected": "3.12.3",
+          "actual": "0.0.0"
+        }
+      },
+      {
+        "name": "invalid duration",
+        "detected": true,
+        "first_fault": {
+          "path": "/elapsed_s",
+          "kind": "invalid_runtime"
+        }
+      },
+      {
+        "name": "nonfinite result",
+        "detected": true,
+        "first_fault": {
+          "path": "/cases/0/wa",
+          "kind": "value_mismatch",
+          "expected": 0.8,
+          "actual": null
+        }
+      }
+    ],
+    "duration_variation_accepted": true
+  }
+}

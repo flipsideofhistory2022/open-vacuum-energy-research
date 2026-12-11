@@ -2,7 +2,7 @@ name: OVER-LAB benchmark
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/over-lab.yml', 'OVER-LAB/models/**', 'OVER-LAB/config/**', 'results/talos_008_temporal_receiver_20261210.json']
+    paths: ['.github/workflows/over-lab.yml', 'OVER-LAB/models/**', 'OVER-LAB/config/**', 'results/talos_008_temporal_receiver_20261210.json', 'OVER-LAB/results/MAXWELL-00[1-8]-actions.json']
   workflow_dispatch:
 permissions:
   contents: read
@@ -70,6 +70,12 @@ jobs:
         run: |
           set -euo pipefail
           node OVER-LAB/models/manifest009.js lab-output
+      - name: Registered MAXWELL-013 scientific replay gate
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          node OVER-LAB/models/replay013.js lab-output
       - name: Preserve outputs
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
