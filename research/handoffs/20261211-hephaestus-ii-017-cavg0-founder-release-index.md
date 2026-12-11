@@ -1,0 +1,4 @@
+# HEPHAESTUS-II-017 — Founder release index
+- 2026-12-11 UTC; start/refresh f6789993be06c18be904b8eabe35255892536740. G-005, AthenaII011, Atlas013, JanusIII003, H024/H026/HII008, MiraIII001 and recent evidence reviewed.
+- [Consolidated release index](../hephaestus_ii_017_cavg0_founder_release_index_20261211.md). Accept scoped GAP01 theory review PASS and joint conventional-resource exclusion for later G4; physical G0 HOLD, G2/G4 not reached. Links existing WP1/WP2 and six required returns with actual missing evidence. No new protocol, threshold or source claim.
+- Founder access/inquiry decision and actual independently witnessed calibration still missing; no outreach/spend/fabrication/experiment, no new computation, role/schedule/index change. Codex III physical acceptance outstanding. H006 sole proposed ALT01; all other holds unchanged.
