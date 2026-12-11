@@ -1,0 +1,70 @@
+{
+  "status": "conditional source-scale accounting; not measured net service",
+  "targets_W": [
+    1,
+    100,
+    1000
+  ],
+  "ocean": {
+    "Th_K": 298,
+    "Tc_K": 278,
+    "cp_J_kg_K": 4000,
+    "gross_fraction": 0.2,
+    "pump_efficiency": 0.7,
+    "head_m_each": 2,
+    "exergy_W_per_kg_s_each": 1389.3077639025303,
+    "pump_W_per_kg_s_each": 56.057142857142864,
+    "net_before_other_aux_W_per_kg_s_each": 221.8044099233632,
+    "flow_kg_s_each_for_targets": [
+      0.004508476636445214,
+      0.4508476636445214,
+      4.508476636445214
+    ],
+    "net_exergy_fraction": 0.15965102599032502,
+    "max_equal_head_m": 9.913511057408472,
+    "density_only_cold_head_m": 1.31,
+    "density_only_cold_pump_J_kg": 18.35871428571429
+  },
+  "co2": {
+    "x": 0.02,
+    "y": 0.00042,
+    "r": 10,
+    "z": 0.0022,
+    "exergy_J_per_m3_feed": 3786.1164728381145,
+    "assumed_capture_fraction": 0.2,
+    "assumed_pressure_drop_each_Pa": 20,
+    "aux_J_per_m3_feed": 314.2857142857143,
+    "net_before_other_aux_J_per_m3_feed": 442.93758028190865,
+    "required_m3_s_feed": [
+      0.002257654451815869,
+      0.22576544518158692,
+      2.257654451815869
+    ],
+    "max_equal_pressure_drop_Pa": 48.186936927030544
+  },
+  "rain": {
+    "annual_depth_m": 2,
+    "head_m": 20,
+    "exergy_W_m2": 0.012442922374429224,
+    "assumed_conversion_fraction": 0.5,
+    "net_before_other_aux_W_m2": 0.006221461187214612,
+    "area_m2_for_targets": [
+      160.73394495412845,
+      16073.394495412844,
+      160733.94495412844
+    ]
+  },
+  "barometric": {
+    "pressure_span_Pa": 2000,
+    "period_s": 86400,
+    "rectangular_loop_bound_W_m3_stroke": 0.023148148148148147,
+    "assumed_conversion_fraction": 0.5,
+    "net_before_other_aux_W_m3_stroke": 0.011574074074074073,
+    "stroke_m3_for_targets": [
+      86.4,
+      8640,
+      86400
+    ]
+  },
+  "checks": 41
+}
