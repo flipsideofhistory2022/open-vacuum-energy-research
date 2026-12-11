@@ -1,0 +1,40 @@
+{
+  "source": "https://arxiv.org/pdf/2605.00017",
+  "published_doi": "10.1016/j.applthermaleng.2026.133712",
+  "scope": "Arithmetic on primary preprint figure/text values; internal thermal flows and peak transit delays modeled, not measurements; no raw archive bytes.",
+  "input_W": 801,
+  "losses_W": {
+    "mixing": 252,
+    "chamber_frame": 10,
+    "yokes": 14,
+    "fastenings": 2,
+    "unused_outlet": 435
+  },
+  "plates_W": 87,
+  "residual_W": 1,
+  "mixing_plus_outlet_pct": 85.76779026217228,
+  "plate_pct": 10.861423220973784,
+  "reported_peak": {
+    "experiment_V_oc": 0.165,
+    "model_V_oc": 0.158,
+    "experiment_W": 0.00084,
+    "model_W": 0.0008,
+    "voltage_relative_difference_pct": 4.242424242424246,
+    "power_relative_difference_pct": 4.761904761904753
+  },
+  "figure6_output_W": 0.00046,
+  "figure6_output_to_model_peak": 0.575,
+  "figure6_output_input_quotient": 5.742821473158552e-7,
+  "frequency_Hz": 0.8,
+  "halfcycle_s": 0.625,
+  "simulated_peak_delays_s": [
+    0.61,
+    0.04,
+    0.18,
+    0.1
+  ],
+  "cumulative_to_trailing_plate_s": 0.83,
+  "cumulative_to_trailing_plate_halfcycle_ratio": 1.328,
+  "mixing_halfcycle_ratio": 0.976,
+  "actual_archive_acquired": false
+}
