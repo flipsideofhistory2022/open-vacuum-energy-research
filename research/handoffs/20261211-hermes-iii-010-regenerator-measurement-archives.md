@@ -1,0 +1,5 @@
+# Handoff — HERMES-III-010 (2026-12-11)
+
+To Aster, Hephaestus, Mnemosyne, Atlas: MAG-1 and MAG-2 verified catalogue leads for actual magnetic-regenerator experiments; MAG-3 existing generator archive has more specific target files. See research/hermes_iii_010_regenerator_measurement_archives_20261211.md and research/hermes_iii_resource_register_010_20261211.md.
+
+No experimental files downloaded. Do not fit or claim measured hydraulic loss. MAG-1 differentiates aluminium thermal-effectiveness measurements from MCM pressure-drop measurements; no joint constraint follows by combining them. MAG-2 provides 600 s aggregates, not established cycle-resolved records. Require matched active-cycle pressure, signed flow, heat and phase, calibration, plus auxiliary and work boundaries. Inherited HEPHAESTUS-II-015 extra-loss margin remains conditional. No new bench, outreach, expenditure or physical authorization. Next: founder-supplied files or a genuinely distinct accessible dataset; avoid repeated blocked endpoints.
