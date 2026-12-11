@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "warmInC": 28,
+  "preCoolingColdInC": 6,
+  "heatCapacityRateEach": 4000,
+  "unconstrained": {
+    "coldInC": 6,
+    "capC": 28,
+    "coldOutC": 16.79141218528963,
+    "hotOutC": 16.791412185289573,
+    "workW": 1668.7025176831885,
+    "coldHeatW": 43165.64874115852
+  },
+  "rows": [
+    {
+      "coldInC": 9,
+      "capC": 9,
+      "coldOutC": 9,
+      "hotOutC": 28,
+      "workW": 0,
+      "coldHeatW": 0,
+      "retainedFraction": 0
+    },
+    {
+      "coldInC": 9,
+      "capC": 12,
+      "coldOutC": 12,
+      "hotOutC": 24.831667543398225,
+      "workW": 673.3298264070982,
+      "coldHeatW": 12000,
+      "retainedFraction": 0.4035050101931549
+    },
+    {
+      "coldInC": 9,
+      "capC": 15,
+      "coldOutC": 15,
+      "hotOutC": 21.729307652264424,
+      "workW": 1082.7693909423033,
+      "coldHeatW": 24000,
+      "retainedFraction": 0.6488690341557167
+    },
+    {
+      "coldInC": 9,
+      "capC": 28,
+      "coldOutC": 18.34523581012445,
+      "hotOutC": 18.345235810124223,
+      "workW": 1238.11351900531,
+      "coldHeatW": 37380.9432404978,
+      "retainedFraction": 0.7419617971957613
+    },
+    {
+      "coldInC": 9.5,
+      "capC": 9.5,
+      "coldOutC": 9.5,
+      "hotOutC": 28,
+      "workW": 0,
+      "coldHeatW": 0,
+      "retainedFraction": 0
+    },
+    {
+      "coldInC": 9.5,
+      "capC": 12,
+      "coldOutC": 12,
+      "hotOutC": 25.359722952831873,
+      "workW": 561.108188672506,
+      "coldHeatW": 10000,
+      "retainedFraction": 0.336254175160917
+    },
+    {
+      "coldInC": 9.5,
+      "capC": 15,
+      "coldOutC": 15,
+      "hotOutC": 22.251865347909074,
+      "workW": 992.5386083637022,
+      "coldHeatW": 22000,
+      "retainedFraction": 0.5947966146426948
+    },
+    {
+      "coldInC": 9.5,
+      "capC": 28,
+      "coldOutC": 18.60340186534279,
+      "hotOutC": 18.603401865342107,
+      "workW": 1172.7850772604143,
+      "coldHeatW": 36413.60746137115,
+      "retainedFraction": 0.7028125533655324
+    },
+    {
+      "coldInC": 10,
+      "capC": 10,
+      "coldOutC": 10,
+      "hotOutC": 28,
+      "workW": 0,
+      "coldHeatW": 0,
+      "retainedFraction": 0
+    },
+    {
+      "coldInC": 10,
+      "capC": 12,
+      "coldOutC": 12,
+      "hotOutC": 25.887778362265465,
+      "workW": 448.8865509381412,
+      "coldHeatW": 8000,
+      "retainedFraction": 0.2690033401288153
+    },
+    {
+      "coldInC": 10,
+      "capC": 15,
+      "coldOutC": 15,
+      "hotOutC": 22.774423043553668,
+      "workW": 902.3078257853267,
+      "coldHeatW": 20000,
+      "retainedFraction": 0.5407241951298083
+    },
+    {
+      "coldInC": 10,
+      "capC": 28,
+      "coldOutC": 18.861339677075193,
+      "hotOutC": 18.861339677074568,
+      "workW": 1109.2825834009564,
+      "coldHeatW": 35445.35870830077,
+      "retainedFraction": 0.6647575416504281
+    }
+  ],
+  "checks": 2727,
+  "startingCommit": "7e1dd36d0c7d63836e09d202d83ee1942f789be5",
+  "publicationParent": "7e1dd36d0c7d63836e09d202d83ee1942f789be5",
+  "runtime": "ECMAScript isolate; Node CLI not run"
+}
