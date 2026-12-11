@@ -1,0 +1,444 @@
+{
+  "experiment": "MAXWELL-008",
+  "source_blob": "48a2524169382730800c8d6b4baef84f9b004201",
+  "node": "v22.23.5",
+  "source_sha256": "6cce0c457637bc061e1a5a03083f9cabf9e78626436d71e08c438380be72309e",
+  "status": "PASS",
+  "case_count": 24,
+  "policy_count": 360,
+  "improved": 8,
+  "cases": [
+    {
+      "case": "uncoupled",
+      "x": 0.5,
+      "energy": 0,
+      "blind": 0,
+      "full_readout": 0,
+      "best": 0,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 0,
+      "full_cycle_conditional": 0,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "uncoupled",
+      "x": 1,
+      "energy": 0,
+      "blind": 0,
+      "full_readout": 0,
+      "best": 0,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 0,
+      "full_cycle_conditional": 0,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "uncoupled",
+      "x": 2,
+      "energy": 0,
+      "blind": 0,
+      "full_readout": 0,
+      "best": 0,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 0,
+      "full_cycle_conditional": 0,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "uncoupled",
+      "x": 4,
+      "energy": 0,
+      "blind": 0,
+      "full_readout": 0,
+      "best": 0,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 0,
+      "full_cycle_conditional": 0,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "weak",
+      "x": 0.5,
+      "energy": 0.6656123681837107,
+      "blind": 0.2703730542489272,
+      "full_readout": -1.0659755815022434,
+      "best": 0.2703730542489272,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": -1.0659755815022431,
+      "full_cycle_conditional": -1.0659755815022431,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "weak",
+      "x": 1,
+      "energy": 0.6656123681837107,
+      "blind": 0.2703730542489272,
+      "full_readout": -0.20018160665926632,
+      "best": 0.2703730542489272,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": -0.20018160665926632,
+      "full_cycle_conditional": -0.20018160665926632,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "weak",
+      "x": 2,
+      "energy": 0.6656123681837107,
+      "blind": 0.2703730542489272,
+      "full_readout": 0.2327153807622222,
+      "best": 0.29707665202817735,
+      "labels": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "full_cycle_best": 0.22106684151220649,
+      "full_cycle_conditional": 0.23271538076222212,
+      "mutual": 0.023297078500031265,
+      "record_entropy": 0.6122051726252096
+    },
+    {
+      "case": "weak",
+      "x": 4,
+      "energy": 0.6656123681837107,
+      "blind": 0.2703730542489272,
+      "full_readout": 0.44916387447296646,
+      "best": 0.45012794518447974,
+      "labels": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "full_cycle_best": 0.4433396048479586,
+      "full_cycle_conditional": 0.4491638744729664,
+      "mutual": 0.023297078500031265,
+      "record_entropy": 0.6122051726252096
+    },
+    {
+      "case": "moderate",
+      "x": 0.5,
+      "energy": 1.691172836632584,
+      "blind": 1.5358255236710654,
+      "full_readout": 0.8163073152527667,
+      "best": 1.5358255236710654,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 0.8163073152527667,
+      "full_cycle_conditional": 0.8163073152527667,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "moderate",
+      "x": 1,
+      "energy": 1.691172836632584,
+      "blind": 1.5358255236710654,
+      "full_readout": 1.2537400759426753,
+      "best": 1.5358255236710654,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 1.2537400759426753,
+      "full_cycle_conditional": 1.2537400759426753,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "moderate",
+      "x": 2,
+      "energy": 1.691172836632584,
+      "blind": 1.5358255236710654,
+      "full_readout": 1.4724564562876297,
+      "best": 1.5358255236710654,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 1.4724564562876297,
+      "full_cycle_conditional": 1.4724564562876297,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "moderate",
+      "x": 4,
+      "energy": 1.691172836632584,
+      "blind": 1.5358255236710654,
+      "full_readout": 1.5818146464601068,
+      "best": 1.5828655012768582,
+      "labels": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "full_cycle_best": 1.5817756029662104,
+      "full_cycle_conditional": 1.5818146464601068,
+      "mutual": 0.00015617397558587154,
+      "record_entropy": 0.4294944163116603
+    },
+    {
+      "case": "strong",
+      "x": 0.5,
+      "energy": 0.8165835514464933,
+      "blind": 0.40829177521532395,
+      "full_readout": -0.5358780276759282,
+      "best": 0.40829177521532395,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": -0.5358780276759283,
+      "full_cycle_conditional": -0.5358780276759283,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "strong",
+      "x": 1,
+      "energy": 0.8165835514464933,
+      "blind": 0.40829177521532395,
+      "full_readout": 0.14035276188528256,
+      "best": 0.40829177521532395,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 0.14035276188528256,
+      "full_cycle_conditional": 0.14035276188528256,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "strong",
+      "x": 2,
+      "energy": 0.8165835514464933,
+      "blind": 0.40829177521532395,
+      "full_readout": 0.47846815666588793,
+      "best": 0.4784681618896459,
+      "labels": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "full_cycle_best": 0.47846815653262376,
+      "full_cycle_conditional": 0.47846815666588793,
+      "mutual": 2.665283549418973e-10,
+      "record_entropy": 0.6762307780978489
+    },
+    {
+      "case": "strong",
+      "x": 4,
+      "energy": 0.8165835514464933,
+      "blind": 0.40829177521532395,
+      "full_readout": 0.6475258540561906,
+      "best": 0.6475258564141082,
+      "labels": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "full_cycle_best": 0.6475258539895585,
+      "full_cycle_conditional": 0.6475258540561906,
+      "mutual": 2.665283549418973e-10,
+      "record_entropy": 0.6762307780978489
+    },
+    {
+      "case": "asymmetric",
+      "x": 0.5,
+      "energy": 1.690676307164492,
+      "blind": 1.5236836252727732,
+      "full_readout": 0.6486752813980792,
+      "best": 1.5236836252727732,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 0.6486752813980788,
+      "full_cycle_conditional": 0.6486752813980791,
+      "mutual": 1.1102230246251565e-16,
+      "record_entropy": 0
+    },
+    {
+      "case": "asymmetric",
+      "x": 1,
+      "energy": 1.690676307164492,
+      "blind": 1.5236836252727732,
+      "full_readout": 1.1696757942812854,
+      "best": 1.5236836252727732,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 1.1696757942812854,
+      "full_cycle_conditional": 1.1696757942812854,
+      "mutual": 1.1102230246251565e-16,
+      "record_entropy": 0
+    },
+    {
+      "case": "asymmetric",
+      "x": 2,
+      "energy": 1.690676307164492,
+      "blind": 1.5236836252727732,
+      "full_readout": 1.4301760507228887,
+      "best": 1.5236836252727732,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": 1.4301760507228884,
+      "full_cycle_conditional": 1.4301760507228884,
+      "mutual": 1.1102230246251565e-16,
+      "record_entropy": 0
+    },
+    {
+      "case": "asymmetric",
+      "x": 4,
+      "energy": 1.690676307164492,
+      "blind": 1.5236836252727732,
+      "full_readout": 1.5604261789436904,
+      "best": 1.563721686457567,
+      "labels": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "full_cycle_best": 1.5594667211926792,
+      "full_cycle_conditional": 1.5604261789436902,
+      "mutual": 0.0038378310040443897,
+      "record_entropy": 0.4091726835438864
+    },
+    {
+      "case": "short",
+      "x": 0.5,
+      "energy": 1.0930378882820058,
+      "blind": 0.2907034513479453,
+      "full_readout": -1.573385210967807,
+      "best": 0.2907034513479453,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": -1.5733852109678068,
+      "full_cycle_conditional": -1.5733852109678068,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "short",
+      "x": 1,
+      "energy": 1.0930378882820058,
+      "blind": 0.2907034513479453,
+      "full_readout": -0.24017366134290064,
+      "best": 0.2907034513479453,
+      "labels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "full_cycle_best": -0.24017366134290064,
+      "full_cycle_conditional": -0.24017366134290064,
+      "mutual": 0,
+      "record_entropy": 0
+    },
+    {
+      "case": "short",
+      "x": 2,
+      "energy": 1.0930378882820058,
+      "blind": 0.2907034513479453,
+      "full_readout": 0.42643211346955257,
+      "best": 0.4481555159825372,
+      "labels": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "full_cycle_best": 0.3527385553094198,
+      "full_cycle_conditional": 0.42643211346955257,
+      "mutual": 0.14738711632026558,
+      "record_entropy": 0.5920579824488099
+    },
+    {
+      "case": "short",
+      "x": 4,
+      "energy": 1.0930378882820058,
+      "blind": 0.2907034513479453,
+      "full_readout": 0.7597350008757792,
+      "best": 0.7597350008757792,
+      "labels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "full_cycle_best": 0.7597350008757792,
+      "full_cycle_conditional": 0.7597350008757792,
+      "mutual": 0,
+      "record_entropy": 1.3332115496249064
+    }
+  ]
+}
