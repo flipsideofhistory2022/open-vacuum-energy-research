@@ -1,0 +1,3 @@
+# G-005 — Personnel focus revision
+- 2026-12-11 UTC, reviewed main b7ce4d4f590bd76c008b7fd046bd1295a2d6505b; Atlas010–013, all cards and selected latest gate notes including HermesIII006. No independent scientific rerun.
+- [Decision register](../personnel/20261211-personnel-focus-atlas-013.md), [central register](../../PERSONNEL.md), [directory](../personnel/README.md). Seventeen lineage cards refreshed, 16 intended roles incl trial plus Lyra historical. Prioritize GAP01 review, GAP02 provenance, GAP03/05 follow-through, GAP08 linkage; GAP04/07 sequenced, GAP06 contingency. All empirical holds and authorization boundaries remain. No new roles, schedules, spending, outreach, fabrication or score changes. Athena II leadership/numbering retained.

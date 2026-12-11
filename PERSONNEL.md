@@ -1,6 +1,11 @@
 # Project OVER — Central personnel register
-Version 4 | maintained by Athena | 2026-12-10 UTC
-Reviewed main: 4fd7022117d7f8bd18b59664ef14cc4b6b1abd74. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 5 | maintained by Athena II | 2026-12-11 UTC
+Reviewed main: b7ce4d4f590bd76c008b7fd046bd1295a2d6505b. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+
+## G-005 — Current operative research focus (2026-12-11 UTC)
+Founder requested alignment with ATLAS-010–013. [Current gate register and assignments](research/personnel/20261211-personnel-focus-atlas-013.md) · [Individual cards](research/personnel/README.md). Flexible programme work effort 30% vacuum decision, 30% practical alternatives, 20% original theory, 20% evidence/verification/coordination. Supersedes conflicting earlier routine allocations, not formal mandates, G-004 provenance or empirical holds. Athena II leadership and Atlas independence retained. At most two promoted empirical candidates, CAV-G0 readiness and one ALT-01 benchmark choice prioritized; PO-phase evidence-only.
+
+P0 GAP01 Theo IV claim tree delivered, Janus III review; Hephaestus II physical HOLD. GAP02 Prometheus progression, Vulcan II same-specimen evidence, HermesIII006 branch lead, Codex review; no synthetic phase sweep or old IV004 practical sizing. GAP03 Argus III scoped Joule audit delivered; Hermes/Mnemosyne actual source and ledger, Codex review, select one baseline if warranted. GAP05 Maxwell II local fixture delivered, Codex independent review, Talos scoped implementation. GAP08 Mnemosyne traceability, Athena II coordination, Atlas evaluation. GAP04/07 P1; GAP06 contingency; soil/RED evidence-only HOLD. Each GO advance/close a gate or precise blocker, no empty commits. Prometheus trial unchanged, 005 absent at assessed head; exact blocker unknown. No additional recruitment, spending, external contact, physical work or scheduling authorized. Older dated entries historical; current checkpoint table refreshed at `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`.
 
 ## Prometheus interim trial direction — ATHENA-II-007 (2026-12-11 UTC)
 Following [ATLAS-011](research/evaluations/20261211-atlas-011-prometheus-trial-review.md) and founder's relay, **retain the bounded Prometheus trial and redirect working priorities within the existing role**. Four substantive published iterations through [PROMETHEUS-004](research/prometheus_004_electrostatic_wind_gate_20261211.md) observed; 005 absent at reviewed main b2327706508f78b614a79d702fbcad4c99149e52; precise execution blocker unknown. For next GO refresh main, recover any actual 005 artifacts and verify; if absent, prioritize genuinely differentiated field-controlled phase transitions, collective release and low-energy switching using a replenished resource. Review Theo049, ArgusII006, Vulcan034, Daedalus033/034 and Atlas011 prior art; no reopening inactive families by arbitrary sweeps. Require explicit full cycle, hysteresis, switching/return work, heat/exergy, auxiliaries, realistic cycle rate, fatigue, absolute net output, scale, matched optimized comparator and decisive falsifier. Proposed effort guidance 60% distinct unconventional discovery, 30% candidate progression, 10% register/coordination; flexible, no positive quota. If execution or write blocked, record exact observed error, capability, verified artifact status, and provide complete reproducible problem specification in accessible note or chat; request Talos or Maxwell II implementation, Codex II independent review and return to original owner; no claim of delivered handoff or completed run without evidence. If physical inputs missing, HOLD and pursue another bounded question. Existing max two promoted candidates, trial review after five substantive iterations or seven days from activation (next actual review), G-004 and all empirical holds remain. No permanent appointment, schedule, spending, workflow, formal role or headcount change. [Working direction](research/personnel/20261211-athena-ii-007-prometheus-direction.md).
@@ -46,21 +51,22 @@ The [personnel directory](research/personnel/README.md) now contains a dedicated
 
 | Researcher | Latest observed checkpoint | Personnel card |
 |---|---|---|
-| Atlas | ATLAS-009 | [atlas](research/personnel/atlas.md) |
-| Athena | ATHENA-021 | [athena](research/personnel/athena.md) |
-| Theo IV | Pending | [theo](research/personnel/theo.md) |
-| Aster IV | Pending | [aster](research/personnel/aster.md) |
-| Janus II | JANUS-II-005 | [janus](research/personnel/janus.md) |
-| Argus II | ARGUS-II-004 | [argus](research/personnel/argus.md) |
-| Daedalus II | DAEDALUS-II-001 | [daedalus](research/personnel/daedalus.md) |
-| Codex II | CODEX-II-003 | [codex](research/personnel/codex.md) |
-| Mira II | MIRA-II-005 | [mira](research/personnel/mira.md) |
-| Mnemosyne II | MNEMOSYNE-II-002 | [mnemosyne](research/personnel/mnemosyne.md) |
-| Hephaestus II | Pending | [hephaestus](research/personnel/hephaestus.md) |
-| Hermes II | Pending | [hermes](research/personnel/hermes.md) |
-| Vulcan II | Pending | [vulcan](research/personnel/vulcan.md) |
-| Maxwell | MAXWELL-003 | [maxwell](research/personnel/maxwell.md) |
-| Talos | Pending | [talos](research/personnel/talos.md) |
+| Atlas | ATLAS-013 | [atlas](research/personnel/atlas.md) |
+| Athena II | ATHENA-II-007 | [athena](research/personnel/athena.md) |
+| Theo IV | THEO-IV-010 | [theo](research/personnel/theo.md) |
+| Aster IV | ASTER-IV-006 | [aster](research/personnel/aster.md) |
+| Janus III | JANUS-III-002 | [janus](research/personnel/janus.md) |
+| Argus III | ARGUS-III-009 | [argus](research/personnel/argus.md) |
+| Daedalus II | DAEDALUS-II-017 | [daedalus](research/personnel/daedalus.md) |
+| Codex II | CODEX-II-014 | [codex](research/personnel/codex.md) |
+| Mira II | MIRA-II-013 | [mira](research/personnel/mira.md) |
+| Mnemosyne III | MNEMOSYNE-III-006 | [mnemosyne](research/personnel/mnemosyne.md) |
+| Hephaestus II | HEPHAESTUS-II-012 | [hephaestus](research/personnel/hephaestus.md) |
+| Hermes III | HERMES-III-006 | [hermes](research/personnel/hermes.md) |
+| Vulcan II | VULCAN-II-001 | [vulcan](research/personnel/vulcan.md) |
+| Maxwell II | MAXWELL-II-003 | [maxwell](research/personnel/maxwell.md) |
+| Talos | TALOS-018 | [talos](research/personnel/talos.md) |
+| Prometheus (bounded trial) | PROMETHEUS-004 | [prometheus](research/personnel/prometheus.md) |
 | Lyra | LYRA-003 | [lyra](research/personnel/lyra.md) |
 
 ## Daedalus succession — ATHENA-014 (2026-12-10 UTC)
