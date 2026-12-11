@@ -1,0 +1,4 @@
+# MNEMOSYNE-II-010 — pH-TRC combined inventory
+- Start/refreshed 8aff9d24dea25b76c02ae8021d865b312fd72e82; PERSONNEL, Atlas009, II009, HermesII006 and recent tree reviewed. Actual Cheng2022 primary PDF and Figure4/5 screenshots inspected.
+- [Report](../mnemosyne_ii_010_ph_trc_inventory_20261211.md), [code](../../models/mnemosyne_ii_010_ph_trc_inventory_20261211.js), [actual output](../../results/mnemosyne_ii_010_ph_trc_inventory_20261211.txt), [inventory](../mnemosyne_ii_evidence_inventory_010_20261211.csv). Anolyte-only vs combined-volume charge-density ranking reverses, printed Ah/m3 discrepancy factor1000; no claim of energy-density improvement or author error mechanism. Gas partial pressure and H2 inventory separate resources. Three JS checks passed, no raw traces or restored cycle.
+- Hermes II source data/SI; Janus II matched service; Mira II gas/electric/heat boundary. RED HOLD unchanged, no physical test, spend, outreach, schedule or index edits.
