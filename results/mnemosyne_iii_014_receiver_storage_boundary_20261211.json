@@ -1,0 +1,55 @@
+{
+  "storage": {
+    "C_F": 0.5,
+    "illustrative_Vhi": 5,
+    "illustrative_Vlo": 3.3,
+    "usable_J": 3.5275000000000003,
+    "ideal_24h_average_uW": 40.827546296296305,
+    "ideal_5V_to_zero_24h_average_uW": 72.33796296296296,
+    "continuous_other_device_between_transmissions_minutes": 18.056408681408683,
+    "continuous_other_device_24h_energy_J": 281.3184,
+    "required_ideal_C_F": 39.8750389794472,
+    "optimistic_packets_after_join_without_idle": 27,
+    "optimistic_packets_already_joined_without_idle": 28
+  },
+  "reported_receiver": {
+    "join_J": 0.1489,
+    "transmit_J": 0.1224,
+    "between_transmissions_W": 0.003256,
+    "startup_deltaT_K": 10,
+    "operating_deltaT_K": 8,
+    "reported_13K_period_s": 44,
+    "cap_F": 0.03,
+    "startup": [
+      {
+        "deltaT_K": 10,
+        "s": 625,
+        "nominal_stored_energy_J": 0.375,
+        "net_storage_increase_mW": 0.6
+      },
+      {
+        "deltaT_K": 13,
+        "s": 150,
+        "nominal_stored_energy_J": 0.375,
+        "net_storage_increase_mW": 2.5
+      },
+      {
+        "deltaT_K": 30,
+        "s": 18,
+        "nominal_stored_energy_J": 0.375,
+        "net_storage_increase_mW": 20.833333333333332
+      }
+    ]
+  },
+  "H006_threshold_uW": 50,
+  "other_receiver_between_transmissions_over_H006_threshold": 65.12,
+  "night_reported_units": {
+    "literal_summer_W": 0.302,
+    "winter_W": 0.000395,
+    "hypothetical_summer_mW_interpretation_W": 0.000302,
+    "literal_summer_winter_ratio": 764.5569620253165,
+    "hypothetical_ratio": 0.7645569620253165
+  },
+  "checks": 6,
+  "scope": "distinct published devices; illustrative voltage window is not established for Yigit; ideal no-harvest storage bound, no assumed service transfer, no raw traces, no inferred net output"
+}
