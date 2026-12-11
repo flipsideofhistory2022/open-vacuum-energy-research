@@ -149,7 +149,7 @@
       "github_actions_status": "success",
       "github_run_id": 48675872942,
       "github_run_commit": "a3f380cc6feef725d6f41530466c68692c008bde",
-      "independent_verification": "pending_Codex_II",
+      "independent_verification": "PASS_CODEX-II-010_scoped_numerical_verification",
       "source": "models/benchmark006.py",
       "result": "results/MAXWELL-006-local-summary.json",
       "starting_main": "6dc0017311d6e44f42015dd5f528d05f45ae26ec",
@@ -163,7 +163,9 @@
       "github_artifact_id": 16470380527,
       "github_artifact_digest": "sha256:e280d2cfaedf63fb24913843fc1d5b09855124e1084acc3195dbb6d27f7458c4",
       "github_artifact_expiry": "2026-12-17T23:48:47Z",
-      "github_output_verification": "PASS: completed run, parsed stdout and downloaded ZIP digest, commit and run checked; all scientific fields including 252 cases exactly match actual local Python output, all six regression benchmarks passed."
+      "github_output_verification": "PASS: completed run, parsed stdout and downloaded ZIP digest, commit and run checked; all scientific fields including 252 cases exactly match actual local Python output, all six regression benchmarks passed.",
+      "independent_review": "../research/handoffs/20261211-codex-ii-010-correlation-activation.md",
+      "independent_review_note": "252 cases, 140 active, max discrepancy 2.043e-14; four-copy activation of weak passive witness, not equilibrium extraction."
     },
     {
       "id": "MAXWELL-007",
@@ -236,6 +238,20 @@
       "github_artifact_digest": "sha256:95ab046405f079c1df17fa55acd393d726c9d30dcf062d49c2542840338e4f0d",
       "github_output_verification": "PASS: all eight benchmark steps and manifest succeeded; actual stdout parsed; downloaded ZIP digest, commit/run IDs, all eight result hashes, 495 case inventory and ten expected-reject controls independently inspected. Compact verification summary archived, full manifest in Actions ZIP.",
       "result_publication_commit": "8ea0ace7ae4d97715eb5541346f86ff6aa341b08"
+    },
+    {
+      "id": "MAXWELL-010",
+      "objective": "Actual outdoor soil-cell dataset: paired energy sensitivity to unresolved measurement regime",
+      "local_status": "completed_pass_ECMAScript_isolate",
+      "github_actions_status": "not_registered_external_input",
+      "independent_verification": "pending_Codex_II",
+      "source": "models/benchmark010.js",
+      "result": "results/MAXWELL-010-local.json",
+      "source_url": "https://github.com/ka-moamoa/Practical_SMFC_Design_Guide/blob/34daf4423b14a9fe67e29092d3714ed4a6b1f662/Data/outdoor_deployment.csv",
+      "input_blob": "3684dab812971ca729490e76dc8d6bc630a9b070",
+      "starting_main": "e4c1297f99106c25d420c7e2919c6b2b29e6efa0",
+      "publication_commit": "57df47f5a5685b6f9ec649192c16ee589d2913c2",
+      "remote_limitation": "Raw external CSV not redistributed; no network fetch in regression workflow or Node CLI replay claimed."
     }
   ]
 }
