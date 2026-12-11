@@ -1,0 +1,36 @@
+{
+  "source": "ASTER-IV-004 archived results; model arithmetic only, not calibration",
+  "rows": [
+    {
+      "N": 100,
+      "rate_per_s": 0.1,
+      "model_loss_fraction": 0,
+      "import_W_per_mol": 24.15392059649964,
+      "export_W_per_mol": 25.65695306146909,
+      "gross_W_per_mol": 1.5030324649694506,
+      "throughput_W_per_mol": 49.81087365796873,
+      "loss_W_per_mol": 0,
+      "net_W_per_mol": 1.5030324649694506,
+      "net_to_throughput": 0.03017478623824531,
+      "one_percent_common_scale_gross_error_W": 0.015030324649694506,
+      "one_percent_opposite_scale_gross_error_W": 0.4981087365796873,
+      "ratio_opposite_to_common": 33.14025133780536
+    },
+    {
+      "N": 100,
+      "rate_per_s": 0.1,
+      "model_loss_fraction": 0.01,
+      "import_W_per_mol": 21.360917649607245,
+      "export_W_per_mol": 22.835210704499904,
+      "gross_W_per_mol": 1.4742930548926587,
+      "throughput_W_per_mol": 44.196128354107145,
+      "loss_W_per_mol": 0.44196128354107145,
+      "net_W_per_mol": 1.0323317713515872,
+      "net_to_throughput": 0.023357968441949567,
+      "one_percent_common_scale_gross_error_W": 0.014742930548926588,
+      "one_percent_opposite_scale_gross_error_W": 0.44196128354107145,
+      "ratio_opposite_to_common": 29.977844776135775
+    }
+  ],
+  "checks": 8
+}
