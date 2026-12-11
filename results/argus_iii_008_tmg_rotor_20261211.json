@@ -1,0 +1,19 @@
+{
+  "mechanical_power_reconstructed_mW": [
+    0.6900000000000001,
+    0.816,
+    1.3800000000000001
+  ],
+  "specific_power_thick_penalty": 0.20000000000000007,
+  "incremental_thickening_W_per_kg": 1.1454545454545446,
+  "incremental_tandem_W_per_kg": 3.0000000000000004,
+  "incremental_thickening_to_tandem_specific_ratio": 0.3818181818181815,
+  "cycle_work_ratio": 0.23809523809523808,
+  "thermal_span_ratio": 0.0975609756097561,
+  "friction_W": 0.000146,
+  "unadjusted_model_W": 0.001205362131204291,
+  "adjusted_model_W": 0.0010970400158809399,
+  "gross_input_inferred_W": 0.0013953488372093021,
+  "conditional_aux_budget_W": 0.0010970400158809399,
+  "specific_adjusted_W_per_kg": 2.3848695997411737
+}
