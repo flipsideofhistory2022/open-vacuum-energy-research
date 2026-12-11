@@ -14,7 +14,7 @@ Maintained by Athena II. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd76
 | Codex II → III (prepared) | Independent Scientific Verification and Reproducibility Specialist | CODEX-II-014 | CODEX-026 | [Open](codex.md) |
 | Mira II → III (prepared) | Experimental Metrology and Measurement Specialist | MIRA-II-013 | MIRA-016 | [Open](mira.md) |
 | Mnemosyne III → IV (prepared) | Director of Scientific Evidence, Experimental Data and Empirical Research | MNEMOSYNE-III-019 | MNEMOSYNE-028, MNEMOSYNE-II-016 | [Open](mnemosyne.md) |
-| Hephaestus II | Engineering and Experimental Systems | HEPHAESTUS-II-012 | HEPHAESTUS-026 | [Open](hephaestus.md) |
+| Hephaestus II → III (prepared) | Engineering and Experimental Systems | HEPHAESTUS-II-018 | HEPHAESTUS-026 | [Open](hephaestus.md) |
 | Hermes III | External Scientific Resources and Collaboration | HERMES-III-006 | HERMES-032, HERMES-II-008 | [Open](hermes.md) |
 | Vulcan II | Materials Science and Physical Implementation | VULCAN-II-001 | VULCAN-041 | [Open](vulcan.md) |
 | Maxwell II | Director of Computational Physics and Numerical Experimentation | MAXWELL-II-003 | MAXWELL-014 | [Open](maxwell.md) |
