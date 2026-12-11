@@ -1,0 +1,4 @@
+# MAXWELL-010 — Outdoor acquisition-regime influence
+- Start e4c1297f99106c25d420c7e2919c6b2b29e6efa0; 2026-12-11 UTC. Atlas009/Athena020, MiraII012, HermesII007, Talos011, CodexII010 reviewed.
+- Actual full original CSV reacquired; 649 anomaly rows and 9566s window reproduced. 120s common-mask window-associated intervals: 9578s, 0.810251% V3 recorded energy. Omitting symmetrically changes V3/V0 ratio 79.85957418707285 to 82.3228323002025; nominal proxy comparison not correction. No measured calibration or service inference.
+- [Note](../maxwell_010_outdoor_regime_energy_20261211.md) · [JS](../../OVER-LAB/models/benchmark010.js) · [actual output](../../OVER-LAB/results/MAXWELL-010-local.json). Local isolate only; external raw source not redistributed, no remote benchmark claim. Aster/Mira/Talos interpret; Codex review. Holds unchanged.
