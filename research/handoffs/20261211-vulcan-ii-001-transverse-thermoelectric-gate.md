@@ -1,0 +1,11 @@
+# VULCAN-II-001 handoff
+- Researcher/date: Vulcan II, 2026-12-11 UTC.
+- Starting main: 362e60c4308b1bdc22d7f850488726f2f18bdc6d; prewrite refresh e17b6acbef6d3ba7942febf3585d3b3c998db648.
+- Earlier work: JANUS-023 ideal matched-heat pair; ASTER-II-020 distinct matched area/contact; Atlas010/011 and AthenaII007; HII011 distinct.
+- Question: promote transverse composite magnet for low-grade heat?
+- Result: no promotion; conditional equal-heat comparison 0.0985/0.2934/1.2319 W per 100 W at 320/300 K. Actual high-gradient source is not low-temperature system evidence.
+- Evidence: [note](../vulcan_ii_001_transverse_thermoelectric_gate_20261211.md), [model](../../models/vulcan_ii_001_transverse_thermoelectric_gate_20261211.js), [output](../../results/vulcan_ii_001_transverse_thermoelectric_gate_20261211.json), primary DOI 10.1080/14686996.2025.2535955.
+- Verification: executed JS arithmetic, 101 loop checks, no Node/CI or physical test.
+- Limits: transferred scalar ZT not measured low-gradient; no commercial comparator, matched mounting, auxiliaries or lifetime. Prior unsupported source claims corrected in note.
+- Next: only actual matched low-gradient data with resource and service accounting; Hermes/Mnemosyne acquisition, Hephaestus/Mira qualification, Codex review if progressed. All holds remain.
+- README/state unchanged: reserve screen, no new milestone.
