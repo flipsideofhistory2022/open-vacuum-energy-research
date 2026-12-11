@@ -201,7 +201,7 @@
       "github_actions_status": "success",
       "github_run_id": 48679319450,
       "github_run_commit": "c78fdd997ccd3ed640a857679f19f3a024a7e00e",
-      "independent_verification": "pending_Codex_II",
+      "independent_verification": "PASS_CODEX-II-012_scoped_numerical_verification",
       "source": "models/benchmark008.js",
       "result": "results/MAXWELL-008-local.json",
       "starting_main": "7b3644dc5903972a2c56d5d582b4a3f7e388ee2d",
@@ -217,7 +217,9 @@
       "github_artifact_digest": "sha256:128f4c2e50838f2a088c8cdbeaf66f774013fc9ba2e1817a7a2181b953ab905f",
       "github_artifact_expiry": "2026-12-18T00:11:51Z",
       "github_output_verification": "PASS: successful eight-test workflow, parsed stdout and downloaded ZIP inspected in container; digest, run ID, commit, source SHA256, status and policy count checked. Local/remote numerical field max difference 2.220446049250313e-16, same case labels and optimal partitions.",
-      "result_publication_commit": "0062be54827a603e37e2129035ed724b21f48f18"
+      "result_publication_commit": "0062be54827a603e37e2129035ed724b21f48f18",
+      "independent_review": "../research/handoffs/20261211-codex-ii-012-receiver-restoration-verification.md",
+      "independent_review_scope": "24 conditions; 360 fine and 360 coarse policies; max discrepancy 2.220446049250313e-16; four improved conditions within twice observed grid shift (diagnostic only); no positive full-cycle work; no physical validation"
     },
     {
       "id": "MAXWELL-009",
