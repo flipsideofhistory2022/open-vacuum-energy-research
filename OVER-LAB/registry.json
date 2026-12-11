@@ -251,7 +251,17 @@
       "input_blob": "3684dab812971ca729490e76dc8d6bc630a9b070",
       "starting_main": "e4c1297f99106c25d420c7e2919c6b2b29e6efa0",
       "publication_commit": "57df47f5a5685b6f9ec649192c16ee589d2913c2",
-      "remote_limitation": "Raw external CSV not redistributed; no network fetch in regression workflow or Node CLI replay claimed."
+      "remote_limitation": "Raw external CSV not redistributed; no network fetch in regression workflow or Node CLI replay claimed.",
+      "supplemental_crosscheck": {
+        "id": "MAXWELL-010A",
+        "source": "../models/maxwell_010a_yen_regime_crosscheck_20261211.js",
+        "result": "results/MAXWELL-010A-local.json",
+        "publication_commit": "2930654461258acbf3c9a2d45f8d243e5872f825",
+        "status": "PASS_same_role_implementation_crosscheck_not_independent_review",
+        "max_compared_field_difference": 0,
+        "late_48h_window_overlap_seconds": 0
+      },
+      "remote_execution_reason": "External author CSV not redistributed; source data reuse rights and automatic remote retrieval not qualified. Existing workflow unchanged."
     }
   ]
 }
