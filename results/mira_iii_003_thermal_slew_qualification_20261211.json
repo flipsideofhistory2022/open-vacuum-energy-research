@@ -1,0 +1,247 @@
+{
+  "upstream": "tanhaohan/Experimental-data",
+  "ref": "65d21211a4dfa730cb3bb44bbcbdbb6daa89ea0e",
+  "method": "Actual ECMAScript isolate analysis, repeat acquisition, connector-reported SHA only; replay wrapper not executed",
+  "summary": {
+    "files": 6,
+    "rows": 1398,
+    "supported": 1392,
+    "minInterpolatedK": 0.2728879899521566,
+    "maxObservedSecantKperS": 0.46087045454545955,
+    "criticalSZeroError": 2.652566141732271,
+    "criticalSCombinedErrorPoint1K": 1.8651645669291228,
+    "positiveAt1": 1392,
+    "positiveAt2": 1392,
+    "positiveAt5": 1209
+  },
+  "out": [
+    {
+      "name": "4001.csv",
+      "sha": "e8bf14f8b302094531473b29e660af23d59b3a83",
+      "bytes": 8229,
+      "rows": 212,
+      "n": 211,
+      "rate": 0.37869843750001875,
+      "crit": 3.274045744680875,
+      "crit01": 2.2102159574468305,
+      "minLin": 0.28378007518796977,
+      "maxHalfGap": 0.09499999999999886,
+      "scenarios": [
+        {
+          "S": 0.37869843750001875,
+          "consistent": true,
+          "positive": 211,
+          "minLower": 0.2584880109375014
+        },
+        {
+          "S": 1,
+          "consistent": true,
+          "positive": 211,
+          "minLower": 0.21376030000000057
+        },
+        {
+          "S": 2,
+          "consistent": true,
+          "positive": 211,
+          "minLower": 0.11976030000000293
+        },
+        {
+          "S": 5,
+          "consistent": true,
+          "positive": 158,
+          "minLower": -0.1622396999999971
+        }
+      ]
+    },
+    {
+      "name": "4002.csv",
+      "sha": "e77e5e730741f4987ef9ff49008e09960c7990b0",
+      "bytes": 10547,
+      "rows": 271,
+      "n": 270,
+      "rate": 0.34482142857142856,
+      "crit": 2.9594132075471724,
+      "crit01": 2.016016981132077,
+      "minLin": 0.2849454390728461,
+      "maxHalfGap": 0.10599999999999987,
+      "scenarios": [
+        {
+          "S": 0.34482142857142856,
+          "consistent": true,
+          "positive": 270,
+          "minLower": 0.2609185500000031
+        },
+        {
+          "S": 1,
+          "consistent": true,
+          "positive": 270,
+          "minLower": 0.20769779999999827
+        },
+        {
+          "S": 2,
+          "consistent": true,
+          "positive": 270,
+          "minLower": 0.10169780000000017
+        },
+        {
+          "S": 5,
+          "consistent": true,
+          "positive": 193,
+          "minLower": -0.21630220000000122
+        }
+      ]
+    },
+    {
+      "name": "4003.csv",
+      "sha": "ef7fe6280ee4e529c9371777f6bd4239e2f77a15",
+      "bytes": 8098,
+      "rows": 209,
+      "n": 208,
+      "rate": 0.3916119047619131,
+      "crit": 2.652566141732271,
+      "crit01": 1.8651645669291228,
+      "minLin": 0.2728879899521566,
+      "maxHalfGap": 0.12700000000000022,
+      "scenarios": [
+        {
+          "S": 0.3916119047619131,
+          "consistent": true,
+          "positive": 208,
+          "minLower": 0.24557389047619438
+        },
+        {
+          "S": 1,
+          "consistent": true,
+          "positive": 208,
+          "minLower": 0.20420350000000198
+        },
+        {
+          "S": 2,
+          "consistent": true,
+          "positive": 208,
+          "minLower": 0.08287589999999767
+        },
+        {
+          "S": 5,
+          "consistent": true,
+          "positive": 174,
+          "minLower": -0.29812410000000256
+        }
+      ]
+    },
+    {
+      "name": "4011.csv",
+      "sha": "6b7283246b8152ddab0dfd6b004ca804fb69b126",
+      "bytes": 10875,
+      "rows": 279,
+      "n": 278,
+      "rate": 0.46087045454545955,
+      "crit": 3.1859630434782664,
+      "crit01": 2.4613253623188482,
+      "minLin": 0.4174586116279073,
+      "maxHalfGap": 0.13800000000000034,
+      "scenarios": [
+        {
+          "S": 0.46087045454545955,
+          "consistent": true,
+          "positive": 278,
+          "minLower": 0.37606277727272897
+        },
+        {
+          "S": 1,
+          "consistent": true,
+          "positive": 278,
+          "minLower": 0.3016629000000002
+        },
+        {
+          "S": 2,
+          "consistent": true,
+          "positive": 278,
+          "minLower": 0.16366290000000205
+        },
+        {
+          "S": 5,
+          "consistent": true,
+          "positive": 271,
+          "minLower": -0.2503370999999994
+        }
+      ]
+    },
+    {
+      "name": "4012.csv",
+      "sha": "823eb065716292f0c7dccb60453e39a55c9b5303",
+      "bytes": 8461,
+      "rows": 218,
+      "n": 217,
+      "rate": 0.3907811023621945,
+      "crit": 3.1594201438848697,
+      "crit01": 2.4399956834532164,
+      "minLin": 0.42104044545454755,
+      "maxHalfGap": 0.13900000000000023,
+      "scenarios": [
+        {
+          "S": 0.3907811023621945,
+          "consistent": true,
+          "positive": 217,
+          "minLower": 0.38484082677165077
+        },
+        {
+          "S": 1,
+          "consistent": true,
+          "positive": 217,
+          "minLower": 0.3001593999999983
+        },
+        {
+          "S": 2,
+          "consistent": true,
+          "positive": 217,
+          "minLower": 0.16115939999999895
+        },
+        {
+          "S": 5,
+          "consistent": true,
+          "positive": 211,
+          "minLower": -0.25584060000000264
+        }
+      ]
+    },
+    {
+      "name": "4013.csv",
+      "sha": "d4aabcedaf6ea4ab9946c5a4ba8d9c736404f55f",
+      "bytes": 8095,
+      "rows": 209,
+      "n": 208,
+      "rate": 0.3026626984126892,
+      "crit": 3.727696212121212,
+      "crit01": 2.970120454545455,
+      "minLin": 0.42694469999999995,
+      "maxHalfGap": 0.13200000000000012,
+      "scenarios": [
+        {
+          "S": 0.3026626984126892,
+          "consistent": true,
+          "positive": 208,
+          "minLower": 0.40610551984126886
+        },
+        {
+          "S": 1,
+          "consistent": true,
+          "positive": 208,
+          "minLower": 0.343508700000001
+        },
+        {
+          "S": 2,
+          "consistent": true,
+          "positive": 208,
+          "minLower": 0.2280559000000011
+        },
+        {
+          "S": 5,
+          "consistent": true,
+          "positive": 202,
+          "minLower": -0.1679440999999997
+        }
+      ]
+    }
+  ]
+}
