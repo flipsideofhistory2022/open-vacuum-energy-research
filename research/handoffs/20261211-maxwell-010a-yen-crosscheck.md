@@ -1,0 +1,4 @@
+# MAXWELL-010A — Supplemental concurrent cross-check
+- Start e4c1297f99106c25d420c7e2919c6b2b29e6efa0; canonical 010 appeared during execution. Preserve canonical 57df47f5a5685b6f9ec649192c16ee589d2913c2; no duplicate milestone.
+- Original CSV reacquired, separate implementation compares canonical 010 full-mask output across three caps; max field discrepancy 0. Post48h masks disjoint from suspect regime, 120s mean .21935003uW as Talos011. Actual isolate PASS; no new physical data or independent researcher claim.
+- [Note](../maxwell_010a_yen_regime_crosscheck_20261211.md), [code](../../models/maxwell_010a_yen_regime_crosscheck_20261211.js), [output](../../OVER-LAB/results/MAXWELL-010A-local.json). No Actions on external raw source, no hold/authorization change. Codex independent review pending.
