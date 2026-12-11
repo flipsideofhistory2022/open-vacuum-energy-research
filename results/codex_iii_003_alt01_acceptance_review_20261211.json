@@ -3,7 +3,7 @@
   "refresh": "7b8d395022b929ff85c1413def55c21ca87549bb",
   "execution": "actual ECMAScript isolate; standalone Node not run",
   "status": "PASS_SCOPED",
-  "checks": 10,
+  "checks": 11,
   "mira": {
     "minE": 12.453570908106746,
     "maxB": 5.274486277268397,
