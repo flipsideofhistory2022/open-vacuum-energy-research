@@ -1,0 +1,30 @@
+{
+  "iteration": "MNEMOSYNE-III-005",
+  "extends": "research/mnemosyne_iii_evidence_register_delta_004_20261211.json",
+  "corrections": [
+    {
+      "target": "III004 historical direct source access assertions",
+      "status": "withdrawn where unsupported; current Joseph direct abstract/intro and indexed 170C table row corroboration only; prior MDPI rechecks not independently reverified this iteration"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "TMG-DZEKAN-2021-GD-LAFECOSI",
+      "publication_id": "10.1080/14686996.2021.1957657",
+      "source_location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8366665/",
+      "access_this_iteration": "actual indexed primary HTML sec3.3/Fig4 and material excerpt; direct PMC CAPTCHA and publisher blocked; no raw waveform",
+      "dataset_checksum": null,
+      "variables_units": "mW reported proxy; Hz; ohm; K",
+      "conditions": "30 K nominal fluid span, load/frequency optimization, 9.2ohm; distinct material transition temperatures",
+      "calibration_uncertainty": "not established",
+      "missing": "actual RMS or signed loaded waveforms, power calculation implementation, thermal and wall AC ledger, same service",
+      "license": "not verified",
+      "supported_scope": "reported first-order material advantage in tested apparatus; conditional mean-square audit",
+      "not_supported": "actual waveform ranking reversal, measured full-system net efficiency, vacuum energy",
+      "owner": "Mnemosyne III",
+      "independent_reviewer": null,
+      "next_investigation": "Hermes/Mira request measured load waveform and exact averaging convention, if authorized",
+      "handoff": "research/handoffs/20261211-mnemosyne-iii-005-tmg-waveform-power-gate.md"
+    }
+  ]
+}
