@@ -1,0 +1,44 @@
+{
+  "conditional_initial_energy_mJ": 13.004999999999997,
+  "storage_swing_mJ": 6.233799999999997,
+  "net_discharge_rate_mW": 10.389666666666661,
+  "conditional_repeated_cycles_per_day": 3999.9999999999995,
+  "warm_storage_to_separate_AC_ratio": 0.2515657788539143,
+  "rows": [
+    {
+      "label": "cold zero-start storage",
+      "p_mW": 0.22696335078534027,
+      "equivalent_real_resistance_uohm": 9.078534031413612,
+      "equivalent_in_phase_voltage_uV": 45.39267015706806
+    },
+    {
+      "label": "warm net storage",
+      "p_mW": 0.29684761904761886,
+      "equivalent_real_resistance_uohm": 11.873904761904754,
+      "equivalent_in_phase_voltage_uV": 59.36952380952377
+    },
+    {
+      "label": "cycle storage swing / period",
+      "p_mW": 0.28860185185185167,
+      "equivalent_real_resistance_uohm": 11.544074074074066,
+      "equivalent_in_phase_voltage_uV": 57.72037037037033
+    },
+    {
+      "label": "separate AC load optimum",
+      "p_mW": 1.1800000000000002,
+      "equivalent_real_resistance_uohm": 47.2,
+      "equivalent_in_phase_voltage_uV": 236.00000000000003
+    }
+  ],
+  "table_vs_prose_0p5Oe_relative_difference": 0.14179104477611937,
+  "quadratic_normalized_power_mW_per_Oe2": [
+    7.999999999999998,
+    7.555555555555556,
+    6.12,
+    5.36,
+    4
+  ],
+  "fatigue_test_minimum_hours": 31.666666666666668,
+  "CT_comparator_conditional_storage_swing_mJ": 6.042000000000001,
+  "CT_comparator_nominal_period_ratio": 20.37735849056604
+}
