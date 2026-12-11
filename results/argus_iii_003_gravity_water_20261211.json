@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "label": "cumulative",
+      "E_kWh": 1209884,
+      "runtime_h": 45394,
+      "volume_m3": 19245033.509856,
+      "kWh_per_m3": 0.06286733662377773,
+      "equivalent_electrical_head_m": 23.070582247257885,
+      "runtime_mean_kW": 26.65294972903908,
+      "conditional_mean_flow_L_s": 117.76540163075883,
+      "implied_days_from_reported_daily_average": 2050.650847457627,
+      "conditional_max_extra_pumped_head_m_at_eta_0_7": 16.149407573080516
+    },
+    {
+      "label": "2026 reported subset",
+      "E_kWh": 89635,
+      "runtime_h": 3279,
+      "volume_m3": 1419529.419,
+      "kWh_per_m3": 0.06314416510166035,
+      "equivalent_electrical_head_m": 23.172170679508387,
+      "runtime_mean_kW": 27.336078072583106,
+      "conditional_mean_flow_L_s": 120.25426273254041,
+      "implied_days_from_reported_daily_average": 137.26646248085757,
+      "conditional_max_extra_pumped_head_m_at_eta_0_7": 16.22051947565587
+    },
+    {
+      "label": "earlier by subtraction",
+      "E_kWh": 1120249,
+      "runtime_h": 42115,
+      "volume_m3": 17825504.090856,
+      "kWh_per_m3": 0.06284529145936789,
+      "equivalent_electrical_head_m": 23.062492278667115,
+      "runtime_mean_kW": 26.599762554909177,
+      "conditional_mean_flow_L_s": 117.57162327262654,
+      "implied_days_from_reported_daily_average": null,
+      "conditional_max_extra_pumped_head_m_at_eta_0_7": 16.14374459506698
+    }
+  ],
+  "relative_2026_yield_vs_earlier": 0.00475570460971908,
+  "reported_cumulative_electricity_MWh": 1209.884,
+  "head_if_conversion_efficiency_0_6_m": 38.450970412096474,
+  "head_if_conversion_efficiency_0_8_m": 28.838227809072354,
+  "control_zero_electricity_head_m": 0
+}
