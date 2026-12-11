@@ -1,0 +1,1 @@
+const Tc=175, targets=[300,330]; const rows=targets.map(T=>({T_K:T,above_Curie_K:T-Tc,T_over_Curie:T/Tc})); console.log(JSON.stringify({Curie_K:Tc,rows},null,2));
