@@ -1,0 +1,63 @@
+{
+  "status": "optimistic restricted hydraulic model; not engineering or measured output",
+  "assumptions": {
+    "g": 9.81,
+    "rho": 1000,
+    "mu": 0.001,
+    "sigma": 0.072,
+    "phi": 0.5,
+    "latent": 2450000,
+    "Th": 298,
+    "Tc": 278,
+    "H": 800,
+    "d": 0.05,
+    "Lmem": 0.001,
+    "eta": 0.013422818791946312
+  },
+  "hydrostatic_Pa": 7848000,
+  "full_length_wick": {
+    "radius_m": 9.174311926605504e-9,
+    "stall_radius_m": 1.8348623853211007e-8,
+    "liquid_flux_m_s": 5.160550458715596e-11,
+    "latent_heat_flux_W_m2": 0.1264334862385321
+  },
+  "rows": [
+    {
+      "gross_electric_W": 1,
+      "Qh_W": 74.49999999999999,
+      "Qc_W": 73.49999999999999,
+      "liquid_kg_s": 0.000029999999999999994,
+      "return_Re": 0.7639437268410972,
+      "return_dp_Pa": 0.15645567525705673,
+      "full_wick_area_m2": 581.3333333333333,
+      "local_membrane_area_m2": 0.0007266666811533032,
+      "local_membrane_radius_nm": 9.174311743708824,
+      "ideal_liquid_static_lift_W": 0.23543999999999995
+    },
+    {
+      "gross_electric_W": 100,
+      "Qh_W": 7449.999999999998,
+      "Qc_W": 7349.999999999998,
+      "liquid_kg_s": 0.002999999999999999,
+      "return_Re": 76.39437268410973,
+      "return_dp_Pa": 15.645567525705674,
+      "full_wick_area_m2": 58133.33333333333,
+      "local_membrane_area_m2": 0.07266681153303264,
+      "local_membrane_radius_nm": 9.174293636973674,
+      "ideal_liquid_static_lift_W": 23.543999999999997
+    },
+    {
+      "gross_electric_W": 1000,
+      "Qh_W": 74499.99999999999,
+      "Qc_W": 73499.99999999999,
+      "liquid_kg_s": 0.029999999999999995,
+      "return_Re": 763.9437268410974,
+      "return_dp_Pa": 156.45567525705675,
+      "full_wick_area_m2": 581333.3333333333,
+      "local_membrane_area_m2": 0.7266811533032644,
+      "local_membrane_radius_nm": 9.1741290335687,
+      "ideal_liquid_static_lift_W": 235.43999999999997
+    }
+  ],
+  "checks": 199
+}
