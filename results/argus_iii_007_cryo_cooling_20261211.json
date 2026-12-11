@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "Th_K": 283,
+      "Tc_K": 150,
+      "representative_P_W": 1.5,
+      "assumed_eta": 0.0225,
+      "Qh_W": 66.66666666666667,
+      "Qc_W": 65.16666666666667,
+      "direct_cooling_break_even_COP": 43.44444444444445,
+      "carnot_eta": 0.46996466431095407,
+      "relative_carnot_efficiency": 0.04787593984962406,
+      "minimum_created_cold_W": 57.781111111111116,
+      "generated_minus_minimum_created_cold_W": -56.281111111111116
+    },
+    {
+      "Th_K": 340,
+      "Tc_K": 150,
+      "representative_P_W": 3,
+      "assumed_eta": 0.035,
+      "Qh_W": 85.71428571428571,
+      "Qc_W": 82.71428571428571,
+      "direct_cooling_break_even_COP": 27.57142857142857,
+      "carnot_eta": 0.5588235294117647,
+      "relative_carnot_efficiency": 0.06263157894736843,
+      "minimum_created_cold_W": 73.34,
+      "generated_minus_minimum_created_cold_W": -70.34
+    }
+  ],
+  "break_even_COP_range_283K": [
+    39,
+    49
+  ],
+  "break_even_COP_range_340K": [
+    24,
+    32.333333333333336
+  ],
+  "illustrative_cooling_service_K": 250,
+  "ambient_K": 283,
+  "ideal_direct_refrigerator_COP": 7.575757575757576,
+  "illustrative_direct_cooling_savings_W": [
+    8.602,
+    10.918285714285712
+  ],
+  "annual_gross_kWh": 68400,
+  "module_only_payback_years": 25.745257452574524,
+  "orc_gross_specific_Wh_per_kg": 5.618333333333334
+}
