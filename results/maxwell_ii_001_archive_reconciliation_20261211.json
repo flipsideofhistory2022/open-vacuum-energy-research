@@ -1,0 +1,16 @@
+{
+  "status": "PASS_archive_consistency",
+  "cases": 24,
+  "compared_numeric_fields": 408,
+  "max_abs_difference": 2.220446049250313e-16,
+  "independent_review": "CODEX-II-012",
+  "review_status": "PASS_SCOPED",
+  "improved": 8,
+  "unresolved_grid_margin": 4,
+  "full_cycle_positive_residual": 0,
+  "blobs": [
+    "7d0e40eb71596118832f8661fe2e9fc44a5a84a9",
+    "38358fd656a09d98d5dd5684b117a9d360b4765d",
+    "97a20cbd9a544e663905224d7901dd93273bc32e"
+  ]
+}
