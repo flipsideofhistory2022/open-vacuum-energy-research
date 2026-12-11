@@ -1,0 +1,73 @@
+{
+  "start": "cb496ccea9b20c8ba96a242d9d74f868b3545d34",
+  "refresh": "cb496ccea9b20c8ba96a242d9d74f868b3545d34",
+  "original_result_blobs": [
+    "eb8069b29a2dcc7f311d06eb5116ffe1d694b6e1",
+    "2de508f57afe445d53dfe987d2c0faf3b743324c"
+  ],
+  "execution": "actual ECMAScript isolate independent witness catalogue; Node wrapper not separately executed",
+  "status": "PASS_SCOPED",
+  "complete": {
+    "cases": 7776,
+    "invalid": 2448,
+    "statusCounts": {
+      "FEASIBLE": 328,
+      "HOLD": 1428,
+      "INFEASIBLE": 3572
+    },
+    "storageChecks": 5328
+  },
+  "partialScalar": {
+    "cases": 4000,
+    "newlyExcluded": 720,
+    "errors": 0
+  },
+  "newPartialInterval": {
+    "cases": 34296,
+    "compatible": 8476,
+    "excluded": 25820,
+    "oldHoldButImpossible": 9737,
+    "units": "half-watt integer scaling; synthetic",
+    "budgets_targets_scaled": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  "archiveExamples": {
+    "exact_boundary": "FEASIBLE",
+    "tiny_shortfall": "INFEASIBLE",
+    "tiny_storage": "INFEASIBLE",
+    "null_with_known_failure": "INFEASIBLE",
+    "null_only": "HOLD"
+  },
+  "newExample": {
+    "mechanical": null,
+    "gross": [
+      0,
+      1
+    ],
+    "loss": [
+      1,
+      1.5
+    ],
+    "aux": [
+      0,
+      0.5
+    ],
+    "storage": null,
+    "budget": 1,
+    "target": 0.5,
+    "status": "INFEASIBLE",
+    "reason": "restoration requires gross>=.5 and loss>=1, hence mechanical>=1.5>1 even with minimum aux"
+  }
+}
