@@ -1,0 +1,102 @@
+{
+  "source": "tanhaohan/Experimental-data@65d21211a4dfa730cb3bb44bbcbdbb6daa89ea0e",
+  "workbook_blob": "16c376fc69774c3d4e6d4b23db41a886a7eda318",
+  "scope": "actual JS arithmetic; workbook/CSV mapping hypothesis, not validated physical metadata",
+  "rows": [
+    {
+      "file": "4001.csv",
+      "rows": 212,
+      "expected_c": 29.15,
+      "expected_h": 29.5,
+      "full_c": 29.180906721698115,
+      "full_h": 29.521600228301885,
+      "tail_c": 29.14464264,
+      "tail_h": 29.50227527,
+      "tail_round_match": false
+    },
+    {
+      "file": "4002.csv",
+      "rows": 271,
+      "expected_c": 29.04,
+      "expected_h": 29.39,
+      "full_c": 29.119757659778593,
+      "full_h": 29.458526228413287,
+      "tail_c": 29.04086378,
+      "tail_h": 29.38544369,
+      "tail_round_match": true
+    },
+    {
+      "file": "4003.csv",
+      "rows": 209,
+      "expected_c": 28.95,
+      "expected_h": 29.29,
+      "full_c": 28.953442321052613,
+      "full_h": 29.30469057368421,
+      "tail_c": 28.93668288,
+      "tail_h": 29.29063224,
+      "tail_round_match": false
+    },
+    {
+      "file": "4011.csv",
+      "rows": 279,
+      "expected_c": 29.96,
+      "expected_h": 30.42,
+      "full_c": 29.991006433333368,
+      "full_h": 30.45095665663083,
+      "tail_c": 29.96036053,
+      "tail_h": 30.41440621,
+      "tail_round_match": false
+    },
+    {
+      "file": "4012.csv",
+      "rows": 218,
+      "expected_c": 29.89,
+      "expected_h": 30.34,
+      "full_c": 29.915125086697238,
+      "full_h": 30.375591031651368,
+      "tail_c": 29.8909071,
+      "tail_h": 30.34171886,
+      "tail_round_match": true
+    },
+    {
+      "file": "4013.csv",
+      "rows": 209,
+      "expected_c": 29.81,
+      "expected_h": 30.28,
+      "full_c": 29.83848603732057,
+      "full_h": 30.301631837799018,
+      "tail_c": 29.81310178,
+      "tail_h": 30.27850685,
+      "tail_round_match": true
+    },
+    {
+      "file": "6001.csv",
+      "rows": 327,
+      "expected_c": 41.38,
+      "expected_h": 42.2,
+      "full_c": 41.42470069724772,
+      "full_h": 42.30457963577982,
+      "tail_c": 41.37821578,
+      "tail_h": 42.19533127,
+      "tail_round_match": true
+    },
+    {
+      "file": "6011.csv",
+      "rows": 275,
+      "expected_c": 43.36,
+      "expected_h": 44.37,
+      "full_c": 43.50403889090908,
+      "full_h": 44.470336719636386,
+      "tail_c": 43.3655472,
+      "tail_h": 44.3654686,
+      "tail_round_match": false
+    }
+  ],
+  "nearest_expected_arm_column": 8,
+  "nearest_expected_repeat": 7,
+  "full_round_matches": 0,
+  "last10_round_matches": 4,
+  "last10_closer": 8,
+  "full_RMSE_K": 0.06202489107722517,
+  "last10_RMSE_K": 0.004720059971983046
+}
