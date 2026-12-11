@@ -1,0 +1,116 @@
+{
+  "assumptions": "illustrative signed affine voltage coupling, 50 uV aggressor envelope; not apparatus data, actual crosstalk allowance or approved test amplitude",
+  "C": [
+    [
+      0,
+      0.02,
+      -0.02,
+      0
+    ],
+    [
+      -0.02,
+      0,
+      0.02,
+      0
+    ],
+    [
+      0.02,
+      -0.02,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "baseline_uV": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "equal_uV": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "recovered": [
+    [
+      0,
+      0.02,
+      -0.02,
+      0
+    ],
+    [
+      -0.02,
+      0,
+      0.02,
+      0
+    ],
+    [
+      0.02,
+      -0.02,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "worst": [
+    {
+      "victim": 1,
+      "worst_uV": 2,
+      "observed_uV": 2,
+      "exhaustive_uV": 2,
+      "remaining_total_allowance_uV": 0
+    },
+    {
+      "victim": 2,
+      "worst_uV": 2,
+      "observed_uV": 2,
+      "exhaustive_uV": 2,
+      "remaining_total_allowance_uV": 0
+    },
+    {
+      "victim": 3,
+      "worst_uV": 2,
+      "observed_uV": 2,
+      "exhaustive_uV": 2,
+      "remaining_total_allowance_uV": 0
+    },
+    {
+      "victim": 4,
+      "worst_uV": 0,
+      "observed_uV": 0,
+      "exhaustive_uV": 0,
+      "remaining_total_allowance_uV": 2
+    }
+  ],
+  "planning": [
+    {
+      "qualified_independent_paths": 1,
+      "ideal_lower_bound_hours": 384
+    },
+    {
+      "qualified_independent_paths": 2,
+      "ideal_lower_bound_hours": 192
+    },
+    {
+      "qualified_independent_paths": 4,
+      "ideal_lower_bound_hours": 96
+    },
+    {
+      "qualified_independent_paths": 8,
+      "ideal_lower_bound_hours": 48
+    }
+  ],
+  "checks": 26
+}
