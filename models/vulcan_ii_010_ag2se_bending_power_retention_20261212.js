@@ -1,0 +1,2 @@
+function calculate(){const rows=[];let checks=0;for(const f of [0,.25,.5,.75,1]){const alloy=1/(1+.06*f),pure=1/(1+.50*f);if(alloy<pure||alloy>1||pure<=0)throw Error("bounds");checks++;rows.push({film_resistance_fraction:f,alloy,pure,ratio:alloy/pure});}return {rows,checks};}
+console.log(JSON.stringify(calculate(),null,2));
