@@ -1,0 +1,64 @@
+{
+  "scope": "Actual published feed table; conditional linear mixing and formula audit, no measured efficiency or energy reconstruction",
+  "table": [
+    {
+      "nominal_COD_mg_L": 2000,
+      "conditional_dilution_COD_mg_L": 2520,
+      "conditional_excess_percent": 26,
+      "implied_stock_COD_if_zero_other_mg_L": 2142.8571428571427,
+      "nominal_initial_COD_g": 3,
+      "conditional_initial_COD_g": 3.78,
+      "nominal_initial_charge_equivalent_C": 36181.875
+    },
+    {
+      "nominal_COD_mg_L": 1500,
+      "conditional_dilution_COD_mg_L": 2250,
+      "conditional_excess_percent": 50,
+      "implied_stock_COD_if_zero_other_mg_L": 1800,
+      "nominal_initial_COD_g": 2.25,
+      "conditional_initial_COD_g": 3.375,
+      "nominal_initial_charge_equivalent_C": 27136.40625
+    },
+    {
+      "nominal_COD_mg_L": 1000,
+      "conditional_dilution_COD_mg_L": 1350,
+      "conditional_excess_percent": 35.00000000000001,
+      "implied_stock_COD_if_zero_other_mg_L": 2000,
+      "nominal_initial_COD_g": 1.5,
+      "conditional_initial_COD_g": 2.025,
+      "nominal_initial_charge_equivalent_C": 18090.9375
+    },
+    {
+      "nominal_COD_mg_L": 500,
+      "conditional_dilution_COD_mg_L": 900,
+      "conditional_excess_percent": 80,
+      "implied_stock_COD_if_zero_other_mg_L": 1500,
+      "nominal_initial_COD_g": 0.75,
+      "conditional_initial_COD_g": 1.35,
+      "nominal_initial_charge_equivalent_C": 9045.46875
+    }
+  ],
+  "examples": [
+    {
+      "hypothetical_charge_C": 100,
+      "hypothetical_removed_COD_g_L": 0.1,
+      "correct_CE_percent": 5.527629510632049,
+      "printed_eq1_CE_percent_if_b4": 1.3819073776580122
+    },
+    {
+      "hypothetical_charge_C": 100,
+      "hypothetical_removed_COD_g_L": 0.5,
+      "correct_CE_percent": 1.1055259021264099,
+      "printed_eq1_CE_percent_if_b4": 0.27638147553160247
+    },
+    {
+      "hypothetical_charge_C": 100,
+      "hypothetical_removed_COD_g_L": 1,
+      "correct_CE_percent": 0.5527629510632049,
+      "printed_eq1_CE_percent_if_b4": 0.13819073776580124
+    }
+  ],
+  "charge_equivalent_C_per_kg_COD": 12060625,
+  "kWh_per_kg_COD_per_volt_at_CE1": 3.350173611111111,
+  "checks": 19
+}
