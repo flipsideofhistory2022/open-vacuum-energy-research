@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "environment": "ECMAScript isolate",
+  "checks": 13,
+  "max_relative_identity_residual": 1.3610234550563191e-16,
+  "runtime_ms": 0,
+  "source_2023": {
+    "V0": 0.0283,
+    "V": 0.01383,
+    "I": 0.0009,
+    "P": 0.00001244,
+    "Rlisted": 3,
+    "D": 29,
+    "PD": 18.4,
+    "N": 6,
+    "tf": 0.0000114,
+    "PDnorm": 0.0004383,
+    "pf": 0.0015771,
+    "S": 0.0001432,
+    "sigma": 76940,
+    "pfCalc": 0.0015777501056000003
+  },
+  "load_boundary": {
+    "Pvi_W": 0.000012447,
+    "Pvi_relative_difference": 0.0005627009646302916,
+    "inferred_total_R_ohm": 15.366666666666667,
+    "inferred_Rin_from_VI_ohm": 16.077777777777776,
+    "inferred_Rin_from_peak_ohm": 16.095056270096464,
+    "conditional_optimum_W": 0.000012453369039391847,
+    "listed_R_ratio": 5.122222222222223,
+    "if_listed_R_and_I_true_V": 0.0027,
+    "if_listed_R_and_I_true_P_W": 0.00000243,
+    "if_listed_R_and_V_true_I": 0.00461,
+    "if_listed_R_and_V_true_P_W": 0.0000637563,
+    "conditional_3ohm_Thevenin_power_W": 0.000006601438084128398,
+    "hypothetical_series_offset_ohm": 12.366666666666667,
+    "hypothetical_added_load_at_optimum_ohm": 3.7111111111111086,
+    "not_measured_offset": true
+  },
+  "area_boundary": {
+    "sum_cross_section_m2": 6.760869565217391e-7,
+    "per_leg_cross_section_m2": 1.1268115942028986e-7,
+    "inferred_length_from_reported_normalization_m": 0.02003316847826087,
+    "conditional_sum_width_m": 0.05930587337909993,
+    "conditional_total_film_footprint_m2": 0.001188084553153915,
+    "conditional_film_footprint_density_W_m2": 0.010470635248119762,
+    "denominator_ratio": 1757.295480549199,
+    "conditional_density_at_5K_W_m2": 0.0003112555067812058,
+    "not_actual_installed_area_or_prediction": true
+  },
+  "separate_2024": {
+    "reported_2024_single_pair_power_W": 6.5e-8,
+    "reported_2024_density_W_m2": 15,
+    "inferred_denominator_m2": 4.333333333333333e-9,
+    "conditional_2024_matched_resistance_ohm": 138.46153846153845,
+    "reported_2024_deltaT_K": 20,
+    "not_equal_device_footprint_or_actual_load": true
+  },
+  "physical_status": "HOLD: load plane/geometry/raw IV/heat resource unresolved"
+}
