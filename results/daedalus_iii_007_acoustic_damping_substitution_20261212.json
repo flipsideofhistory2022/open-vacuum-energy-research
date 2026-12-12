@@ -1,0 +1,120 @@
+{
+  "source": {
+    "ppk_Pa": [
+      152000,
+      125000
+    ],
+    "frequency_Hz": [
+      33.1667,
+      99.267
+    ],
+    "p_rms_Pa": [
+      53740.115370177606,
+      44194.17382415922
+    ],
+    "rho": 64.114,
+    "c": 396.97,
+    "rating_W": 4000000,
+    "pressure_before_after_ppk_Pa": [
+      535900,
+      131000
+    ]
+  },
+  "target": 100,
+  "main": {
+    "beta": 2,
+    "m": 0.2,
+    "z": 0.8,
+    "eta": 0.48,
+    "absorbed_W_required": 208.33333333333334,
+    "inphase_single_harmonic_L_s": 3.876681914399932,
+    "minimum_joint_inphase_RMS_L_s": 2.9942331509953624
+  },
+  "cases": [
+    {
+      "beta": 0.5,
+      "m": 0.2,
+      "z": 0.25,
+      "eta": 0.125,
+      "absorbed_W_required": 800,
+      "inphase_single_harmonic_L_s": 14.886458551295739,
+      "minimum_joint_inphase_RMS_L_s": 11.497855299822191
+    },
+    {
+      "beta": 1,
+      "m": 0.2,
+      "z": 0.5,
+      "eta": 0.25,
+      "absorbed_W_required": 400,
+      "inphase_single_harmonic_L_s": 7.4432292756478695,
+      "minimum_joint_inphase_RMS_L_s": 5.748927649911096
+    },
+    {
+      "beta": 2,
+      "m": 0.2,
+      "z": 0.8,
+      "eta": 0.48,
+      "absorbed_W_required": 208.33333333333334,
+      "inphase_single_harmonic_L_s": 3.876681914399932,
+      "minimum_joint_inphase_RMS_L_s": 2.9942331509953624
+    },
+    {
+      "beta": 5,
+      "m": 0.2,
+      "z": 0.8,
+      "eta": 0.672,
+      "absorbed_W_required": 148.8095238095238,
+      "inphase_single_harmonic_L_s": 2.7690585102856655,
+      "minimum_joint_inphase_RMS_L_s": 2.1387379649966873
+    },
+    {
+      "beta": 10,
+      "m": 0.2,
+      "z": 0.8,
+      "eta": 0.7360000000000001,
+      "absorbed_W_required": 135.86956521739128,
+      "inphase_single_harmonic_L_s": 2.528270813739086,
+      "minimum_joint_inphase_RMS_L_s": 1.9527607506491491
+    },
+    {
+      "beta": 100,
+      "m": 0.2,
+      "z": 0.8,
+      "eta": 0.7936000000000001,
+      "absorbed_W_required": 126.00806451612902,
+      "inphase_single_harmonic_L_s": 2.3447672869354426,
+      "minimum_joint_inphase_RMS_L_s": 1.8110281155213883
+    }
+  ],
+  "local_pressure_counterexamples": [
+    {
+      "description": "forward only",
+      "forward": 53740.115370177606,
+      "reverse": 0,
+      "local_pressure": 53740.115370177606,
+      "net_intensity_W_m2": 113471.45631684981
+    },
+    {
+      "description": "equal in-phase standing components",
+      "forward": 26870.057685088803,
+      "reverse": 26870.057685088803,
+      "local_pressure": 53740.115370177606,
+      "net_intensity_W_m2": 0
+    },
+    {
+      "description": "reverse only",
+      "forward": 0,
+      "reverse": 53740.115370177606,
+      "local_pressure": 53740.115370177606,
+      "net_intensity_W_m2": -113471.45631684981
+    }
+  ],
+  "delta_compressor_W_max_if_aux1": 99,
+  "delta_as_fraction_rated": 0.00002475,
+  "checks": {
+    "grid": 240120,
+    "random_cases": 120,
+    "maxGap": 7.221183928596275e-10,
+    "seed_initial": 25777
+  }
+}
