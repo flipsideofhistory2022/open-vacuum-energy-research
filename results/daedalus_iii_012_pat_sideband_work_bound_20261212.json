@@ -1,0 +1,88 @@
+{
+  "examples": [
+    {
+      "v": 0.2,
+      "d": 0.8,
+      "x": 1,
+      "norm": 1.0000000000000002,
+      "I_dc": -0.19364451801445912,
+      "P_dc_out": 0.03872890360289183,
+      "P_ac_in": -0.15491561441156732,
+      "P_net": 0.19364451801445914,
+      "weighted_static_power": 0.19364451801445912,
+      "static_at_same_v": 0
+    },
+    {
+      "v": 1.8,
+      "d": 0.8,
+      "x": 1,
+      "norm": 1.0000000000000002,
+      "I_dc": -0.19364451801445912,
+      "P_dc_out": 0.3485601324260264,
+      "P_ac_in": 0.15491561441156732,
+      "P_net": 0.1936445180144591,
+      "weighted_static_power": 0.19364451801445912,
+      "static_at_same_v": 0
+    },
+    {
+      "v": 1,
+      "d": 0.8,
+      "x": 0,
+      "norm": 1,
+      "I_dc": -1,
+      "P_dc_out": 1,
+      "P_ac_in": 0,
+      "P_net": 1,
+      "weighted_static_power": 1,
+      "static_at_same_v": 1
+    },
+    {
+      "v": 0,
+      "d": 0.8,
+      "x": 1,
+      "norm": 1.0000000000000002,
+      "I_dc": 0,
+      "P_dc_out": 0,
+      "P_ac_in": -6.87963527974699e-17,
+      "P_net": 6.87963527974699e-17,
+      "weighted_static_power": 6.87963527974699e-17,
+      "static_at_same_v": 0
+    }
+  ],
+  "checks": {
+    "cases": 2000,
+    "maxClosure": 2.220446049250313e-16,
+    "maxNorm": 7.771561172376096e-16,
+    "maxNet": 0.9526995151468983,
+    "seed_initial": 8283
+  },
+  "reported_gain_conditional": [
+    {
+      "RL_kohm": 11,
+      "dB": 7.7,
+      "amplitude_ratio": 2.4266100950824154,
+      "inferred_abs_rd_kohm_if_differential": 19.901259783826276
+    },
+    {
+      "RL_kohm": 12.5,
+      "dB": 9.8,
+      "amplitude_ratio": 3.090295432513591,
+      "inferred_abs_rd_kohm_if_differential": 19.514896829739964
+    },
+    {
+      "RL_kohm": 14,
+      "dB": 11.4,
+      "amplitude_ratio": 3.715352290971726,
+      "inferred_abs_rd_kohm_if_differential": 20.113662178891495
+    }
+  ],
+  "source": {
+    "reported_2022_peak_density_W_m2": 0.14,
+    "arithmetic_area_m2_100W": 714.2857142857142,
+    "preprint_heater_estimate_W": 6.8e-11,
+    "preprint_heater_total_W": 1.37e-10,
+    "preprint_heater_current_A": 1.25e-7,
+    "preprint_bias_resistor_ohm": 1000000,
+    "conditional_bias_resistor_dissipation_W": 1.5625e-8
+  }
+}
