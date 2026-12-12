@@ -1,0 +1,577 @@
+{
+  "n": 6960,
+  "valid_RH": 1920,
+  "above_100": 5040,
+  "RH_min": 70.1,
+  "RH_max": 100.5,
+  "checks": 50168,
+  "out": [
+    {
+      "d_K": 0,
+      "positive": 6942,
+      "positive_nominal_below_saturation": 1907,
+      "positive_nominal_at_or_above_saturation": 13,
+      "positive_RH_unqualified": 5022,
+      "valid_RH_at_or_above_saturation": 13,
+      "nominal_below_saturation_longest_run": 240,
+      "all_240_positive_below_saturation_windows": 3,
+      "all_240_possible_positive_below_saturation_windows": 19,
+      "subzero": 0,
+      "windows": [
+        {
+          "dry": 62,
+          "risk": 0,
+          "unknown": 178,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 50,
+          "risk": 1,
+          "unknown": 189,
+          "nonpositive": 0
+        },
+        {
+          "dry": 37,
+          "risk": 2,
+          "unknown": 201,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 7,
+          "risk": 1,
+          "unknown": 232,
+          "nonpositive": 0
+        },
+        {
+          "dry": 3,
+          "risk": 0,
+          "unknown": 237,
+          "nonpositive": 0
+        },
+        {
+          "dry": 14,
+          "risk": 1,
+          "unknown": 225,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 240,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 0
+        },
+        {
+          "dry": 64,
+          "risk": 0,
+          "unknown": 176,
+          "nonpositive": 0
+        },
+        {
+          "dry": 20,
+          "risk": 1,
+          "unknown": 219,
+          "nonpositive": 0
+        },
+        {
+          "dry": 95,
+          "risk": 0,
+          "unknown": 145,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 100,
+          "risk": 0,
+          "unknown": 140,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 222,
+          "nonpositive": 18
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 240,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 0
+        },
+        {
+          "dry": 228,
+          "risk": 1,
+          "unknown": 11,
+          "nonpositive": 0
+        },
+        {
+          "dry": 184,
+          "risk": 4,
+          "unknown": 52,
+          "nonpositive": 0
+        },
+        {
+          "dry": 240,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 0
+        },
+        {
+          "dry": 54,
+          "risk": 1,
+          "unknown": 185,
+          "nonpositive": 0
+        },
+        {
+          "dry": 221,
+          "risk": 0,
+          "unknown": 19,
+          "nonpositive": 0
+        },
+        {
+          "dry": 48,
+          "risk": 1,
+          "unknown": 191,
+          "nonpositive": 0
+        }
+      ]
+    },
+    {
+      "d_K": 5,
+      "positive": 3924,
+      "positive_nominal_below_saturation": 5,
+      "positive_nominal_at_or_above_saturation": 1292,
+      "positive_RH_unqualified": 2627,
+      "valid_RH_at_or_above_saturation": 1915,
+      "nominal_below_saturation_longest_run": 3,
+      "all_240_positive_below_saturation_windows": 0,
+      "all_240_possible_positive_below_saturation_windows": 3,
+      "subzero": 0,
+      "windows": [
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 62,
+          "nonpositive": 178
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 141,
+          "nonpositive": 99
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 34,
+          "nonpositive": 206
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 51,
+          "unknown": 189,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 39,
+          "unknown": 201,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 65,
+          "nonpositive": 175
+        },
+        {
+          "dry": 0,
+          "risk": 8,
+          "unknown": 232,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 47,
+          "nonpositive": 193
+        },
+        {
+          "dry": 0,
+          "risk": 15,
+          "unknown": 207,
+          "nonpositive": 18
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 17,
+          "nonpositive": 223
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 135,
+          "unknown": 0,
+          "nonpositive": 105
+        },
+        {
+          "dry": 0,
+          "risk": 32,
+          "unknown": 0,
+          "nonpositive": 208
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 24,
+          "nonpositive": 216
+        },
+        {
+          "dry": 0,
+          "risk": 8,
+          "unknown": 76,
+          "nonpositive": 156
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 159,
+          "nonpositive": 81
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 180,
+          "nonpositive": 60
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 240,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 240,
+          "unknown": 0,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 114,
+          "unknown": 0,
+          "nonpositive": 126
+        },
+        {
+          "dry": 0,
+          "risk": 187,
+          "unknown": 48,
+          "nonpositive": 5
+        },
+        {
+          "dry": 5,
+          "risk": 205,
+          "unknown": 0,
+          "nonpositive": 30
+        },
+        {
+          "dry": 0,
+          "risk": 55,
+          "unknown": 185,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 172,
+          "unknown": 19,
+          "nonpositive": 49
+        },
+        {
+          "dry": 0,
+          "risk": 31,
+          "unknown": 21,
+          "nonpositive": 188
+        }
+      ]
+    },
+    {
+      "d_K": 10,
+      "positive": 2269,
+      "positive_nominal_below_saturation": 0,
+      "positive_nominal_at_or_above_saturation": 532,
+      "positive_RH_unqualified": 1737,
+      "valid_RH_at_or_above_saturation": 1920,
+      "nominal_below_saturation_longest_run": 0,
+      "all_240_positive_below_saturation_windows": 0,
+      "all_240_possible_positive_below_saturation_windows": 0,
+      "subzero": 65,
+      "windows": [
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 13,
+          "nonpositive": 227
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 27,
+          "nonpositive": 213
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 230,
+          "nonpositive": 10
+        },
+        {
+          "dry": 0,
+          "risk": 51,
+          "unknown": 173,
+          "nonpositive": 16
+        },
+        {
+          "dry": 0,
+          "risk": 39,
+          "unknown": 199,
+          "nonpositive": 2
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 8,
+          "nonpositive": 232
+        },
+        {
+          "dry": 0,
+          "risk": 8,
+          "unknown": 232,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 14,
+          "unknown": 149,
+          "nonpositive": 77
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 16,
+          "unknown": 0,
+          "nonpositive": 224
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 2,
+          "nonpositive": 238
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 41,
+          "nonpositive": 199
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 204,
+          "nonpositive": 36
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 0,
+          "nonpositive": 240
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 166,
+          "nonpositive": 74
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 79,
+          "nonpositive": 161
+        },
+        {
+          "dry": 0,
+          "risk": 42,
+          "unknown": 0,
+          "nonpositive": 198
+        },
+        {
+          "dry": 0,
+          "risk": 18,
+          "unknown": 0,
+          "nonpositive": 222
+        },
+        {
+          "dry": 0,
+          "risk": 144,
+          "unknown": 24,
+          "nonpositive": 72
+        },
+        {
+          "dry": 0,
+          "risk": 92,
+          "unknown": 0,
+          "nonpositive": 148
+        },
+        {
+          "dry": 0,
+          "risk": 55,
+          "unknown": 185,
+          "nonpositive": 0
+        },
+        {
+          "dry": 0,
+          "risk": 53,
+          "unknown": 0,
+          "nonpositive": 187
+        },
+        {
+          "dry": 0,
+          "risk": 0,
+          "unknown": 5,
+          "nonpositive": 235
+        }
+      ]
+    }
+  ],
+  "source_commit": "2db8f14404dd3dd26a53c52655b5452933f0aaca",
+  "source_blob": "1738ce09f818765b3a293706e8a23f8dd26c6761",
+  "execution": "ECMAScript isolate; nominal environmental classification only; Node CLI not run"
+}
