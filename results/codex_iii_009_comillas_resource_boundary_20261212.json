@@ -1,0 +1,83 @@
+{
+  "start": "8a37aae1a59bc7fb2a9df1cdf001162d31ae7471",
+  "refresh": "8a37aae1a59bc7fb2a9df1cdf001162d31ae7471",
+  "input_blob": "a90db2a5212282268d224bf5ab0bcd1a1702213d",
+  "execution": "actual ECMAScript isolate, standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 30,
+  "max_archive_identity_error": 2.842170943040401e-14,
+  "rows": [
+    {
+      "flow_L_h": 250,
+      "gross_W": 15.295,
+      "UF_if_fully_incremental_W": 115,
+      "net_before_RED_aux_if_full_UF_W": -99.705,
+      "UF_attribution_max_for_positive_before_other_aux": 0.133,
+      "conditional_100W_scale": 6.538084341288003,
+      "conditional_area_m2": 131.57894736842107,
+      "conditional_LC_m3_h": 1.6345210853220007,
+      "conditional_UF_W": 751.8796992481203,
+      "UF_attribution_max_for_1W_total_aux_if_zero_other": 0.00133
+    },
+    {
+      "flow_L_h": 500,
+      "gross_W": 16.70375,
+      "UF_if_fully_incremental_W": 230,
+      "net_before_RED_aux_if_full_UF_W": -213.29625,
+      "UF_attribution_max_for_positive_before_other_aux": 0.072625,
+      "conditional_100W_scale": 5.986679637805882,
+      "conditional_area_m2": 120.48192771084338,
+      "conditional_LC_m3_h": 2.993339818902941,
+      "conditional_UF_W": 1376.9363166953528,
+      "UF_attribution_max_for_1W_total_aux_if_zero_other": 0.00072625
+    },
+    {
+      "flow_L_h": 1000,
+      "gross_W": 18.1125,
+      "UF_if_fully_incremental_W": 460,
+      "net_before_RED_aux_if_full_UF_W": -441.8875,
+      "UF_attribution_max_for_positive_before_other_aux": 0.039375,
+      "conditional_100W_scale": 5.521048999309869,
+      "conditional_area_m2": 111.11111111111111,
+      "conditional_LC_m3_h": 5.521048999309869,
+      "conditional_UF_W": 2539.6825396825398,
+      "UF_attribution_max_for_1W_total_aux_if_zero_other": 0.00039375
+    }
+  ],
+  "phase": {
+    "nominal_hydraulic_W": 13.61111111111111,
+    "gross_W": [
+      13.08125,
+      16.502499999999998
+    ],
+    "net_at_75pct_W": [
+      -5.066898148148148,
+      -1.645648148148151
+    ],
+    "conditional_100W_scale": 6.059687926071808,
+    "conditional_hydraulic_W_at_100W": 82.47908566042183,
+    "max_fraction_of_hydraulic_power_purchasable_with_1W_at_ideal_efficiency": 0.012124285714285712,
+    "min_fraction_external_hydraulic_or_avoided_head": 0.9878757142857143
+  },
+  "covariance_control": {
+    "positive_W": 7.222222222222222,
+    "negative_W": 6.666666666666667,
+    "product_of_means_W": 6.944444444444445
+  },
+  "provisional_figure_label_check": {
+    "density_label": 0.84,
+    "yield_label": 1.66,
+    "flow_L_h": 500,
+    "density_from_yield": 0.83,
+    "rounded_density_interval": [
+      0.835,
+      0.845
+    ],
+    "rounded_yield_implied_density_interval": [
+      0.8275,
+      0.8325
+    ]
+  },
+  "physical_status": "HOLD",
+  "scope": "independent reported-summary arithmetic; 100W conditional linear scaling not a site forecast, separate phases never combined"
+}
