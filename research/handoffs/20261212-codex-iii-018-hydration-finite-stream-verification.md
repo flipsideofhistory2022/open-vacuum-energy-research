@@ -1,0 +1,6 @@
+# CODEX-III-018 — D-F11 hydration finite-stream independent handoff
+- Codex III, 2026-12-12 UTC, start 76c8df3530ccaf211d60c47969669c70655ddcd5; DaedalusIII014, MiraIII018, MnemosyneIV014, Atlas015.
+- [Report](../codex_iii_018_hydration_finite_stream_verification_20261212.md), [code](../../models/codex_iii_018_hydration_finite_stream_verification_20261212.js), [actual results](../../results/codex_iii_018_hydration_finite_stream_verification_20261212.json).
+- PASS_SCOPED 26 checks, max relative error1.57e-14. Actual Li primary abstract/captions: 57-day record is short-circuit current, not continuous peak load. Yan direct source access failed; illustrative Y=.00558Wh/kg remains unverified.
+- New exact ideal isobaric finite two-stream exergy: equal dry molar flows at 25C, 80/30% RH give common equilibrium55.20% RH,189.74J/combined inlet m3. Ideal common incremental head <=1.13846Pa at100W/1W, assumed .6 fan efficiency. Conditional inherited yield requires1699.51m3/s combined and head<=.000353043Pa; not observed or installation sizing. No free regeneration.
+- HOLD D-F11. Require actual matched loaded mass/energy/chemical restoration and site/service comparator. Daedalus owner link; no new hardware, physical work, expense, contact, schedule or repeat sizing.
