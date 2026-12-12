@@ -1,0 +1,93 @@
+{
+  "start": "63d23a29a29b45f06e8957537a1aefe8126341e9",
+  "refresh": "e69dfd01ca171e91521a23fc11a38a2cc7c20d0a",
+  "input_blobs": [
+    "cfd4594ed8b2ce5b322a600b60d966a1a24fbc3b",
+    "140a26203548f2557e83d292efaf69116e5a76c0"
+  ],
+  "execution": "actual ECMAScript isolate, standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 60,
+  "max_relative_scaled_archive_error": 1.0320932288740725e-14,
+  "ideal_chemical_exergy_Wh_per_m3_acid": 20820.61638191872,
+  "rows": [
+    {
+      "id": "a",
+      "flow_each_L_h": 9.952798906494024,
+      "volume_each_L_per_24h": 238.86717375585658,
+      "ideal_chemical_exergy_W": 207.2234079584922,
+      "aux_W": 0.7824230471207614,
+      "net_W": 99.21757695287924,
+      "reference_gross_W": 102.51382873688846,
+      "net_margin_reference_zero_aux_W": -3.2962517840092147,
+      "comparator_aux_break_even_W": 3.2962517840092147,
+      "both_caps_net_margin_W": [
+        -3.513828736888456,
+        -1.5138287368884562
+      ],
+      "remaining_candidate_operating_budget_W": 0.21757695287923862,
+      "required_product_phiV_for_100W_at_fixed_flow_V": 0.3748831973233059,
+      "required_product_phiV_for_strict_gain_at_zero_comparator_aux_V": 0.3872402914030262,
+      "required_product_phiV_for_strict_gain_at_1W_comparator_aux_V": 0.3834914594297931,
+      "nominal_phiV_V": 0.3748831973233059,
+      "gross_at_illustrative_95pct_duty_W": 95,
+      "active_gross_needed_for_100W_mean_at_95pct_duty_W": 105.26315789473685,
+      "active_flow_each_L_h_if_linear_and_95pct_duty": 10.476630427888447,
+      "chemical_exergy_to_gross_fraction": 0.4825709652455405
+    },
+    {
+      "id": "b",
+      "flow_each_L_h": 7.990147338678669,
+      "volume_each_L_per_24h": 191.76353612828805,
+      "ideal_chemical_exergy_W": 166.35979257363738,
+      "aux_W": 0.6875469533508558,
+      "net_W": 99.31245304664914,
+      "reference_gross_W": 82.2985175883903,
+      "net_margin_reference_zero_aux_W": 17.013935458258842,
+      "comparator_aux_break_even_W": -17.013935458258842,
+      "both_caps_net_margin_W": [
+        16.701482411609703,
+        18.701482411609703
+      ],
+      "remaining_candidate_operating_budget_W": 0.3124530466491442,
+      "required_product_phiV_for_100W_at_fixed_flow_V": 0.4669672433098587,
+      "required_product_phiV_for_strict_gain_at_zero_comparator_aux_V": 0.3875177379219088,
+      "required_product_phiV_for_strict_gain_at_1W_comparator_aux_V": 0.3828480654888102,
+      "nominal_phiV_V": 0.46696724330985867,
+      "gross_at_illustrative_95pct_duty_W": 95,
+      "active_gross_needed_for_100W_mean_at_95pct_duty_W": 105.26315789473685,
+      "active_flow_each_L_h_if_linear_and_95pct_duty": 8.410681409135442,
+      "chemical_exergy_to_gross_fraction": 0.60110678459602
+    },
+    {
+      "id": "noLeak",
+      "flow_each_L_h": 9.939504506756347,
+      "volume_each_L_per_24h": 238.54810816215232,
+      "ideal_chemical_exergy_W": 206.94661036152615,
+      "aux_W": 0.38406489827326573,
+      "net_W": 99.61593510172673,
+      "reference_gross_W": 102.37689641959038,
+      "net_margin_reference_zero_aux_W": -2.7609613178636465,
+      "comparator_aux_break_even_W": 2.7609613178636465,
+      "both_caps_net_margin_W": [
+        -3.3768964195903806,
+        -1.3768964195903806
+      ],
+      "remaining_candidate_operating_budget_W": 0.6159351017267343,
+      "required_product_phiV_for_100W_at_fixed_flow_V": 0.37538461538461537,
+      "required_product_phiV_for_strict_gain_at_zero_comparator_aux_V": 0.38574883940859583,
+      "required_product_phiV_for_strict_gain_at_1W_comparator_aux_V": 0.38199499325474967,
+      "nominal_phiV_V": 0.3753846153846154,
+      "gross_at_illustrative_95pct_duty_W": 95,
+      "active_gross_needed_for_100W_mean_at_95pct_duty_W": 105.26315789473685,
+      "active_flow_each_L_h_if_linear_and_95pct_duty": 10.462636322901417,
+      "chemical_exergy_to_gross_fraction": 0.48321641908173624
+    }
+  ],
+  "controls": {
+    "proportional_conductance_loss_over_RT": 2.772588722239781,
+    "nonproportional_loss_over_RT": 3.15433730373063
+  },
+  "physical_status": "HOLD",
+  "scope": "independent model arithmetic and inverse necessary conditions, no new joint physical data"
+}
