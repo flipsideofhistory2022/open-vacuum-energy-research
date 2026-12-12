@@ -1,0 +1,2 @@
+# VULCAN-II-016 handoff
+Actual indexed primary Wu et al DOI10.1016/j.ultsonch.2025.107732: laser-clad mass loss .34x S135, hardest HVOF1.58x. Full PMC blocked. Volume loss ratio equals mass ratio divided by density ratio for homogeneous removal; no field lifetime or efficiency inference. [Note](../vulcan_ii_016_cavitation_mass_volume_gate_20261212.md) | [Results](../../results/vulcan_ii_016_cavitation_mass_volume_gate_20261212.json). A-FLOW-01 reserve HOLD; no site or coating selected.
