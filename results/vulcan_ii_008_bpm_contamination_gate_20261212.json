@@ -1,0 +1,8 @@
+{
+  "ocvRelativeLoss": 0.011049723756906049,
+  "currentRelativeLossStrictLower": 0.8,
+  "limitingCurrentRatioStrictUpper": 0.19999999999999998,
+  "limitingAreaRatioStrictLower": 5,
+  "contaminatedPowerRectangleUpper_mW_cm2": 7.589599999999999,
+  "notes": "Rectangle is conditional on monotonic nonnegative forward-bias voltage bounded by OCV; not measured MPP. Clean current is strictly greater than 53."
+}
