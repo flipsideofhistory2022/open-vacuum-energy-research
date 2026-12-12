@@ -1,0 +1,119 @@
+{
+  "scope": "Published noise-density summaries with conditional Johnson model and synthetic second-order identifiability examples",
+  "T_K": 300,
+  "reference": [
+    {
+      "R_ohm": 0,
+      "open_circuit_noise_nV_sqrt_Hz": 0
+    },
+    {
+      "R_ohm": 10,
+      "open_circuit_noise_nV_sqrt_Hz": 0.40703547756921626
+    },
+    {
+      "R_ohm": 36,
+      "open_circuit_noise_nV_sqrt_Hz": 0.7722955185678602
+    },
+    {
+      "R_ohm": 100,
+      "open_circuit_noise_nV_sqrt_Hz": 1.2871591976131003
+    },
+    {
+      "R_ohm": 800,
+      "open_circuit_noise_nV_sqrt_Hz": 3.6406359883954345
+    },
+    {
+      "R_ohm": 680,
+      "open_circuit_noise_nV_sqrt_Hz": 3.3565005347832138
+    },
+    {
+      "R_ohm": 2200,
+      "open_circuit_noise_nV_sqrt_Hz": 6.037311785886165
+    }
+  ],
+  "equivalents": [
+    {
+      "noise_nV_sqrt_Hz": 0.4,
+      "equivalent_R_ohm": 9.657294021386564
+    },
+    {
+      "noise_nV_sqrt_Hz": 1.1,
+      "equivalent_R_ohm": 73.03328603673589
+    },
+    {
+      "noise_nV_sqrt_Hz": 3.6,
+      "equivalent_R_ohm": 782.2408157323116
+    },
+    {
+      "noise_nV_sqrt_Hz": 8,
+      "equivalent_R_ohm": 3862.9176085546246
+    },
+    {
+      "noise_nV_sqrt_Hz": 9,
+      "equivalent_R_ohm": 4889.0050983269475
+    }
+  ],
+  "cases": [
+    {
+      "R": 680,
+      "ideal_signal_uV": 18.439088914585774,
+      "screen_with_2uV_and_0p1pct_R_uV": 20.448306155308675,
+      "one_sided_open_circuit_noise_nV_sqrt_Hz": 3.3565005347832138,
+      "hypothetical_2p5Hz_brickwall_rms_nV": 5.307093328744088,
+      "noise_squared_over_R_W": 4.141947e-20,
+      "noise_rms_fraction_of_2uV": 0.002653546664372044
+    },
+    {
+      "R": 2200,
+      "ideal_signal_uV": 33.166247903553995,
+      "screen_with_2uV_and_0p1pct_R_uV": 35.18282688379638,
+      "one_sided_open_circuit_noise_nV_sqrt_Hz": 6.037311785886165,
+      "hypothetical_2p5Hz_brickwall_rms_nV": 9.545828093989542,
+      "noise_squared_over_R_W": 4.141947e-20,
+      "noise_rms_fraction_of_2uV": 0.004772914046994771
+    }
+  ],
+  "examples": [
+    {
+      "scope": "synthetic normalized PSD, not measured",
+      "common_artifact_relative_sign": -1,
+      "channel1_PSD": 14,
+      "channel2_PSD": 14,
+      "cross_PSD": 3,
+      "actual_signal_PSD": 4
+    },
+    {
+      "scope": "synthetic normalized PSD, not measured",
+      "common_artifact_relative_sign": 0,
+      "channel1_PSD": 14,
+      "channel2_PSD": 14,
+      "cross_PSD": 4,
+      "actual_signal_PSD": 4
+    },
+    {
+      "scope": "synthetic normalized PSD, not measured",
+      "common_artifact_relative_sign": 1,
+      "channel1_PSD": 14,
+      "channel2_PSD": 14,
+      "cross_PSD": 5,
+      "actual_signal_PSD": 4
+    }
+  ],
+  "identical": [
+    {
+      "signal_PSD": 0,
+      "common_artifact_PSD": 4,
+      "auto1": 13,
+      "auto2": 13,
+      "cross": 4
+    },
+    {
+      "signal_PSD": 4,
+      "common_artifact_PSD": 0,
+      "auto1": 13,
+      "auto2": 13,
+      "cross": 4
+    }
+  ],
+  "checks": 13
+}
