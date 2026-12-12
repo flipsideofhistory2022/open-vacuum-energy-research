@@ -1,0 +1,69 @@
+{
+  "schedule": {
+    "duration_min": 10080,
+    "day_flow_L_min": 1.89,
+    "night_flow_L_min": 0.76,
+    "weekday_day_h": 7,
+    "weekday_night_h": 17,
+    "days": 5,
+    "volume_L": 7845.000000001102,
+    "mean_L_min": 0.7782738095239189,
+    "buffer_min_working_L": 2260.0678571433814,
+    "initial_L": 1.1886462925048136e-9,
+    "max_at_min": 6180,
+    "min_at_min": 10080,
+    "closure_L": -1.1886462925048136e-9,
+    "replay_min_L": 6.328271240363392e-14,
+    "replay_max_L": 2260.0678571433814
+  },
+  "yieldCases": [
+    {
+      "yield_Wh_m3": 18,
+      "flow_m3_h": 5.555555555555555,
+      "flow_m3_day": 133.33333333333331,
+      "aux_cap_Wh_m3": 0.18,
+      "max_added_pumped_head_m_if_all_aux_for_pump": 0.03963302752293578,
+      "nominal_buffer_m3": 268.8842149989623,
+      "conditional_total_treatment_draw_W_at_130Wh_m3": 722.2222222222222
+    },
+    {
+      "yield_Wh_m3": 37,
+      "flow_m3_h": 2.7027027027027026,
+      "flow_m3_day": 64.86486486486487,
+      "aux_cap_Wh_m3": 0.37,
+      "max_added_pumped_head_m_if_all_aux_for_pump": 0.08146788990825689,
+      "nominal_buffer_m3": 130.80853702652223,
+      "conditional_total_treatment_draw_W_at_130Wh_m3": 351.35135135135135
+    }
+  ],
+  "event": {
+    "duration_h": 9,
+    "volume_m3": 1.0206,
+    "gross_Wh": 11.4,
+    "pump_Wh": 401,
+    "gross_Wh_m3": 11.169900058788949,
+    "pump_Wh_m3": 392.9061336468744,
+    "gross_minus_pump_Wh": -389.6,
+    "pump_recovery_fraction": 0.028428927680798004,
+    "minimum_pump_cost_reduction_for_positive_ignoring_other": 0.971571072319202,
+    "minimum_pump_cost_reduction_for_1pct_gross_cap": 0.999715710723192
+  },
+  "replication": {
+    "mean_W_per_pilot": 0.46,
+    "ideal_identical_pilots": 217.39130434782606,
+    "active_liquid_m3": 184.78260869565216,
+    "total_liquid_m3": 304.34782608695645,
+    "anode_area_m2": 2391.3043478260865,
+    "cathode_gross_area_m2": 4347.826086956521
+  },
+  "conditional_saturation_example": {
+    "K_L_min": 0.7782738095239189,
+    "raw_normalized_mean": 0.3975382929433388,
+    "ideal_uniform_normalized": 0.5,
+    "relative_gain": 0.25774047148525914,
+    "retained_resource_fraction_break_even": 0.6598565324350989,
+    "maximum_loss_fraction": 0.3401434675649011,
+    "convex_mean": 1.0364255952381036,
+    "uniform_squared": 0.6057101225908732
+  }
+}
