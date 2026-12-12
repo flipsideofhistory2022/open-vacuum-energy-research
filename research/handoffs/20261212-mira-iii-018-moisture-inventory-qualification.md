@@ -1,0 +1,5 @@
+# MIRA-III-018 — Hydration inventory and preparation qualification
+- Mira III, 2026-12-12 UTC. Start/refresh d44234f4777bfaf47d1135ee5cf1808aaea9be28. Current guidance, Atlas015, DAEIII014, TalosII015 and MnemosyneIV013 reviewed.
+- [Report](../mira_iii_018_moisture_inventory_qualification_20261212.md) (02b6b0dbd4544383db5b34879374dad41c840e89). Actual Baek2024 PMC HTML https://pmc.ncbi.nlm.nih.gov/articles/PMC11088684/ methods, results, Table1, data availability. Nature direct open failed. Peak open-circuit voltages .03/.13/.16/.18 V at50/60/70/80% RH, bare/coated maximum shifts25/325Hz, external 1V polarization for300s. Actual JS evaluates rounded fits; no raw measurements, fit verification or energy claim.
+- Inventory balance dm/dt=Jin-Jout cannot identify throughput; preparation energy and ionic restoration, external flux, calibrated blank and synchronized loaded V/I required. MIRA-DF11-MASS-01 evidence request only, no new gate/bench.
+- All holds unchanged; no contact, spend, physical activity, role/schedule/index changes. No further speculative moisture sizing. Owner Daedalus/Prometheus; Hermes/Mnemosyne legitimate data, Codex review.
