@@ -1,0 +1,46 @@
+{
+  "scope": "Conditional ideal sphere and independent parallel-region proximity model; not measured force or CAV-G0 calibration",
+  "sphere": [
+    {
+      "R_m": 0.0000246,
+      "illustrative_bias_error_V": 0.003,
+      "d_m": 2e-7,
+      "ideal_Casimir_force_N": 8.373154429702465e-12,
+      "ideal_Casimir_gradient_N_m": 0.000125597316445537,
+      "uniform_bias_extra_force_N": 3.079259028451982e-14,
+      "uniform_bias_extra_gradient_N_m": 1.539629514225991e-7,
+      "gradient_fraction": 0.0012258458682066057,
+      "force_fraction": 0.0036775376046198176,
+      "bias_for_1pct_ideal_gradient_V": 0.008568470797428918
+    },
+    {
+      "R_m": 0.0000358,
+      "illustrative_bias_error_V": 0.0025,
+      "d_m": 2e-7,
+      "ideal_Casimir_force_N": 1.2185322300136108e-11,
+      "ideal_Casimir_gradient_N_m": 0.00018277983450204163,
+      "uniform_bias_extra_force_N": 3.1119431238307634e-14,
+      "uniform_bias_extra_gradient_N_m": 1.5559715619153818e-7,
+      "gradient_fraction": 0.0008512818529212542,
+      "force_fraction": 0.0025538455587637626,
+      "bias_for_1pct_ideal_gradient_V": 0.008568470797428916
+    }
+  ],
+  "regions": [
+    {
+      "gap": 2e-7,
+      "voltage": -0.01
+    },
+    {
+      "gap": 4e-7,
+      "voltage": 0.01
+    }
+  ],
+  "mismatch": {
+    "force_vertex_V": -0.006,
+    "gradient_vertex_V": -0.007777777777777778,
+    "force_residual_ratio_at_gradient_vertex": 1.0493827160493827,
+    "gradient_residual_ratio_at_force_vertex": 1.08
+  },
+  "checks": 408
+}
