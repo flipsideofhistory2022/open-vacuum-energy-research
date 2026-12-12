@@ -1,0 +1,40 @@
+{
+  "status": "PASS_SCOPED",
+  "input": {
+    "annual_hydraulic_kWh": 847301.47,
+    "annual_conventional_estimate_kWh": 545335.26,
+    "reference_hours": 8760
+  },
+  "hydraulic_mean_W": 96723.91210045663,
+  "conventional_estimated_mean_W": 62252.88356164384,
+  "target_W": 100,
+  "illustrative_required_availability": 0.99,
+  "conditional_cap_for_99pct_W": 62880.69046630691,
+  "profiles_same_mean": [
+    {
+      "on_fraction": 1,
+      "on_W": 62252.88356164384,
+      "off_W": 0
+    },
+    {
+      "on_fraction": 0.5,
+      "on_W": 124505.76712328767,
+      "off_W": 0
+    }
+  ],
+  "conditional_sharpness": {
+    "cap_W": 124505.76712328767,
+    "below_threshold_W": 99.999,
+    "on_fraction": 0.49959809339426725,
+    "lower_bound": 0.4995980893719304
+  },
+  "joint_example": {
+    "resourceAvailability": 0.99,
+    "serviceAvailability": 0.99,
+    "jointLower": 0.98
+  },
+  "checks": 8,
+  "actual_site_availability": null,
+  "actual_site_cap": null,
+  "decision": "HOLD; annual estimates do not identify continuous or service-qualified output"
+}
