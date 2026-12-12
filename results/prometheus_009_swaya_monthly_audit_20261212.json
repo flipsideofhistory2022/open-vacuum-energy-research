@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "month": "2024-04",
+      "volume_m3": 348374,
+      "reported_m3_s": 0.1344,
+      "calendar_days": 30,
+      "q30": 0.13440354938271604,
+      "qcalendar": 0.13440354938271604,
+      "reported_implied_days": 30.00079227292769
+    },
+    {
+      "month": "2024-05",
+      "volume_m3": 352011,
+      "reported_m3_s": 0.1358,
+      "calendar_days": 31,
+      "q30": 0.13580671296296296,
+      "qcalendar": 0.13142585125448028,
+      "reported_implied_days": 30.001482981508754
+    },
+    {
+      "month": "2024-06",
+      "volume_m3": 356877,
+      "reported_m3_s": 0.1377,
+      "calendar_days": 30,
+      "q30": 0.13768402777777777,
+      "qcalendar": 0.13768402777777777,
+      "reported_implied_days": 29.996520213023484
+    },
+    {
+      "month": "2024-07",
+      "volume_m3": 350504,
+      "reported_m3_s": 0.1352,
+      "calendar_days": 31,
+      "q30": 0.1352253086419753,
+      "qcalendar": 0.130863201911589,
+      "reported_implied_days": 30.00561582292352
+    },
+    {
+      "month": "2024-08",
+      "volume_m3": 361042,
+      "reported_m3_s": 0.1393,
+      "calendar_days": 31,
+      "q30": 0.1392908950617284,
+      "qcalendar": 0.1347976403823178,
+      "reported_implied_days": 29.998039137486373
+    },
+    {
+      "month": "2024-09",
+      "volume_m3": 361722,
+      "reported_m3_s": 0.1396,
+      "calendar_days": 30,
+      "q30": 0.13955324074074074,
+      "qcalendar": 0.13955324074074074,
+      "reported_implied_days": 29.989951448583252
+    },
+    {
+      "month": "2024-10",
+      "volume_m3": 357905,
+      "reported_m3_s": 0.1381,
+      "calendar_days": 31,
+      "q30": 0.1380806327160494,
+      "qcalendar": 0.13362641875746714,
+      "reported_implied_days": 29.995792769597983
+    },
+    {
+      "month": "2024-11",
+      "volume_m3": 352613,
+      "reported_m3_s": 0.136,
+      "calendar_days": 30,
+      "q30": 0.1360389660493827,
+      "qcalendar": 0.1360389660493827,
+      "reported_implied_days": 30.008595452069713
+    },
+    {
+      "month": "2024-12",
+      "volume_m3": 360327,
+      "reported_m3_s": 0.139,
+      "calendar_days": 31,
+      "q30": 0.1390150462962963,
+      "qcalendar": 0.1345306899641577,
+      "reported_implied_days": 30.003247402078333
+    },
+    {
+      "month": "2025-01",
+      "volume_m3": 363800,
+      "reported_m3_s": 0.1404,
+      "calendar_days": 31,
+      "q30": 0.14035493827160495,
+      "qcalendar": 0.1358273596176822,
+      "reported_implied_days": 29.99037142555661
+    },
+    {
+      "month": "2025-02",
+      "volume_m3": 365786,
+      "reported_m3_s": 0.1411,
+      "calendar_days": 28,
+      "q30": 0.14112114197530864,
+      "qcalendar": 0.15120122354497353,
+      "reported_implied_days": 30.00449510460141
+    },
+    {
+      "month": "2025-03",
+      "volume_m3": 364732,
+      "reported_m3_s": 0.1407,
+      "calendar_days": 31,
+      "q30": 0.1407145061728395,
+      "qcalendar": 0.13617532855436082,
+      "reported_implied_days": 30.00309300060544
+    }
+  ],
+  "total_m3": 4295693,
+  "total_days": 365,
+  "annual_mean_m3_s": 0.13621553145611365,
+  "min_calendar_q": 0.130863201911589,
+  "max_calendar_q": 0.15120122354497353,
+  "uniform30_rounding_matches": 12,
+  "max_abs_q30_difference": 0.00004675925925926028,
+  "ideal_hydraulic_kWh_at_assumed_10m": 117057.63425,
+  "model_annual_kWh": 113880,
+  "model_fraction_of_conditional_hydraulic": 0.9728541049854679,
+  "mean_model_W": 13000,
+  "load_inventory_kWh_per_day": 160.2,
+  "load_inventory_kW_mean": 6.675
+}
