@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "runtime_ms": 0,
+  "environment": "ECMAScript isolate",
+  "checks": 32,
+  "max_absolute_identity_residual_mixed_units": 1.4210854715202004e-14,
+  "source_scope": "archived model scenarios, not measured joint inputs; reference gross literature estimate not guaranteed attainable or an upper bound; identical treatment service stipulated",
+  "target": {
+    "gross_W": 100,
+    "auxiliary_cap_W": 1
+  },
+  "rows": [
+    {
+      "id": "a",
+      "flow_each_L_h": 9.952798906494026,
+      "candidate_gross_W": 100,
+      "candidate_assumed_aux_W": 0.7824230471207614,
+      "candidate_net_W": 99.21757695287924,
+      "reference_estimated_gross_W": 102.51382873688847,
+      "comparator_aux_break_even_W": 3.296251784009229,
+      "break_even_comparator_aux_Wh_per_combined_m3": 165.59421198887495,
+      "unknown_comparator_aux": {
+        "lower_W": -3.296251784009229,
+        "upper_W": null,
+        "classification": "HOLD"
+      },
+      "conditional_reference_aux_cap_1W": {
+        "lower_W": -3.296251784009229,
+        "upper_W": -2.296251784009229,
+        "classification": "NO_STRICT_ADVANTAGE"
+      },
+      "both_aux_in_0_to_1W": {
+        "lower_W": -3.5138287368884704,
+        "upper_W": -1.5138287368884704,
+        "classification": "NO_STRICT_ADVANTAGE"
+      },
+      "comparator_yield_ceiling_with_zero_aux_Wh_m3": 9968.81157602225,
+      "comparator_yield_ceiling_with_1W_aux_Wh_m3": 10069.285825466546,
+      "min_candidate_yield_for_gain_vs_reference_zero_aux_at_fixed_flow_Wh_m3": 10378.613368407377,
+      "physical_status": "HOLD"
+    },
+    {
+      "id": "b",
+      "flow_each_L_h": 7.990147338678671,
+      "candidate_gross_W": 100,
+      "candidate_assumed_aux_W": 0.687546953350856,
+      "candidate_net_W": 99.31245304664914,
+      "reference_estimated_gross_W": 82.29851758839031,
+      "comparator_aux_break_even_W": -17.01393545825883,
+      "break_even_comparator_aux_Wh_per_combined_m3": -1064.6822102952872,
+      "unknown_comparator_aux": {
+        "lower_W": 17.01393545825883,
+        "upper_W": null,
+        "classification": "POSITIVE_CONDITIONAL"
+      },
+      "conditional_reference_aux_cap_1W": {
+        "lower_W": 17.01393545825883,
+        "upper_W": 18.01393545825883,
+        "classification": "POSITIVE_CONDITIONAL"
+      },
+      "both_aux_in_0_to_1W": {
+        "lower_W": 16.70148241160969,
+        "upper_W": 18.70148241160969,
+        "classification": "POSITIVE_CONDITIONAL"
+      },
+      "comparator_yield_ceiling_with_zero_aux_Wh_m3": 12429.364420590573,
+      "comparator_yield_ceiling_with_1W_aux_Wh_m3": 12554.518558256997,
+      "min_candidate_yield_for_gain_vs_reference_zero_aux_at_fixed_flow_Wh_m3": 10386.049346051803,
+      "physical_status": "HOLD"
+    },
+    {
+      "id": "noLeak",
+      "flow_each_L_h": 9.939504506756348,
+      "candidate_gross_W": 100,
+      "candidate_assumed_aux_W": 0.38406489827326573,
+      "candidate_net_W": 99.61593510172673,
+      "reference_estimated_gross_W": 102.3768964195904,
+      "comparator_aux_break_even_W": 2.7609613178636607,
+      "break_even_comparator_aux_Wh_per_combined_m3": 138.88827737775588,
+      "unknown_comparator_aux": {
+        "lower_W": -2.7609613178636607,
+        "upper_W": null,
+        "classification": "HOLD"
+      },
+      "conditional_reference_aux_cap_1W": {
+        "lower_W": -2.7609613178636607,
+        "upper_W": -1.7609613178636607,
+        "classification": "NO_STRICT_ADVANTAGE"
+      },
+      "both_aux_in_0_to_1W": {
+        "lower_W": -3.3768964195903948,
+        "upper_W": -1.3768964195903948,
+        "classification": "NO_STRICT_ADVANTAGE"
+      },
+      "comparator_yield_ceiling_with_zero_aux_Wh_m3": 10022.223445244488,
+      "comparator_yield_ceiling_with_1W_aux_Wh_m3": 10122.832082155941,
+      "min_candidate_yield_for_gain_vs_reference_zero_aux_at_fixed_flow_Wh_m3": 10338.64024590081,
+      "physical_status": "HOLD"
+    }
+  ],
+  "physical_decision": "HOLD: actual residual feed, joint loaded yield, comparator gross/net and equal service missing"
+}
