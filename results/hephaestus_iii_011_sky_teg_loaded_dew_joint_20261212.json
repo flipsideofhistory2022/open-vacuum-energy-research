@@ -1,0 +1,836 @@
+{
+  "scope": "joint conditional dry-model output and nominal ambient-RH screen; no wet model, measured generator or acceptance",
+  "inputs": {
+    "A": 0.0121,
+    "U": 6,
+    "Rh": 0.5,
+    "K": 0.251,
+    "R": 3.377,
+    "alpha": 0.046,
+    "ZT_at_300K": 0.7489143219836084,
+    "source_reported_ZT": 0.764,
+    "matched_power_coefficient_W_K2": 0.00015664791234823807
+  },
+  "checks": 57165,
+  "maxResidual": 9.903189379656396e-14,
+  "minutes": 6960,
+  "valid_RH": 1920,
+  "total_model_energy_uWh": 19021.052450778658,
+  "mean_uW": 163.97459009291947,
+  "categories": {
+    "off": {
+      "minutes": 18,
+      "energy_uWh": 0
+    },
+    "unknown": {
+      "minutes": 5022,
+      "energy_uWh": 13397.012600847973
+    },
+    "risk": {
+      "minutes": 822,
+      "energy_uWh": 3033.0514747062825
+    },
+    "below": {
+      "minutes": 1098,
+      "energy_uWh": 2590.9883752244396
+    }
+  },
+  "energy_fraction_by_class": {
+    "off": 0,
+    "unknown": 0.7043255169773502,
+    "risk": 0.15945760533256506,
+    "below": 0.13621687769008667
+  },
+  "model_mean_50_windows": 22,
+  "of_those_all_nominal_below": 0,
+  "of_those_no_known_risk_or_off": 6,
+  "of_those_with_risk": 15,
+  "of_those_with_unknown": 19,
+  "all_minutes_model_50_windows": 9,
+  "max_model_d_K": 2.3159343688755585,
+  "daily": [
+    {
+      "start_day_June": 1,
+      "mean_uW": 68.51978110741739,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 178,
+          "energy_uWh": 245.14740915248362
+        },
+        "risk": {
+          "minutes": 50,
+          "energy_uWh": 21.536280130771697
+        },
+        "below": {
+          "minutes": 12,
+          "energy_uWh": 7.395435146414146
+        }
+      },
+      "max_d_K": 1.8135812696577887
+    },
+    {
+      "start_day_June": 2,
+      "mean_uW": 7.110924676624733,
+      "meets_model_mean_50uW": false,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 28.44369870649893
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 0.3428419720127037
+    },
+    {
+      "start_day_June": 3,
+      "mean_uW": 98.09829537324055,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 392.3931814929622
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.7220351698429281
+    },
+    {
+      "start_day_June": 4,
+      "mean_uW": 31.50616843533882,
+      "meets_model_mean_50uW": false,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 126.02467374135529
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 0.8373198189476487
+    },
+    {
+      "start_day_June": 5,
+      "mean_uW": 348.83207327018874,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": true,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 1395.328293080755
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.8735224724783828
+    },
+    {
+      "start_day_June": 6,
+      "mean_uW": 316.5046407262278,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": true,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 189,
+          "energy_uWh": 984.7576539296448
+        },
+        "risk": {
+          "minutes": 51,
+          "energy_uWh": 281.26090897526745
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.8821836802801641
+    },
+    {
+      "start_day_June": 7,
+      "mean_uW": 324.3821304728754,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": true,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 201,
+          "energy_uWh": 1096.952706019905
+        },
+        "risk": {
+          "minutes": 39,
+          "energy_uWh": 200.57581587159666
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.891768623533574
+    },
+    {
+      "start_day_June": 8,
+      "mean_uW": 59.53224681533848,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 238.12898726135393
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.7273852508942893
+    },
+    {
+      "start_day_June": 9,
+      "mean_uW": 468.0908302132363,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": true,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 232,
+          "energy_uWh": 1807.494693197797
+        },
+        "risk": {
+          "minutes": 8,
+          "energy_uWh": 64.86862765514839
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 2.1141511089233918
+    },
+    {
+      "start_day_June": 10,
+      "mean_uW": 54.82679656046383,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 237,
+          "energy_uWh": 216.4157838958825
+        },
+        "risk": {
+          "minutes": 3,
+          "energy_uWh": 2.8914023459728098
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.1015791129332526
+    },
+    {
+      "start_day_June": 11,
+      "mean_uW": 279.940596837721,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 225,
+          "energy_uWh": 1033.9605805267877
+        },
+        "risk": {
+          "minutes": 15,
+          "energy_uWh": 85.8018068240956
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.9881077263524065
+    },
+    {
+      "start_day_June": 12,
+      "mean_uW": 27.353318551806403,
+      "meets_model_mean_50uW": false,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 109.41327420722561
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.1432438475545896
+    },
+    {
+      "start_day_June": 13,
+      "mean_uW": 20.500151151596075,
+      "meets_model_mean_50uW": false,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 82.0006046063843
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 0.527645926396346
+    },
+    {
+      "start_day_June": 14,
+      "mean_uW": 99.22840945084063,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "risk": {
+          "minutes": 71,
+          "energy_uWh": 186.97731807267354
+        },
+        "below": {
+          "minutes": 169,
+          "energy_uWh": 209.93631973068898
+        }
+      },
+      "max_d_K": 1.7039606557012927
+    },
+    {
+      "start_day_June": 15,
+      "mean_uW": 35.94286018133115,
+      "meets_model_mean_50uW": false,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 176,
+          "energy_uWh": 61.80402768362829
+        },
+        "risk": {
+          "minutes": 32,
+          "energy_uWh": 51.13283369056495
+        },
+        "below": {
+          "minutes": 32,
+          "energy_uWh": 30.83457935113141
+        }
+      },
+      "max_d_K": 1.0749240400774112
+    },
+    {
+      "start_day_June": 16,
+      "mean_uW": 28.135262245528633,
+      "meets_model_mean_50uW": false,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 219,
+          "energy_uWh": 106.09747692025394
+        },
+        "risk": {
+          "minutes": 20,
+          "energy_uWh": 6.114310408604348
+        },
+        "below": {
+          "minutes": 1,
+          "energy_uWh": 0.3292616532562311
+        }
+      },
+      "max_d_K": 1.0687954920162688
+    },
+    {
+      "start_day_June": 17,
+      "mean_uW": 55.636184833852845,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 145,
+          "energy_uWh": 181.06178778831094
+        },
+        "risk": {
+          "minutes": 24,
+          "energy_uWh": 20.63589110820671
+        },
+        "below": {
+          "minutes": 71,
+          "energy_uWh": 20.847060438893678
+        }
+      },
+      "max_d_K": 1.4275622672323176
+    },
+    {
+      "start_day_June": 18,
+      "mean_uW": 124.29448645892623,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 497.1779458357049
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.7136040891033946
+    },
+    {
+      "start_day_June": 19,
+      "mean_uW": 318.149182091717,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": true,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 1272.596728366868
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 2.039422237093685
+    },
+    {
+      "start_day_June": 20,
+      "mean_uW": 11.728092786995793,
+      "meets_model_mean_50uW": false,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 140,
+          "energy_uWh": 26.11127484347712
+        },
+        "risk": {
+          "minutes": 27,
+          "energy_uWh": 5.067340687398179
+        },
+        "below": {
+          "minutes": 73,
+          "energy_uWh": 15.733755617107882
+        }
+      },
+      "max_d_K": 0.418028822465639
+    },
+    {
+      "start_day_June": 21,
+      "mean_uW": 201.46109011803242,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 18,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 222,
+          "energy_uWh": 805.8443604721297
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.6544306490824376
+    },
+    {
+      "start_day_June": 22,
+      "mean_uW": 248.16420266454335,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": true,
+      "all_below": false,
+      "no_known_risk_or_off": true,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 240,
+          "energy_uWh": 992.6568106581734
+        },
+        "risk": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 1.5530253474501308
+    },
+    {
+      "start_day_June": 23,
+      "mean_uW": 242.316173621397,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": true,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "risk": {
+          "minutes": 3,
+          "energy_uWh": 11.586694736131836
+        },
+        "below": {
+          "minutes": 237,
+          "energy_uWh": 957.6779997494561
+        }
+      },
+      "max_d_K": 1.6729959829736059
+    },
+    {
+      "start_day_June": 24,
+      "mean_uW": 92.23821956323569,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 11,
+          "energy_uWh": 3.258736889018743
+        },
+        "risk": {
+          "minutes": 58,
+          "energy_uWh": 86.44060066211416
+        },
+        "below": {
+          "minutes": 171,
+          "energy_uWh": 279.25354070180975
+        }
+      },
+      "max_d_K": 1.746464017960923
+    },
+    {
+      "start_day_June": 25,
+      "mean_uW": 326.9885548303388,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": true,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 52,
+          "energy_uWh": 246.56616564037202
+        },
+        "risk": {
+          "minutes": 143,
+          "energy_uWh": 798.0487139926737
+        },
+        "below": {
+          "minutes": 45,
+          "energy_uWh": 263.3393396883089
+        }
+      },
+      "max_d_K": 2.231945485194343
+    },
+    {
+      "start_day_June": 26,
+      "mean_uW": 220.55017375340626,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "risk": {
+          "minutes": 49,
+          "energy_uWh": 205.18734552708509
+        },
+        "below": {
+          "minutes": 191,
+          "energy_uWh": 677.0133494865407
+        }
+      },
+      "max_d_K": 2.3159343688755585
+    },
+    {
+      "start_day_June": 27,
+      "mean_uW": 421.68660841424816,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": true,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 185,
+          "energy_uWh": 1288.9826502216463
+        },
+        "risk": {
+          "minutes": 55,
+          "energy_uWh": 397.7637834353453
+        },
+        "below": {
+          "minutes": 0,
+          "energy_uWh": 0
+        }
+      },
+      "max_d_K": 2.0835407807980966
+    },
+    {
+      "start_day_June": 28,
+      "mean_uW": 170.65888549996077,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 19,
+          "energy_uWh": 60.4272087290604
+        },
+        "risk": {
+          "minutes": 127,
+          "energy_uWh": 494.759758496562
+        },
+        "below": {
+          "minutes": 94,
+          "energy_uWh": 127.44857477422153
+        }
+      },
+      "max_d_K": 1.8035676143113935
+    },
+    {
+      "start_day_June": 29,
+      "mean_uW": 52.88677198822631,
+      "meets_model_mean_50uW": true,
+      "all_minutes_model_50uW": false,
+      "all_below": false,
+      "no_known_risk_or_off": false,
+      "categories": {
+        "off": {
+          "minutes": 0,
+          "energy_uWh": 0
+        },
+        "unknown": {
+          "minutes": 191,
+          "energy_uWh": 97.96588698022319
+        },
+        "risk": {
+          "minutes": 47,
+          "energy_uWh": 112.40204208606852
+        },
+        "below": {
+          "minutes": 2,
+          "energy_uWh": 1.1791588866133382
+        }
+      },
+      "max_d_K": 1.5797336139696991
+    }
+  ]
+}
