@@ -1,0 +1,39 @@
+{
+  "scope": "Conditional integration margin, not measured performance",
+  "B": 0.2558,
+  "G": 0.0041999999999999815,
+  "rows": [
+    {
+      "r": 1,
+      "break_even_loss": 0.01615384615384608,
+      "margin_W_m2_at_1000_and_one_percent_loss": 1.5999999999999903
+    },
+    {
+      "r": 0.5,
+      "break_even_loss": 0.008142690965490465,
+      "margin_W_m2_at_1000_and_one_percent_loss": -0.4790000000000072
+    },
+    {
+      "r": 0,
+      "break_even_loss": 0,
+      "margin_W_m2_at_1000_and_one_percent_loss": -2.5580000000000047
+    }
+  ],
+  "required_retention_at_one_percent_loss": 0.615199615199618,
+  "epoch_example": {
+    "equal_incident_energy_epochs": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0.02
+      ]
+    ],
+    "exact_margin": -0.00045800000000001395,
+    "mean_product_proxy": -0.0004790000000000072,
+    "cov": -0.005
+  },
+  "checks": 16
+}
