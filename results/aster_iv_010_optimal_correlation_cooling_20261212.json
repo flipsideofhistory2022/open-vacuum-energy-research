@@ -1,0 +1,354 @@
+{
+  "checks": 2775,
+  "maxErr": 2.962031441384452e-15,
+  "minI": -6.419176325040161e-17,
+  "examples": [
+    {
+      "q": 0.5,
+      "lambda": 0.1,
+      "M": 1,
+      "b": 0.3333333333333333,
+      "low": 0.31666666666666665,
+      "high": 0.35,
+      "cooling": {
+        "excitation": 0.31666666666666665,
+        "deltaU_over_E": -0.016666666666666663,
+        "freeEnergy_over_E": 0.0009094875254635447,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.001020776376745497,
+        "fieldFreeEnergyChange_over_E": -0.0023821565420508763,
+        "independentRestorationLowerBound_over_E": 0.0023821565420508763,
+        "thermalizationHeatIn_over_E": 0.017576154192130208
+      },
+      "charging": {
+        "excitation": 0.35,
+        "deltaU_over_E": 0.016666666666666677,
+        "freeEnergy_over_E": 0.0008944453456650493,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.0024910280350110003,
+        "fieldFreeEnergyChange_over_E": -0.0044882391384908,
+        "independentRestorationLowerBound_over_E": 0.0044882391384908,
+        "thermalizationHeatIn_over_E": -0.015772221321001628
+      },
+      "freshSources": {
+        "A": 0.1125,
+        "B": 0.275,
+        "fixed": 0.2903225806451613,
+        "afterTen": 0.29064220360809756,
+        "resource": "one newly prepared source per round; no net cycle proof"
+      },
+      "advantage": 1.016817326929362
+    },
+    {
+      "q": 0.5,
+      "lambda": 0.1,
+      "M": 8,
+      "b": 0.3333333333333333,
+      "low": 0.3001302083333333,
+      "high": 0.3665364583333333,
+      "cooling": {
+        "excitation": 0.3001302083333333,
+        "deltaU_over_E": -0.03320312499999999,
+        "freeEnergy_over_E": 0.003642702376633597,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.00432982450599213,
+        "fieldFreeEnergyChange_over_E": -0.00988931871934795,
+        "independentRestorationLowerBound_over_E": 0.00988931871934795,
+        "thermalizationHeatIn_over_E": 0.03684582737663359
+      },
+      "charging": {
+        "excitation": 0.3665364583333333,
+        "deltaU_over_E": 0.033203125000000014,
+        "freeEnergy_over_E": 0.0035234368640565533,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.009296783613397187,
+        "fieldFreeEnergyChange_over_E": -0.016935860479322454,
+        "independentRestorationLowerBound_over_E": 0.016935860479322454,
+        "thermalizationHeatIn_over_E": -0.02967968813594346
+      },
+      "freshSources": {
+        "A": 0.14999771118164062,
+        "B": 0.39960479736328125,
+        "fixed": 0.2729203539823009,
+        "afterTen": 0.2729411074122776,
+        "resource": "one newly prepared source per round; no net cycle proof"
+      },
+      "advantage": 1.033849198149029
+    },
+    {
+      "q": 0.5,
+      "lambda": 0.1,
+      "M": 16,
+      "b": 0.3333333333333333,
+      "low": 0.30000050862630206,
+      "high": 0.36666615804036456,
+      "cooling": {
+        "excitation": 0.30000050862630206,
+        "deltaU_over_E": -0.03333282470703124,
+        "freeEnergy_over_E": 0.0036714883767173176,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.004458312474552431,
+        "fieldFreeEnergyChange_over_E": -0.01010347367448751,
+        "independentRestorationLowerBound_over_E": 0.01010347367448751,
+        "thermalizationHeatIn_over_E": 0.03700431308374856
+      },
+      "charging": {
+        "excitation": 0.36666615804036456,
+        "deltaU_over_E": 0.033332824707031264,
+        "freeEnergy_over_E": 0.003550816218170258,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.009481624696977933,
+        "fieldFreeEnergyChange_over_E": -0.017229909148070644,
+        "independentRestorationLowerBound_over_E": 0.017229909148070644,
+        "thermalizationHeatIn_over_E": -0.029782008488861006
+      },
+      "freshSources": {
+        "A": 0.1499999999650754,
+        "B": 0.39999847405124456,
+        "fixed": 0.2727280293519951,
+        "afterTen": 0.27274866653896657,
+        "resource": "one newly prepared source per round; no net cycle proof"
+      },
+      "advantage": 1.0339843436361351
+    },
+    {
+      "q": 0.5,
+      "lambda": 0.5,
+      "M": 1,
+      "b": 0.3333333333333333,
+      "low": 0.25,
+      "high": 0.41666666666666663,
+      "cooling": {
+        "excitation": 0.25,
+        "deltaU_over_E": -0.08333333333333333,
+        "freeEnergy_over_E": 0.023684376262023354,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.02487003570179716,
+        "fieldFreeEnergyChange_over_E": -0.05956425343573758,
+        "independentRestorationLowerBound_over_E": 0.05956425343573758,
+        "thermalizationHeatIn_over_E": 0.10701770959535668
+      },
+      "charging": {
+        "excitation": 0.4166666666666667,
+        "deltaU_over_E": 0.08333333333333336,
+        "freeEnergy_over_E": 0.021760410736669983,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.05104509950817823,
+        "fieldFreeEnergyChange_over_E": -0.09540292265880239,
+        "independentRestorationLowerBound_over_E": 0.09540292265880239,
+        "thermalizationHeatIn_over_E": -0.061572922596663374
+      },
+      "freshSources": {
+        "A": 0.0625,
+        "B": 0.375,
+        "fixed": 0.14285714285714285,
+        "afterTen": 0.14346118322646362,
+        "resource": "one newly prepared source per round; no net cycle proof"
+      },
+      "advantage": 1.0884158644170794
+    },
+    {
+      "q": 0.5,
+      "lambda": 0.5,
+      "M": 8,
+      "b": 0.3333333333333333,
+      "low": 0.16731770833333331,
+      "high": 0.4993489583333333,
+      "cooling": {
+        "excitation": 0.16731770833333334,
+        "deltaU_over_E": -0.16601562499999997,
+        "freeEnergy_over_E": 0.10074831455888036,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.03795544643118229,
+        "fieldFreeEnergyChange_over_E": -0.15550644889987378,
+        "independentRestorationLowerBound_over_E": 0.15550644889987378,
+        "thermalizationHeatIn_over_E": 0.26676393955888034
+      },
+      "charging": {
+        "excitation": 0.49934895833333337,
+        "deltaU_over_E": 0.16601562500000003,
+        "freeEnergy_over_E": 0.08431268204257461,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.10532598309489524,
+        "fieldFreeEnergyChange_over_E": -0.23626595553033478,
+        "independentRestorationLowerBound_over_E": 0.23626595553033478,
+        "thermalizationHeatIn_over_E": -0.08170294295742542
+      },
+      "freshSources": {
+        "A": 0.08333206176757812,
+        "B": 0.6647109985351562,
+        "fixed": 0.11140008669267447,
+        "afterTen": 0.11140031550826576,
+        "resource": "one newly prepared source per round; no net cycle proof"
+      },
+      "advantage": 1.1949366586156802
+    },
+    {
+      "q": 0.5,
+      "lambda": 0.5,
+      "M": 16,
+      "b": 0.3333333333333333,
+      "low": 0.16666920979817706,
+      "high": 0.49999745686848956,
+      "cooling": {
+        "excitation": 0.1666692097981771,
+        "deltaU_over_E": -0.16666412353515622,
+        "freeEnergy_over_E": 0.10160338393606619,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.03814363458710637,
+        "fieldFreeEnergyChange_over_E": -0.15663301639636526,
+        "independentRestorationLowerBound_over_E": 0.15663301639636526,
+        "thermalizationHeatIn_over_E": 0.2682675074712224
+      },
+      "charging": {
+        "excitation": 0.4999974568684896,
+        "deltaU_over_E": 0.16666412353515628,
+        "freeEnergy_over_E": 0.08495995760830716,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.10593771291331118,
+        "fieldFreeEnergyChange_over_E": -0.2377957706714599,
+        "independentRestorationLowerBound_over_E": 0.2377957706714599,
+        "thermalizationHeatIn_over_E": -0.08170416592684912
+      },
+      "freshSources": {
+        "A": 0.08333333331393078,
+        "B": 0.6666590372333303,
+        "fixed": 0.11111224138603353,
+        "afterTen": 0.11111245337726572,
+        "resource": "one newly prepared source per round; no net cycle proof"
+      },
+      "advantage": 1.1958973002845716
+    },
+    {
+      "q": 0.5,
+      "lambda": 1,
+      "M": 1,
+      "b": 0.3333333333333333,
+      "low": 0.16666666666666666,
+      "high": 0.5,
+      "cooling": {
+        "excitation": 0.16666666666666666,
+        "deltaU_over_E": -0.16666666666666666,
+        "freeEnergy_over_E": 0.10160674573946868,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.1323041247188983,
+        "fieldFreeEnergyChange_over_E": -0.29248125036057815,
+        "independentRestorationLowerBound_over_E": 0.29248125036057815,
+        "thermalizationHeatIn_over_E": 0.26827341240613534
+      },
+      "charging": {
+        "excitation": 0.5,
+        "deltaU_over_E": 0.16666666666666669,
+        "freeEnergy_over_E": 0.08496250072115617,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.21576155433883576,
+        "fieldFreeEnergyChange_over_E": -0.39624062518028913,
+        "independentRestorationLowerBound_over_E": 0.39624062518028913,
+        "thermalizationHeatIn_over_E": -0.08170416594551051
+      },
+      "freshSources": {
+        "A": 0,
+        "B": 0.5,
+        "fixed": 0,
+        "afterTen": 0.0003255208333333333,
+        "resource": "one newly prepared source per round; no net cycle proof"
+      },
+      "advantage": 1.1959010725559776
+    },
+    {
+      "q": 0.5,
+      "lambda": 1,
+      "M": 8,
+      "b": 0.3333333333333333,
+      "low": 0.0013020833333333148,
+      "high": 0.6653645833333333,
+      "cooling": {
+        "excitation": 0.0013020833333333148,
+        "deltaU_over_E": -0.33203125,
+        "freeEnergy_over_E": 0.5719068784827475,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.0074656196664614205,
+        "fieldFreeEnergyChange_over_E": -0.5826774909527145,
+        "independentRestorationLowerBound_over_E": 0.5826774909527145,
+        "thermalizationHeatIn_over_E": 0.9039381284827475
+      },
+      "charging": {
+        "excitation": 0.6653645833333333,
+        "deltaU_over_E": 0.33203125,
+        "freeEnergy_over_E": 0.33073466653899875,
+        "ergotropy_over_E": 0.3307291666666665,
+        "mutualInformation_nats": 0.31791261558280937,
+        "fieldFreeEnergyChange_over_E": -0.7893856204763572,
+        "independentRestorationLowerBound_over_E": 0.7893856204763572,
+        "thermalizationHeatIn_over_E": -0.001296583461001255
+      },
+      "freshSources": {
+        "A": 0,
+        "B": 0.99609375,
+        "fixed": 0,
+        "afterTen": 2.757268708510092e-25,
+        "resource": "one newly prepared source per round; no net cycle proof"
+      },
+      "advantage": 1.7292014909338533
+    },
+    {
+      "q": 0.5,
+      "lambda": 1,
+      "M": 16,
+      "b": 0.3333333333333333,
+      "low": 0.00000508626302081483,
+      "high": 0.6666615804036458,
+      "cooling": {
+        "excitation": 0.00000508626302081483,
+        "deltaU_over_E": -0.3333282470703125,
+        "freeEnergy_over_E": 0.5848708073319118,
+        "ergotropy_over_E": 0,
+        "mutualInformation_nats": 0.00005737010767414841,
+        "fieldFreeEnergyChange_over_E": -0.5849535749017486,
+        "independentRestorationLowerBound_over_E": 0.5849535749017486,
+        "thermalizationHeatIn_over_E": 0.9181990544022243
+      },
+      "charging": {
+        "excitation": 0.6666615804036458,
+        "deltaU_over_E": 0.3333282470703125,
+        "freeEnergy_over_E": 0.33332316089126734,
+        "ergotropy_over_E": 0.3333231608072915,
+        "mutualInformation_nats": 0.31825575340035683,
+        "fieldFreeEnergyChange_over_E": -0.792469158056343,
+        "independentRestorationLowerBound_over_E": 0.792469158056343,
+        "thermalizationHeatIn_over_E": -0.00000508617904515507
+      },
+      "freshSources": {
+        "A": 0,
+        "B": 0.9999847412109375,
+        "fixed": 0,
+        "afterTen": 2.2807592192786735e-49,
+        "resource": "one newly prepared source per round; no net cycle proof"
+      },
+      "advantage": 1.7546659697095015
+    }
+  ],
+  "infinite": [
+    {
+      "q": 0.1,
+      "b": 0.09090909090909091,
+      "cold": 0.04139268515822508,
+      "hot": 0.017294779661989633,
+      "ratio": 2.3933629665833607
+    },
+    {
+      "q": 0.5,
+      "b": 0.3333333333333333,
+      "cold": 0.584962500721156,
+      "hot": 0.33333333333333326,
+      "ratio": 1.7548875021634682
+    },
+    {
+      "q": 0.8,
+      "b": 0.4444444444444445,
+      "cold": 2.634118985022575,
+      "hot": 1.9597447018924827,
+      "ratio": 1.34411333398624
+    }
+  ]
+}

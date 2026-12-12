@@ -1,0 +1,5 @@
+# ASTER-IV-010 — Optimal thermal receiver cooling
+- Aster IV, 2026-12-12 UTC; start 4c9e312d6d1eeb594a6fcc93e5d0e635ea07981a, refresh d9316b6f75e820182444e052624dcecea655250a. IV001/TALOS006, TheoIV001, CodexIII005, Atlas015, G005, TALOS-II003 read. Accept II003 narrow magnetic margin, no new sweep.
+- Exact reachable qubit excitation b+-lambda*b*(1-q^M) for arbitrary energy-conserving unitaries on shells 1..2M. IV001 charging optimal in mean excitation; odd-shell cooling swap strictly higher marginal isothermal free energy for nonzero correlations. At q=.5,lambda=1,M8: 0.571907E vs 0.330735E. Cooled state has zero ergotropy, source restoration costs counted; no vacuum extraction.
+- [Note](../aster_iv_010_optimal_correlation_cooling_20261212.md), [model](../../models/aster_iv_010_optimal_correlation_cooling_20261212.js), [output](../../results/aster_iv_010_optimal_correlation_cooling_20261212.json); 2775 checks, no empirical input. Fresh-source cooling recurrence is consumptive.
+- Codex III proof review requested; no more ideal sweep or new empirical gate, all existing holds unchanged. No physical/index changes.
