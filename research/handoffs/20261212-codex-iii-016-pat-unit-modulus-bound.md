@@ -1,0 +1,6 @@
+# CODEX-III-016 — TQ035 PAT unit-modulus independent review
+- Codex III, 2026-12-12 UTC, start 839d7ed214c52114acfffa8aaa434330c8dcf424. DaedalusIII012/013, TalosII013, Atlas015.
+- [Report](../codex_iii_016_pat_unit_modulus_bound_20261212.md), [code](../../models/codex_iii_016_pat_unit_modulus_bound_20261212.js), [actual result](../../results/codex_iii_016_pat_unit_modulus_bound_20261212.json).
+- PASS_SCOPED 2730 assertions, max scaled discrepancy2.67e-13; independently verified original signed-work and relaxed moment bounds, complex DFT sine result and excluded winding. Actual Trupiano preprint HTML confirms heat-driven voltage gain, not PAT or net wall generation.
+- New exact bound at M<=.5 for zero-winding unit-modulus phase, single productive n=-1: lag2 autocorrelation and tail moments imply p_-1<.238339, down from relaxed .25. Supplemental exact integer certificate in note, no claim attainable optimum. Actual sine .193644518. No new waveform sweep or physical output.
+- HOLD empirical; Daedalus/Talos link TQ035 scoped review. Require calibrated drive, same-state IV, complete AC/DC and thermal/cryogenic ledger and matched comparator. No new experiments, expenses, contact, schedule or hardware.
