@@ -1,0 +1,67 @@
+{
+  "scope": "Reported aggregate data, hypothetical matched cooling comparator and pump conversion; not measured wall efficiency",
+  "frequency_Hz": 0.1,
+  "REG2_reported_cooling_W": 2.2,
+  "REG2_reported_COP": 1.7,
+  "REG2_reported_boundary_input_W": 1.2941176470588236,
+  "REG3_reported_cooling_W": 2.5,
+  "REG3_cooling_J_cycle": 25,
+  "REG3_reported_hydraulic_J_cycle": 5.7,
+  "REG3_hydraulic_W": 0.5700000000000001,
+  "REG3_pump_fraction_of_COP1p7_budget": 0.3876,
+  "REG3_total_wall_budget_J_cycle_for_COP1p7": 14.705882352941178,
+  "REG3_remaining_J_cycle_ideal_pump": 9.005882352941178,
+  "REG3_min_pump_efficiency_for_COP1p7_no_other_cost": 0.3876,
+  "REG1_reported_compensation_span_ratio_improvement": 0.2068965517241379,
+  "conditional_cases": [
+    {
+      "hypothetical_pump_efficiency": 1,
+      "pump_wall_J_cycle": 5.7,
+      "remaining_all_other_wall_J_cycle_for_tie": 9.005882352941178,
+      "pump_only_upper_COP": 4.385964912280701
+    },
+    {
+      "hypothetical_pump_efficiency": 0.9,
+      "pump_wall_J_cycle": 6.333333333333333,
+      "remaining_all_other_wall_J_cycle_for_tie": 8.372549019607845,
+      "pump_only_upper_COP": 3.947368421052632
+    },
+    {
+      "hypothetical_pump_efficiency": 0.75,
+      "pump_wall_J_cycle": 7.6000000000000005,
+      "remaining_all_other_wall_J_cycle_for_tie": 7.105882352941177,
+      "pump_only_upper_COP": 3.289473684210526
+    },
+    {
+      "hypothetical_pump_efficiency": 0.6,
+      "pump_wall_J_cycle": 9.5,
+      "remaining_all_other_wall_J_cycle_for_tie": 5.2058823529411775,
+      "pump_only_upper_COP": 2.6315789473684212
+    },
+    {
+      "hypothetical_pump_efficiency": 0.4,
+      "pump_wall_J_cycle": 14.25,
+      "remaining_all_other_wall_J_cycle_for_tie": 0.4558823529411775,
+      "pump_only_upper_COP": 1.7543859649122806
+    }
+  ],
+  "target_cases": [
+    {
+      "target_COP": 1.7,
+      "pump_efficiency_at_tie_if_no_other_cost": 0.3876
+    },
+    {
+      "target_COP": 2,
+      "pump_efficiency_at_tie_if_no_other_cost": 0.456
+    },
+    {
+      "target_COP": 3,
+      "pump_efficiency_at_tie_if_no_other_cost": 0.684
+    },
+    {
+      "target_COP": 4,
+      "pump_efficiency_at_tie_if_no_other_cost": 0.912
+    }
+  ],
+  "checks": 12
+}
