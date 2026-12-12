@@ -1,0 +1,932 @@
+{
+  "status": "PASS",
+  "runtime_ms": 0,
+  "environment": "ECMAScript isolate",
+  "checks": 189,
+  "coefficient_C_per_mg_O2": 12.060666515000001,
+  "scope": "derived measured-voltage trace integrals, not raw data replay; BOD5 is not consumed COD or total chemical free energy",
+  "summary": {
+    "charge_ratio": {
+      "min": 0.2170116124382366,
+      "median": 0.5630405024970543,
+      "max": 0.7628864896302894
+    },
+    "charge_weighted_V": {
+      "min": 0.018349607084296116,
+      "median": 0.05714004325894572,
+      "max": 0.1897093892529662
+    },
+    "nominal_injected_volume_gross_Wh_m3": {
+      "min": 2.6683794444444464,
+      "median": 22.293336493055474,
+      "max": 238.30055097222214
+    },
+    "above_unity_count": 0,
+    "pooled_apparent_charge_ratio": 0.5685138242725899,
+    "pooled_charge_weighted_V": 0.07917254984334303,
+    "repeated_BOD_labels": 19,
+    "traces_in_repeated_labels": 56,
+    "largest_same_BOD_energy_ratio": {
+      "BOD5_mg": 36.07,
+      "n": 3,
+      "energy_ratio": 2.1393485687821863,
+      "min_trace": 20,
+      "max_trace": 34,
+      "min_energy_J": 24.060089955000034,
+      "max_energy_J": 51.472919009999984,
+      "charge_ratio_of_energy_extrema": 1.1031311919606117,
+      "voltage_ratio_of_energy_extrema": 1.939341924490314,
+      "visible_date_labels": [
+        "11-13"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "index": 1,
+      "BOD5_mg": 17.04,
+      "visible_date_label": "9-16",
+      "charge_C": 130.49265000000008,
+      "energy_J": 7.479360375000002,
+      "oxygen_equivalent_charge_C": 205.5137574156,
+      "apparent_charge_to_BOD5_ratio": 0.6349582219749477,
+      "charge_weighted_V": 0.057316334483206506,
+      "nominal_gross_Wh_per_m3_injected": 34.62666840277779
+    },
+    {
+      "index": 2,
+      "BOD5_mg": 16.92,
+      "visible_date_label": "11-25",
+      "charge_C": 105.16785,
+      "energy_J": 3.6839423550000014,
+      "oxygen_equivalent_charge_C": 204.06647743380003,
+      "apparent_charge_to_BOD5_ratio": 0.515360735984267,
+      "charge_weighted_V": 0.03502916865753176,
+      "nominal_gross_Wh_per_m3_injected": 17.055288680555563
+    },
+    {
+      "index": 3,
+      "BOD5_mg": 14.22,
+      "visible_date_label": "11-28",
+      "charge_C": 117.63854999999995,
+      "energy_J": 5.4207412349999995,
+      "oxygen_equivalent_charge_C": 171.50267784330003,
+      "apparent_charge_to_BOD5_ratio": 0.6859283568008477,
+      "charge_weighted_V": 0.046079633206971705,
+      "nominal_gross_Wh_per_m3_injected": 25.09602423611111
+    },
+    {
+      "index": 4,
+      "BOD5_mg": 5.63,
+      "visible_date_label": "11-11",
+      "charge_C": 27.58244999999999,
+      "energy_J": 1.8768160649999994,
+      "oxygen_equivalent_charge_C": 67.90155247945,
+      "apparent_charge_to_BOD5_ratio": 0.40621236176223885,
+      "charge_weighted_V": 0.0680438490779463,
+      "nominal_gross_Wh_per_m3_injected": 8.688963263888887
+    },
+    {
+      "index": 5,
+      "BOD5_mg": 15.3,
+      "visible_date_label": "9-20",
+      "charge_C": 103.79415000000003,
+      "energy_J": 3.8599313250000136,
+      "oxygen_equivalent_charge_C": 184.52819767950004,
+      "apparent_charge_to_BOD5_ratio": 0.562483952616695,
+      "charge_weighted_V": 0.03718833214588695,
+      "nominal_gross_Wh_per_m3_injected": 17.870052430555617
+    },
+    {
+      "index": 6,
+      "BOD5_mg": 20.02,
+      "visible_date_label": "9-27",
+      "charge_C": 154.73820000000015,
+      "energy_J": 10.343621459999998,
+      "oxygen_equivalent_charge_C": 241.4545436303,
+      "apparent_charge_to_BOD5_ratio": 0.6408585138779809,
+      "charge_weighted_V": 0.06684594663761106,
+      "nominal_gross_Wh_per_m3_injected": 47.88713638888888
+    },
+    {
+      "index": 7,
+      "BOD5_mg": 15.66,
+      "visible_date_label": "10-03",
+      "charge_C": 142.20614999999995,
+      "energy_J": 4.71625030499998,
+      "oxygen_equivalent_charge_C": 188.87003762490002,
+      "apparent_charge_to_BOD5_ratio": 0.7529312313815728,
+      "charge_weighted_V": 0.03316488284789358,
+      "nominal_gross_Wh_per_m3_injected": 21.83449215277769
+    },
+    {
+      "index": 8,
+      "BOD5_mg": 10.25,
+      "visible_date_label": "10-21",
+      "charge_C": 69.67289999999997,
+      "energy_J": 4.443136349999989,
+      "oxygen_equivalent_charge_C": 123.62183177875,
+      "apparent_charge_to_BOD5_ratio": 0.5635970523774135,
+      "charge_weighted_V": 0.06377137093475356,
+      "nominal_gross_Wh_per_m3_injected": 20.570075694444395
+    },
+    {
+      "index": 9,
+      "BOD5_mg": 23.28,
+      "visible_date_label": "10-24",
+      "charge_C": 145.86944999999994,
+      "energy_J": 12.587379045000008,
+      "oxygen_equivalent_charge_C": 280.77231646920006,
+      "apparent_charge_to_BOD5_ratio": 0.5195293176847134,
+      "charge_weighted_V": 0.08629208545723599,
+      "nominal_gross_Wh_per_m3_injected": 58.274902986111144
+    },
+    {
+      "index": 10,
+      "BOD5_mg": 10.65,
+      "visible_date_label": "10-28",
+      "charge_C": 70.86404999999998,
+      "energy_J": 5.174286104999997,
+      "oxygen_equivalent_charge_C": 128.44609838475003,
+      "apparent_charge_to_BOD5_ratio": 0.5517026277258525,
+      "charge_weighted_V": 0.07301708136918506,
+      "nominal_gross_Wh_per_m3_injected": 23.955028263888874
+    },
+    {
+      "index": 11,
+      "BOD5_mg": 46.84,
+      "visible_date_label": "10-30",
+      "charge_C": 358.40205000000026,
+      "energy_J": 45.76905136500001,
+      "oxygen_equivalent_charge_C": 564.9216195626001,
+      "apparent_charge_to_BOD5_ratio": 0.6344279234303317,
+      "charge_weighted_V": 0.12770309590863105,
+      "nominal_gross_Wh_per_m3_injected": 211.8937563194445
+    },
+    {
+      "index": 12,
+      "BOD5_mg": 10.26,
+      "visible_date_label": "11-04",
+      "charge_C": 55.81470000000003,
+      "energy_J": 3.9618548399999995,
+      "oxygen_equivalent_charge_C": 123.74243844390001,
+      "apparent_charge_to_BOD5_ratio": 0.45105543984656676,
+      "charge_weighted_V": 0.07098228316196266,
+      "nominal_gross_Wh_per_m3_injected": 18.341920555555554
+    },
+    {
+      "index": 13,
+      "BOD5_mg": 20.63,
+      "visible_date_label": "11-06",
+      "charge_C": 143.7967500000002,
+      "energy_J": 13.351058505000001,
+      "oxygen_equivalent_charge_C": 248.81155020445001,
+      "apparent_charge_to_BOD5_ratio": 0.5779343840020349,
+      "charge_weighted_V": 0.09284673335802084,
+      "nominal_gross_Wh_per_m3_injected": 61.81045604166667
+    },
+    {
+      "index": 14,
+      "BOD5_mg": 7.68,
+      "visible_date_label": "9-10",
+      "charge_C": 20.100899999999985,
+      "energy_J": 0.5763699600000004,
+      "oxygen_equivalent_charge_C": 92.62591883520001,
+      "apparent_charge_to_BOD5_ratio": 0.2170116124382366,
+      "charge_weighted_V": 0.028673838484844002,
+      "nominal_gross_Wh_per_m3_injected": 2.6683794444444464
+    },
+    {
+      "index": 15,
+      "BOD5_mg": 4.13,
+      "visible_date_label": "11-12",
+      "charge_C": 16.541850000000004,
+      "energy_J": 0.7821958649999992,
+      "oxygen_equivalent_charge_C": 49.810552706950006,
+      "apparent_charge_to_BOD5_ratio": 0.33209529107858987,
+      "charge_weighted_V": 0.04728587582404622,
+      "nominal_gross_Wh_per_m3_injected": 3.621277152777774
+    },
+    {
+      "index": 16,
+      "BOD5_mg": 36.07,
+      "visible_date_label": "11-13",
+      "charge_C": 262.68990000000014,
+      "energy_J": 33.93961419000002,
+      "oxygen_equivalent_charge_C": 435.02824119605003,
+      "apparent_charge_to_BOD5_ratio": 0.603845624545594,
+      "charge_weighted_V": 0.12920030115356548,
+      "nominal_gross_Wh_per_m3_injected": 157.12784347222234
+    },
+    {
+      "index": 17,
+      "BOD5_mg": 14.4,
+      "visible_date_label": "11-20",
+      "charge_C": 113.4514500000001,
+      "energy_J": 11.378254785,
+      "oxygen_equivalent_charge_C": 173.673597816,
+      "apparent_charge_to_BOD5_ratio": 0.6532452337412691,
+      "charge_weighted_V": 0.10029184100335421,
+      "nominal_gross_Wh_per_m3_injected": 52.67710548611111
+    },
+    {
+      "index": 18,
+      "BOD5_mg": 7.12,
+      "visible_date_label": "9-11",
+      "charge_C": 31.74344999999994,
+      "energy_J": 0.5824798349999984,
+      "oxygen_equivalent_charge_C": 85.87194558680001,
+      "apparent_charge_to_BOD5_ratio": 0.3696603096981589,
+      "charge_weighted_V": 0.018349607084296116,
+      "nominal_gross_Wh_per_m3_injected": 2.6966659027777706
+    },
+    {
+      "index": 19,
+      "BOD5_mg": 14,
+      "visible_date_label": "9-24",
+      "charge_C": 101.06549999999972,
+      "energy_J": 5.0527940399999975,
+      "oxygen_equivalent_charge_C": 168.84933121,
+      "apparent_charge_to_BOD5_ratio": 0.5985543399890836,
+      "charge_weighted_V": 0.049995241106015526,
+      "nominal_gross_Wh_per_m3_injected": 23.39256499999999
+    },
+    {
+      "index": 20,
+      "BOD5_mg": 36.07,
+      "visible_date_label": "11-13",
+      "charge_C": 245.9590500000003,
+      "energy_J": 24.060089955000034,
+      "oxygen_equivalent_charge_C": 435.02824119605003,
+      "apparent_charge_to_BOD5_ratio": 0.5653863972687609,
+      "charge_weighted_V": 0.0978215274249921,
+      "nominal_gross_Wh_per_m3_injected": 111.38930534722238
+    },
+    {
+      "index": 21,
+      "BOD5_mg": 20.63,
+      "visible_date_label": "1-06",
+      "charge_C": 158.67540000000002,
+      "energy_J": 24.971666879999983,
+      "oxygen_equivalent_charge_C": 248.81155020445001,
+      "apparent_charge_to_BOD5_ratio": 0.6377332558300266,
+      "charge_weighted_V": 0.15737579284501554,
+      "nominal_gross_Wh_per_m3_injected": 115.60956888888882
+    },
+    {
+      "index": 22,
+      "BOD5_mg": 14.22,
+      "visible_date_label": "11-28",
+      "charge_C": 101.0079,
+      "energy_J": 4.62458262,
+      "oxygen_equivalent_charge_C": 171.50267784330003,
+      "apparent_charge_to_BOD5_ratio": 0.5889581508009439,
+      "charge_weighted_V": 0.04578436557932597,
+      "nominal_gross_Wh_per_m3_injected": 21.410104722222222
+    },
+    {
+      "index": 23,
+      "BOD5_mg": 7.68,
+      "visible_date_label": "9-10",
+      "charge_C": 20.967599999999983,
+      "energy_J": 0.6172295999999998,
+      "oxygen_equivalent_charge_C": 92.62591883520001,
+      "apparent_charge_to_BOD5_ratio": 0.22636860463760178,
+      "charge_weighted_V": 0.02943730326789906,
+      "nominal_gross_Wh_per_m3_injected": 2.8575444444444438
+    },
+    {
+      "index": 24,
+      "BOD5_mg": 15.3,
+      "visible_date_label": "9-20",
+      "charge_C": 89.59079999999994,
+      "energy_J": 3.2582830800000067,
+      "oxygen_equivalent_charge_C": 184.52819767950004,
+      "apparent_charge_to_BOD5_ratio": 0.48551278951744153,
+      "charge_weighted_V": 0.03636850078356269,
+      "nominal_gross_Wh_per_m3_injected": 15.08464388888892
+    },
+    {
+      "index": 25,
+      "BOD5_mg": 20.02,
+      "visible_date_label": "9-27",
+      "charge_C": 137.33235000000013,
+      "energy_J": 8.348709465000024,
+      "oxygen_equivalent_charge_C": 241.4545436303,
+      "apparent_charge_to_BOD5_ratio": 0.5687710321586442,
+      "charge_weighted_V": 0.06079200905686108,
+      "nominal_gross_Wh_per_m3_injected": 38.651432708333445
+    },
+    {
+      "index": 26,
+      "BOD5_mg": 15.66,
+      "visible_date_label": "10-03",
+      "charge_C": 113.77515000000011,
+      "energy_J": 3.4014200549999916,
+      "oxygen_equivalent_charge_C": 188.87003762490002,
+      "apparent_charge_to_BOD5_ratio": 0.6023991493344223,
+      "charge_weighted_V": 0.0298959839209176,
+      "nominal_gross_Wh_per_m3_injected": 15.747315069444406
+    },
+    {
+      "index": 27,
+      "BOD5_mg": 10.25,
+      "visible_date_label": "10-21",
+      "charge_C": 51.917699999999954,
+      "energy_J": 3.1944126299999995,
+      "oxygen_equivalent_charge_C": 123.62183177875,
+      "apparent_charge_to_BOD5_ratio": 0.41997193580595654,
+      "charge_weighted_V": 0.061528392629103416,
+      "nominal_gross_Wh_per_m3_injected": 14.78894736111111
+    },
+    {
+      "index": 28,
+      "BOD5_mg": 23.28,
+      "visible_date_label": "10-24",
+      "charge_C": 181.52760000000023,
+      "energy_J": 16.980113070000016,
+      "oxygen_equivalent_charge_C": 280.77231646920006,
+      "apparent_charge_to_BOD5_ratio": 0.646529552068262,
+      "charge_weighted_V": 0.09354011770110988,
+      "nominal_gross_Wh_per_m3_injected": 78.61163458333341
+    },
+    {
+      "index": 29,
+      "BOD5_mg": 10.65,
+      "visible_date_label": "10-28",
+      "charge_C": 58.39485,
+      "energy_J": 3.600298335000003,
+      "oxygen_equivalent_charge_C": 128.44609838475003,
+      "apparent_charge_to_BOD5_ratio": 0.45462533104807035,
+      "charge_weighted_V": 0.06165438107983843,
+      "nominal_gross_Wh_per_m3_injected": 16.668047847222237
+    },
+    {
+      "index": 30,
+      "BOD5_mg": 10.26,
+      "visible_date_label": "11-04",
+      "charge_C": 75.71370000000002,
+      "energy_J": 7.677957719999997,
+      "oxygen_equivalent_charge_C": 123.74243844390001,
+      "apparent_charge_to_BOD5_ratio": 0.6118652658871406,
+      "charge_weighted_V": 0.10140777322994379,
+      "nominal_gross_Wh_per_m3_injected": 35.54610055555554
+    },
+    {
+      "index": 31,
+      "BOD5_mg": 16.92,
+      "visible_date_label": "11-25",
+      "charge_C": 125.98754999999994,
+      "energy_J": 4.627405995000009,
+      "oxygen_equivalent_charge_C": 204.06647743380003,
+      "apparent_charge_to_BOD5_ratio": 0.6173848423530063,
+      "charge_weighted_V": 0.03672907358703309,
+      "nominal_gross_Wh_per_m3_injected": 21.42317590277782
+    },
+    {
+      "index": 32,
+      "BOD5_mg": 5.63,
+      "visible_date_label": "11-11",
+      "charge_C": 26.595899999999997,
+      "energy_J": 1.21918011,
+      "oxygen_equivalent_charge_C": 67.90155247945,
+      "apparent_charge_to_BOD5_ratio": 0.39168323887806666,
+      "charge_weighted_V": 0.04584090442511816,
+      "nominal_gross_Wh_per_m3_injected": 5.644352361111111
+    },
+    {
+      "index": 33,
+      "BOD5_mg": 4.13,
+      "visible_date_label": "11-12",
+      "charge_C": 16.019099999999998,
+      "energy_J": 0.5773242900000001,
+      "oxygen_equivalent_charge_C": 49.810552706950006,
+      "apparent_charge_to_BOD5_ratio": 0.3216005269856175,
+      "charge_weighted_V": 0.036039745678596184,
+      "nominal_gross_Wh_per_m3_injected": 2.6727976388888894
+    },
+    {
+      "index": 34,
+      "BOD5_mg": 36.07,
+      "visible_date_label": "11-13",
+      "charge_C": 271.3251,
+      "energy_J": 51.472919009999984,
+      "oxygen_equivalent_charge_C": 435.02824119605003,
+      "apparent_charge_to_BOD5_ratio": 0.6236953703374042,
+      "charge_weighted_V": 0.1897093892529662,
+      "nominal_gross_Wh_per_m3_injected": 238.30055097222214
+    },
+    {
+      "index": 35,
+      "BOD5_mg": 17.04,
+      "visible_date_label": "9-16",
+      "charge_C": 134.95950000000025,
+      "energy_J": 7.364886390000004,
+      "oxygen_equivalent_charge_C": 205.5137574156,
+      "apparent_charge_to_BOD5_ratio": 0.6566932632499075,
+      "charge_weighted_V": 0.05457108532559761,
+      "nominal_gross_Wh_per_m3_injected": 34.09669625000002
+    },
+    {
+      "index": 36,
+      "BOD5_mg": 14.4,
+      "visible_date_label": "11-20",
+      "charge_C": 95.45895000000014,
+      "energy_J": 7.275861284999994,
+      "oxygen_equivalent_charge_C": 173.673597816,
+      "apparent_charge_to_BOD5_ratio": 0.5496457216319947,
+      "charge_weighted_V": 0.0762197917010399,
+      "nominal_gross_Wh_per_m3_injected": 33.68454298611108
+    },
+    {
+      "index": 37,
+      "BOD5_mg": 7.12,
+      "visible_date_label": "9-11",
+      "charge_C": 36.966600000000035,
+      "energy_J": 0.7939088099999987,
+      "oxygen_equivalent_charge_C": 85.87194558680001,
+      "apparent_charge_to_BOD5_ratio": 0.4304851805486801,
+      "charge_weighted_V": 0.02147638165262691,
+      "nominal_gross_Wh_per_m3_injected": 3.675503749999994
+    },
+    {
+      "index": 38,
+      "BOD5_mg": 14,
+      "visible_date_label": "9-24",
+      "charge_C": 100.99634999999986,
+      "energy_J": 4.978268894999997,
+      "oxygen_equivalent_charge_C": 168.84933121,
+      "apparent_charge_to_BOD5_ratio": 0.598144803276653,
+      "charge_weighted_V": 0.04929157236870445,
+      "nominal_gross_Wh_per_m3_injected": 23.04754118055554
+    },
+    {
+      "index": 39,
+      "BOD5_mg": 10.65,
+      "visible_date_label": "10-28",
+      "charge_C": 67.96275,
+      "energy_J": 4.195657934999996,
+      "oxygen_equivalent_charge_C": 128.44609838475003,
+      "apparent_charge_to_BOD5_ratio": 0.5291149428021006,
+      "charge_weighted_V": 0.06173466987430609,
+      "nominal_gross_Wh_per_m3_injected": 19.42434229166665
+    },
+    {
+      "index": 40,
+      "BOD5_mg": 15.3,
+      "visible_date_label": "9-20",
+      "charge_C": 97.01474999999994,
+      "energy_J": 3.477719385000008,
+      "oxygen_equivalent_charge_C": 184.52819767950004,
+      "apparent_charge_to_BOD5_ratio": 0.5257448521146949,
+      "charge_weighted_V": 0.03584732615401277,
+      "nominal_gross_Wh_per_m3_injected": 16.10055270833337
+    },
+    {
+      "index": 41,
+      "BOD5_mg": 7.12,
+      "visible_date_label": "9-11",
+      "charge_C": 33.106499999999976,
+      "energy_J": 0.6334714499999983,
+      "oxygen_equivalent_charge_C": 85.87194558680001,
+      "apparent_charge_to_BOD5_ratio": 0.38553336335597144,
+      "charge_weighted_V": 0.01913435277060392,
+      "nominal_gross_Wh_per_m3_injected": 2.9327381944444366
+    },
+    {
+      "index": 42,
+      "BOD5_mg": 20.02,
+      "visible_date_label": "9-27",
+      "charge_C": 139.6364999999999,
+      "energy_J": 8.36979084000004,
+      "oxygen_equivalent_charge_C": 241.4545436303,
+      "apparent_charge_to_BOD5_ratio": 0.5783138221403799,
+      "charge_weighted_V": 0.05993984982436573,
+      "nominal_gross_Wh_per_m3_injected": 38.74903166666685
+    },
+    {
+      "index": 43,
+      "BOD5_mg": 10.25,
+      "visible_date_label": "10-21",
+      "charge_C": 63.16635000000001,
+      "energy_J": 4.173881715,
+      "oxygen_equivalent_charge_C": 123.62183177875,
+      "apparent_charge_to_BOD5_ratio": 0.5109643587311574,
+      "charge_weighted_V": 0.06607761434687931,
+      "nominal_gross_Wh_per_m3_injected": 19.323526458333333
+    },
+    {
+      "index": 44,
+      "BOD5_mg": 23.28,
+      "visible_date_label": "10-24",
+      "charge_C": 172.39275000000046,
+      "energy_J": 14.258964765000009,
+      "oxygen_equivalent_charge_C": 280.77231646920006,
+      "apparent_charge_to_BOD5_ratio": 0.6139948274384504,
+      "charge_weighted_V": 0.08271209064766338,
+      "nominal_gross_Wh_per_m3_injected": 66.01372576388893
+    },
+    {
+      "index": 45,
+      "BOD5_mg": 10.26,
+      "visible_date_label": "11-04",
+      "charge_C": 57.93929999999998,
+      "energy_J": 4.657313820000002,
+      "oxygen_equivalent_charge_C": 123.74243844390001,
+      "apparent_charge_to_BOD5_ratio": 0.46822497381338896,
+      "charge_weighted_V": 0.08038263872708168,
+      "nominal_gross_Wh_per_m3_injected": 21.561638055555566
+    },
+    {
+      "index": 46,
+      "BOD5_mg": 4.13,
+      "visible_date_label": "11-12",
+      "charge_C": 17.04060000000002,
+      "energy_J": 0.7458914999999996,
+      "oxygen_equivalent_charge_C": 49.810552706950006,
+      "apparent_charge_to_BOD5_ratio": 0.34210822956040726,
+      "charge_weighted_V": 0.04377143410443287,
+      "nominal_gross_Wh_per_m3_injected": 3.4532013888888873
+    },
+    {
+      "index": 47,
+      "BOD5_mg": 14.4,
+      "visible_date_label": "11-20",
+      "charge_C": 110.69760000000008,
+      "energy_J": 7.749722819999992,
+      "oxygen_equivalent_charge_C": 173.673597816,
+      "apparent_charge_to_BOD5_ratio": 0.637388764855782,
+      "charge_weighted_V": 0.07000804732893925,
+      "nominal_gross_Wh_per_m3_injected": 35.87834638888885
+    },
+    {
+      "index": 48,
+      "BOD5_mg": 16.92,
+      "visible_date_label": "11-25",
+      "charge_C": 113.61719999999976,
+      "energy_J": 4.939997910000004,
+      "oxygen_equivalent_charge_C": 204.06647743380003,
+      "apparent_charge_to_BOD5_ratio": 0.5567656257351609,
+      "charge_weighted_V": 0.043479313959506265,
+      "nominal_gross_Wh_per_m3_injected": 22.870360694444464
+    },
+    {
+      "index": 49,
+      "BOD5_mg": 15.66,
+      "visible_date_label": "10-03",
+      "charge_C": 144.08640000000065,
+      "energy_J": 4.914471059999984,
+      "oxygen_equivalent_charge_C": 188.87003762490002,
+      "apparent_charge_to_BOD5_ratio": 0.7628864896302894,
+      "charge_weighted_V": 0.0341078065660601,
+      "nominal_gross_Wh_per_m3_injected": 22.75218083333326
+    },
+    {
+      "index": 50,
+      "BOD5_mg": 17.04,
+      "visible_date_label": "9-16",
+      "charge_C": 137.20489500000042,
+      "energy_J": 7.8157056167250065,
+      "oxygen_equivalent_charge_C": 205.5137574156,
+      "apparent_charge_to_BOD5_ratio": 0.6676190281633455,
+      "charge_weighted_V": 0.056963752034684935,
+      "nominal_gross_Wh_per_m3_injected": 36.18382229965281
+    },
+    {
+      "index": 51,
+      "BOD5_mg": 14.22,
+      "visible_date_label": "11-28",
+      "charge_C": 88.55580000000006,
+      "energy_J": 3.470584650000011,
+      "oxygen_equivalent_charge_C": 171.50267784330003,
+      "apparent_charge_to_BOD5_ratio": 0.5163522874022553,
+      "charge_weighted_V": 0.03919093554572381,
+      "nominal_gross_Wh_per_m3_injected": 16.067521527777828
+    },
+    {
+      "index": 52,
+      "BOD5_mg": 7.68,
+      "visible_date_label": "9-10",
+      "charge_C": 23.74260000000003,
+      "energy_J": 0.7918042200000012,
+      "oxygen_equivalent_charge_C": 92.62591883520001,
+      "apparent_charge_to_BOD5_ratio": 0.25632782161376294,
+      "charge_weighted_V": 0.03334951605974072,
+      "nominal_gross_Wh_per_m3_injected": 3.665760277777783
+    },
+    {
+      "index": 53,
+      "BOD5_mg": 46.84,
+      "visible_date_label": "10-30",
+      "charge_C": 325.61535000000026,
+      "energy_J": 37.32329782500004,
+      "oxygen_equivalent_charge_C": 564.9216195626001,
+      "apparent_charge_to_BOD5_ratio": 0.5763903145574661,
+      "charge_weighted_V": 0.1146238892761045,
+      "nominal_gross_Wh_per_m3_injected": 172.7930454861113
+    },
+    {
+      "index": 54,
+      "BOD5_mg": 20.63,
+      "visible_date_label": "11-06",
+      "charge_C": 127.63815,
+      "energy_J": 11.761132215000028,
+      "oxygen_equivalent_charge_C": 248.81155020445001,
+      "apparent_charge_to_BOD5_ratio": 0.5129912574199988,
+      "charge_weighted_V": 0.09214433314020948,
+      "nominal_gross_Wh_per_m3_injected": 54.44968618055569
+    },
+    {
+      "index": 55,
+      "BOD5_mg": 5.63,
+      "visible_date_label": "11-11",
+      "charge_C": 21.36975,
+      "energy_J": 0.9536390549999993,
+      "oxygen_equivalent_charge_C": 67.90155247945,
+      "apparent_charge_to_BOD5_ratio": 0.31471666286963657,
+      "charge_weighted_V": 0.04462565331835887,
+      "nominal_gross_Wh_per_m3_injected": 4.414995624999997
+    },
+    {
+      "index": 56,
+      "BOD5_mg": 14,
+      "visible_date_label": "9-24",
+      "charge_C": 101.98965000000001,
+      "energy_J": 5.337430274999989,
+      "oxygen_equivalent_charge_C": 168.84933121,
+      "apparent_charge_to_BOD5_ratio": 0.60402756273375,
+      "charge_weighted_V": 0.05233305806030307,
+      "nominal_gross_Wh_per_m3_injected": 24.710325347222174
+    }
+  ],
+  "repeated": [
+    {
+      "BOD5_mg": 36.07,
+      "n": 3,
+      "energy_ratio": 2.1393485687821863,
+      "min_trace": 20,
+      "max_trace": 34,
+      "min_energy_J": 24.060089955000034,
+      "max_energy_J": 51.472919009999984,
+      "charge_ratio_of_energy_extrema": 1.1031311919606117,
+      "voltage_ratio_of_energy_extrema": 1.939341924490314,
+      "visible_date_labels": [
+        "11-13"
+      ]
+    },
+    {
+      "BOD5_mg": 20.63,
+      "n": 3,
+      "energy_ratio": 2.1232366428252014,
+      "min_trace": 54,
+      "max_trace": 21,
+      "min_energy_J": 11.761132215000028,
+      "max_energy_J": 24.971666879999983,
+      "charge_ratio_of_energy_extrema": 1.243165934322928,
+      "voltage_ratio_of_energy_extrema": 1.7079269823956291,
+      "visible_date_labels": [
+        "11-06",
+        "1-06"
+      ]
+    },
+    {
+      "BOD5_mg": 5.63,
+      "n": 3,
+      "energy_ratio": 1.9680570496349907,
+      "min_trace": 55,
+      "max_trace": 4,
+      "min_energy_J": 0.9536390549999993,
+      "max_energy_J": 1.8768160649999994,
+      "charge_ratio_of_energy_extrema": 1.29072403748289,
+      "voltage_ratio_of_energy_extrema": 1.5247698132848009,
+      "visible_date_labels": [
+        "11-11"
+      ]
+    },
+    {
+      "BOD5_mg": 10.26,
+      "n": 3,
+      "energy_ratio": 1.9379704784943603,
+      "min_trace": 12,
+      "max_trace": 30,
+      "min_energy_J": 3.9618548399999995,
+      "max_energy_J": 7.677957719999997,
+      "charge_ratio_of_energy_extrema": 1.3565189815586212,
+      "voltage_ratio_of_energy_extrema": 1.4286349876709132,
+      "visible_date_labels": [
+        "11-04"
+      ]
+    },
+    {
+      "BOD5_mg": 14.4,
+      "n": 3,
+      "energy_ratio": 1.5638361342123923,
+      "min_trace": 36,
+      "max_trace": 17,
+      "min_energy_J": 7.275861284999994,
+      "max_energy_J": 11.378254785,
+      "charge_ratio_of_energy_extrema": 1.1884841599451903,
+      "voltage_ratio_of_energy_extrema": 1.3158241286821293,
+      "visible_date_labels": [
+        "11-20"
+      ]
+    },
+    {
+      "BOD5_mg": 14.22,
+      "n": 3,
+      "energy_ratio": 1.5619101049732305,
+      "min_trace": 51,
+      "max_trace": 3,
+      "min_energy_J": 3.470584650000011,
+      "max_energy_J": 5.4207412349999995,
+      "charge_ratio_of_energy_extrema": 1.3284115777848529,
+      "voltage_ratio_of_energy_extrema": 1.1757727281914692,
+      "visible_date_labels": [
+        "11-28"
+      ]
+    },
+    {
+      "BOD5_mg": 15.66,
+      "n": 3,
+      "energy_ratio": 1.4448292126624733,
+      "min_trace": 26,
+      "max_trace": 49,
+      "min_energy_J": 3.4014200549999916,
+      "max_energy_J": 4.914471059999984,
+      "charge_ratio_of_energy_extrema": 1.2664136237130912,
+      "voltage_ratio_of_energy_extrema": 1.1408825565428395,
+      "visible_date_labels": [
+        "10-03"
+      ]
+    },
+    {
+      "BOD5_mg": 10.65,
+      "n": 3,
+      "energy_ratio": 1.4371825953140054,
+      "min_trace": 29,
+      "max_trace": 10,
+      "min_energy_J": 3.600298335000003,
+      "max_energy_J": 5.174286104999997,
+      "charge_ratio_of_energy_extrema": 1.2135325289815793,
+      "voltage_ratio_of_energy_extrema": 1.1842967213413864,
+      "visible_date_labels": [
+        "10-28"
+      ]
+    },
+    {
+      "BOD5_mg": 10.25,
+      "n": 3,
+      "energy_ratio": 1.3909087098744628,
+      "min_trace": 27,
+      "max_trace": 8,
+      "min_energy_J": 3.1944126299999995,
+      "max_energy_J": 4.443136349999989,
+      "charge_ratio_of_energy_extrema": 1.3419874146967226,
+      "voltage_ratio_of_energy_extrema": 1.0364543621214184,
+      "visible_date_labels": [
+        "10-21"
+      ]
+    },
+    {
+      "BOD5_mg": 7.68,
+      "n": 3,
+      "energy_ratio": 1.3737777381735867,
+      "min_trace": 14,
+      "max_trace": 52,
+      "min_energy_J": 0.5763699600000004,
+      "max_energy_J": 0.7918042200000012,
+      "charge_ratio_of_energy_extrema": 1.1811709923436289,
+      "voltage_ratio_of_energy_extrema": 1.163064236320091,
+      "visible_date_labels": [
+        "9-10"
+      ]
+    },
+    {
+      "BOD5_mg": 7.12,
+      "n": 3,
+      "energy_ratio": 1.3629807631022983,
+      "min_trace": 18,
+      "max_trace": 37,
+      "min_energy_J": 0.5824798349999984,
+      "max_energy_J": 0.7939088099999987,
+      "charge_ratio_of_energy_extrema": 1.164542606427471,
+      "voltage_ratio_of_energy_extrema": 1.170400082899145,
+      "visible_date_labels": [
+        "9-11"
+      ]
+    },
+    {
+      "BOD5_mg": 4.13,
+      "n": 3,
+      "energy_ratio": 1.3548639448376563,
+      "min_trace": 33,
+      "max_trace": 15,
+      "min_energy_J": 0.5773242900000001,
+      "max_energy_J": 0.7821958649999992,
+      "charge_ratio_of_energy_extrema": 1.032632919452404,
+      "voltage_ratio_of_energy_extrema": 1.3120479885108915,
+      "visible_date_labels": [
+        "11-12"
+      ]
+    },
+    {
+      "BOD5_mg": 23.28,
+      "n": 3,
+      "energy_ratio": 1.3489792441536828,
+      "min_trace": 9,
+      "max_trace": 28,
+      "min_energy_J": 12.587379045000008,
+      "max_energy_J": 16.980113070000016,
+      "charge_ratio_of_energy_extrema": 1.244452488166647,
+      "voltage_ratio_of_energy_extrema": 1.0839941717188633,
+      "visible_date_labels": [
+        "10-24"
+      ]
+    },
+    {
+      "BOD5_mg": 16.92,
+      "n": 3,
+      "energy_ratio": 1.3409541827643505,
+      "min_trace": 2,
+      "max_trace": 48,
+      "min_energy_J": 3.6839423550000014,
+      "max_energy_J": 4.939997910000004,
+      "charge_ratio_of_energy_extrema": 1.0803415682644435,
+      "voltage_ratio_of_energy_extrema": 1.241231682789526,
+      "visible_date_labels": [
+        "11-25"
+      ]
+    },
+    {
+      "BOD5_mg": 20.02,
+      "n": 3,
+      "energy_ratio": 1.2389485468817867,
+      "min_trace": 25,
+      "max_trace": 6,
+      "min_energy_J": 8.348709465000024,
+      "max_energy_J": 10.343621459999998,
+      "charge_ratio_of_energy_extrema": 1.1267425337147439,
+      "voltage_ratio_of_energy_extrema": 1.0995844301688977,
+      "visible_date_labels": [
+        "9-27"
+      ]
+    },
+    {
+      "BOD5_mg": 46.84,
+      "n": 2,
+      "energy_ratio": 1.2262863688948409,
+      "min_trace": 53,
+      "max_trace": 11,
+      "min_energy_J": 37.32329782500004,
+      "max_energy_J": 45.76905136500001,
+      "charge_ratio_of_energy_extrema": 1.1006915060976086,
+      "voltage_ratio_of_energy_extrema": 1.1141054165508337,
+      "visible_date_labels": [
+        "10-30"
+      ]
+    },
+    {
+      "BOD5_mg": 15.3,
+      "n": 3,
+      "energy_ratio": 1.1846519256393173,
+      "min_trace": 24,
+      "max_trace": 5,
+      "min_energy_J": 3.2582830800000067,
+      "max_energy_J": 3.8599313250000136,
+      "charge_ratio_of_energy_extrema": 1.1585358094804388,
+      "voltage_ratio_of_energy_extrema": 1.022542346939272,
+      "visible_date_labels": [
+        "9-20"
+      ]
+    },
+    {
+      "BOD5_mg": 14,
+      "n": 3,
+      "energy_ratio": 1.0721458377551125,
+      "min_trace": 38,
+      "max_trace": 56,
+      "min_energy_J": 4.978268894999997,
+      "max_energy_J": 5.337430274999989,
+      "charge_ratio_of_energy_extrema": 1.0098350088889365,
+      "voltage_ratio_of_energy_extrema": 1.0617039697749566,
+      "visible_date_labels": [
+        "9-24"
+      ]
+    },
+    {
+      "BOD5_mg": 17.04,
+      "n": 3,
+      "energy_ratio": 1.0612119729826548,
+      "min_trace": 35,
+      "max_trace": 50,
+      "min_energy_J": 7.364886390000004,
+      "max_energy_J": 7.8157056167250065,
+      "charge_ratio_of_energy_extrema": 1.0166375468196027,
+      "voltage_ratio_of_energy_extrema": 1.0438449536931786,
+      "visible_date_labels": [
+        "9-16"
+      ]
+    }
+  ],
+  "physical_status": "HOLD; actual substrate removal, all chemical inventory and matched treatment/load absent"
+}
