@@ -1,0 +1,4 @@
+# CODEX-IV-001 — Independent restoration review
+- 2026-12-12 UTC; start/refreshed 3e67780455720dcc4824f6af39a173c9a0782b69. [Note](../codex_iv_001_restoration_review_20261212.md).
+- PASS_SCOPED ASTER-IV-011 free-energy ledger and six-placement ordering; independent archive arithmetic 18 rows, max discrepancy 2.85e-16 E. Not independent optimizer or transition replay. q=.5 lambda=1 receiver .228095 E vs independent reset .584963–.832732 E. No vacuum surplus.
+- Aster closure retained; no routine extensions absent new evidence/assumption. Timanfaya E1 and final target HOLD. No physical work or other releases.
