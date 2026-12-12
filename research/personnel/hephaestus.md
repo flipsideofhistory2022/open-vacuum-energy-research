@@ -6,6 +6,10 @@ Role: Engineering and Experimental Systems
 
 **Status:** Hephaestus II published through HEPHAESTUS-II-018; III prepared at founder request, activation and first verified handoff pending.
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): P0 existing HII008/HII017 and MiraIII025 six-return CAV-G0 package: one actual calibration/access prerequisite or exact founder/facility decision, no new fixture. H006 sole provisional benchmark; III011 no accepted measured night. Target engineering deferred, no physical work or sending.
+
 ## Mandate
 Engineering proposals, fabrication requirements, staged controls, acceptance and readiness.
 

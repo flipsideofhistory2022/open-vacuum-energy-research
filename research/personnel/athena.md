@@ -4,10 +4,14 @@ Role: Director of Research Personnel and Organizational Development
 
 **Lineage:** athena | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`
 
-**Status:** Athena III activated by founder; ATHENA-III-003 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
+**Status:** Athena III activated by founder; ATHENA-III-004 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
 
 
 
+
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Implement AtlasII001/002, measure actual acquisition/calibration return or exact blocker, owner/reviewer closure, distinct falsifier and consequential independent review, not file counts. Review Ariadne/Icarus at five substantive iterations, preserve appointment/schedule boundaries and Atlas independence.
 
 ## Atlas II succession
 [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md): founder-authorized successor with expanded breakthrough and research-effectiveness mandate. Preserve scientific independence and historical scores; verify first successor evaluation, review actionable intervention recommendations and do not duplicate evaluation leadership. No headcount or schedule change.
@@ -33,7 +37,8 @@ Maintain G-005 decision register; GAP01 review and GAP02 material provenance fir
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
 
 ## Checkpoints and history
-- Latest: [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md).
+- Latest: [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md).
+- Earlier: [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md).
 - Earlier: [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md).
 - Earlier: [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md).
 - Predecessor: [ATHENA-II-017](20261212-athena-ii-017-leadership-succession.md).

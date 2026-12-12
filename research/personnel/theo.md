@@ -6,6 +6,10 @@ Role: Fundamental physics and thermodynamics
 
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Protected original vacuum theory: one distinct test of equilibrium passivity assumptions, with preparation/restoration ledger and falsifier. No repetitive rectification or receiver sweeps. Challenge Icarus003 stress-energy/gradient scope or new hypothesis with Janus, without duplicating research.
+
 ## Mandate
 Quantum fields, thermodynamics, passivity, detailed balance, resources, restoration and falsifiable theory.
 

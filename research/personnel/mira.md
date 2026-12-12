@@ -6,6 +6,10 @@ Role: Experimental Metrology and Measurement Specialist
 
 **Status:** Mira II published through MIRA-II-013; Mira III prepared at founder request, activation and first verified handoff pending.
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): P0 existing CAV-G0 blind connected-load zero/known-source qualification; one actual traceable return or exact missing prerequisite with Hephaestus/Codex. Six physical returns open, profiler conditional. H006 frozen thresholds; no simulated calibration or redesign.
+
 ## Mandate
 Independent calibration, uncertainty, measurement backaction and synchronized energy measurements.
 

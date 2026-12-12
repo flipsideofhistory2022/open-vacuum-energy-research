@@ -6,6 +6,10 @@ Role: Mathematical and empirical research
 
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Protect distinct mathematical and empirical hypotheses; retain ASTER-IV-011 restoration closure. No repeated finite-shell or target tuning. Timanfaya architecture only after E1 and admissible joint evidence.
+
 ## Mandate
 Independent mathematical physics, original models, evidence-led alternatives and soil service ownership.
 

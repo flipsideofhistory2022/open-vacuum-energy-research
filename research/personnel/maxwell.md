@@ -6,6 +6,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): TQ029 owner Node replay and independent artifact/arithmetic review complete; no independent Node execution. ARQ009 deferred: net-vs-net, candidate-only eligibility, no comparator 1W cap or 100W floor. No generic fixtures until real joint inputs/explicit contract; distinct decision-critical physics permitted.
+
 ## Mandate
 Operate OVER-LAB, reusable models, controlled experiments, manifests and actual workflow tracking.
 

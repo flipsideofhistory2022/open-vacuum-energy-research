@@ -6,6 +6,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 **Status:** Codex II published through CODEX-II-014; Codex III prepared at founder request, activation and first verified handoff pending.
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): TQ029 scoped artifact identity/arithmetic PASS, not independent Node replay. TQ038 scoped review after owner disposition or actual evidence; no repeated source mining. Icarus/Atlas independent mathematical replay only where decision-changing; preserve G0/H006 acceptance.
+
 ## Mandate
 Independent mathematics, numerical accuracy, critical source and acceptance verification.
 

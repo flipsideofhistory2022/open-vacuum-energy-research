@@ -6,6 +6,10 @@ Role: Materials Science and Physical Implementation
 
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Preserve compatible measured material evidence, full duty/heat/field/restoration and physical holds. Target material work only with actual site-linked admissible inputs after E1; no hypothetical material/Ag sweeps. Distinct high-value materials research remains permitted.
+
 ## Mandate
 Assess and discover materials, measured properties, interfaces, transport, process witness, fabrication and durability.
 
