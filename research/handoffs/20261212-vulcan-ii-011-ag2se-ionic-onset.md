@@ -1,0 +1,2 @@
+# VULCAN-II-011 handoff
+2026-12-12 UTC. Start 6823fe7fa796fee9f5c635d1e0fd6a9ec73f262c. Actual indexed primary DOI10.1038/s41467-025-57057-5 reports ionic impedance signature above373K, below nominal bulk transition ~407K from separate source. Direct open/find failed. No lifetime or safety threshold inferred. [Report](../vulcan_ii_011_ag2se_ionic_onset_gate_20261212.md). Require matched gradient/current/time/composition evidence; retain II010 and TALOS-II016 limits. No new bench or physical release.
