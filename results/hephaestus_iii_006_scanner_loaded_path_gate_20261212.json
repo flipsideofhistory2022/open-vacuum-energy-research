@@ -1,0 +1,39 @@
+{
+  "scope": "Datasheet nominal limiting examples only; not installed scanner bounds or physical qualification",
+  "assumptions": {
+    "e": 0.000002,
+    "leak": 5e-11,
+    "iso": 1000000000,
+    "offset": 3e-8,
+    "Rseries": 24
+  },
+  "rows": [
+    {
+      "R": 680,
+      "threshold_uV": 20.448306155308675,
+      "ideal_signal_uV": 18.439088914585774,
+      "single_50pA_shift_uV": 0.034,
+      "single_1V_aggressor_shift_uV": 0.6799995376003144,
+      "single_1V_aggressor_null_power_pW": 0.0006799990752009434,
+      "aggressor_V_at_entire_2uV_budget": 2.9411784705882353,
+      "total_injection_nA_at_entire_budget": 2.941176470588235,
+      "illustrative_24ohm_series_fraction": 0.03529411764705882,
+      "ideal_fixed_source_current_ratio": 0.9659090909090909,
+      "contact_offset_fraction_of_budget": 0.015
+    },
+    {
+      "R": 2200,
+      "threshold_uV": 35.18282688379638,
+      "ideal_signal_uV": 33.166247903553995,
+      "single_50pA_shift_uV": 0.11,
+      "single_1V_aggressor_shift_uV": 2.1999951600106478,
+      "single_1V_aggressor_null_power_pW": 0.002199990320031944,
+      "aggressor_V_at_entire_2uV_budget": 0.909092909090909,
+      "total_injection_nA_at_entire_budget": 0.9090909090909091,
+      "illustrative_24ohm_series_fraction": 0.01090909090909091,
+      "ideal_fixed_source_current_ratio": 0.9892086330935251,
+      "contact_offset_fraction_of_budget": 0.015
+    }
+  ],
+  "checks": 12
+}

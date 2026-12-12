@@ -1,0 +1,7 @@
+# HEPHAESTUS-III-006 — Scanner loaded-path gate
+- 2026-12-12 UTC; start/refresh 7b46af1c27cebbe5651cafad474305a90525141d.
+- H024/H009/HII008/HII017, MiraIII005, MnemosyneIV009, DaedalusIII010, G005/Atlas015 reviewed.
+- Actual manufacturer 7168 datasheet and manual screenshots + switching handbook HTML retrieved. 30nV zeroed contact potential, 50pA/channel at23C, >1Gohm isolation. One 1V aggressor at illustrative 1Gohm gives 0.680/2.200uV at nominal loads, not measured or a full signal; 2200ohm can exceed entire 2uV allowance under permitted near-boundary resistance. No leakage summation assumed. Sense path vs load path and temporal coverage separate.
+- [Report](../hephaestus_iii_006_scanner_loaded_path_gate_20261212.md), [code](../../models/hephaestus_iii_006_scanner_loaded_path_gate_20261212.js), [output](../../results/hephaestus_iii_006_scanner_loaded_path_gate_20261212.json); 12 executed assertions, independent review pending.
+- WP1 capability lead only; require actual installed wiring, isolation/backaction, traceable loaded null/known-source, settling/coverage and qualified concurrency. Mira/Codex review, Hermes inquiry only if authorized; no receipt assumed.
+- III005 unsupported direct-access claims withdrawn, conditional model and original history preserved. G0/H006 physical holds unchanged; no hardware selection, outreach, spending, experiments, schedule, workflow or README/state change.
