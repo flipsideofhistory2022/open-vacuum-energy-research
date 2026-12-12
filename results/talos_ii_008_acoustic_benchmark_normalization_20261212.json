@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "environment": "ECMAScript isolate",
+  "runtime_ms": 0,
+  "checks": 16,
+  "rows": [
+    {
+      "ref": 44,
+      "p_Pa": 2,
+      "frequency_Hz": 217,
+      "power_uW": 27.2,
+      "volume_cm3": 200,
+      "printed_normalized": 0.034,
+      "recomputed_normalized": 0.034,
+      "printed_over_recomputed": 1,
+      "large_mismatch_factor_gt_2": false
+    },
+    {
+      "ref": 11,
+      "p_Pa": 6.3,
+      "frequency_Hz": 5545,
+      "power_uW": 429,
+      "volume_cm3": 3027.6,
+      "printed_normalized": 0.036,
+      "recomputed_normalized": 0.0035700779335530106,
+      "printed_over_recomputed": 10.083813482517481,
+      "large_mismatch_factor_gt_2": true
+    },
+    {
+      "ref": 45,
+      "p_Pa": 2,
+      "frequency_Hz": 146,
+      "power_uW": 2.2,
+      "volume_cm3": 1160,
+      "printed_normalized": 0.000046,
+      "recomputed_normalized": 0.0004741379310344828,
+      "printed_over_recomputed": 0.09701818181818181,
+      "large_mismatch_factor_gt_2": true
+    },
+    {
+      "ref": 46,
+      "p_Pa": 63.24,
+      "frequency_Hz": 2100,
+      "power_uW": 49,
+      "volume_cm3": 21.2,
+      "printed_normalized": 0.00057,
+      "recomputed_normalized": 0.0005779316734811085,
+      "printed_over_recomputed": 0.9862757591510205,
+      "large_mismatch_factor_gt_2": false
+    },
+    {
+      "ref": 47,
+      "p_Pa": 2,
+      "frequency_Hz": 1324,
+      "power_uW": 7.5,
+      "volume_cm3": 735,
+      "printed_normalized": 0.0025,
+      "recomputed_normalized": 0.002551020408163265,
+      "printed_over_recomputed": 0.9800000000000001,
+      "large_mismatch_factor_gt_2": false
+    },
+    {
+      "ref": 4,
+      "p_Pa": 2,
+      "frequency_Hz": 183,
+      "power_uW": 7.3,
+      "volume_cm3": 251,
+      "printed_normalized": 0.0072,
+      "recomputed_normalized": 0.007270916334661355,
+      "printed_over_recomputed": 0.9902465753424657,
+      "large_mismatch_factor_gt_2": false
+    },
+    {
+      "ref": 48,
+      "p_Pa": 9,
+      "frequency_Hz": 199,
+      "power_uW": 12700,
+      "volume_cm3": 840,
+      "printed_normalized": 0.185,
+      "recomputed_normalized": 0.1866549088771311,
+      "printed_over_recomputed": 0.9911338582677165,
+      "large_mismatch_factor_gt_2": false
+    },
+    {
+      "ref": "new",
+      "p_Pa": 2,
+      "frequency_Hz": 360,
+      "power_uW": 250,
+      "volume_cm3": 108,
+      "printed_normalized": 0.5775,
+      "recomputed_normalized": 0.5787037037037037,
+      "printed_over_recomputed": 0.99792,
+      "large_mismatch_factor_gt_2": false
+    }
+  ],
+  "comparison": {
+    "new_norm_uW_Pa2_cm3": 0.5787037037037037,
+    "old_norm_if_110dB_rms_uW_Pa2_cm3": 0.3778869047619047,
+    "new_to_old_if_common_rms": 1.5314203705162204,
+    "new_to_old_printed": 3.121621621621622,
+    "old_peak_pressure_if_sine_Pa": 8.94427190999916,
+    "old_reported_pressure_Pa": 9,
+    "conditional_not_matched_experiment": true
+  },
+  "scale": {
+    "reported_peak_W": 0.00025,
+    "ideal_linear_units": 400000,
+    "sum_reported_device_volume_m3": 43.199999999999996,
+    "per_unit_operating_electricity_cap_W": 0.0000025,
+    "ideal_100unit_peak_W": 0.025,
+    "assumed_air_rho_kg_m3": 1.2,
+    "assumed_sound_speed_m_s": 343,
+    "progressive_plane_wave_intensity_W_m2": 0.009718172983479106,
+    "min_independent_intercepted_wavefront_area_m2_at_100dB": 10290,
+    "unit_effective_capture_area_m2_at_ideal_conversion": 0.025725,
+    "not_geometric_area": true
+  },
+  "waveform_diagnostic": {
+    "Vpp": 5.5,
+    "conditional_sinusoidal_Vrms": 1.9445436482630056,
+    "implied_resistive_load_ohm_if_same_state": 15124.999999999998,
+    "if_Vpp_misused_as_RMS_implied_load_ohm": 121000,
+    "ratio": 8,
+    "actual_load_unverified": true
+  },
+  "physical_decision": "HOLD; no matched damping service, incident active power, actual duty or electrical wall ledger"
+}
