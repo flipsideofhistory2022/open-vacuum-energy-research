@@ -1,0 +1,61 @@
+{
+  "window_cm": [
+    769.2307692307693,
+    1408.4507042253522
+  ],
+  "rows": [
+    {
+      "band": 5,
+      "lo": 700,
+      "hi": 820,
+      "overlap_cm": 50.76923076923072,
+      "fraction": 0.42307692307692263
+    },
+    {
+      "band": 6,
+      "lo": 820,
+      "hi": 980,
+      "overlap_cm": 160,
+      "fraction": 1
+    },
+    {
+      "band": 7,
+      "lo": 980,
+      "hi": 1080,
+      "overlap_cm": 100,
+      "fraction": 1
+    },
+    {
+      "band": 8,
+      "lo": 1080,
+      "hi": 1180,
+      "overlap_cm": 100,
+      "fraction": 1
+    },
+    {
+      "band": 9,
+      "lo": 1180,
+      "hi": 1390,
+      "overlap_cm": 210,
+      "fraction": 1
+    },
+    {
+      "band": 10,
+      "lo": 1390,
+      "hi": 1480,
+      "overlap_cm": 18.450704225352183,
+      "fraction": 0.20500782472613538
+    }
+  ],
+  "fully_contained": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "partial": [
+    5,
+    10
+  ],
+  "checks": 1
+}
