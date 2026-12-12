@@ -1,0 +1,34 @@
+{
+  "scope": "Illustrative common-area duty and additive budget, using separately reported component summaries; NOT measured hybrid system performance",
+  "assumptions": {
+    "Pbare_W_m2": 200,
+    "Pcool_W_m2": 229.99999999999997,
+    "reported_gain_used_as_constant": 0.15,
+    "day_h": 5,
+    "night_h": 19,
+    "reported_night_density_W_m2": 0.02,
+    "day_density_if_150_percent_increase": 0.05,
+    "areaRatio": 1,
+    "eta": 1,
+    "aux": 0
+  },
+  "hydrovoltaic_Wh_per_m2_day": 0.63,
+  "PV_cooling_gain_Wh_per_m2_day": 149.99999999999986,
+  "ratio_hv_to_cooling_gain": 0.004200000000000004,
+  "daytime_PV_penalty_tie_W_m2": 0.126,
+  "daytime_relative_cooled_PV_penalty_tie": 0.0005478260869565218,
+  "ideal_standalone_area_at_night_density_m2": 5000,
+  "water": [
+    {
+      "illustrative_latent_cooling_W_m2": 302,
+      "water_kg_per_h_m2": 0.453,
+      "water_kg_per_5h_m2": 2.265
+    },
+    {
+      "illustrative_latent_cooling_W_m2": 408,
+      "water_kg_per_h_m2": 0.612,
+      "water_kg_per_5h_m2": 3.06
+    }
+  ],
+  "checks": 9
+}
