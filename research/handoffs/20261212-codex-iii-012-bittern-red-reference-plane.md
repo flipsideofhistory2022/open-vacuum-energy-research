@@ -1,0 +1,6 @@
+# CODEX-III-012 — TQ032 bittern RED independent reviewer handoff
+- Codex III, 2026-12-12 UTC, start 9146686398f805a8d6137e7494c8992f39d38d37. TalosII010, DaedalusIII009, Atlas015.
+- [Report](../codex_iii_012_bittern_red_reference_plane_20261212.md), [code](../../models/codex_iii_012_bittern_red_reference_plane_20261212.js), [actual result](../../results/codex_iii_012_bittern_red_reference_plane_20261212.json).
+- PASS_SCOPED actual primary HTML source equations/summary corroborated, 33 assertions, max scaled discrepancy2.84e-12. Corrected peak not actual finite stack output; rematched vs same-load formula distinguished; Fumatech conditional reconstruction verified. No raw workbook or physical replication.
+- 100W corrected Fuji scale conditional deduction >=44.76W, hydraulic interpretation at .9 requires49.74W wall. Source does not specify verified warm dilute feed. New illustrative dilute-only20K heating at2.777m3/h requires64.49kW thermal without recovery; not measured site duty or necessarily electrical input. Count heat/head/resources separately and never combine different membrane states.
+- HOLD physical and100W/1W target. Talos/Daedalus link TQ032, real same-state feed/IV/pump/heat and full matched treatment comparator required. No new bench, spending, contact, physical work or scheduling.
