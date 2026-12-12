@@ -1,0 +1,152 @@
+{
+  "control": {
+    "Voc": 0.644,
+    "Jsc": 22.3,
+    "FF": 0.7,
+    "PCE": 10,
+    "Si": 24.8,
+    "contact": 13.2,
+    "reflection": 8.4,
+    "Tc": 0
+  },
+  "film": {
+    "Voc": 0.641,
+    "Jsc": 22.1,
+    "FF": 0.7,
+    "PCE": 9.9,
+    "Si": 25.9,
+    "contact": 9.7,
+    "reflection": 6.8,
+    "Tc": 4
+  },
+  "sourceW": 1000,
+  "si": 0.99,
+  "grid": 0.88,
+  "total": 46.4,
+  "matchedSham_Jsc_mA_cm2": 29.601,
+  "matchedSham_W_m2_fixed_Voc_FF": 116.88132456,
+  "nominal_current_residuals_mA_cm2": {
+    "control": -0.6942400000000006,
+    "film": 0.7456799999999966
+  },
+  "cases": [
+    {
+      "yield": 0,
+      "model_Jsc_mA_cm2": 25.641,
+      "shading_proxy_Jsc_mA_cm2": 22.564079999999997,
+      "loss_recovery_fraction": 0.050925925925925826,
+      "increment_vs_sham_mA_cm2": -3.960000000000001,
+      "model_W_m2_fixed_Voc_FF": 101.24502695999999,
+      "increment_vs_sham_W_m2_fixed_Voc_FF": -15.636297600000004,
+      "min_relative_voltage_times_FF": 1.1544401544401546
+    },
+    {
+      "yield": 0.08,
+      "model_Jsc_mA_cm2": 25.961,
+      "shading_proxy_Jsc_mA_cm2": 22.845679999999998,
+      "loss_recovery_fraction": 0.0658903853348296,
+      "increment_vs_sham_mA_cm2": -3.6400000000000006,
+      "model_W_m2_fixed_Voc_FF": 102.50856616,
+      "increment_vs_sham_W_m2_fixed_Voc_FF": -14.372758400000002,
+      "min_relative_voltage_times_FF": 1.14021031547321
+    },
+    {
+      "yield": 0.16,
+      "model_Jsc_mA_cm2": 26.281,
+      "shading_proxy_Jsc_mA_cm2": 23.12728,
+      "loss_recovery_fraction": 0.08085484474373356,
+      "increment_vs_sham_mA_cm2": -3.3200000000000003,
+      "model_W_m2_fixed_Voc_FF": 103.77210536,
+      "increment_vs_sham_W_m2_fixed_Voc_FF": -13.109219200000002,
+      "min_relative_voltage_times_FF": 1.1263270042996842
+    },
+    {
+      "yield": 0.99,
+      "model_Jsc_mA_cm2": 29.601,
+      "shading_proxy_Jsc_mA_cm2": 26.04888,
+      "loss_recovery_fraction": 0.236111111111111,
+      "increment_vs_sham_mA_cm2": 0,
+      "model_W_m2_fixed_Voc_FF": 116.88132456,
+      "increment_vs_sham_W_m2_fixed_Voc_FF": 0,
+      "min_relative_voltage_times_FF": 1
+    },
+    {
+      "yield": 1,
+      "model_Jsc_mA_cm2": 29.641,
+      "shading_proxy_Jsc_mA_cm2": 26.08408,
+      "loss_recovery_fraction": 0.23798166853722402,
+      "increment_vs_sham_mA_cm2": 0.03999999999999915,
+      "model_W_m2_fixed_Voc_FF": 117.03926695999999,
+      "increment_vs_sham_W_m2_fixed_Voc_FF": 0.15794239999999662,
+      "min_relative_voltage_times_FF": 0.9986505178637698
+    },
+    {
+      "yield": 1.32,
+      "model_Jsc_mA_cm2": 30.921,
+      "shading_proxy_Jsc_mA_cm2": 27.21048,
+      "loss_recovery_fraction": 0.2978395061728395,
+      "increment_vs_sham_mA_cm2": 1.3200000000000003,
+      "model_W_m2_fixed_Voc_FF": 122.09342376,
+      "increment_vs_sham_W_m2_fixed_Voc_FF": 5.212099200000001,
+      "min_relative_voltage_times_FF": 0.9573105656350053
+    },
+    {
+      "yield": 1.38,
+      "model_Jsc_mA_cm2": 31.160999999999998,
+      "shading_proxy_Jsc_mA_cm2": 27.42168,
+      "loss_recovery_fraction": 0.3090628507295172,
+      "increment_vs_sham_mA_cm2": 1.5599999999999987,
+      "model_W_m2_fixed_Voc_FF": 123.04107816,
+      "increment_vs_sham_W_m2_fixed_Voc_FF": 6.159753599999995,
+      "min_relative_voltage_times_FF": 0.9499374217772215
+    },
+    {
+      "yield": 1.44,
+      "model_Jsc_mA_cm2": 31.400999999999996,
+      "shading_proxy_Jsc_mA_cm2": 27.632879999999997,
+      "loss_recovery_fraction": 0.3202861952861951,
+      "increment_vs_sham_mA_cm2": 1.7999999999999972,
+      "model_W_m2_fixed_Voc_FF": 123.98873255999999,
+      "increment_vs_sham_W_m2_fixed_Voc_FF": 7.107407999999989,
+      "min_relative_voltage_times_FF": 0.9426769848094011
+    },
+    {
+      "yield": 2,
+      "model_Jsc_mA_cm2": 33.641,
+      "shading_proxy_Jsc_mA_cm2": 29.60408,
+      "loss_recovery_fraction": 0.4250374111485222,
+      "increment_vs_sham_mA_cm2": 4.039999999999999,
+      "model_W_m2_fixed_Voc_FF": 132.83350696,
+      "increment_vs_sham_W_m2_fixed_Voc_FF": 15.952182399999996,
+      "min_relative_voltage_times_FF": 0.8799084450521685
+    }
+  ],
+  "actual_reported_delta_percentage_points": -0.09999999999999964,
+  "conditional_delta_W_m2": -0.9999999999999964,
+  "case_138": {
+    "yield": 1.38,
+    "model_Jsc_mA_cm2": 31.160999999999998,
+    "shading_proxy_Jsc_mA_cm2": 27.42168,
+    "loss_recovery_fraction": 0.3090628507295172,
+    "increment_vs_sham_mA_cm2": 1.5599999999999987,
+    "model_W_m2_fixed_Voc_FF": 123.04107816,
+    "increment_vs_sham_W_m2_fixed_Voc_FF": 6.159753599999995,
+    "min_relative_voltage_times_FF": 0.9499374217772215
+  },
+  "case_008": {
+    "yield": 0.08,
+    "model_Jsc_mA_cm2": 25.961,
+    "shading_proxy_Jsc_mA_cm2": 22.845679999999998,
+    "loss_recovery_fraction": 0.0658903853348296,
+    "increment_vs_sham_mA_cm2": -3.6400000000000006,
+    "model_W_m2_fixed_Voc_FF": 102.50856616,
+    "increment_vs_sham_W_m2_fixed_Voc_FF": -14.372758400000002,
+    "min_relative_voltage_times_FF": 1.14021031547321
+  },
+  "sham_threshold_yield": 0.99,
+  "additional_power_area_100W_m2": 16.234415610390663,
+  "checks": {
+    "identity_cases": 1005,
+    "maxResidual": 3.552713678800501e-15
+  }
+}
