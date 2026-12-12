@@ -1,0 +1,99 @@
+{
+  "start": "76c8df3530ccaf211d60c47969669c70655ddcd5",
+  "refresh": "76c8df3530ccaf211d60c47969669c70655ddcd5",
+  "input_blob": "c845238ce069a7f83c7d0fece0d2467114197d54",
+  "execution": "actual ECMAScript isolate; standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 26,
+  "max_relative_error": 1.5673837698865805e-14,
+  "prior_fixed_sink": {
+    "B_J_m3": 902.0983222353283,
+    "conditional_Whkg": 0.005579999999999999,
+    "conditional_water_kg_h": 17921.14695340502,
+    "conditional_high_airflow_m3_s": 432.3137403255303,
+    "conditional_head_Pa": 0.001387880939310887
+  },
+  "finite_pair": {
+    "T_K": 298.15,
+    "total_pressure_Pa": 101325,
+    "saturation_pressure_Pa": 3169,
+    "high_RH": 0.8,
+    "low_RH": 0.3,
+    "rows": [
+      {
+        "dry_molar_flow_ratio": 0.25,
+        "exit_RH": 0.7012668728150042,
+        "water_kg_per_high_inlet_m3": 0.0023248146824639904,
+        "reversible_J_per_high_inlet_m3": 137.81244633322808,
+        "reversible_J_per_combined_inlet_m3": 110.59913875024004,
+        "reversible_Wh_per_kg": 16.466359827007977,
+        "ideal_100W_combined_airflow_m3_s": 0.9041661728110244,
+        "ideal_common_added_head_Pa_at_1W_cap": 0.6635948325014401,
+        "conditional_combined_airflow_m3_s": 2668.158699805556,
+        "conditional_common_added_head_Pa_at_1W_cap": 0.00022487418010170288
+      },
+      {
+        "dry_molar_flow_ratio": 0.5,
+        "exit_RH": 0.6350966019715671,
+        "water_kg_per_high_inlet_m3": 0.003874691137439981,
+        "reversible_J_per_high_inlet_m3": 238.49109800752592,
+        "reversible_J_per_combined_inlet_m3": 159.83511308557974,
+        "reversible_Wh_per_kg": 17.097498839115904,
+        "ideal_100W_combined_airflow_m3_s": 0.6256447539562693,
+        "ideal_common_added_head_Pa_at_1W_cap": 0.9590106785134783,
+        "conditional_combined_airflow_m3_s": 1917.0180025925215,
+        "conditional_common_added_head_Pa_at_1W_cap": 0.0003129861061234567
+      },
+      {
+        "dry_molar_flow_ratio": 1,
+        "exit_RH": 0.5519889377653905,
+        "water_kg_per_high_inlet_m3": 0.005812036706159974,
+        "reversible_J_per_high_inlet_m3": 376.49023062542517,
+        "reversible_J_per_combined_inlet_m3": 189.7427465886955,
+        "reversible_Wh_per_kg": 17.993798887631307,
+        "ideal_100W_combined_airflow_m3_s": 0.5270293689632813,
+        "ideal_common_added_head_Pa_at_1W_cap": 1.138456479532173,
+        "conditional_combined_airflow_m3_s": 1699.5090453405953,
+        "conditional_common_added_head_Pa_at_1W_cap": 0.00035304313421865614
+      },
+      {
+        "dry_molar_flow_ratio": 2,
+        "exit_RH": 0.4684393122560235,
+        "water_kg_per_high_inlet_m3": 0.007749382274879965,
+        "reversible_J_per_high_inlet_m3": 531.2701735927121,
+        "reversible_J_per_combined_inlet_m3": 178.97356532418928,
+        "reversible_Wh_per_kg": 19.043459592717497,
+        "ideal_100W_combined_airflow_m3_s": 0.5587417327182477,
+        "ideal_common_added_head_Pa_at_1W_cap": 1.0738413919451355,
+        "conditional_combined_airflow_m3_s": 1906.8773494238187,
+        "conditional_common_added_head_Pa_at_1W_cap": 0.00031465054644510605
+      },
+      {
+        "dry_molar_flow_ratio": 4,
+        "exit_RH": 0.401279025535105,
+        "water_kg_per_high_inlet_m3": 0.009299258729855956,
+        "reversible_J_per_high_inlet_m3": 670.533661380286,
+        "reversible_J_per_combined_inlet_m3": 135.821991626163,
+        "reversible_Wh_per_kg": 20.029483617378382,
+        "ideal_100W_combined_airflow_m3_s": 0.7362577945053288,
+        "ideal_common_added_head_Pa_at_1W_cap": 0.8149319497569779,
+        "conditional_combined_airflow_m3_s": 2642.8070668838036,
+        "conditional_common_added_head_Pa_at_1W_cap": 0.00022703132874072197
+      },
+      {
+        "dry_molar_flow_ratio": 10,
+        "exit_RH": 0.3461163534163278,
+        "water_kg_per_high_inlet_m3": 0.010567339465745406,
+        "reversible_J_per_high_inlet_m3": 797.5322398675107,
+        "reversible_J_per_combined_inlet_m3": 73.5585572692914,
+        "reversible_Wh_per_kg": 20.964286612978967,
+        "ideal_100W_combined_airflow_m3_s": 1.3594611383405577,
+        "ideal_common_added_head_Pa_at_1W_cap": 0.4413513436157484,
+        "conditional_combined_airflow_m3_s": 5107.550706698586,
+        "conditional_common_added_head_Pa_at_1W_cap": 0.00011747313623594497
+      }
+    ]
+  },
+  "source_correction": "Li abstract/figure captions identify 57-day short-circuit current record, not sustained peak loaded power; Yan primary direct access failed; charge yield inherited conditional",
+  "physical_status": "HOLD"
+}
