@@ -1,0 +1,92 @@
+{
+  "start": "839d7ed214c52114acfffa8aaa434330c8dcf424",
+  "refresh": "839d7ed214c52114acfffa8aaa434330c8dcf424",
+  "input_blobs": [
+    "4f057bb953dd36c5db8942ff098311b0a0446ead",
+    "967fa36eb578c44a8aa75f4ff1f5545f7190428c"
+  ],
+  "execution": "actual ECMAScript isolate; standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 2730,
+  "max_scaled_error": 2.673417043297377e-13,
+  "relaxed": [
+    {
+      "M": 0,
+      "p": 0
+    },
+    {
+      "M": 0.1,
+      "p": 0.05
+    },
+    {
+      "M": 0.5,
+      "p": 0.25
+    },
+    {
+      "M": 0.745,
+      "p": 0.3725
+    },
+    {
+      "M": 1,
+      "p": 0.5
+    },
+    {
+      "M": 1.5,
+      "p": 0.5833333333333334
+    },
+    {
+      "M": 2,
+      "p": 0.6666666666666666
+    },
+    {
+      "M": 3,
+      "p": 0.75
+    },
+    {
+      "M": 4.5,
+      "p": 0.8166666666666667
+    },
+    {
+      "M": 10,
+      "p": 0.9090909090909091
+    },
+    {
+      "M": 100,
+      "p": 0.9900990099009901
+    }
+  ],
+  "sinusoid": {
+    "norm": 1.0000000000000016,
+    "mean": 6.136254202656147e-16,
+    "M": 0.4999999999999993,
+    "pminus": 0.1936445180144586,
+    "pplus": 0.19364451801445906,
+    "tail": 0.02718346445741777,
+    "lag2": 4.3420860797295343e-16
+  },
+  "winding_excluded": {
+    "norm": 1,
+    "mean": -1,
+    "M": 1,
+    "pminus": 1,
+    "pplus": 5.889863208187968e-33,
+    "tail": 3.3130224220970743e-31,
+    "lag2": 1.130488144734882e-16
+  },
+  "physical_phase_bound": {
+    "M": 0.5,
+    "relaxed_upper": 0.25,
+    "certified_simple_strict_upper": 0.24,
+    "numerical_root_bracket": [
+      0.23833837779090078,
+      0.23833837779090553
+    ],
+    "rounded_up_numerical_upper": 0.238339,
+    "actual_sine_probability": 0.1936445180144586,
+    "net_upper_normalized": 0.238339,
+    "dc_upper_normalized": 0.4290102,
+    "ac_input_upper_normalized": 0.1906712,
+    "scope": "necessary bound from unit-modulus autocorrelation, not exact supremum or achievable waveform; simple 0.24 certificate analytic, tighter root numerical"
+  },
+  "physical_status": "HOLD"
+}
