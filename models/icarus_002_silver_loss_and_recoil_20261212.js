@@ -1,0 +1,15 @@
+// ICARUS-002. Embedded 49 CC0 tabulated Ag optical constants, Johnson & Christy (1972), via refractiveindex.info.
+// https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/Ag/nk/Johnson.yml
+const rows=[[0.1879,1.07,1.212],[0.1916,1.1,1.232],[0.1953,1.12,1.255],[0.1993,1.14,1.277],[0.2033,1.15,1.296],[0.2073,1.18,1.312],[0.2119,1.2,1.325],[0.2164,1.22,1.336],[0.2214,1.25,1.342],[0.2262,1.26,1.344],[0.2313,1.28,1.357],[0.2371,1.28,1.367],[0.2426,1.3,1.378],[0.249,1.31,1.389],[0.2551,1.33,1.393],[0.2616,1.35,1.387],[0.2689,1.38,1.372],[0.2761,1.41,1.331],[0.2844,1.41,1.264],[0.2924,1.39,1.161],[0.3009,1.34,0.964],[0.3107,1.13,0.616],[0.3204,0.81,0.392],[0.3315,0.17,0.829],[0.3425,0.14,1.142],[0.3542,0.1,1.419],[0.3679,0.07,1.657],[0.3815,0.05,1.864],[0.3974,0.05,2.07],[0.4133,0.05,2.275],[0.4305,0.04,2.462],[0.4509,0.04,2.657],[0.4714,0.05,2.869],[0.4959,0.05,3.093],[0.5209,0.05,3.324],[0.5486,0.06,3.586],[0.5821,0.05,3.858],[0.6168,0.06,4.152],[0.6595,0.05,4.483],[0.7045,0.04,4.838],[0.756,0.03,5.242],[0.8211,0.04,5.727],[0.892,0.04,6.312],[0.984,0.04,6.992],[1.088,0.04,7.795],[1.216,0.09,8.828],[1.393,0.13,10.1],[1.61,0.15,11.85],[1.937,0.24,14.08]];
+function calculate(rows){
+ let checks=0;function chk(x){if(!x)throw Error("check "+checks);checks++}
+ const add=(a,b)=>[a[0]+b[0],a[1]+b[1]],sub=(a,b)=>[a[0]-b[0],a[1]-b[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],div=(a,b)=>{const z=b[0]*b[0]+b[1]*b[1];return [(a[0]*b[0]+a[1]*b[1])/z,(a[1]*b[0]-a[0]*b[1])/z]},sqrt=a=>{const r=Math.hypot(...a);const re=Math.sqrt(Math.max(0,(r+a[0])/2));return [re,re===0?Math.sqrt(Math.max(0,(r-a[0])/2)):a[1]/(2*re)]};
+ const eps=(n,k)=>[n*n-k*k,2*n*k];
+ const poles=rows.map(([lambda_um,n,k])=>{const e=eps(n,k),N=sqrt(div(e,add(e,[1,0])));chk(e[1]>0&&N[1]>0);return {lambda_um,n,k,eps:e,N,power_decay_length_over_lambda:1/(4*Math.PI*N[1]),cycles_before_e_fold:N[0]/(4*Math.PI*N[1]),eligible:e[0]<-1}});
+ const eligible=poles.filter(p=>p.eligible),best=eligible.reduce((a,b)=>b.N[0]>a.N[0]?b:a);
+ function evan(e,d,steps){const a=4*Math.PI*d;let power=0,force=0,highPower=0,highForce=0;for(const [lo,hi] of [[0,2],[2,40/a]]){const dq=(hi-lo)/steps;for(let i=0;i<steps;i++){const q=lo+(i+.5)*dq,u=Math.hypot(1,q),kv=[0,q],km=sqrt(sub(e,[u*u,0])),rp=div(sub(mul(e,kv),km),add(mul(e,kv),km));const w=Math.exp(-a*q)*rp[1]*dq;chk(w>=-1e-14);const p=(u*u+q*q/2)*w,f=u*u*q*w;power+=p;force+=f;if(u>5){highPower+=p;highForce+=f}}}
+ return {Ptm_over_Pfree:.75*power,Ftm_c_over_Pfree:.75*force,gain_tm:force/power,high_k_power_fraction:highPower/power,high_k_force_fraction:highForce/force};}
+ const examples=[.3425,.3542,.6168].flatMap(l=>[.001,.01,.05].map(d=>{const p=poles.find(x=>x.lambda_um===l),a=evan(p.eps,d,30000),b=evan(p.eps,d,60000);const err=Math.abs(a.gain_tm-b.gain_tm)/b.gain_tm;chk(err<.001);return {lambda_um:l,d_over_lambda:d,...b,relative_gain_resolution_error:err,qs_gain:1/(2*Math.PI*d)}}));
+ return {source_rows:rows.length,eligible_count:eligible.length,best,poles,examples,checks};
+}
+console.log(JSON.stringify(calculate(rows),null,2));
