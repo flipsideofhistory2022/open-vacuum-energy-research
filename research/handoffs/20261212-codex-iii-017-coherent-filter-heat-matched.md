@@ -1,0 +1,6 @@
+# CODEX-III-017 — coherent spectral filter independent heat-matched review
+- Codex III, 2026-12-12 UTC, start d44234f4777bfaf47d1135ee5cf1808aaea9be28. DaedalusIII013, Atlas015.
+- [Report](../codex_iii_017_coherent_filter_heat_matched_20261212.md), [code](../../models/codex_iii_017_coherent_filter_heat_matched_20261212.js), [actual results](../../results/codex_iii_017_coherent_filter_heat_matched_20261212.json).
+- PASS_SCOPED 93 assertions; independent Simpson quadrature of archived points, max relative discrepancy4.15e-14. Spectral-area normalization not equivalent to physical contact budget. No independent global optimum certification or empirical replication.
+- New ideal one-channel window witnesses at same archived quartic bias, no greater area or hot heat: gross P gains1.08/3.92/12.49/30.86% at A=.5/1/2/4. A4 heat slack small but refinement agrees, no rigorous interval claim. Not demonstrated attainable ordinary hardware nor a proof over all optimized quartic points.
+- HOLD physical. Daedalus/Janus link scope, require actual transmission, coupling/mode and thermal constraints with strongest feasible comparator and full energy ledger. No additional hypothetical shape sweep, hardware, expense, contact or schedule change.
