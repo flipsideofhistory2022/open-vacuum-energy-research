@@ -1,0 +1,58 @@
+{
+  "scope": "Conditional fixed upstream 100 W, 99 W net floor diagnostic; not delivery-target compliance or hardware sizing",
+  "rows": [
+    {
+      "case": "a",
+      "N": 1,
+      "ideal_terminal_voltage_V": 0.4686039966541323,
+      "ideal_terminal_current_A": 213.39980178147752,
+      "headroom_to_99W_net_W": 0.21757695287923862,
+      "bus_loop_max_ohm_if_only_added_loss": 0.000004777765904555242,
+      "one_floating_header_sum_squared_tap_volts": 0,
+      "one_header_min_branch_ohm_if_only_added_loss": 0,
+      "two_identical_header_min_branch_ohm_if_only_added_loss": 0,
+      "bus_loop_max_ohm_half_budget": 0.000002388882952277621,
+      "one_header_min_branch_ohm_half_budget": 0
+    },
+    {
+      "case": "a",
+      "N": 10,
+      "ideal_terminal_voltage_V": 4.6860399665413235,
+      "ideal_terminal_current_A": 21.33998017814775,
+      "headroom_to_99W_net_W": 0.21757695287923862,
+      "bus_loop_max_ohm_if_only_added_loss": 0.00047777659045552433,
+      "one_floating_header_sum_squared_tap_volts": 18.11615071861865,
+      "one_header_min_branch_ohm_if_only_added_loss": 83.26318793826304,
+      "two_identical_header_min_branch_ohm_if_only_added_loss": 166.5263758765261,
+      "bus_loop_max_ohm_half_budget": 0.00023888829522776217,
+      "one_header_min_branch_ohm_half_budget": 166.5263758765261
+    },
+    {
+      "case": "b",
+      "N": 1,
+      "ideal_terminal_voltage_V": 0.5493732274233631,
+      "ideal_terminal_current_A": 182.02561575308997,
+      "headroom_to_99W_net_W": 0.312453046649144,
+      "bus_loop_max_ohm_if_only_added_loss": 0.000009430174865538888,
+      "one_floating_header_sum_squared_tap_volts": 0,
+      "one_header_min_branch_ohm_if_only_added_loss": 0,
+      "two_identical_header_min_branch_ohm_if_only_added_loss": 0,
+      "bus_loop_max_ohm_half_budget": 0.000004715087432769444,
+      "one_header_min_branch_ohm_half_budget": 0
+    },
+    {
+      "case": "b",
+      "N": 10,
+      "ideal_terminal_voltage_V": 5.493732274233631,
+      "ideal_terminal_current_A": 18.202561575308998,
+      "headroom_to_99W_net_W": 0.312453046649144,
+      "bus_loop_max_ohm_if_only_added_loss": 0.0009430174865538886,
+      "one_floating_header_sum_squared_tap_volts": 24.89940279828889,
+      "one_header_min_branch_ohm_if_only_added_loss": 79.6900624440018,
+      "two_identical_header_min_branch_ohm_if_only_added_loss": 159.3801248880036,
+      "bus_loop_max_ohm_half_budget": 0.0004715087432769443,
+      "one_header_min_branch_ohm_half_budget": 159.3801248880036
+    }
+  ],
+  "checks": 26
+}
