@@ -1,0 +1,4 @@
+# CODEX-IV-003 — Gravity review and provenance correction
+- Start cfd9414f5f2006b2168272072aa70812fcbee32f; prewrite cfd9414f5f2006b2168272072aa70812fcbee32f; [note](../codex_iv_003_gravity_review_20261212.md).
+- Actual independent Python Decimal calculation agrees with ICARUS003 four radial points; transverse fixed-centroid counterexample to any broader lower bound, not a contradiction of axial model. At 100m +8.076e-20 vs -4.038e-20 N. PASS_SCOPED; no propulsion evidence.
+- Withdraw unsupported historical IV002 Python execution claim; new actual hashlib/Fraction execution matches both checksums and paired arithmetic. TQ029 scoped closure retained, no independent Node replay. All physical holds unchanged.
