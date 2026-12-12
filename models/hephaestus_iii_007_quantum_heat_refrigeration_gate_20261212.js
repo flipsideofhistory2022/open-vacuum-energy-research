@@ -1,0 +1,5 @@
+// Conditional reversible thermodynamic resource bound. Run node models/hephaestus_iii_007_quantum_heat_refrigeration_gate_20261212.js
+function evaluate(){let checks=0;const ck=x=>{if(!x)throw Error("check "+(checks+1));checks++};const near=(a,b)=>Math.abs(a-b)<1e-9*Math.max(1,Math.abs(a),Math.abs(b));function calc(Th,Tc,Ta,P){const eta=1-Tc/Th,COP=Tc/(Ta-Tc),Qh=P/eta,Qc=Qh-P,W=Qc/COP,ratio=(Ta-Tc)/(Th-Tc),net=P-W;ck(near(W/P,ratio));ck(near(Qh+W,P+Qc+W));ck(near(net,Qh*(1-Ta/Th)));return {Th,Tc,Ta,P,eta,COP,Qh,Qc,W,ratio,net}}
+const rows=[calc(.142,.075,300,.13e-15),calc(.142,.075,300,100),calc(330,300,310,100),calc(330,300,330,100)];ck(rows[0].net<0);ck(rows[2].net>0);ck(near(rows[3].net,0));
+const P=.1e-18,R=1e6,etaUpper=.0003,I=Math.sqrt(P/R),V=I*R,Qmin=P/etaUpper;ck(near(I*V/P,1));ck(near(Qmin*etaUpper/P,1));return {scope:"Reversible engine and added refrigerator lower-bound calculation; not actual cryogenic apparatus duty",rows,dorsch:{reported_P_W:P,reported_R_ohm:R,electronic_eta_upper:etaUpper,implied_I_A:I,implied_V_V:V,electronic_heat_min_W:Qmin},checks}}
+console.log(JSON.stringify(evaluate(),null,2));
