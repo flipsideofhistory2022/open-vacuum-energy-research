@@ -1,0 +1,93 @@
+{
+  "start": "d44234f4777bfaf47d1135ee5cf1808aaea9be28",
+  "refresh": "24b96f99dc6a0b3ec8e748b0617da32c4e359668",
+  "input_blob": "ca9795967981b37d6e40f23a1d0e6fe620176a6f",
+  "execution": "actual ECMAScript isolate; standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 93,
+  "max_relative_error": 4.153836447759313e-14,
+  "rows": [
+    {
+      "A": 0.5,
+      "archived_quartic_pW": 13.290724378188088,
+      "archived_single_equal_area_pW": 11.252706966616541,
+      "archived_single_equal_coupling_pW": 18.87141670109962,
+      "archived_two_channel_pW": 22.505413933233083,
+      "quartic_heat_pW": 290.5905225785085,
+      "quartic_efficiency": 0.045736950607524876,
+      "witness": {
+        "v": 0.12,
+        "lo": 2.34,
+        "hi": 2.84,
+        "width": 0.5,
+        "pW": 13.43448860399039,
+        "heat_pW": 289.9550556690874,
+        "efficiency": 0.046333003482176095,
+        "gain_fraction": 0.010816884145023797,
+        "heat_fraction": 0.9978131877675074
+      }
+    },
+    {
+      "A": 1,
+      "archived_quartic_pW": 25.246059472276848,
+      "archived_single_equal_area_pW": 18.87028085689124,
+      "archived_single_equal_coupling_pW": 27.157232246380886,
+      "archived_two_channel_pW": 37.74056171378248,
+      "quartic_heat_pW": 578.2826345760208,
+      "quartic_efficiency": 0.04365695589456268,
+      "witness": {
+        "v": 0.118,
+        "lo": 2.098,
+        "hi": 3.098,
+        "width": 1,
+        "pW": 26.236078984064008,
+        "heat_pW": 577.6005788442064,
+        "efficiency": 0.04542252889801993,
+        "gain_fraction": 0.03921481341966726,
+        "heat_fraction": 0.9988205495184643
+      }
+    },
+    {
+      "A": 2,
+      "archived_quartic_pW": 42.50669265060621,
+      "archived_single_equal_area_pW": 27.15704916004842,
+      "archived_single_equal_coupling_pW": 30.42356513731892,
+      "archived_two_channel_pW": 54.31409832009684,
+      "quartic_heat_pW": 1133.164303739512,
+      "quartic_efficiency": 0.03751149988605493,
+      "witness": {
+        "v": 0.112,
+        "lo": 1.6519999999999995,
+        "hi": 3.6519999999999992,
+        "width": 2,
+        "pW": 47.81730762973519,
+        "heat_pW": 1131.5269983314226,
+        "efficiency": 0.0422590956293997,
+        "gain_fraction": 0.12493597238394494,
+        "heat_fraction": 0.9985551032602369
+      }
+    },
+    {
+      "A": 4,
+      "archived_quartic_pW": 53.01304659213949,
+      "archived_single_equal_area_pW": 30.275542911943848,
+      "archived_single_equal_coupling_pW": 30.42356513731892,
+      "archived_two_channel_pW": 60.551085823887696,
+      "quartic_heat_pW": 2073.826292980303,
+      "quartic_efficiency": 0.025562915646109522,
+      "witness": {
+        "v": 0.096,
+        "lo": 1.0559999999999996,
+        "hi": 4.91321116773584,
+        "width": 3.8572111677358407,
+        "pW": 69.37461330124461,
+        "heat_pW": 2073.82608515724,
+        "efficiency": 0.03345247405159558,
+        "gain_fraction": 0.3086328321211995,
+        "heat_fraction": 0.9999998997876226
+      }
+    }
+  ],
+  "physical_status": "HOLD",
+  "scope": "independent quadrature of reported operating points; constructive ideal single-channel window witness at same bias and no greater heat or spectral area, not equal physical contact broadening or realized material"
+}
