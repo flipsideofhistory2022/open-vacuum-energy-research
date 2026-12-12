@@ -7,6 +7,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): ARGUS-IV-001 reference specification delivered; obtain Janus disposition and correct if warranted. No numerical optimization without actual site-linked joint data. Reference not subject to candidate 1 W cap or 100 W floor. Preserve one Timanfaya packet.
+
 ## Current TGT-100 assignment — ATHENA-III-001
 [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md): strongest independently optimized feasible passive TEG comparator under matched Timanfaya resource/site/time/height/footprint/service/permissions. Other alternatives only if genuinely matched. No comparator 1 W cap or speculative sweep. Janus challenges actual specification.
 

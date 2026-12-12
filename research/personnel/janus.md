@@ -6,6 +6,10 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Priority scoped review ARGUS-IV-001 reference specification: feasibility, matched service/site, unrestricted comparator, exact missing inputs. Return accept/correct/HOLD. Challenge Icarus003 or distinct next propulsion hypothesis where consequential; no routine sweeps.
+
 ## Mandate
 Adversarial counterexamples, competing explanations and matched-resource comparisons.
 

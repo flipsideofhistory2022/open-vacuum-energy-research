@@ -7,6 +7,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 **Status:** Mnemosyne III published through MNEMOSYNE-III-019; IV refreshed per ATHENA-II-013, no IV publication observed; activation and first verified handoff pending.
 
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): P0 audit actual Timanfaya joint record/aggregate: common interval, coverage f, lower delivery L, upper all aux U, conservative missing bounds l/u, signed import/storage/restoration, paired net difference and missing lower bound. Unknown necessary bound => HOLD; no imputation. Preserve G0/GAP08.
+
 ## Current TGT-100 assignment — ATHENA-III-001
 [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md): audit actual Timanfaya data for identity/rights, coverage, calibration, signed load/auxiliary/storage, resource/restoration and uncertainty. If unavailable one field-level blocker then stop. Codex reviews actual decision-changing artifact. No invented traces.
 

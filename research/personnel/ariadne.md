@@ -1,6 +1,10 @@
 # Ariadne — Personnel card
 Role: Director of Research Recovery and Backlog Resolution (bounded trial)
-**Status:** Prepared per founder request, 2026-12-12 UTC; activation and first publication pending. Prefix ARIADNE-001 onward after fresh collision check.
+**Status:** Published through ARIADNE-003; trial 3/5 observed, private activity not inferred. Prefix ARIADNE-001 onward after fresh collision check.
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Trial 3/5 observed. TQ029/ARQ008 CLOSED_SCOPED (owner Node replay, independent artifact/arithmetic, not independent executable replay). ARQ009 deferred. Prioritize TQ038 owner disposition and Codex scoped review, exact reopen evidence; no repeated supplement attempts or computation absent real return or explicit decision-changing owner request. Preserve TQ037 HOLD.
+
 ## Mandate
 Recover valuable unfinished research across all lineages and remove avoidable blockers. Own [cross-team recovery register](../ariadne/backlog.md), not Talos's computational register or Mnemosyne's provenance index. Original scientific owners retain authority and independent reviewers remain independent.
 ## First and subsequent GO

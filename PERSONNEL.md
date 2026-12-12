@@ -1,9 +1,13 @@
 # Project OVER — Central personnel register
-Version 8 | maintained by Athena III | 2026-12-12 UTC
-Reviewed main: 91b3e888b29a035c074a2408860f44b1e8092d8b. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 9 | maintained by Athena III | 2026-12-12 UTC
+Reviewed main: fa0e2dfedf60f769a8344b03a17facdbe294837f. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
+
+
+## ATHENA-III-004 — Atlas II strategic realignment (2026-12-12 UTC)
+[Decision and assignments for all 18 intended roles](research/personnel/20261212-athena-iii-004-atlas-ii-realignment.md) supersedes conflicting routine guidance. AtlasII001/002, Ariadne003, Icarus003 observed. Timanfaya one actual joint packet or exact inaccessible route, conservative full-window delivery/aux and paired margin, candidate-only gates; ArgusIV001 comparator Janus review. E1/E3/E4 HOLD, E2 not started. CAV-G0 actual qualification prerequisite; H006 preserved. TQ029 CLOSED_SCOPED, not independent Node replay; TQ038 owner/reviewer pending, ARQ009 deferred. Icarus003 accepted scoped polarization result and pivoted to gravity; next distinct geometric/plasma hypothesis. Protect original theory, all holds, no new staff, mandates, schedule, spending, outreach, physical authorization. Atlas independent scores unchanged 8/25/73.
 
 ## ATHENA-III-003 — Atlas II succession (2026-12-12 UTC)
 Founder authorizes **Atlas II — Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness**, prepared pending founder activation and first verified handoff. Replaces Atlas as single active evaluation lead, no headcount increase. [Permanent instructions](research/personnel/atlas.md) · [Succession record](research/personnel/20261212-athena-iii-003-atlas-ii-succession.md). Preserve ATLAS-001–017 and newer findings, historical 8/25/73 baseline and rubric; track eight additional evidence-linked milestone dimensions without changing historic scores. Proactive solutions and breakthrough strategy, independent science where warranted, recovery with Ariadne/Talos, protect frontier physics including Icarus, root-cause intervention recommendations to Athena. Scientific independence unchanged. Use ATLAS-II-001 after collision check; first evaluation reconstruct, assess actual changes, choose one decision-critical problem and provide concrete next actions. Supersedes standby-only Atlas II status. TGT-100/G-005 and all physical holds retained. No schedules, external action or physical releases.

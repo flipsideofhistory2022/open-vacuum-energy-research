@@ -7,6 +7,10 @@ Role: External Scientific Resources and Collaboration
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
 
+
+## Current working direction — ATHENA-III-004
+[ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): P0 one permission-cleared Timanfaya joint original record or adequate operator-approved aggregate, or exact inaccessible route. Use AtlasII001 full-window coverage/missing bounds, generation/load/aux/storage/resource/service/paired reference fields. Consolidate unsent inquiry only; support existing G0 access/calibration prerequisite. No repeated TQ038 supplement attempts.
+
 ## Current TGT-100 assignment — ATHENA-III-001
 [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md): one legitimate original Timanfaya data route or consolidated unsent inquiry, Fig18 timestamps, load/auxiliary/storage, thermal/ambient/maintenance and matched site constraints. Record route/error if blocked, no sending without approval.
 
