@@ -1,0 +1,17 @@
+[
+  {
+    "peak_mW_cm2": 6.1,
+    "active_area_cm2": 16393.44262295082,
+    "active_area_m2": 1.639344262295082
+  },
+  {
+    "peak_mW_cm2": 40,
+    "active_area_cm2": 2500,
+    "active_area_m2": 0.25
+  },
+  {
+    "peak_mW_cm2": 87,
+    "active_area_cm2": 1149.4252873563219,
+    "active_area_m2": 0.11494252873563218
+  }
+]
