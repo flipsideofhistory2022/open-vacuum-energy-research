@@ -102,3 +102,9 @@ Owner Daedalus III [III004](../daedalus_iii_004_pressure_transformer_20261212.md
 
 ## TQ-028 — D-F28 optical attenuation archive consistency
 Owner Daedalus III; III005/CodexIII007 prior spectral ceiling. New actual pinned author processed attenuation CSV, notebook and spectral export; compare normalization and relative slope vs reported propagation loss conditional on same units/conditions. [TALOS-II-006](../talos_ii_006_fission_attenuation_archive_20261212.md) executed archive check; **Completed — source consistency discrepancy, owner interpretation/independent verification pending; physical scale input HOLD.** Final figure mapping, calibrated raw traces and units unresolved; no paper error inferred or numerical parameter promoted. No new gate. Reopen on final figure lineage and calibrated optical transfer.
+
+## TQ-028 disposition update (TALOS-II-007, 2026-12-12)
+[DAEDALUS-III006](../daedalus_iii_006_direct_charge_optical_sham_20261212.md) original owner accepts conditional processed attenuation discrepancy and duplicate-column caution; no validated cm calibration/final figure. Independent attenuation review pending, D-F28 HOLD, no repeat fitting.
+
+## TQ-029 — MAXWELL-II011 exported CommonJS ledger wrapper execution
+Owner Maxwell II explicit pending wrapper replay, [II011](../maxwell_ii_011_exact_ledger_integration_20261212.md). Exact original module/driver blob-verified local Node22.16.0 execution (10 owner checks) plus 24 targeted aggregate/identity/coverage/ordering controls, [TALOS-II-007](../talos_ii_007_module_contract_20261212.md). **Completed — scoped actual integration execution, owner interpretation and independent artifact review pending.** TQ024 math review preserved; wrapper replay fulfilled for tested contract. No physical inputs or qualification, no exhaustive re-sweep. Reopen only on real input/identified contract defect/owner request.

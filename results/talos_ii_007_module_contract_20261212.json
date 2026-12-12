@@ -1,0 +1,70 @@
+{
+  "status": "PASS_SCOPED",
+  "environment": "actual local Node.js v22.16.0",
+  "pinned_commit": "77ea6bb97c78ffe14ec1f96ffb66b8ef5c496196",
+  "source_blob": "98a755d6770d7ebe8dc0e0e3d1a25639d445a32f",
+  "owner_test_blob": "b45c02e68df2d2c85ece19c0044369c5a4f57eb7",
+  "executed_contract_blob": "35e49343eb200e81a69b8464ff0270a64ab1753a",
+  "owner_stdout_sha256": "1100627637fc3e5da2800501aff9ec4abc5e9e7ef86f721903359be84e0fdf4b",
+  "contract_stdout_sha256": "cd9f005379661fcbc8fabde67f8bf1ca1ba4a333465ea85684d958cb82dc54ad",
+  "owner_stdout_parsed": {
+    "status": "PASS",
+    "results": [
+      {
+        "id": "exact",
+        "actual": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      {
+        "id": "partial excluded",
+        "actual": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      {
+        "id": "partial compatible",
+        "actual": "HOLD",
+        "expected": "HOLD"
+      },
+      {
+        "id": "external excluded",
+        "actual": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      {
+        "id": "unknown storage",
+        "actual": "HOLD",
+        "expected": "HOLD"
+      },
+      {
+        "id": "tiny shortfall",
+        "actual": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      {
+        "id": "tiny storage",
+        "actual": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      }
+    ],
+    "invalid_rejected": 3
+  },
+  "contract_stdout_parsed": {
+    "status": "PASS",
+    "checks": 24,
+    "scope": "exported CommonJS gate contract, no physical input or independent verification",
+    "paired": "-1/100",
+    "difference_of_minima": [
+      "1/20",
+      "1/20"
+    ],
+    "hold": "HOLD",
+    "infeasible": "INFEASIBLE",
+    "baseline_hold_comparison": null
+  },
+  "checks_total": 34,
+  "failed_first_attempts": [
+    "raw.githubusercontent.com DNS unavailable; reconstructed files from connector text and verified exact Git blob hashes before execution",
+    "initial new contract script had extraneous ] syntax error, corrected; then 24 checks passed"
+  ],
+  "note": "stdout parsed/transcribed, not raw byte artifact; no Actions, physical validation, or independent verification"
+}
