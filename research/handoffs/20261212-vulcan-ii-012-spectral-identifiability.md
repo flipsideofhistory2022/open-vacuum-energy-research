@@ -1,0 +1,2 @@
+# VULCAN-II-012 handoff
+IV016/MiraIII020/CodexIII020 reviewed. Two-band Planck allocation shows same broadband mean-state observation allows opposite selective-emitter net flux signs under restricted band caps. Actual arithmetic, not actual sky spectra. [Report](../vulcan_ii_012_spectral_identifiability_20261212.md). H006 HOLD; need joint spectral/angular data.
