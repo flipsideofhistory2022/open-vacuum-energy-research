@@ -1,0 +1,278 @@
+{
+  "status": "PASS",
+  "environment": "ECMAScript isolate",
+  "runtime_ms": 99,
+  "checks": 815,
+  "max_scaled_identity_residual": 2.673417043297377e-13,
+  "named": [
+    {
+      "M": 0,
+      "k": 0,
+      "p": 0,
+      "symmetric_bound": 0,
+      "relaxed_weights": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 0.1,
+      "k": 0,
+      "p": 0.05,
+      "symmetric_bound": 0.05,
+      "relaxed_weights": [
+        [
+          -1,
+          0.05
+        ],
+        [
+          0,
+          0.9
+        ],
+        [
+          1,
+          0.05
+        ]
+      ]
+    },
+    {
+      "M": 0.5,
+      "k": 0,
+      "p": 0.25,
+      "symmetric_bound": 0.25,
+      "relaxed_weights": [
+        [
+          -1,
+          0.25
+        ],
+        [
+          0,
+          0.5
+        ],
+        [
+          1,
+          0.25
+        ]
+      ]
+    },
+    {
+      "M": 0.745,
+      "k": 0,
+      "p": 0.3725,
+      "symmetric_bound": 0.3725,
+      "relaxed_weights": [
+        [
+          -1,
+          0.3725
+        ],
+        [
+          0,
+          0.255
+        ],
+        [
+          1,
+          0.3725
+        ]
+      ]
+    },
+    {
+      "M": 1,
+      "k": 1,
+      "p": 0.5,
+      "symmetric_bound": 0.5,
+      "relaxed_weights": [
+        [
+          -1,
+          0.5
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 1.5,
+      "k": 1,
+      "p": 0.5833333333333334,
+      "symmetric_bound": 0.5,
+      "relaxed_weights": [
+        [
+          -1,
+          0.5833333333333334
+        ],
+        [
+          1,
+          0.25
+        ],
+        [
+          2,
+          0.16666666666666674
+        ]
+      ]
+    },
+    {
+      "M": 2,
+      "k": 2,
+      "p": 0.6666666666666666,
+      "symmetric_bound": 0.5,
+      "relaxed_weights": [
+        [
+          -1,
+          0.6666666666666666
+        ],
+        [
+          2,
+          0.3333333333333335
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 3,
+      "k": 3,
+      "p": 0.75,
+      "symmetric_bound": 0.5,
+      "relaxed_weights": [
+        [
+          -1,
+          0.75
+        ],
+        [
+          3,
+          0.25
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 4.5,
+      "k": 4,
+      "p": 0.8166666666666667,
+      "symmetric_bound": 0.5,
+      "relaxed_weights": [
+        [
+          -1,
+          0.8166666666666667
+        ],
+        [
+          4,
+          0.09999999999999964
+        ],
+        [
+          5,
+          0.08333333333333304
+        ]
+      ]
+    },
+    {
+      "M": 10,
+      "k": 10,
+      "p": 0.9090909090909091,
+      "symmetric_bound": 0.5,
+      "relaxed_weights": [
+        [
+          -1,
+          0.9090909090909091
+        ],
+        [
+          10,
+          0.09090909090909172
+        ],
+        [
+          11,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 100,
+      "k": 100,
+      "p": 0.9900990099009901,
+      "symmetric_bound": 0.5,
+      "relaxed_weights": [
+        [
+          -1,
+          0.9900990099009901
+        ],
+        [
+          100,
+          0.009900990099012574
+        ],
+        [
+          101,
+          0
+        ]
+      ]
+    }
+  ],
+  "quadrature": [
+    {
+      "id": "sinusoid_x1",
+      "N": 2048,
+      "L": 40,
+      "norm": 0.9999999999999964,
+      "mean": -8.585855903273813e-16,
+      "second_moment": 0.49999999999999833,
+      "p_minus1": 0.19364451801445873,
+      "p_plus1": 0.193644518014458,
+      "relaxed_bound": 0.25
+    },
+    {
+      "id": "two_harmonic_zero_mean",
+      "N": 2048,
+      "L": 40,
+      "norm": 0.9999999999999989,
+      "mean": 5.514530895815014e-16,
+      "second_moment": 0.7449999999999982,
+      "p_minus1": 0.24365942639965055,
+      "p_plus1": 0.13216144366056307,
+      "relaxed_bound": 0.3725
+    },
+    {
+      "id": "nonzero_winding_excluded",
+      "N": 2048,
+      "L": 40,
+      "norm": 1,
+      "mean": -1,
+      "second_moment": 1,
+      "p_minus1": 1,
+      "p_plus1": 1.78283766708476e-32,
+      "relaxed_bound": null
+    }
+  ],
+  "toy": {
+    "V": 1.8,
+    "delta": 0.8,
+    "productive_index": -1,
+    "static_maximum": 1,
+    "owner_sinusoidal_net": 0.1936445180144591,
+    "zero_mean_rms_relaxed_net_upper": 0.25,
+    "upper_DC_output": 0.45,
+    "AC_input_at_relaxed_upper": 0.2,
+    "ordinary_converter_efficiency_strict_win_threshold": 0.25,
+    "normalized_rms_voltage": 0.5656854249492381,
+    "not_physical_attainability": true
+  },
+  "physical_status": "HOLD; no calibrated drive waveform, loaded IV, actual AC work or matched comparator"
+}

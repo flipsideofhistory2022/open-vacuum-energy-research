@@ -135,3 +135,12 @@ Owner Daedalus III III010. Actual Arnold2026 preprint Table S1 nominal external 
 
 ## TQ-034 — Cold-gate fixed-energy constrained direct comparator
 Owner Daedalus III III011. Pinned owner synthetic named case; exact optimal three-edge allocation from Cauchy-Schwarz and inverse ordinary cold-contact rate-cap threshold. [TALOS-II-012](../talos_ii_012_cold_gate_constrained_kinetics_20261212.md). **Completed — restricted analytical implementation; owner interpretation and independent review pending.** No actual cap, shared physical rate budget, joint spectra/loaded power, or feasible real comparator. Physical HOLD; no new promotion. Reopen only on actual physical constraint or distinct specified mechanism.
+
+## TQ-033 disposition update (TALOS-II-013, 2026-12-12)
+[CODEX-III014](../codex_iii_014_quantum_transduction_retry_bound_20261212.md) independent scoped verification of nominal source/port ceiling, separate refund and ideal reflected-signal retry extension; no measured pump return. III011 owner acceptance retained. Conditional scope resolved; physical HOLD.
+
+## TQ-034 disposition update (TALOS-II-013, 2026-12-12)
+[DAEDALUS-III012](../daedalus_iii_012_pat_sideband_work_bound_20261212.md) accepts exact optimum and conditional cap .0862820 of abstract budget. Independent review pending; no actual physical cap or same-state material data. No further rate sweeps.
+
+## TQ-035 — Zero-mean PAT drive integer-moment ceiling
+Owner Daedalus III III012. Pinned synthetic toy and exact Fourier/dual proof, relaxed integer distribution sharpness but not attainable physical waveform; [TALOS-II-013](../talos_ii_013_pat_zero_mean_moment_bound_20261212.md). **Completed — restricted mathematical implementation; owner interpretation and independent review pending.** No actual same-state IV/drive/thermal and electrical ledger or physical comparator. HOLD; no new gate or repeat tuning.

@@ -1,0 +1,13 @@
+function experiment(data){
+ const t=Date.now();let checks=0,maxres=0;const ck=(b,m)=>{checks++;if(!b)throw Error(m)},eq=(a,b)=>{const d=Math.abs(a-b)/Math.max(1,Math.abs(a),Math.abs(b));maxres=Math.max(maxres,d);ck(d<1e-10,"identity")};
+ function bound(M){if(!Number.isFinite(M)||M<0)throw Error("invalid second moment");const k=Math.floor(M),p=(M+k*(k+1))/((k+1)*(k+2));return {M,k,p,symmetric_bound:Math.min(M/2,.5),relaxed_weights:[[-1,p],[k,k+1-(k+2)*p],[k+1,(k+1)*p-k]]}}
+ const named=[0,.1,.5,.745,1,1.5,2,3,4.5,10,100].map(M=>{let z=bound(M),w=z.relaxed_weights;ck(w.every(([n,p])=>p>=-1e-12),"nonnegative");eq(w.reduce((s,[n,p])=>s+p,0),1);eq(w.reduce((s,[n,p])=>s+n*p,0),0);eq(w.reduce((s,[n,p])=>s+n*n*p,0),M);eq(w[0][1],z.p);for(let n=-30;n<=Math.max(30,z.k+2);n++)ck((n-z.k)*(n-z.k-1)>=((n===-1)?(z.k+1)*(z.k+2):0),"integer dual");return z});
+ // Independent numerical Fourier quadrature of unit-modulus waveform.
+ function fourier(id,phi,M,meanExpected){let N=2048,L=40,arr=[];for(let n=-L;n<=L;n++){let re=0,im=0;for(let j=0;j<N;j++){let th=2*Math.PI*j/N,a=n*th-phi(th);re+=Math.cos(a);im+=Math.sin(a)}arr.push({n,p:(re/N)**2+(im/N)**2})}let s=arr.reduce((a,b)=>a+b.p,0),mu=arr.reduce((a,b)=>a+b.n*b.p,0),m=arr.reduce((a,b)=>a+b.n*b.n*b.p,0),pm=arr.find(a=>a.n===-1).p,pp=arr.find(a=>a.n===1).p;eq(s,1);eq(mu,meanExpected);eq(m,M);if(meanExpected===0)ck(pm<=bound(M).p+1e-10,"bound");return {id,N,L,norm:s,mean:mu,second_moment:m,p_minus1:pm,p_plus1:pp,relaxed_bound:meanExpected===0?bound(M).p:null}}
+ const sinus=fourier("sinusoid_x1",th=>Math.sin(th),.5,0),asym=fourier("two_harmonic_zero_mean",th=>Math.sin(th)+.35*Math.sin(2*th+.6),.745,0),winding=fourier("nonzero_winding_excluded",th=>-th,1,-1);
+ eq(sinus.p_minus1,data.examples[1].P_net);eq(sinus.p_minus1,sinus.p_plus1);ck(Math.abs(asym.p_minus1-asym.p_plus1)>.001,"asymmetry");eq(winding.p_minus1,1);
+ const own=data.examples[1],voltage=own.v,delta=own.d;eq(voltage-delta,1);const z=bound(.5);
+ const toy={V:voltage,delta,productive_index:-1,static_maximum:1,owner_sinusoidal_net:own.P_net,zero_mean_rms_relaxed_net_upper:z.p,upper_DC_output:voltage*z.p,AC_input_at_relaxed_upper:delta*z.p,ordinary_converter_efficiency_strict_win_threshold:z.p,normalized_rms_voltage:delta*Math.sqrt(.5),not_physical_attainability:true};eq(toy.upper_DC_output-toy.AC_input_at_relaxed_upper,z.p);
+ return {status:"PASS",environment:"ECMAScript isolate",runtime_ms:Date.now()-t,checks,max_scaled_identity_residual:maxres,named,quadrature:[sinus,asym,winding],toy,physical_status:"HOLD; no calibrated drive waveform, loaded IV, actual AC work or matched comparator"};
+}
+const fs=require('fs');console.log(JSON.stringify(experiment(JSON.parse(fs.readFileSync(process.argv[2],'utf8'))),null,2));
