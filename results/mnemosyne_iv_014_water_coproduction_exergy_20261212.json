@@ -1,0 +1,50 @@
+{
+  "scope": "Published aggregate water and electric results from distinct assemblies; ideal isothermal separation and conditional scaling, not observed joint system",
+  "T_K": 293.15,
+  "reported_water_kg": 0.0086,
+  "reported_test_hours": 7,
+  "hydrogel_kg": 0.0025,
+  "normalized_24h_equivalent_kg_per_kg": 11.794285714285715,
+  "water_collection_mean_kg_h": 0.0012285714285714285,
+  "constant_RH_water_minimum_work_Wh": 0.11527937659162413,
+  "constant_RH_minimum_work_rate_W": 0.016468482370232018,
+  "humidity_cases": [
+    {
+      "relative_humidity": 0.3,
+      "reversible_min_Wh_kg": 45.247776583507466
+    },
+    {
+      "relative_humidity": 0.4,
+      "reversible_min_Wh_kg": 34.436092054913516
+    },
+    {
+      "relative_humidity": 0.7,
+      "reversible_min_Wh_kg": 13.404578673444666
+    },
+    {
+      "relative_humidity": 0.9,
+      "reversible_min_Wh_kg": 3.9596650822005355
+    },
+    {
+      "relative_humidity": 1,
+      "reversible_min_Wh_kg": 0
+    }
+  ],
+  "finite_air_cases": [
+    {
+      "illustrative_outlet_RH": 0.6,
+      "reversible_min_Wh_kg": 16.226837984602792
+    },
+    {
+      "illustrative_outlet_RH": 0.4,
+      "reversible_min_Wh_kg": 22.94461951331845
+    },
+    {
+      "illustrative_outlet_RH": 0.1,
+      "reversible_min_Wh_kg": 38.79808578671528
+    }
+  ],
+  "reported_peak_density_W_m2": 0.682,
+  "conditional_peak_equivalent_area_m2_for_100W": 146.6275659824047,
+  "checks": 10
+}
