@@ -1,0 +1,1 @@
+console.log(JSON.stringify((()=>[6.1,40,87].map(p=>({peak_mW_cm2:p,active_area_cm2:100000/p,active_area_m2:10/p})))(),null,2));
