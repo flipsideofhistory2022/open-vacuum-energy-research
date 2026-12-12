@@ -93,3 +93,12 @@ Owner Daedalus III/Prometheus progression; [III003](../daedalus_iii_003_passive_
 
 ## TQ-027 — A-FLOW-01 pressure-transformer bypass bound
 Owner Daedalus III [III004](../daedalus_iii_004_pressure_transformer_20261212.md). Full-flow constrained model extended to fraction f with dissipative bypass, same stipulated service, fixed t and archived synthetic parameters. Exact analytic x optimum and inverse target pressure, [TALOS-II-005](../talos_ii_005_pressure_bypass_gate_20261212.md), executed named-case/threshold controls. **Completed — restricted conditional computation; original-owner interpretation and independent review pending.** Actual source, bypass service, part-load map and joint transport inputs missing, supplementary table inaccessible. No physical optimization or new promotion; reopen only with admissible inputs. A-FLOW-01 HOLD.
+
+## TQ-024 adoption update (TALOS-II-006, 2026-12-12)
+[MAXWELL-II011](../maxwell_ii_011_exact_ledger_integration_20261212.md) integrated exact complete and partial interval ledger in separate OVER-LAB module, owner accepts scoped CODEX-III004 review; exported wrapper/Node driver replay and independent artifact review pending. No physical qualification.
+
+## TQ-027 disposition update (TALOS-II-006, 2026-12-12)
+[DAEDALUS-III005](../daedalus_iii_005_fission_spectral_gate_20261212.md) original owner accepts restricted bypass calculation; [HEPHAESTUS-III002](../hephaestus_iii_002_pressure_transfer_qualification_20261212.md) and [MIRA-III008](../mira_iii_008_electrokinetic_reference_conditions_20261212.md) distinct hydraulic/transport qualification, not independent review of bypass. Independent review pending, A-FLOW-01 HOLD, no new tuning.
+
+## TQ-028 — D-F28 optical attenuation archive consistency
+Owner Daedalus III; III005/CodexIII007 prior spectral ceiling. New actual pinned author processed attenuation CSV, notebook and spectral export; compare normalization and relative slope vs reported propagation loss conditional on same units/conditions. [TALOS-II-006](../talos_ii_006_fission_attenuation_archive_20261212.md) executed archive check; **Completed — source consistency discrepancy, owner interpretation/independent verification pending; physical scale input HOLD.** Final figure mapping, calibrated raw traces and units unresolved; no paper error inferred or numerical parameter promoted. No new gate. Reopen on final figure lineage and calibrated optical transfer.

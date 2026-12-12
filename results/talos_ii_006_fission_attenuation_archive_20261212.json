@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "runtime_ms": 2,
+  "checks": 409,
+  "source_points": 6,
+  "notebook_integral_normalization_max_error": 0,
+  "linear_fit": {
+    "slope": -0.017041186849583674,
+    "intercept": 1.0108234623282126,
+    "rmse": 0.011282586349243059,
+    "relative_loss_per_unit": 0.017041186849583674
+  },
+  "log_fit": {
+    "slope": -0.017636375976810885,
+    "intercept": 0.011431059158311368,
+    "rmse": 0.011705805817289505,
+    "relative_loss_per_unit": 0.017481765355963352
+  },
+  "leave_one_out_loss_per_unit_range": [
+    0.015497384109577128,
+    0.02210692110220902
+  ],
+  "endpoint": {
+    "distance_difference": 4.028005745771648,
+    "normalized_ratio": 0.93650382456282,
+    "relative_decline": 0.06349617543718,
+    "relative_loss_per_unit": 0.016154483988601087,
+    "stated_point_one_percent_per_cm_retention_if_same_units": 0.9959780885450206,
+    "conditional_loss_factor": 16.154483988601086
+  },
+  "spectral_export": {
+    "rows": 396,
+    "grid_start": 1102.0330103337076,
+    "grid_end": 1497.0330103337076,
+    "columns": 8,
+    "identical_signal_columns_one_based_excluding_wavelength": [
+      [
+        5,
+        6
+      ]
+    ],
+    "integral_diagnostic": [
+      2213678.2968849796,
+      2222146.640399047,
+      2160387.977706499,
+      2188221.908212837,
+      2093008.9258439273,
+      2093008.9258439273,
+      2073330.6282042586
+    ],
+    "warning": "not established mapping to six attenuation integrals; duplicate columns are not independent traces"
+  },
+  "physical_status": "HOLD: processed archive and published rate not reconciled; no raw calibrated attenuation estimate"
+}
