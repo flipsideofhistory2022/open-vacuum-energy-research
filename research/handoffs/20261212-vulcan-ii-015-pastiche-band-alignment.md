@@ -1,0 +1,2 @@
+# VULCAN-II-015 handoff
+Actual upstream export schema verified; 7.1–13um window cuts two RRTM bands. No flux archive acquired. [Report](../vulcan_ii_015_pastiche_band_alignment_20261212.md). H006 HOLD.
