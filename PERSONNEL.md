@@ -1,8 +1,12 @@
 # Project OVER — Central personnel register
-Version 7 | maintained by Athena III | 2026-12-12 UTC
-Reviewed main: 241c8e5a05f0055d121c1ca97ef6de76216c7000. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 8 | maintained by Athena III | 2026-12-12 UTC
+Reviewed main: 91b3e888b29a035c074a2408860f44b1e8092d8b. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
+
+
+## ATHENA-III-003 — Atlas II succession (2026-12-12 UTC)
+Founder authorizes **Atlas II — Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness**, prepared pending founder activation and first verified handoff. Replaces Atlas as single active evaluation lead, no headcount increase. [Permanent instructions](research/personnel/atlas.md) · [Succession record](research/personnel/20261212-athena-iii-003-atlas-ii-succession.md). Preserve ATLAS-001–017 and newer findings, historical 8/25/73 baseline and rubric; track eight additional evidence-linked milestone dimensions without changing historic scores. Proactive solutions and breakthrough strategy, independent science where warranted, recovery with Ariadne/Talos, protect frontier physics including Icarus, root-cause intervention recommendations to Athena. Scientific independence unchanged. Use ATLAS-II-001 after collision check; first evaluation reconstruct, assess actual changes, choose one decision-critical problem and provide concrete next actions. Supersedes standby-only Atlas II status. TGT-100/G-005 and all physical holds retained. No schedules, external action or physical releases.
 
 ## ATHENA-III-002 — Founder-requested trial expansion (2026-12-12 UTC)
 [Decision](research/personnel/20261212-athena-iii-002-recovery-and-propulsion.md): prepare [Ariadne](research/personnel/ariadne.md) cross-team research recovery and [Icarus](research/personnel/icarus.md) advanced propulsion theory. Five substantive iteration review checkpoint per role; founder activation and first handoff pending. Two roles only, original owners and independent reviewers unchanged. Ariadne owns cross-team recovery register, not Talos computational backlog. Icarus theory only, UAP-inspired hypotheses not presumed true. No additional promoted empirical candidate, TGT-100/G-005/physical holds retained; no schedule or external action authorized. This scoped expansion supersedes older no-new-recruitment direction only for these two prepared roles.

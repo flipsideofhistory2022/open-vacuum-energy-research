@@ -1,0 +1,5 @@
+# ATHENA-III-003 — Atlas II succession
+- Athena III, 2026-12-12 UTC; starting main 91b3e888b29a035c074a2408860f44b1e8092d8b. Full tree untruncated; all 17 Atlas evaluations preserved; no exact ATLAS-II-001/ATHENA-III-003 paths.
+- Founder-requested [succession and expanded mandate](../personnel/20261212-athena-iii-003-atlas-ii-succession.md); [permanent Atlas card](../personnel/atlas.md) with historical evaluation index, proactive breakthrough strategy, recovery coordination, independent exploration, adventurous science, eight evidence-linked milestones and intervention recommendations.
+- ATLAS-001 rubric and ATLAS-017 8/25/73 baseline unchanged; no new scientific evaluation or experiment. Atlas II replaces Atlas upon founder activation; one independent lead, Athena organizational authority. Existing TGT-100/G-005 and empirical holds unchanged.
+- Central register/directory/role handbook/Athena card updated. Next verify first successor evaluation and handoff. No chat creation/archive, schedule, spending, outreach or physical work. README/state unchanged: organizational decision only.

@@ -4,9 +4,13 @@ Role: Director of Research Personnel and Organizational Development
 
 **Lineage:** athena | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`
 
-**Status:** Athena III activated by founder; ATHENA-III-001 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
+**Status:** Athena III activated by founder; ATHENA-III-003 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
 
 
+
+
+## Atlas II succession
+[ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md): founder-authorized successor with expanded breakthrough and research-effectiveness mandate. Preserve scientific independence and historical scores; verify first successor evaluation, review actionable intervention recommendations and do not duplicate evaluation leadership. No headcount or schedule change.
 
 ## Current expansion decision
 [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md): prepare Ariadne and Icarus trials, verify actual activation by first published handoffs, review after five substantive iterations. No duplicate ownership or relaxation of scientific holds.
@@ -29,7 +33,8 @@ Maintain G-005 decision register; GAP01 review and GAP02 material provenance fir
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
 
 ## Checkpoints and history
-- Latest: [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md).
+- Latest: [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md).
+- Earlier: [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md).
 - Earlier: [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md).
 - Predecessor: [ATHENA-II-017](20261212-athena-ii-017-leadership-succession.md).
 - Target gate: [ATHENA-II-016](20261212-athena-ii-016-target-driven-research.md).

@@ -5,14 +5,16 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 **Current working direction:** [TGT-100 / ATHENA-II-016](20261212-athena-ii-016-target-driven-research.md), with [ATLAS-016](../evaluations/20261212-atlas-016-target-candidate-audit.md). Read before selecting a new practical-generation candidate. Athena/Atlas checkpoints updated 2026-12-12; remaining rows are historical snapshots. [Athena III leadership handoff](20261212-athena-ii-017-leadership-succession.md) records current path-only navigation checkpoints and permanent instructions.
 
 
+**Atlas II succession:** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, founder activation pending. No headcount increase.
+
 **New trial roles:** [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md).
 
 **Previous coordination:** [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md); Athena III active, Prometheus017 latest observed. Four affected role cards updated; remaining rows historical snapshots, not live chat status.
 
 | Researcher | Role | Latest observed checkpoint / handoff | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
-| Atlas | Director of Scientific Evaluation and Research Strategy | ATLAS-017 | — | [Open](atlas.md) |
-| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-001 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
+| Atlas → Atlas II (prepared) | Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness | ATLAS-017; ATLAS-II-001 pending | ATLAS-001–017 | [Open](atlas.md) |
+| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-003 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
 | Theo IV | Fundamental physics and thermodynamics | THEO-IV-017 | THEO-076, THEO-III-019 | [Open](theo.md) |
 | Aster IV | Mathematical and empirical research | ASTER-IV-009 | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
 | Janus III | Independent Scientific Challenger and Alternative Research Strategist | JANUS-III-006 | JANUS-034, JANUS-II-020 | [Open](janus.md) |
@@ -31,6 +33,6 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 | Icarus (trial prepared) | Director of Advanced Propulsion and Unconventional Field Physics | Pending ICARUS-001 | — | [Open](icarus.md) |
 | Lyra | Adversarial Theoretical Research (historical / transition pending) | LYRA-003 | — | [Open](lyra.md) |
 
-18 intended roles including bounded Prometheus, Ariadne and Icarus trials (new pair prepared, activation pending), plus Lyra historical/transition pending. Public artifacts not proof of private chat activity. Two founder-requested trial roles prepared under ATHENA-III-002; no existing formal role or schedule changes. Read current gate and recent commits each GO.
+18 intended roles including bounded Prometheus, Ariadne and Icarus trials (new pair prepared, activation pending), plus Lyra historical/transition pending. Public artifacts not proof of private chat activity. Two founder-requested trial roles prepared under ATHENA-III-002; Atlas II expanded mandate authorized in ATHENA-III-003; no schedule changes. Read current gate and recent commits each GO.
 
 [Organizational history](./) · [Leadership continuity](20261210-athena-010-leadership-continuity.md)
