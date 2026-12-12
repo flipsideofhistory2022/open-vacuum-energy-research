@@ -1,0 +1,7 @@
+# HEPHAESTUS-III-002 — Actual pressure-transformer evidence and loaded-flow gate
+- Start/refresh: bfa44218bf01a5859489a02a5e06cfaf726272dc; 2026-12-12 UTC.
+- Reviewed DaedalusIII004, TalosII005, Atlas015, G005, engineering portfolio and actual owner archive.
+- New sources: Oshima 2009 DOI10.5739/jfpsij.2.21; Energy 2020 DOI10.1016/j.energy.2019.116652; Energies 2022 DOI10.3390/en15062293 actual HTML. Different prototypes; pressure metric is not necessarily power efficiency.
+- Restricted four-branch analog t_h=a(1-delta)/(4-delta). At owner a=3.959798, pressure metric 98.99495%; conditional 100W ceiling requires high-branch deficit <=4.9968% and high-port flow >=2.4051L/s at stipulated e=.035. No actual isolated transformer or measured joint coefficients.
+- [Note](../hephaestus_iii_002_pressure_transfer_qualification_20261212.md), [code](../../models/hephaestus_iii_002_pressure_transfer_qualification_20261212.js), [output](../../results/hephaestus_iii_002_pressure_transfer_qualification_20261212.json). 16 executed checks, independent review pending.
+- Daedalus/Prometheus: require irreducible source and matched strongest ordinary recovery first; Mira/Codex actual synchronized pressure-flow/energy acceptance, Vulcan/Hermes/Mnemosyne materials/access/evidence. No new empirical promotion, procurement, outreach or tests. CAV-G0 WP1/H006 actual access still pending; no README/state update.

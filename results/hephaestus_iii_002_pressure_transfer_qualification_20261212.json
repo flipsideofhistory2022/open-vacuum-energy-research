@@ -1,0 +1,43 @@
+{
+  "scope": "Conditional necessary power-transfer bound, same-fluid flow divider analog only, not actual isolated transformer",
+  "source_W": 3000,
+  "pressure_ratio": 3.9597979746446663,
+  "pressure_metric": 0.9899494936611666,
+  "ideal_membrane_efficiency_assumption": 0.035,
+  "required_transfer_efficiency": 0.9523809523809522,
+  "minimum_high_flow_L_s": 2.405125106076692,
+  "owner_hydraulic_margin_W": 82.85714285714312,
+  "rows": [
+    {
+      "name": "equal branch flows",
+      "delta": 0,
+      "high_flow_L_s": 2.5,
+      "pressure_metric": 0.9899494936611666,
+      "actual_power_efficiency": 0.9899494936611667,
+      "membrane_input_W": 2969.8484809835,
+      "ideal_gross_ceiling_W": 103.9446968344225,
+      "loss_W": 30.15151901650006
+    },
+    {
+      "name": "owner nominal hydraulic efficiency",
+      "delta": 0.013355930497070763,
+      "high_flow_L_s": 2.4748737341529163,
+      "pressure_metric": 0.9899494936611666,
+      "actual_power_efficiency": 0.98,
+      "membrane_input_W": 2940,
+      "ideal_gross_ceiling_W": 102.9,
+      "loss_W": 60
+    },
+    {
+      "name": "100W ideal gross threshold",
+      "delta": 0.049967850819619464,
+      "high_flow_L_s": 2.4051251060766914,
+      "pressure_metric": 0.9899494936611666,
+      "actual_power_efficiency": 0.9523809523809521,
+      "membrane_input_W": 2857.1428571428564,
+      "ideal_gross_ceiling_W": 99.99999999999999,
+      "loss_W": 142.85714285714357
+    }
+  ],
+  "checks": 16
+}
