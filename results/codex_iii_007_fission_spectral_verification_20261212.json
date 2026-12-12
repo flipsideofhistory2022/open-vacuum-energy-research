@@ -1,0 +1,76 @@
+{
+  "start": "470965d4357ccdb33e0775b43af8485269a95e41",
+  "refresh": "470965d4357ccdb33e0775b43af8485269a95e41",
+  "original_result_blob": "a674f092def4975a1d8ec2499278f6b12a841f42",
+  "author_repo": "Tb8854/SF-LSC-Paper",
+  "author_pin": "1099f1d7cae242f0b8922e3f967e565e3f22d98a",
+  "input_paths": [
+    "Data/EQE_modelling/dot_pl.csv",
+    "Data/EQE_modelling/Record_Si_cell/13_EQE.csv",
+    "Data/EQE_modelling/Record_Si_cell/13_IV.csv",
+    "Data/PLQE/sf_processed.csv"
+  ],
+  "execution": "actual ECMAScript isolate, initial hash attempt rejected UTF-8 BOM; corrected byte encoding; standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "hashes": [
+    "951a91ab0e7c8bc18e1607084f2b5b095a77e53b",
+    "2a603b81cb96902c05e976dcb76ed332749bea9f",
+    "262bf7bddb2c1aba9201985e87bfe38e532377ab",
+    "f892a54e8760b137b169e5f071d345557487a612"
+  ],
+  "counts": [
+    601,
+    79,
+    46,
+    13
+  ],
+  "archive_numeric_checks": 21,
+  "max_absolute_difference": 1.0658141036401503e-14,
+  "mpp": {
+    "v": 0.6600745341614906,
+    "j": 40.23904454510112
+  },
+  "direct_proxy_eV": 0.6409486318940103,
+  "fluence_endpoint_ratio": 0.6384964094766997,
+  "support_upper_at_19pct_eV": 0.23556997695999998,
+  "cases": [
+    {
+      "interpretation": "photon density",
+      "mean_eV": 0.9520890021731324,
+      "si_EQE_wavelength_linear": 0.01833961611435077,
+      "si_EQE_energy_linear": 0.018332256950960156,
+      "si_EQE_energy_left_step": 0.01592137386732474,
+      "ideal_work_at_17pct_eV": 0.16185513036943253,
+      "ideal_work_at_19pct_eV": 0.18089691041289516,
+      "break_even_yield_ideal": 0.673202432158183,
+      "break_even_yield_half_receiver": 1.346404864316366,
+      "max_fraction_of_direct_proxy_that_can_be_displaced_at_17pct": 0.2525243401973553,
+      "max_fraction_at_19pct": 0.2822330861029265,
+      "required_direct_proxy_reduction_at_17pct": 0.7474756598026446,
+      "ideal_branch_W_m2": 12.948410429554603,
+      "direct_proxy_W_m2": 51.275890551520824,
+      "area_100W_branch_m2": 7.72295568973865,
+      "area_100W_direct_proxy_m2": 1.9502342899246639
+    },
+    {
+      "interpretation": "energy density",
+      "mean_eV": 0.9479993138346602,
+      "si_EQE_wavelength_linear": 0.015768600152132314,
+      "si_EQE_energy_linear": 0.01576211225159934,
+      "si_EQE_energy_left_step": 0.013638108037919764,
+      "ideal_work_at_17pct_eV": 0.16115988335189224,
+      "ideal_work_at_19pct_eV": 0.18011986962858545,
+      "break_even_yield_ideal": 0.6761066411550142,
+      "break_even_yield_half_receiver": 1.3522132823100284,
+      "max_fraction_of_direct_proxy_that_can_be_displaced_at_17pct": 0.2514396245384954,
+      "max_fraction_at_19pct": 0.2810207568371419,
+      "required_direct_proxy_reduction_at_17pct": 0.7485603754615047,
+      "ideal_branch_W_m2": 12.89279066815138,
+      "direct_proxy_W_m2": 51.275890551520824,
+      "area_100W_branch_m2": 7.756272677801757,
+      "area_100W_direct_proxy_m2": 1.9502342899246639
+    }
+  ],
+  "physical_status": "HOLD",
+  "scope": "author modelling CSVs, independently hashed; interpolations and conditional photon energy ceiling, not measured system"
+}
