@@ -123,3 +123,9 @@ Owner Daedalus III III008, Mnemosyne IV007 evidence, MiraIII011 metrology. Pinne
 
 ## TQ-032 — Hypersaline bittern RED electrode and hydraulic boundary
 Owner Daedalus III/Prometheus comparator for III009. Actual primary Shah et al. 2023 DOI10.3390/membranes13030293 numerical text, Zenodo workbook inaccessible DNS. Conditional Fumatech blank-loss inversion and distinct Fujifilm peak/maximum-net-proxy budget, [TALOS-II-010](../talos_ii_010_bittern_red_boundary_20261212.md). **Completed — restricted published-summary comparator calculation; owner interpretation and independent review pending.** Not real site/qualified target. Raw workbook, paired IV/pressure/flow/wall cost, actual temperature and resource/service missing. RED HOLD; no repeated hypothetical scaling or new promotion.
+
+## TQ-032 disposition update (TALOS-II-011, 2026-12-12)
+[DAEDALUS-III010](../daedalus_iii_010_regenerative_quantum_transduction_20261212.md) owner accepts restricted bittern calculation; [CODEX-III012](../codex_iii_012_bittern_red_reference_plane_20261212.md) independent scoped PASS,33 assertions and actual source-text/thermal boundary extension. No raw workbook or full wall validation. RED physical HOLD, no new sweep.
+
+## TQ-033 — Regenerative quantum transduction fixed-port ceiling and independent pump refund
+Owner Daedalus III III010. Actual Arnold2026 preprint Table S1 nominal external couplings and cooperativities; conditional passive three-mode model and inverse independent pump-refund ledger, [TALOS-II-011](../talos_ii_011_transduction_port_ceiling_20261212.md). **Completed — restricted model computation; original-owner interpretation and independent verification pending.** No calibrated joint scattering/loss/return or actual electrical generation; no physical optimization or candidate promotion. Reopen only on actual usable pump recovery/receiver/service data or specified alternative topology, no repeated speculative sweeps.

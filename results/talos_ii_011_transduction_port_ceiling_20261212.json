@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "environment": "ECMAScript isolate",
+  "runtime_ms": 1,
+  "checks": 42,
+  "max_scaled_identity_residual": 1.4210854715202004e-16,
+  "source": "Arnold et al. arXiv:2612.12646v1 Table S1 and sections II/VI",
+  "rows": [
+    {
+      "id": "1D",
+      "fm_GHz": 5.213,
+      "fo_THz": 192.81,
+      "eta_e": 0.912,
+      "eta_o": 0.54,
+      "Ce": 11,
+      "reported_f": 0.1066,
+      "ko_GHz": 2.246,
+      "K": 36985.38020333781,
+      "conditional_fixed_port_Co_opt": 12,
+      "conditional_single_pass_ceiling": 0.45144,
+      "port_only_ceiling": 0.49248000000000003,
+      "compatible_Co_roots": [
+        0.8068665220408232,
+        178.46818038227437
+      ],
+      "measured_f_same_forward_reverse_product": 0.01136356,
+      "reported_forward_optimized_receiver_product": 0.048123504000000004,
+      "both_optimized_product": 0.20379807360000002,
+      "at_100W_gross_with_reported_forward_and_optimized_reverse": {
+        "min_incident_microwave_W": 2077.9866736221034,
+        "pump_event_turnover_W": 8192756.5575354,
+        "max_fraction_pump_energy_loss_ppm": 0.12205903995526833,
+        "required_failed_event_pump_recovery_fraction_if_successes_perfect": 0.9999997774919062,
+        "failed_event_pump_loss_cap_ppm": 0.2225080938370795
+      },
+      "separate_bare_cavity_red_pump_diagnostic": {
+        "absorbed_fraction": 0.0440651227306541,
+        "internal_optical_loss_W_at_2uW": 8.81302454613082e-8,
+        "not_total_wall_or_same_state_calibration": true
+      }
+    },
+    {
+      "id": "2D",
+      "fm_GHz": 6.461,
+      "fo_THz": 197.75,
+      "eta_e": 0.6146,
+      "eta_o": 0.5,
+      "Ce": 9.56,
+      "reported_f": 0.0837,
+      "ko_GHz": 3.536,
+      "K": 30605.717226435536,
+      "conditional_fixed_port_Co_opt": 10.56,
+      "conditional_single_pass_ceiling": 0.2781996212121212,
+      "port_only_ceiling": 0.3073,
+      "compatible_Co_roots": [
+        0.9423654045707387,
+        118.33371583796213
+      ],
+      "measured_f_same_forward_reverse_product": 0.007005689999999999,
+      "reported_forward_optimized_receiver_product": 0.023285308295454544,
+      "both_optimized_product": 0.07739502924256772,
+      "at_100W_gross_with_reported_forward_and_optimized_reverse": {
+        "min_incident_microwave_W": 4294.553403852536,
+        "pump_event_turnover_W": 11001351.14961186,
+        "max_fraction_pump_energy_loss_ppm": 0.09089792575480886,
+        "required_failed_event_pump_recovery_fraction_if_successes_perfect": 0.9999998740677777,
+        "failed_event_pump_loss_cap_ppm": 0.12593222229594
+      },
+      "separate_bare_cavity_red_pump_diagnostic": {
+        "absorbed_fraction": 0.06966347149771189,
+        "internal_optical_loss_W_at_2uW": 1.3932694299542376e-7,
+        "not_total_wall_or_same_state_calibration": true
+      }
+    }
+  ],
+  "physical_status": "HOLD: no measured pump return or comparable energy generation; fixed passive linear single-pass receiver model only"
+}
