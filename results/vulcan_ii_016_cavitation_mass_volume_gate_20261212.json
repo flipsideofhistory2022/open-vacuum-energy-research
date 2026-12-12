@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "material": "LC",
+      "mass_ratio": 0.34,
+      "roughness_ratio": 0.56,
+      "density_ratio_at_equal_removed_volume": 0.34
+    },
+    {
+      "material": "HVAF-WC10Co4Cr",
+      "mass_ratio": 0.88,
+      "roughness_ratio": 3.48,
+      "density_ratio_at_equal_removed_volume": 0.88
+    },
+    {
+      "material": "HVOF-Cr3C2 composite",
+      "mass_ratio": 0.91,
+      "roughness_ratio": 2.3,
+      "density_ratio_at_equal_removed_volume": 0.91
+    },
+    {
+      "material": "HVOF-WC10Co4Cr",
+      "mass_ratio": 1.58,
+      "roughness_ratio": 5.43,
+      "density_ratio_at_equal_removed_volume": 1.58
+    }
+  ],
+  "checks": 2
+}
