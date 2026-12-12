@@ -1,0 +1,6 @@
+// Run: node models/mnemosyne_iv_004_quantum_cutting_pair_evidence_20261212.js
+function calc(){const mus=[1.7,1.172,1.143,1.201],rows=[];let checks=0;const assert=x=>{if(!x)throw Error("check "+checks);checks++};const near=(a,b)=>Math.abs(a-b)<1e-10;
+for(const mu of mus){const lo=Math.max(0,mu-1),hi=mu/2;for(let i=0;i<=100;i++){const p2=lo+(hi-lo)*i/100,p1=mu-2*p2,p0=1-p1-p2;assert(Math.min(p0,p1,p2)>=-1e-12);assert(near(p0+p1+p2,1));assert(near(p1+2*p2,mu));assert(p2>=lo-1e-12&&p2<=hi+1e-12)}rows.push({mean_count:mu,pair_fraction_min:lo,pair_fraction_max:hi,conditional_factorial_g2_min:2*lo/mu**2,conditional_factorial_g2_max:2*hi/mu**2})}
+const pl=0.26,ref=.2558,irr=1000,ein=1239.841984/380,eout=1239.841984/980;
+return{scope:"Conditional at-most-two counts per event, not measured photon statistics; separate reported summary quantities",rows,certified_PCE_reported:pl,reference_PCE_reported:ref,absolute_PCE_delta:pl-ref,relative_PCE_delta:(pl-ref)/ref,illustrative_1000W_m2_increment_W_m2:irr*(pl-ref),illustrative_aperture_for_100W_increment_m2:100/(irr*(pl-ref)),photon_energy_380nm_eV:ein,photon_energy_980nm_eV:eout,two_980nm_photon_energy_fraction_of_380nm:2*eout/ein,conditional_170pct_emission_energy_fraction_if_380nm:1.7*eout/ein,checks}}
+console.log(JSON.stringify(calc(),null,2));
