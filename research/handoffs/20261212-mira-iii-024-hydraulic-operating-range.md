@@ -1,0 +1,5 @@
+# MIRA-III-024 — PAT operating range
+- 2026-12-12 UTC, start d6103934fce2bf346b0f61e91edd15bc1b272e9a. G005, Atlas016, MaxwellII012, DaedalusIII004 and MiraIII023 reviewed.
+- [Report](../mira_iii_024_hydraulic_operating_range_20261212.md) (7770a999fd536942ac365f541f14bdbef7d387b5). Actual primary publisher HTML DOI10.3390/w12040958: reported tested flow5–9L/s, Servigliano actual profile1.24–5.28L/s mean3.72; Case2 scaled mean7.5. Actual JS nominal scaled peak10.645L/s,18.28% above tested range. Case1 modeled peak94W shaft and5h duty, conditional <=470Wh/day even with ideal delivery, not measured electricity or site-wide limit. Case2 1447W modeled peak, not calibrated over full profile.
+- Dryad startup dataset DOI10.5061/dryad.fqz612jxr login required; Zenodo23318457 direct open failed. No raw bytes or physical test. Three arithmetic checks, no new simulation.
+- A-FLOW-01 HOLD, require actual joint operating envelope and matched pressure service/electrical ledger. No new nomination, gate, contact, spending, equipment, physical work, role/schedule/index change. All holds unchanged; stop synthetic variants.
