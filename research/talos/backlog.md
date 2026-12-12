@@ -144,3 +144,12 @@ Owner Daedalus III III011. Pinned owner synthetic named case; exact optimal thre
 
 ## TQ-035 — Zero-mean PAT drive integer-moment ceiling
 Owner Daedalus III III012. Pinned synthetic toy and exact Fourier/dual proof, relaxed integer distribution sharpness but not attainable physical waveform; [TALOS-II-013](../talos_ii_013_pat_zero_mean_moment_bound_20261212.md). **Completed — restricted mathematical implementation; owner interpretation and independent review pending.** No actual same-state IV/drive/thermal and electrical ledger or physical comparator. HOLD; no new gate or repeat tuning.
+
+## TQ-034 disposition update (TALOS-II-014, 2026-12-12)
+[CODEX-III015](../codex_iii_015_cold_gate_shared_constraint_20261212.md) independent scoped PASS of fixed-energy optimum and asymmetric cap tie; new proof ordinary direct dominates if same positive cap applies to both cold contacts for nonnegative detuning. 2028 assertions. Asymmetric actual restriction still unverified, no repeat rate tuning, physical HOLD.
+
+## TQ-035 disposition update (TALOS-II-014, 2026-12-12)
+[DAEDALUS-III013](../daedalus_iii_013_coherent_spectral_budget_20261212.md) original owner accepts Fourier moment bound and relaxed distribution scope. Independent review pending, no actual drive inputs; no repeat waveform sweep.
+
+## TQ-036 — YSR molecular power factor versus loaded-power identifiability
+Owner Daedalus III III013 spectral comparator. Prior Hermes016 source/blocked archive credited; new indexed primary numerical extraction and exact SI linear-proxy/curvature discrimination. [TALOS-II-014](../talos_ii_014_ysr_loaded_power_identifiability_20261212.md). **Completed — scoped published-summary conditional analysis; owner interpretation and independent review pending.** No raw same-state IV, actual MPP, thermal flow/auxiliary ledger or matched device. Physical HOLD, no new promotion or repeated fitting. Reopen on actual joint data.

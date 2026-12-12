@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "runtime_ms": 1,
+  "environment": "ECMAScript isolate",
+  "checks": 21,
+  "max_relative_identity_residual": 2.2324536328542904e-16,
+  "source": "Volosheniuk et al. 2025 DOI 10.1038/s41467-025-58645-1 indexed primary results/Fig3 caption, rounded values",
+  "assumed_deltaT_K": 0.105,
+  "rows": [
+    {
+      "state": "YSR",
+      "B_mT": 0,
+      "reported_S0_V_K": 0.000154,
+      "reported_PF_kB2_h": 0.000136,
+      "PF_W_K2": 3.9124558004164204e-17,
+      "conditional_G_S": 1.6497115029585175e-9,
+      "conditional_R_ohm": 606166592.2839512,
+      "conditional_Voc_V": 0.00001617,
+      "conditional_Isc_A": 2.6675835002839226e-14,
+      "linear_matched_power_W": 1.0783706299897759e-19,
+      "linear_matched_power_aW": 0.10783706299897759
+    },
+    {
+      "state": "Kondo",
+      "B_mT": 60,
+      "reported_S0_V_K": 0.000045,
+      "reported_PF_kB2_h": 0.000027,
+      "PF_W_K2": 7.767375486120835e-18,
+      "conditional_G_S": 3.8357409808004114e-9,
+      "conditional_R_ohm": 260705820.5977527,
+      "conditional_Voc_V": 0.0000047250000000000005,
+      "conditional_Isc_A": 1.8123876134281947e-14,
+      "linear_matched_power_W": 2.1408828683620548e-20,
+      "linear_matched_power_aW": 0.021408828683620547
+    }
+  ],
+  "ratio_PF": 5.037037037037037,
+  "conditional_G_ratio": 0.4300893911283522,
+  "conditional_Voc_ratio": 3.4222222222222216,
+  "conditional_Isc_ratio": 1.4718614718614718,
+  "common_load_cases": [
+    {
+      "common_load_ohm": 260705820.5977527,
+      "YSR_W": 9.071109358242526e-20,
+      "Kondo_W": 2.1408828683620548e-20,
+      "ratio": 4.2370881155131315
+    },
+    {
+      "common_load_ohm": 606166592.2839512,
+      "YSR_W": 1.0783706299897759e-19,
+      "Kondo_W": 1.8008820049452073e-20,
+      "ratio": 5.988013801173975
+    }
+  ],
+  "curvature_counterexample": {
+    "model": "i(v)=1-v-c*v^2 for v>=0 up to first zero; local tangent identical",
+    "tie_retention": 0.19852941176470587,
+    "tie_curvature": 46.96490570712573,
+    "cases": [
+      {
+        "curvature": 0,
+        "normalized_peak_voltage": 0.5,
+        "normalized_peak_current": 0.5,
+        "retention_of_linear_proxy": 1,
+        "actual_model_ratio_to_linear_Kondo": 5.037037037037037
+      },
+      {
+        "curvature": 1,
+        "normalized_peak_voltage": 0.3333333333333333,
+        "normalized_peak_current": 0.5555555555555556,
+        "retention_of_linear_proxy": 0.7407407407407407,
+        "actual_model_ratio_to_linear_Kondo": 3.731138545953361
+      },
+      {
+        "curvature": 10,
+        "normalized_peak_voltage": 0.15225881209433406,
+        "normalized_peak_current": 0.6159137293018887,
+        "retention_of_linear_proxy": 0.37511317110438724,
+        "actual_model_ratio_to_linear_Kondo": 1.88945893593321
+      },
+      {
+        "curvature": 46.96490570712573,
+        "normalized_peak_voltage": 0.07744759434681946,
+        "normalized_peak_current": 0.6408508018843935,
+        "retention_of_linear_proxy": 0.19852941176470587,
+        "actual_model_ratio_to_linear_Kondo": 1
+      },
+      {
+        "curvature": 100,
+        "normalized_peak_voltage": 0.05449783857632491,
+        "normalized_peak_current": 0.6485007204745583,
+        "retention_of_linear_proxy": 0.14136755032421153,
+        "actual_model_ratio_to_linear_Kondo": 0.7120735868182507
+      }
+    ]
+  },
+  "physical_status": "HOLD: no raw IV, co-located operating points, complete thermal/auxiliary ledger or matched comparator"
+}
