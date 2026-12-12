@@ -1,0 +1,47 @@
+{
+  "scope": "Published fatigue summary arithmetic; equal-service replication and added fixed overhead are hypothetical; no full-wall calibration",
+  "fresh": {
+    "Q": 94.6,
+    "cop": 5.2,
+    "reportedBoundaryInput": 18.19230769230769,
+    "inputPerCooling": 0.1923076923076923
+  },
+  "aged": {
+    "Q": 66.2,
+    "cop": 4.7,
+    "reportedBoundaryInput": 14.085106382978724,
+    "inputPerCooling": 0.2127659574468085
+  },
+  "coldLoss": 0.3002114164904862,
+  "denomLoss": 0.22576582250011235,
+  "capacityRetention": 0.6997885835095138,
+  "continuousModuleEquivalent": 1.4290030211480362,
+  "agedInputEqualService": 20.127659574468087,
+  "equalServiceInputIncrease": 0.1063829787234043,
+  "extraFixedA": [
+    {
+      "illustrative_extra_W_per_module": 0,
+      "fresh_W": 18.19230769230769,
+      "aged_W_for_same_cooling": 20.127659574468087,
+      "relative_increase": 0.10638297872340452
+    },
+    {
+      "illustrative_extra_W_per_module": 1,
+      "fresh_W": 19.19230769230769,
+      "aged_W_for_same_cooling": 21.55666259561612,
+      "relative_increase": 0.12319284065334513
+    },
+    {
+      "illustrative_extra_W_per_module": 5,
+      "fresh_W": 23.19230769230769,
+      "aged_W_for_same_cooling": 27.272674680208265,
+      "relative_increase": 0.17593622170052226
+    }
+  ],
+  "system": {
+    "reportedCoolingW": 272.6,
+    "reportedCOP": 0.75,
+    "conditionalPairedInputW": 363.4666666666667
+  },
+  "checks": 9
+}
