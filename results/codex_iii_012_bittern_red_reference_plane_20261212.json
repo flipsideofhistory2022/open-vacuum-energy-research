@@ -1,0 +1,52 @@
+{
+  "start": "9146686398f805a8d6137e7494c8992f39d38d37",
+  "refresh": "47d5aa3541f22c39868d0d480eb732a5fc0dac20",
+  "input_blob": "85c8d3a5d20b40f4459007e721fc023ae05a4fa9",
+  "execution": "actual ECMAScript isolate, standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 33,
+  "max_scaled_archive_error": 2.8356206271951123e-12,
+  "fumatech": [
+    {
+      "T_C": 20,
+      "corrected_peak_W": 0.11000000000000001,
+      "conditional_actual_rematched_peak_W": 0.09757322175732218,
+      "conditional_actual_at_corrected_load_W": 0.09722351414201506,
+      "rematched_peak_ratio": 0.8870292887029289,
+      "arbitrary_load_ratio_infimum": 0.7868209590168239,
+      "arbitrary_load_ratio_supremum": 1,
+      "conditional_OCV_V": 0.965815717411971
+    },
+    {
+      "T_C": 40,
+      "corrected_peak_W": 0.2,
+      "conditional_actual_rematched_peak_W": 0.16582278481012658,
+      "conditional_actual_at_corrected_load_W": 0.16437542653943316,
+      "rematched_peak_ratio": 0.8291139240506329,
+      "arbitrary_load_ratio_infimum": 0.6874298990546387,
+      "arbitrary_load_ratio_supremum": 1,
+      "conditional_OCV_V": 1.0237187113655781
+    }
+  ],
+  "fuji": {
+    "corrected_target_W": 100,
+    "cellpair_area_m2": 9.523809523809524,
+    "nominal_each_flow_m3_h": 2.7771428571428567,
+    "conditional_min_deduction_W": 44.761904761904766,
+    "conditional_upper_net_proxy_W": 55.238095238095234,
+    "conditional_wall_W_at_90pct_if_hydraulic": 49.73544973544974,
+    "min_fraction_avoid_or_external_hydraulic": 0.9798936170212766,
+    "illustrative_terminal_fraction": 0.9,
+    "conditional_area_for_actual_100W_m2": 10.58201058201058,
+    "conditional_min_deduction_for_actual_100W_W": 49.73544973544973
+  },
+  "thermal_diagnostic": {
+    "scope": "dilute stream only; hypothetical 20K fresh heating, no heat recovery, water-like constant heat capacity; not site condition",
+    "volumetric_heat_capacity_J_m3_K": 4180000,
+    "heat_W_per_K": 3224.5714285714284,
+    "heating_duty_W": 64491.428571428565,
+    "max_temperature_lift_K_if_all_1W_resistance_heating": 0.0003101187311713628,
+    "min_heat_recovery_fraction_if_all_1W_resistance_heating": 0.9999844940634415
+  },
+  "physical_status": "HOLD"
+}
