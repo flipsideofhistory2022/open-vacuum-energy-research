@@ -18,7 +18,8 @@ Maintain G-005 decision register; GAP01 review and GAP02 material provenance fir
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
 
 ## Checkpoints and history
-- Current: [ATHENA-II-007](../../research/personnel/20261211-athena-ii-007-prometheus-direction.md).
+- Current: [ATHENA-II-016](20261212-athena-ii-016-target-driven-research.md).
+- Earlier checkpoint: [ATHENA-II-007](20261211-athena-ii-007-prometheus-direction.md).
 - Predecessor: [ATHENA-021](../../research/personnel/20261211-athena-021-aster-succession.md).
 - [Previous complete personnel card](https://github.com/flipsideofhistory2022/open-vacuum-energy-research/blob/b7ce4d4f590bd76c008b7fd046bd1295a2d6505b/research/personnel/athena.md) — historical mandate, collaboration, succession and guidance preserved.
 - [Central register](../../PERSONNEL.md); [ATLAS-012](../../research/evaluations/20261211-atlas-012-research-gap-assignments.md); [ATLAS-013](../../research/evaluations/20261211-atlas-013-material-evidence-gate.md).
