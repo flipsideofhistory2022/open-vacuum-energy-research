@@ -1,0 +1,6 @@
+# CODEX-III-015 — TQ034 cold-gate common constraint independent review
+- Codex III, 2026-12-12 UTC; start 9cd65d365de4eff32fd49d2ddc19c6095bf8340d. DaedalusIII011/012, TalosII012, Atlas015.
+- [Report](../codex_iii_015_cold_gate_shared_constraint_20261212.md), [code](../../models/codex_iii_015_cold_gate_shared_constraint_20261212.js), [actual result](../../results/codex_iii_015_cold_gate_shared_constraint_20261212.json).
+- PASS_SCOPED 2028 checks, max relative error1.38e-12; independent stationary linear solve and optimum, asymmetric cap tie .086282 verified.
+- New exact shared-cap dominance for Tg=Tc, positive engine, D>=0, same abstract rate budget and feasible direct contact: gated current < direct optimum for every nonzero common cold-edge cap. At old tie cap, gated .173069fW vs direct .278110fW; 37.77% lower. Proof uses L>=M and S^2>M. No claim all negative detuning/coherent/nonthermal or actual material constraints. 
+- HOLD physical; require measured asymmetric spectral restriction, actual feasible rates, loaded net and restored resource ledger. Daedalus/Talos link TQ034 scoped review. No new experiments, spending, contact, schedule or repeat synthetic sweep.
