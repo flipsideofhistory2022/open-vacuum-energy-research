@@ -1,0 +1,83 @@
+{
+  "units": "integer mW",
+  "scope": "illustrative adapter boundary counterexamples; not module replay or physical data",
+  "results": [
+    {
+      "id": "false_positive_gross",
+      "candidate": {
+        "gross_mW": 110000,
+        "aux_mW": 900
+      },
+      "reference": {
+        "gross_mW": 109500,
+        "aux_mW": 100
+      },
+      "resource_W": 200,
+      "mechanicalLoss_candidate_mW": 90000,
+      "mechanicalLoss_reference_mW": 90500,
+      "candidate_pass": true,
+      "reference_pass_candidate_cap": true,
+      "gross_margin_mW": 500,
+      "net_margin_mW": -300,
+      "existing_gate_comparison_mW": 500
+    },
+    {
+      "id": "false_negative_gross",
+      "candidate": {
+        "gross_mW": 110000,
+        "aux_mW": 500
+      },
+      "reference": {
+        "gross_mW": 111000,
+        "aux_mW": 4000
+      },
+      "resource_W": 200,
+      "mechanicalLoss_candidate_mW": 90000,
+      "mechanicalLoss_reference_mW": 89000,
+      "candidate_pass": true,
+      "reference_pass_candidate_cap": false,
+      "gross_margin_mW": -1000,
+      "net_margin_mW": 2500,
+      "existing_gate_comparison_mW": -1000
+    },
+    {
+      "id": "target_filter",
+      "candidate": {
+        "gross_mW": 110000,
+        "aux_mW": 500
+      },
+      "reference": {
+        "gross_mW": 90000,
+        "aux_mW": 100
+      },
+      "resource_W": 200,
+      "mechanicalLoss_candidate_mW": 90000,
+      "mechanicalLoss_reference_mW": 110000,
+      "candidate_pass": true,
+      "reference_pass_candidate_cap": false,
+      "gross_margin_mW": 20000,
+      "net_margin_mW": 19600,
+      "existing_gate_comparison_mW": null
+    },
+    {
+      "id": "aux_cap_filter",
+      "candidate": {
+        "gross_mW": 110000,
+        "aux_mW": 500
+      },
+      "reference": {
+        "gross_mW": 120000,
+        "aux_mW": 2000
+      },
+      "resource_W": 200,
+      "mechanicalLoss_candidate_mW": 90000,
+      "mechanicalLoss_reference_mW": 80000,
+      "candidate_pass": true,
+      "reference_pass_candidate_cap": false,
+      "gross_margin_mW": -10000,
+      "net_margin_mW": -8500,
+      "existing_gate_comparison_mW": -10000
+    }
+  ],
+  "checks": 12
+}
