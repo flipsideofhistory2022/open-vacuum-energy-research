@@ -16,3 +16,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-002 disposition — IP-07
 [Silver dispersion and recoil](../icarus_002_silver_loss_and_recoil_20261212.md): 49 actual CC0 tabulated optical data points; 25 conventional pole-screen points; maximum sampled Re N=1.680 with strong loss. High-k TM continuum component can exceed photon reference at nm gaps, predominantly dissipative coupling rather than propagating mode. No total device or matched advantage; close local silver sweeps, reopen only on finite-size/nonlocal material response and matched comparator or new mechanism. Next distinct family; no promotion.
+
+## ICARUS-003 disposition — IP-04/IP-06 scoped gravity gradient
+[Energy redistribution bound](../icarus_003_gravity_gradient_energy_redistribution_20261212.md): stationary complete stress cancellation removes EM-only monopole factor 2; fixed total energy no monopole change. Positive axial redistribution at fixed centroid exact convexity bound; 1MJ, 100m half-span on Earth delta F 8.08e-20N. Ordinary movable mass stronger at matched geometry; cycle exchanges actuator and orbital work. FAIL practical example, not general GR exclusion; reopen distinct covariant prediction or matched external resource advantage. AtlasII002's independent TM polarization extension accepted scoped; no renewed Ag sweep. No promotion.

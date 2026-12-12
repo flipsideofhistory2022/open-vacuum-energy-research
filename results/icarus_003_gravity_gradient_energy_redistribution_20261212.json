@@ -1,0 +1,57 @@
+{
+  "c": 299792458,
+  "G": 6.6743e-11,
+  "mu": 398600441800000,
+  "R": 6371000,
+  "E": 1000000,
+  "M": 100,
+  "m_kg": 1.1126500560536185e-11,
+  "monopole_added_weight_N": 1.0926502254892254e-10,
+  "source_accel_at_1m": 7.426160269118665e-22,
+  "energy_J_for_1m_s2_at_1m": 1.346590921500109e+27,
+  "rows": [
+    {
+      "L_m": 1,
+      "relative_gradient_gain": 7.39104837118447e-14,
+      "delta_force_N": 8.075830669376483e-24,
+      "delta_accel_m_s2": 8.075830669376483e-26,
+      "ordinary_1kg_delta_force_N": 7.258194636703735e-13,
+      "delta_potential_J": -1.7150372398198908e-17
+    },
+    {
+      "L_m": 10,
+      "relative_gradient_gain": 7.391048371214515e-12,
+      "delta_force_N": 8.075830669409312e-22,
+      "delta_accel_m_s2": 8.075830669409312e-24,
+      "ordinary_1kg_delta_force_N": 7.25819463673324e-11,
+      "delta_potential_J": -1.715037239824074e-15
+    },
+    {
+      "L_m": 100,
+      "relative_gradient_gain": 7.391048374219031e-10,
+      "delta_force_N": 8.075830672692197e-20,
+      "delta_accel_m_s2": 8.075830672692198e-22,
+      "ordinary_1kg_delta_force_N": 7.25819463968375e-9,
+      "delta_potential_J": -1.7150372402423793e-13
+    },
+    {
+      "L_m": 1000,
+      "relative_gradient_gain": 7.39104867467082e-8,
+      "delta_force_N": 8.075831000980913e-18,
+      "delta_accel_m_s2": 8.075831000980913e-20,
+      "ordinary_1kg_delta_force_N": 7.258194934734932e-7,
+      "delta_potential_J": -1.7150372820729268e-11
+    }
+  ],
+  "cycle": {
+    "ra": 6771000,
+    "rb": 7371000,
+    "L": 10,
+    "deltaUa_J": -1.4286897484978779e-15,
+    "deltaUb_J": -1.1074321725851742e-15,
+    "actuator_net_work_J": -3.2125757591270365e-16,
+    "orbital_work_J": -3.2125757591270365e-16,
+    "reverse_orbital_work_J": 3.2125757591270365e-16
+  },
+  "checks": 12020
+}
