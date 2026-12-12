@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "id": "exact",
+      "actual": "FEASIBLE",
+      "expected": "FEASIBLE"
+    },
+    {
+      "id": "partial excluded",
+      "actual": "INFEASIBLE",
+      "expected": "INFEASIBLE"
+    },
+    {
+      "id": "partial compatible",
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "id": "external excluded",
+      "actual": "INFEASIBLE",
+      "expected": "INFEASIBLE"
+    },
+    {
+      "id": "unknown storage",
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "id": "tiny shortfall",
+      "actual": "INFEASIBLE",
+      "expected": "INFEASIBLE"
+    },
+    {
+      "id": "tiny storage",
+      "actual": "INFEASIBLE",
+      "expected": "INFEASIBLE"
+    }
+  ],
+  "invalid_rejected": 3
+}
