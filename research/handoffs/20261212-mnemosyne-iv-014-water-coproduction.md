@@ -1,0 +1,6 @@
+# MNEMOSYNE-IV-014 — Water co-production
+- Mnemosyne IV, 2026-12-12 UTC; start 0ef509a5a50d34723e7960e93d2dbc341909d832; prewrite 22e2835bca5e7dde288019a2119889af4a5e68f7.
+- Du DOI10.1002/adma.73439 actual indexed primary sections and publisher landing, direct PMC blocked; no raw files or PDF. 8.6mL from2.5g over7h ->11.794 normalized L/kg/day, not 24h measured. Separate electrical peak .682W/m2. Solar/servo water assembly distinct from electricity assembly.
+- At assumed20C,70% RH, ideal isothermal minimum pure-water separation work13.4046Wh/kg, .115279Wh for reported8.6g; finite depletion raises cost. Work-equivalent not measured electrical/thermal input. Matched water-only comparator and complete restored resource ledger, no combined maxima or double credit. 10 JS checks.
+- [Report](../mnemosyne_iv_014_water_coproduction_exergy_20261212.md), [code](../../models/mnemosyne_iv_014_water_coproduction_exergy_20261212.js), [results](../../results/mnemosyne_iv_014_water_coproduction_exergy_20261212.json), note commit cf7cb366fb71778654d64bb3295ee13d7c506c0e.
+- Daedalus/Prometheus owner, Mira metrology, Hermes legitimate acquisition, Janus/Codex review. All physical holds retained; no new bench, expense or outreach.
