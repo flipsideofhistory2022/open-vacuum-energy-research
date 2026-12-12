@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "runtime_ms": 0,
+  "environment": "ECMAScript isolate",
+  "checks": 17,
+  "max_absolute_identity_residual_mixed_units": 7.105427357601002e-15,
+  "source": "Shah et al. 2023 DOI 10.3390/membranes13030293 published rounded summaries, no raw workbook",
+  "fumatech_conditional_reconstruction": [
+    {
+      "T_C": 20,
+      "corrected_density_W_m2_cellpair": 2.2,
+      "Rstack_ohm": 2.39,
+      "blank_ohm_assumed_constant": 0.27,
+      "conditional_implied_OCV_V": 0.965815717411971,
+      "corrected_peak_W": 0.11000000000000001,
+      "reoptimized_terminal_peak_W": 0.09757322175732218,
+      "reoptimized_terminal_density_W_m2_cellpair": 1.9514644351464434,
+      "corrected_peak_debit_fraction": 0.11297071129707115,
+      "uncorrected_same_corrected_optimum_load_W": 0.09722351414201506
+    },
+    {
+      "T_C": 40,
+      "corrected_density_W_m2_cellpair": 4,
+      "Rstack_ohm": 1.58,
+      "blank_ohm_assumed_constant": 0.27,
+      "conditional_implied_OCV_V": 1.0237187113655781,
+      "corrected_peak_W": 0.2,
+      "reoptimized_terminal_peak_W": 0.16582278481012658,
+      "reoptimized_terminal_density_W_m2_cellpair": 3.3164556962025316,
+      "corrected_peak_debit_fraction": 0.1708860759493671,
+      "uncorrected_same_corrected_optimum_load_W": 0.16437542653943318
+    }
+  ],
+  "fuji_peak_resource_screen": {
+    "corrected_peak_W_m2_cellpair": 10.5,
+    "reported_max_net_proxy_W_m2_cellpair": 5.8,
+    "conditional_min_deduction_W_m2_cellpair": 4.7,
+    "corrected_target_W": 100,
+    "area_m2_cellpair": 9.523809523809524,
+    "sum_two_active_membrane_areas_m2": 19.047619047619047,
+    "nominal_flow_each_m3_h": 2.7771428571428567,
+    "minimum_deduction_at_target_W": 44.761904761904766,
+    "maximum_electrical_aux_fraction_of_deduction_if_already_wall": 0.02234042553191489,
+    "if_deduction_is_hydraulic_Eq8": {
+      "assumed_pump_efficiency": 0.9,
+      "min_wall_W": 49.73544973544974,
+      "allowed_wall_W": 1,
+      "max_hydraulic_fraction_from_electricity": 0.020106382978723403,
+      "minimum_hydraulic_power_avoid_or_supply_from_other_accounted_resource_fraction": 0.9798936170212766,
+      "summed_pressure_drop_lower_Pa": 58024.69135802469,
+      "summed_pressure_drop_cap_Pa": 1166.6666666666667
+    },
+    "conditional_upper_net_proxy_W": 55.23809523809524,
+    "minimum_corrected_cell_pair_area_for_100W_net_proxy": 17.24137931034483,
+    "temperature_condition": "40 C in experiment; actual natural site availability not demonstrated"
+  },
+  "physical_status": "HOLD: no measured full-wall output, genuine resource, same-service optimized comparator or paired raw inputs"
+}
