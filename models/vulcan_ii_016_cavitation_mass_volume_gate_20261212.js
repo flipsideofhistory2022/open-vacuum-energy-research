@@ -1,0 +1,2 @@
+function calc(){const rows=[["LC",.34,.56],["HVAF-WC10Co4Cr",.88,3.48],["HVOF-Cr3C2 composite",.91,2.30],["HVOF-WC10Co4Cr",1.58,5.43]].map(([material,mass_ratio,roughness_ratio])=>({material,mass_ratio,roughness_ratio,density_ratio_at_equal_removed_volume:mass_ratio}));if(rows[0].mass_ratio>=1||rows[3].mass_ratio<=1)throw Error("ranking");return {rows,checks:2};}
+console.log(JSON.stringify(calc(),null,2));
