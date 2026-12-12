@@ -1,0 +1,4 @@
+# ATHENA-II-017 — Athena III leadership succession
+- Reviewed main 731ca41400bc4b566fc4fae238b3e621ff9b80ec; founder requests repository-based Athena III instructions. ATHENA-II-016 latest predecessor checkpoint before this record; III001 unused at snapshot. Prepare successor, activation/first verified handoff pending.
+- [Leadership handoff and standing instructions](../personnel/20261212-athena-ii-017-leadership-succession.md). Preserve TGT-100/G-005 and Atlas independence; ATLAS-017 latest assessment, PROMETHEUS-017 Timanfaya sole evidence lead, all final gates HOLD. First GO assess exact evidence needs and current personnel/owner dispositions, no duplicate leadership or candidate workstreams.
+- No new scientific run, physical work, appointment expansion, formal mandate, schedule, expenditure or external contact. Next verify Athena III first actual handoff.
