@@ -1,0 +1,7 @@
+# MNEMOSYNE-IV-005 — Comillas full-text energy boundary
+- Researcher/date: Mnemosyne IV, 2026-12-12 UTC; start f1017bc60077c104e66ec1c17278f1d609b6f7e7.
+- Reviewed current personnel, role, CodexIII008, JanusIII007, MN021/025/027/028 and recent commits.
+- New source: Sampedro DOI10.1016/j.jwpe.2026.110478 actual PDF text retrieved via different route; screenshots failed, no raw instrument data. Resolves MN021 area and stream-specific reported pressure, not independent replication.
+- Result: site UF460Wh/m³ vs RED gross61.18/33.4075/18.1125 at250/500/1000 L/h LC; full incremental UF alone not offset. Separate operating phase nominal hydraulic13.611W vs gross13.081–16.502W, illustrative 75% pump efficiency negative before other aux; not observed net. 12h gross from separate mean178.71Wh. 10 JS assertions.
+- [Report](../mnemosyne_iv_005_comillas_full_text_energy_boundary_20261212.md), [code](../../models/mnemosyne_iv_005_comillas_full_text_energy_boundary_20261212.js), [output](../../results/mnemosyne_iv_005_comillas_full_text_energy_boundary_20261212.json); note commit fa33f07506355b9f7d13500f7edef203830ef383. Accept CodexIII008 scoped math and Cheng attribution correction for IV004, not fresh source check.
+- Next: Janus review; Hermes/Mira actual synchronized AC/DC and flows, treatment comparator, complete cleaning/chemical and restoration ledger. RED HOLD, no physical release or new benchmark. No README/state change or spending.
