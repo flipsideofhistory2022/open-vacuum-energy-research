@@ -1,0 +1,78 @@
+{
+  "scope": "Reported gross output plus conditional replication/slit hydraulic diagnostic, not measured pressure drop or installed design",
+  "assumptions": {
+    "A_m2": 0.0003,
+    "Q_each_m3_s": 1.25e-7,
+    "L_m": 0.03,
+    "w_m": 0.01,
+    "h_m": 0.0004,
+    "mu_Pa_s": 0.001,
+    "eta": 0.6,
+    "cap_W": 1,
+    "target_W": 100,
+    "nominal_HRT_from_geometry_s": 0.96
+  },
+  "ref": {
+    "name": "reference load sweep",
+    "retention_s": 0.9,
+    "reported_gross_W_m2": 0.411,
+    "implied_cell_W": 0.0001233,
+    "parallel_cell_equivalents": 811030.0081103002,
+    "active_area_m2": 243.30900243309003,
+    "flow_each_m3_h": 364.9635036496351,
+    "break_even_equal_pressure_drop_Pa": 295.91999999999996,
+    "one_W_cap_equal_pressure_drop_Pa": 2.9591999999999996,
+    "ideal_slit_pressure_drop_Pa": 70.31249999999999,
+    "ideal_slit_pumping_W_at_100W_gross": 23.760644768856444,
+    "conditional_net_W_m2_before_other_losses": 0.31334375,
+    "conditional_gross_Wh_per_combined_m3": 0.13699999999999998
+  },
+  "rows": [
+    {
+      "name": "HRT study",
+      "retention_s": 0.5,
+      "reported_gross_W_m2": 0.435,
+      "implied_cell_W": 0.0001305,
+      "parallel_cell_equivalents": 766283.5249042145,
+      "active_area_m2": 229.88505747126433,
+      "flow_each_m3_h": 620.6896551724137,
+      "break_even_equal_pressure_drop_Pa": 174,
+      "one_W_cap_equal_pressure_drop_Pa": 1.74,
+      "ideal_slit_pressure_drop_Pa": 126.56249999999997,
+      "ideal_slit_pumping_W_at_100W_gross": 72.73706896551722,
+      "conditional_net_W_m2_before_other_losses": 0.11859375000000005,
+      "conditional_gross_Wh_per_combined_m3": 0.08055555555555556
+    },
+    {
+      "name": "HRT study",
+      "retention_s": 0.9,
+      "reported_gross_W_m2": 0.422,
+      "implied_cell_W": 0.0001266,
+      "parallel_cell_equivalents": 789889.4154818326,
+      "active_area_m2": 236.96682464454975,
+      "flow_each_m3_h": 355.45023696682466,
+      "break_even_equal_pressure_drop_Pa": 303.84,
+      "one_W_cap_equal_pressure_drop_Pa": 3.0383999999999998,
+      "ideal_slit_pressure_drop_Pa": 70.31249999999999,
+      "ideal_slit_pumping_W_at_100W_gross": 23.141291469194307,
+      "conditional_net_W_m2_before_other_losses": 0.32434375,
+      "conditional_gross_Wh_per_combined_m3": 0.14066666666666666
+    },
+    {
+      "name": "HRT study",
+      "retention_s": 2,
+      "reported_gross_W_m2": 0.366,
+      "implied_cell_W": 0.00010979999999999999,
+      "parallel_cell_equivalents": 910746.8123861568,
+      "active_area_m2": 273.224043715847,
+      "flow_each_m3_h": 184.4262295081967,
+      "break_even_equal_pressure_drop_Pa": 585.5999999999999,
+      "one_W_cap_equal_pressure_drop_Pa": 5.856,
+      "ideal_slit_pressure_drop_Pa": 31.640624999999993,
+      "ideal_slit_pumping_W_at_100W_gross": 5.403112192622951,
+      "conditional_net_W_m2_before_other_losses": 0.346224609375,
+      "conditional_gross_Wh_per_combined_m3": 0.2711111111111111
+    }
+  ],
+  "checks": 20
+}
