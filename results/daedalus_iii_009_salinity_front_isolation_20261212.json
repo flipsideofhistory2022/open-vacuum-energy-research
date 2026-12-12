@@ -1,0 +1,99 @@
+{
+  "source": {
+    "cH_mol_m3": 513,
+    "cL_mol_m3": 17,
+    "T_K": 298.15,
+    "ideal_Wh_per_equal_pair_of_1m3_streams": 402.37511588666825,
+    "ideal_equal_stream_flow_each_m3_h_for_100W": 0.24852431487877022,
+    "ideal_total_flow_m3_h_for_100W": 0.49704862975754044,
+    "one_ion_nernst_V": 0.08753622288175997,
+    "reported_mean_W_m2": 0.411,
+    "reported_quoted_plus_minus": 0.014,
+    "area_equivalent_for_100W_m2": 243.30900243309003
+  },
+  "illustrative": {
+    "plateau_W": 120,
+    "front_fraction": 0.2,
+    "per_segment_aux_W": 0.1,
+    "cap_W": 1,
+    "cases": [
+      {
+        "N": 1,
+        "front_fraction": 0.2,
+        "plateau_W": 120,
+        "aux_W": 0.1,
+        "gross_W": 104,
+        "net_W": 103.9,
+        "transition_loss_W": 16
+      },
+      {
+        "N": 2,
+        "front_fraction": 0.2,
+        "plateau_W": 120,
+        "aux_W": 0.2,
+        "gross_W": 112,
+        "net_W": 111.8,
+        "transition_loss_W": 8
+      },
+      {
+        "N": 4,
+        "front_fraction": 0.2,
+        "plateau_W": 120,
+        "aux_W": 0.4,
+        "gross_W": 116,
+        "net_W": 115.6,
+        "transition_loss_W": 4
+      },
+      {
+        "N": 8,
+        "front_fraction": 0.2,
+        "plateau_W": 120,
+        "aux_W": 0.8,
+        "gross_W": 118,
+        "net_W": 117.2,
+        "transition_loss_W": 2
+      },
+      {
+        "N": 10,
+        "front_fraction": 0.2,
+        "plateau_W": 120,
+        "aux_W": 1,
+        "gross_W": 118.4,
+        "net_W": 117.4,
+        "transition_loss_W": 1.6
+      }
+    ],
+    "best": {
+      "N": 10,
+      "front_fraction": 0.2,
+      "plateau_W": 120,
+      "aux_W": 1,
+      "gross_W": 118.4,
+      "net_W": 117.4,
+      "transition_loss_W": 1.6
+    },
+    "base": {
+      "N": 1,
+      "front_fraction": 0.2,
+      "plateau_W": 120,
+      "aux_W": 0.1,
+      "gross_W": 104,
+      "net_W": 103.9,
+      "transition_loss_W": 16
+    },
+    "increment_W": 13.5,
+    "continuous_optimum_N": 12.649110640673516,
+    "max_added_per_extra_segment_W_vs_shared_for_N10": 1.6000000000000005,
+    "optimized_shared_front_fraction_break_even": 0.03125,
+    "no_front_segmented_net_W": 119,
+    "no_front_shared_net_W": 119.9
+  },
+  "checks": {
+    "random_cases": 200,
+    "midpoint_samples": 49000,
+    "maxVariance": 4.440892098500626e-16,
+    "maxLedger": 8.881784197001252e-16,
+    "maxQuadrature": 3.3333333332441484e-7,
+    "seed_initial": 88317
+  }
+}
