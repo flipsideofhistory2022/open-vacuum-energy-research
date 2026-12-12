@@ -1,0 +1,56 @@
+{
+  "scope": "Reported summary arithmetic; separate periods and operating points, not raw data, uncertainty or AC measurements",
+  "area_m2": 20.125,
+  "UF_Wh_m3": 460,
+  "rows": [
+    {
+      "LC_L_h": 250,
+      "normalized_yield_Wh_m2_m3": 3.04,
+      "gross_Wh_per_m3_LC": 61.18,
+      "gross_W": 15.295,
+      "UF_W_if_fully_incremental": 115,
+      "gross_fraction_UF": 0.133,
+      "deficit_Wh_m3_before_RED_aux": 398.82
+    },
+    {
+      "LC_L_h": 500,
+      "normalized_yield_Wh_m2_m3": 1.66,
+      "gross_Wh_per_m3_LC": 33.4075,
+      "gross_W": 16.70375,
+      "UF_W_if_fully_incremental": 230,
+      "gross_fraction_UF": 0.072625,
+      "deficit_Wh_m3_before_RED_aux": 426.5925
+    },
+    {
+      "LC_L_h": 1000,
+      "normalized_yield_Wh_m2_m3": 0.9,
+      "gross_Wh_per_m3_LC": 18.1125,
+      "gross_W": 18.1125,
+      "UF_W_if_fully_incremental": 460,
+      "gross_fraction_UF": 0.039375,
+      "deficit_Wh_m3_before_RED_aux": 441.8875
+    }
+  ],
+  "phase": {
+    "HC_L_h": 500,
+    "LC_L_h": 600,
+    "HC_bar": 0.5,
+    "LC_bar": 0.4,
+    "hydraulic_W": 13.61111111111111,
+    "gross_W_range": [
+      13.08125,
+      16.502499999999998
+    ],
+    "required_common_efficiency_if_no_other_aux": [
+      0.8247908566042184,
+      1.0405053883314752
+    ],
+    "conditional_net_W_at_75pct": [
+      -5.066898148148148,
+      -1.645648148148151
+    ],
+    "best_case_other_aux_budget_W": 2.891388888888887
+  },
+  "twelve_hour_gross_Wh_from_reported_mean": 178.70999999999998,
+  "checks": 10
+}
