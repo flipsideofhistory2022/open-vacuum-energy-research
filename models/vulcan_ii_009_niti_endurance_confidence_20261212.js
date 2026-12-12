@@ -1,0 +1,2 @@
+function calculate(){const a=0.05;const counts=[];for(const p of [0.9,0.95,0.99]){const n=Math.ceil(Math.log(a)/Math.log(p));if(Math.pow(a,1/n)<p || Math.pow(a,1/(n-1))>=p)throw Error("threshold");counts.push({p,n});}return {counts,lower_two:Math.sqrt(a),checks:3};}
+console.log(JSON.stringify(calculate(),null,2));
