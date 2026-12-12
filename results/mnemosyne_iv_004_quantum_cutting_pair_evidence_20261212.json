@@ -1,0 +1,44 @@
+{
+  "scope": "Conditional at-most-two counts per event, not measured photon statistics; separate reported summary quantities",
+  "rows": [
+    {
+      "mean_count": 1.7,
+      "pair_fraction_min": 0.7,
+      "pair_fraction_max": 0.85,
+      "conditional_factorial_g2_min": 0.4844290657439447,
+      "conditional_factorial_g2_max": 0.5882352941176471
+    },
+    {
+      "mean_count": 1.172,
+      "pair_fraction_min": 0.17199999999999993,
+      "pair_fraction_max": 0.586,
+      "conditional_factorial_g2_min": 0.25043972556465416,
+      "conditional_factorial_g2_max": 0.8532423208191127
+    },
+    {
+      "mean_count": 1.143,
+      "pair_fraction_min": 0.14300000000000002,
+      "pair_fraction_max": 0.5715,
+      "conditional_factorial_g2_min": 0.21891401807494976,
+      "conditional_factorial_g2_max": 0.8748906386701663
+    },
+    {
+      "mean_count": 1.201,
+      "pair_fraction_min": 0.20100000000000007,
+      "pair_fraction_max": 0.6005,
+      "conditional_factorial_g2_min": 0.2787019698405645,
+      "conditional_factorial_g2_max": 0.832639467110741
+    }
+  ],
+  "certified_PCE_reported": 0.26,
+  "reference_PCE_reported": 0.2558,
+  "absolute_PCE_delta": 0.0041999999999999815,
+  "relative_PCE_delta": 0.016419077404221976,
+  "illustrative_1000W_m2_increment_W_m2": 4.1999999999999815,
+  "illustrative_aperture_for_100W_increment_m2": 23.809523809523913,
+  "photon_energy_380nm_eV": 3.2627420631578947,
+  "photon_energy_980nm_eV": 1.265144881632653,
+  "two_980nm_photon_energy_fraction_of_380nm": 0.7755102040816326,
+  "conditional_170pct_emission_energy_fraction_if_380nm": 0.6591836734693877,
+  "checks": 1616
+}
