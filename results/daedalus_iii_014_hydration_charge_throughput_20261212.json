@@ -1,0 +1,64 @@
+{
+  "T": 298.15,
+  "hi": 0.8,
+  "lo": 0.3,
+  "pSat": 3169,
+  "rhoSat": 0.023030016914092788,
+  "deltaRho": 0.011515008457046394,
+  "sample": {
+    "qAhkg": 0.0093,
+    "qCkg": 33.48,
+    "electron_mol_per_water_mol": 0.000006251225560895131,
+    "water_mol_per_electron_mol": 159968.63179206848,
+    "assumed_loaded_V": 0.6,
+    "conditional_Whkg": 0.005579999999999999,
+    "water_kg_h": 17921.14695340502,
+    "water_only_inlet_exergy_Whkg": 37.49029792037442,
+    "conditional_fraction_inlet": 0.0001488385078147779,
+    "ideal_minimum_water_kg_h": 2.6673567708741563,
+    "conditional_airflow_m3_s": 432.3137403255302,
+    "conditional_dp_Pa": 0.0013878809393108875,
+    "break_even_dp_Pa": 0.13878809393108876,
+    "finite_air_J_m3": 902.0983222353283,
+    "finite_air_Whkg": 21.76141409034326,
+    "finite_ideal_dp_cap_Pa": 5.41258993341197
+  },
+  "li": {
+    "peak_W_m2": 0.16,
+    "load_ohm": 30000,
+    "device_area_m2": 0.0001,
+    "device_peak_W": 0.000016,
+    "conditional_loaded_V": 0.6928203230275509,
+    "conditional_loaded_A": 0.00002309401076758503,
+    "peak_area_m2": 625,
+    "peak_device_equivalent": 6250000
+  },
+  "cases": [
+    {
+      "added_pressure_Pa": 0.01,
+      "required_Whkg_for_positive_net": 0.00040205177850274307,
+      "required_Whkg_for_1W_cap": 0.04020517785027431
+    },
+    {
+      "added_pressure_Pa": 0.1,
+      "required_Whkg_for_positive_net": 0.004020517785027431,
+      "required_Whkg_for_1W_cap": 0.4020517785027431
+    },
+    {
+      "added_pressure_Pa": 1,
+      "required_Whkg_for_positive_net": 0.04020517785027431,
+      "required_Whkg_for_1W_cap": 4.0205177850274305
+    },
+    {
+      "added_pressure_Pa": 10,
+      "required_Whkg_for_positive_net": 0.4020517785027431,
+      "required_Whkg_for_1W_cap": 40.20517785027431
+    }
+  ],
+  "checks": {
+    "random_stages": 1000,
+    "maxClosure_J_mol": 1.8189894035458565e-12,
+    "maxFiniteResidual_J_m3": 1.8189894035458565e-12,
+    "seed_initial": 17671
+  }
+}
