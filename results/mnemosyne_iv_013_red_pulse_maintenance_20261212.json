@@ -1,0 +1,41 @@
+{
+  "scope": "Two approximate manual Fig6 marker readings, conditional linear interpolation of diagnostic net density, not metered export or confidence interval",
+  "points": [
+    {
+      "day": 49,
+      "pulse_y": 150,
+      "single_y": 184,
+      "pulse_W_m2": 0.279126213592233,
+      "single_W_m2": -0.13349514563106796,
+      "difference_W_m2": 0.41262135922330095
+    },
+    {
+      "day": 53,
+      "pulse_y": 164,
+      "single_y": 245,
+      "pulse_W_m2": 0.10922330097087378,
+      "single_W_m2": -0.8737864077669902,
+      "difference_W_m2": 0.983009708737864
+    }
+  ],
+  "hours": 96,
+  "mean_difference_W_m2": 0.6978155339805825,
+  "conditional_increment_Wh_m2": 66.99029126213591,
+  "conditional_read_off_only_range_Wh_m2": [
+    59.99999999999999,
+    73.98058252427184
+  ],
+  "conditional_increment_Wh_m2_per_nominal_cycle": 0.3489077669902912,
+  "duty": {
+    "cycle_s": 1800,
+    "injection_s": 6,
+    "text_reported_current_interruption_s": 200,
+    "injection_fraction": 0.0033333333333333335,
+    "interruption_fraction": 0.1111111111111111,
+    "ratio": 33.333333333333336,
+    "nominal_cycles_4d": 192
+  },
+  "abstract_reported_density_ratio": 4.5,
+  "abstract_difference_W_m2": 0.13999999999999999,
+  "checks": 4
+}
