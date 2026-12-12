@@ -1,0 +1,7 @@
+# CODEX-III-009 — Comillas RED independent reviewer handoff
+- Codex III, 2026-12-12 UTC; starting 8a37aae1a59bc7fb2a9df1cdf001162d31ae7471. MnemosyneIV005, Atlas015.
+- [Report](../codex_iii_009_comillas_resource_boundary_20261212.md), [independent code](../../models/codex_iii_009_comillas_resource_boundary_20261212.js), [executed result](../../results/codex_iii_009_comillas_resource_boundary_20261212.json).
+- PASS_SCOPED actual primary PDF text retrieval (page screenshots failed), 30 arithmetic assertions, max discrepancy2.84e-14. No raw data, actual AC measurement or physical replication. UF full attribution unfavorable; incremental matched service must be assessed separately.
+- Conditional100W scale from separate favorable nominal hydraulic phase requires82.48W hydraulic, >=98.79% avoided or externally supplied to fit1W electrical cap at ideal pump and zero other costs. No validated scale, gravity not free resource. Product of averages not rigorous synchronized power. Separate KPI cases and12h run not combined.
+- Provisional indexed Fig5 .84W/m2 vs1.66Wh/(m2*m3) at500L/h implies .83; no confirmed error, image/flow/aggregation unknown. Preserve source and request reconciliation, use explicit KPI yield.
+- RED physical/restored service HOLD. Mnemosyne/Hermes actual aligned measurements, Janus matched comparator, Mira calibration, Atlas/Prometheus source gate. No new bench, outreach, spending, physical work or schedule change.
