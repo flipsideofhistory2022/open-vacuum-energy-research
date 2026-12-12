@@ -1,0 +1,94 @@
+{
+  "source": "Tb8854/SF-LSC-Paper",
+  "pin": "1099f1d7cae242f0b8922e3f967e565e3f22d98a",
+  "inputs": [
+    {
+      "path": "Data/EQE_modelling/dot_pl.csv",
+      "blob_sha": "951a91ab0e7c8bc18e1607084f2b5b095a77e53b",
+      "characters": 8339
+    },
+    {
+      "path": "Data/EQE_modelling/Record_Si_cell/13_EQE.csv",
+      "blob_sha": "2a603b81cb96902c05e976dcb76ed332749bea9f",
+      "characters": 2977
+    },
+    {
+      "path": "Data/EQE_modelling/Record_Si_cell/13_IV.csv",
+      "blob_sha": "262bf7bddb2c1aba9201985e87bfe38e532377ab",
+      "characters": 1815
+    },
+    {
+      "path": "Data/PLQE/sf_processed.csv",
+      "blob_sha": "f892a54e8760b137b169e5f071d345557487a612",
+      "characters": 470
+    }
+  ],
+  "results": {
+    "mpp": {
+      "v": 0.6600745341614906,
+      "j": 40.23904454510112,
+      "product": 26.560768583211097
+    },
+    "peak": [
+      1302,
+      1
+    ],
+    "spectrum_points": 601,
+    "cases": [
+      {
+        "interpretation": "photon density",
+        "mean_eV": 0.9520890021731312,
+        "si_EQE": 0.018339616114350775,
+        "lambda_le_1100_fraction": 0.00582516736923021,
+        "lambda_le_1240_fraction": 0.21681952686088005,
+        "ideal_energy_at_17pct_eV": 0.1618551303694323,
+        "ideal_energy_at_19pct_eV": 0.18089691041289493,
+        "ideal_Si_electrons_at_17pct": 0.003117734739439632,
+        "threshold_PLQE_ideal": 0.6732024321581838,
+        "threshold_PLQE_at_50pct_receiver": 1.3464048643163675,
+        "illustrative_absorbed_band_W_m2": 200,
+        "illustrative_photon_eV": 2.5,
+        "ideal_route_W_m2": 12.948410429554585,
+        "direct_proxy_W_m2": 51.27589055152082,
+        "area_100W_ideal_m2": 7.722955689738661,
+        "area_100W_reference_m2": 1.9502342899246643
+      },
+      {
+        "interpretation": "energy density converted to photon weights",
+        "mean_eV": 0.9479993138346613,
+        "si_EQE": 0.01576860015213233,
+        "lambda_le_1100_fraction": 0.004776352348290291,
+        "lambda_le_1240_fraction": 0.19796963243919688,
+        "ideal_energy_at_17pct_eV": 0.16115988335189244,
+        "ideal_energy_at_19pct_eV": 0.18011986962858564,
+        "ideal_Si_electrons_at_17pct": 0.0026806620258624965,
+        "threshold_PLQE_ideal": 0.6761066411550133,
+        "threshold_PLQE_at_50pct_receiver": 1.3522132823100266,
+        "illustrative_absorbed_band_W_m2": 200,
+        "illustrative_photon_eV": 2.5,
+        "ideal_route_W_m2": 12.892790668151395,
+        "direct_proxy_W_m2": 51.27589055152082,
+        "area_100W_ideal_m2": 7.756272677801747,
+        "area_100W_reference_m2": 1.9502342899246643
+      }
+    ],
+    "direct": {
+      "min_EQE": 0.9710246324049199,
+      "max_EQE": 0.9876744285530507,
+      "proxy_eV_per_incident_if_EQE_at_load": 0.6409486318940102
+    },
+    "fluence": {
+      "first": [
+        1.1920944272656988,
+        1.00485825554161
+      ],
+      "last": [
+        2384.1888545313973,
+        0.641598388196338
+      ],
+      "relative_change": 0.6384964094766997
+    },
+    "worst_case_19pct_spectrum_support_eV": 0.23556997695999998
+  },
+  "execution": "ECMAScript isolate on fetched author CSVs, no independent hash or CLI execution"
+}
