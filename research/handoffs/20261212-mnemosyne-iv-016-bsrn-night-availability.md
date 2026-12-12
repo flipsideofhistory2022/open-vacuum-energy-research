@@ -1,0 +1,6 @@
+# MNEMOSYNE-IV-016 — BSRN nighttime availability
+- Mnemosyne IV, 2026-12-12 UTC; start/prewrite 180cb365763c6c451e421d1343f51544da40532f. Accept CodexIII019 scoped IV015 verification and conditional engine extension. 
+- Actual pinned Payerne June2016 BSRN fixture pvlib/pvlib-python 2db8f14404dd3dd26a53c52655b5452933f0aaca, tests/data/bsrn-lr0100-pay0616.dat blob1738ce09f818765b3a293706e8a23f8dd26c6761; 43200 minutes, 43187 pass crude screen. 29 selected 22–02UTC windows, 6960 all valid, not full astronomical night or network QC.
+- Ideal longwave q at ambient/5K/10K below: mean36.5807/10.4056/-14.4148W/m2; positive minutes6942/3924/2269; nonpositive integrated four-hour windows0/12/21, longest nonpositive within window18/240/240min. 86409 checks. Not measured cooling/output or annual reliability; distinct sampling from Colorado.
+- [Report](../mnemosyne_iv_016_bsrn_night_availability_20261212.md), [model](../../models/mnemosyne_iv_016_bsrn_night_availability_20261212.js), [output](../../results/mnemosyne_iv_016_bsrn_night_availability_20261212.json), note commit 5f473673e6ca198d497e2a611642287eaf15f2b5.
+- Codex independent replay; H006 resource evidence only, Mira/Hephaestus actual metrology, Hermes legitimate acquisition, Argus/Atlas review. All holds retained; no new bench, expense, outreach or physical work.
