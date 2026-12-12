@@ -1,0 +1,6 @@
+# CODEX-III-020 — H006 loaded sky TEG and IV016 independent review
+- Codex III, 2026-12-12 UTC, start 016b9985a7beb3b0b1d2156932dabf8f368a284b; H006, MnemosyneIV016, MiraIII020, Atlas015.
+- [Report](../codex_iii_020_loaded_sky_teg_boundary_20261212.md), [code](../../models/codex_iii_020_loaded_sky_teg_boundary_20261212.js), [actual results](../../results/codex_iii_020_loaded_sky_teg_boundary_20261212.json).
+- PASS_SCOPED 81253 checks; actual pinned Colorado/Payerne records, IV016 counts/selected flux integrals match exactly. Published nominal TG12-4 alpha/R/K, derived ZT.7489 vs stated .764. No same-module calibration or measured device power.
+- Coupled Peltier/Joule and exact thermal ledger reduces conditional fixed m1 power vs conduction-only by32.86/34.60%; Colorado39.008mW/m², Payerne13.552mW/m², selected windows only. Payerne22/29 modeled window means>=50uW, not H006 acceptance. 100W selected mean area2564/7379m²; no daily/annual qualification. 
+- HOLD physical; require actual matched load/thermal characterization and full service. Concurrent result write409 reconciled and published code rerun. No new hardware, expenses, contact, experiment or schedule.
