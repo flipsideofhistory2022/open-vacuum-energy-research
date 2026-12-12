@@ -1,0 +1,137 @@
+{
+  "start": "8627b712a58cc597b1abb36e1b4a8b2a20b0e976",
+  "refresh": "3d36cfe3484e24f466f427aed000d25bbed5df3d",
+  "input_blobs": [
+    "eebd60763002a1af9b1e8788fe46190fbdf0a38e",
+    "f5fb3c9cbb605508cdf30beb15ed159d22544642"
+  ],
+  "execution": "actual ECMAScript isolate; first invocation failed on undefined result label, corrected and rerun; standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 92,
+  "max_scaled_archive_error": 8.673617379884035e-19,
+  "table": [
+    {
+      "ref": 44,
+      "printed": 0.034,
+      "recomputed": 0.034,
+      "printed_over_recomputed": 1
+    },
+    {
+      "ref": 11,
+      "printed": 0.036,
+      "recomputed": 0.0035700779335530114,
+      "printed_over_recomputed": 10.08381348251748
+    },
+    {
+      "ref": 45,
+      "printed": 0.000046,
+      "recomputed": 0.0004741379310344828,
+      "printed_over_recomputed": 0.09701818181818181
+    },
+    {
+      "ref": 46,
+      "printed": 0.00057,
+      "recomputed": 0.0005779316734811085,
+      "printed_over_recomputed": 0.9862757591510205
+    },
+    {
+      "ref": 47,
+      "printed": 0.0025,
+      "recomputed": 0.002551020408163265,
+      "printed_over_recomputed": 0.9800000000000001
+    },
+    {
+      "ref": 4,
+      "printed": 0.0072,
+      "recomputed": 0.007270916334661355,
+      "printed_over_recomputed": 0.9902465753424657
+    },
+    {
+      "ref": 48,
+      "printed": 0.185,
+      "recomputed": 0.1866549088771311,
+      "printed_over_recomputed": 0.9911338582677165
+    },
+    {
+      "ref": "new",
+      "printed": 0.5775,
+      "recomputed": 0.5787037037037037,
+      "printed_over_recomputed": 0.99792
+    }
+  ],
+  "common_RMS_conditional_ratio": 1.5314203705162204,
+  "units_at_peak": 400000,
+  "conditional_reported_volume_m3": 43.199999999999996,
+  "progressive_wave_equivalent_area_m2": 10290,
+  "matched_damping": [
+    {
+      "beta": 0.5,
+      "retained_minimum": 0.2,
+      "eta": 0.125,
+      "required_existing_dissipation_W": 800
+    },
+    {
+      "beta": 1,
+      "retained_minimum": 0.2,
+      "eta": 0.25,
+      "required_existing_dissipation_W": 400
+    },
+    {
+      "beta": 2,
+      "retained_minimum": 0.2,
+      "eta": 0.48,
+      "required_existing_dissipation_W": 208.33333333333334
+    },
+    {
+      "beta": 5,
+      "retained_minimum": 0.2,
+      "eta": 0.672,
+      "required_existing_dissipation_W": 148.8095238095238
+    },
+    {
+      "beta": 10,
+      "retained_minimum": 0.2,
+      "eta": 0.7360000000000001,
+      "required_existing_dissipation_W": 135.86956521739128
+    },
+    {
+      "beta": 100,
+      "retained_minimum": 0.2,
+      "eta": 0.7936000000000001,
+      "required_existing_dissipation_W": 126.00806451612902
+    }
+  ],
+  "transmission_loss_control": {
+    "TL_dB": 14,
+    "T": 0.039810717055349734,
+    "examples": [
+      {
+        "transmitted": 0.039810717055349734,
+        "reflected": 0,
+        "absorbed": 0.9601892829446502,
+        "reflection_amplitude_imaginary": 0,
+        "transmission_amplitude_real": 0.19952623149688797
+      },
+      {
+        "transmitted": 0.039810717055349734,
+        "reflected": 0.4800946414723251,
+        "absorbed": 0.4800946414723252,
+        "reflection_amplitude_imaginary": 0.692888621260535,
+        "transmission_amplitude_real": 0.19952623149688797
+      },
+      {
+        "transmitted": 0.039810717055349734,
+        "reflected": 0.9601892829446502,
+        "absorbed": 4.163336342344337e-17,
+        "reflection_amplitude_imaginary": 0.9798924854006434,
+        "transmission_amplitude_real": 0.19952623149688797
+      }
+    ],
+    "conditional_max_absorbed_fraction": 0.9601892829446502,
+    "conditional_min_incident_W_for_100W_at_eta_0_48": 216.97110875308806,
+    "illustrative_R_upper": 0.1,
+    "A_lower": 0.8601892829446502
+  },
+  "physical_status": "HOLD",
+  "scope": "source-table verification and restricted model, no matched measured incident/reflected/absorbed/load or full service data"
+}
