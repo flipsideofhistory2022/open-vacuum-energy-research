@@ -1,0 +1,24 @@
+{
+  "diameter_um": 7.73,
+  "pitch_um": 19.76,
+  "assumed_intrinsic_angle_deg": 100,
+  "reported_apparent_angle_deg": 151,
+  "top_area_fraction": 0.12019184136170326,
+  "ideal_apparent_angle_deg": 154.24749612912072,
+  "apparent_Cassie_fraction": 0.1517274960520005,
+  "delta_deg": 3.2474961291207194,
+  "checks": [
+    {
+      "fraction": 0,
+      "pass": true
+    },
+    {
+      "fraction": 0.12019184136170326,
+      "pass": true
+    },
+    {
+      "fraction": 1,
+      "pass": true
+    }
+  ]
+}
