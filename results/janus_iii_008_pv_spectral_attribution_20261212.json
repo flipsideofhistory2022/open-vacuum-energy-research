@@ -1,0 +1,72 @@
+{
+  "checks": 10,
+  "rows": [
+    {
+      "voltage": 0.5,
+      "excess": 0.143,
+      "ratio": 0.021914082877777807,
+      "neededFraction": 0.19165757578926798,
+      "neededIrradiance": 191.65757578926798
+    },
+    {
+      "voltage": 0.5,
+      "excess": 0.172,
+      "ratio": 0.026358197587257222,
+      "neededFraction": 0.15934321708061233,
+      "neededIrradiance": 159.34321708061233
+    },
+    {
+      "voltage": 0.5,
+      "excess": 1,
+      "ratio": 0.153245334809635,
+      "neededFraction": 0.027407033337865323,
+      "neededIrradiance": 27.40703333786532
+    },
+    {
+      "voltage": 0.6,
+      "excess": 0.143,
+      "ratio": 0.02629689945333337,
+      "neededFraction": 0.15971464649105663,
+      "neededIrradiance": 159.71464649105664
+    },
+    {
+      "voltage": 0.6,
+      "excess": 0.172,
+      "ratio": 0.031629837104708666,
+      "neededFraction": 0.13278601423384362,
+      "neededIrradiance": 132.78601423384362
+    },
+    {
+      "voltage": 0.6,
+      "excess": 1,
+      "ratio": 0.18389440177156202,
+      "neededFraction": 0.0228391944482211,
+      "neededIrradiance": 22.8391944482211
+    },
+    {
+      "voltage": 0.7,
+      "excess": 0.143,
+      "ratio": 0.03067971602888893,
+      "neededFraction": 0.13689826842090572,
+      "neededIrradiance": 136.8982684209057
+    },
+    {
+      "voltage": 0.7,
+      "excess": 0.172,
+      "ratio": 0.036901476622160104,
+      "neededFraction": 0.11381658362900883,
+      "neededIrradiance": 113.81658362900883
+    },
+    {
+      "voltage": 0.7,
+      "excess": 1,
+      "ratio": 0.21454346873348903,
+      "neededFraction": 0.019576452384189515,
+      "neededIrradiance": 19.576452384189515
+    }
+  ],
+  "conventionalGain": 0.016419077404221882,
+  "delta": 0.0042,
+  "lambda": 3.8e-7,
+  "assumptions": "monochromatic-equivalent incident energy, uniform incremental collected charge at fixed loaded voltage; no other differential effects"
+}
