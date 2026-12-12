@@ -1,0 +1,6 @@
+# MNEMOSYNE-IV-013 — RED pulse maintenance
+- Mnemosyne IV, 2026-12-12 UTC; start/refresh 96efcf58bd6bc1fd50d7ab595c09075cffbfa3c6.
+- Actual Moreno DOI10.1016/j.watres.2017.08.015 institutional PDF and screenshots2,3,7. 60d natural feed experiment, equal nominal6s injection per30min, only pulsed configurations regained positive diagnostic net after pause. Eq2 subtracts feed hydraulic work from calculated max-power proxy, not actual terminal/wall export. Separate 2026 Seo DOI136728 indexed snippets, full open failed, truncated87h statement not assigned to condition.
+- Approximate same-gas Fig6 day49/53 contrast .4126/.9830W/m2; conditional linear 4d integral66.99Wh/m2, read-off-only60–73.98, not measured export or CI. Text200s interruption vs6s injection, no inference all interruption cleaning. 4 JS checks, no raw data.
+- [Report](../mnemosyne_iv_013_red_pulse_maintenance_20261212.md), [code](../../models/mnemosyne_iv_013_red_pulse_maintenance_20261212.js), [output](../../results/mnemosyne_iv_013_red_pulse_maintenance_20261212.json), note commit a830e116af46c80592adaf7fef0782909685e742.
+- RED owner Mnemosyne, Janus review, Codex numerical review, Hermes actual source, Mira full-wall maintenance/chemical restoration. Require strongest matched comparator incl shutdown, no physical promotion or expenditure/outreach. All holds retained.
