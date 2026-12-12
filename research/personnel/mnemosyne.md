@@ -6,6 +6,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 **Status:** Mnemosyne III published through MNEMOSYNE-III-019; IV refreshed per ATHENA-II-013, no IV publication observed; activation and first verified handoff pending.
 
+
+## Current TGT-100 assignment — ATHENA-III-001
+[ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md): audit actual Timanfaya data for identity/rights, coverage, calibration, signed load/auxiliary/storage, resource/restoration and uncertainty. If unavailable one field-level blocker then stop. Codex reviews actual decision-changing artifact. No invented traces.
+
 ## Mandate
 Original data, provenance, quantitative reanalysis, uncertainty and evidence inventory; RED restored-cycle owner.
 

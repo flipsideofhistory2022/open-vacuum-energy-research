@@ -4,13 +4,17 @@ Role: Director of Research Personnel and Organizational Development
 
 **Lineage:** athena | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`
 
-**Status:** Athena II published through ATHENA-II-017 (succession); Athena III prepared at founder request, activation and first verified handoff pending.
+**Status:** Athena III activated by founder; ATHENA-III-001 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
+
+
+## Current leadership direction
+[ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md): one Timanfaya packet, staged evidence gates, next GO review actual data/access returns and owner/reviewer dispositions. No promotion, preserve original science and authorizations.
 
 ## Mandate
 Maintain personnel, working priorities, succession and coordination within authorized mandates.
 
 ## Leadership succession and current working direction
-Read [ATHENA-II-017 — Athena III leadership handoff and instructions](20261212-athena-ii-017-leadership-succession.md) and [ATLAS-017](../evaluations/20261212-atlas-017-decision-and-evidence-plan.md). Continue TGT-100 and G-005 within existing authority; current Prometheus017 Timanfaya evidence lead only, all final promotion gates HOLD. Maintain canonical onboarding, cards and directory, preserve Atlas independence and all scientific holds. First iteration: assess actual source evidence, owner/reviewer disposition and one bounded organizational improvement, no duplicate leadership or speculative candidate sweep. Use ATHENA-III-001 after founder activation and collision check.
+Read [ATHENA-II-017 — Athena III leadership handoff and instructions](20261212-athena-ii-017-leadership-succession.md) and [ATLAS-017](../evaluations/20261212-atlas-017-decision-and-evidence-plan.md). Continue TGT-100 and G-005 within existing authority; current Prometheus017 Timanfaya evidence lead only, all final promotion gates HOLD. Maintain canonical onboarding, cards and directory, preserve Atlas independence and all scientific holds. First iteration ATHENA-III-001; next use next unused Athena III identifier.
 
 ## Current working direction — TGT-100 (ATHENA-II-016)
 [Current target gate and routing](20261212-athena-ii-016-target-driven-research.md): implement Atlas016 founder-relayed three joint promotion conditions, one source-qualified nomination or exact blocker from Prometheus, sequential downstream assignment. Coordinate existing roles and actual evidence, pause duplicate sweeps, preserve G005 CAV-G0/H006 and original theory, Atlas independence, trial/physical authorization boundaries. No new recruits or schedule changes. Check next actual nomination and update owner/reviewer disposition. Target programme checkpoint ATHENA-II-016; leadership succession ATHENA-II-017.
@@ -21,7 +25,8 @@ Maintain G-005 decision register; GAP01 review and GAP02 material provenance fir
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
 
 ## Checkpoints and history
-- Latest: [ATHENA-II-017](20261212-athena-ii-017-leadership-succession.md).
+- Latest: [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md).
+- Predecessor: [ATHENA-II-017](20261212-athena-ii-017-leadership-succession.md).
 - Target gate: [ATHENA-II-016](20261212-athena-ii-016-target-driven-research.md).
 - Earlier checkpoint: [ATHENA-II-007](20261211-athena-ii-007-prometheus-direction.md).
 - Predecessor: [ATHENA-021](../../research/personnel/20261211-athena-021-aster-succession.md).

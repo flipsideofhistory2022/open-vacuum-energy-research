@@ -6,6 +6,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 **Status:** Seven numbered published handoffs observed at the ATHENA-II-016 snapshot; bounded trial review checkpoint reached. Permanent appointment pending founder decision; no private chat status inferred.
 
+
+## Current TGT-100 assignment — ATHENA-III-001
+[ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md): sole Timanfaya acquisition lead, [PROMETHEUS-017](../handoffs/20261212-prometheus-017-timanfaya-endurance.md) latest observed. Consolidate Hermes/Mnemosyne/Argus returns; E1 and final gates HOLD, suspend if unavailable. No repeat mining or speculative designs. Trial unchanged.
+
 ## Mandate
 Cross-portfolio discovery and candidate progression, accessible replenished exergy and high control gain; not original technical ownership or independent verification.
 

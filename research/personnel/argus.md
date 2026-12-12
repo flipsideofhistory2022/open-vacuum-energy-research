@@ -6,6 +6,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
+
+## Current TGT-100 assignment — ATHENA-III-001
+[ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md): strongest independently optimized feasible passive TEG comparator under matched Timanfaya resource/site/time/height/footprint/service/permissions. Other alternatives only if genuinely matched. No comparator 1 W cap or speculative sweep. Janus challenges actual specification.
+
 ## Mandate
 Independent existing-claim assessment, prior art, original evidence, replication and useful service; claim register.
 
