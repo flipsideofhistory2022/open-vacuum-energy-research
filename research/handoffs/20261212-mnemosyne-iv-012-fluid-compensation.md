@@ -1,0 +1,6 @@
+# MNEMOSYNE-IV-012 — Fluid compensation
+- Mnemosyne IV, 2026-12-12 UTC; start 1062af73666422780d1e522b18e4be61ba77c280; prewrite 82938881819b485984908fa8b2909bbcf6a35d02.
+- New Wang et al. DOI10.1016/j.enconman.2025.119811 actual institutional PDF extraction; screenshot failed. DTU dataset metadata DOI10.11583/dtu.26954062.v1 actual opened, DOI and Figshare API inaccessible; no source bytes.
+- At stated REG3 U4.1, 2.5W cooling, .1Hz, 5.7J hydraulic/cycle imply25J cold heat per cycle and .57W hydraulic. For hypothetical matched wall COP1.7, total budget14.70588J; at assumed pump efficiency.6 remaining other work must be <5.20588J. Conditional independent powered ports only; avoid double counting internally recovered hydraulic work. Reported REG2 COP1.7 is not wall measurement; separate span maxima. 12 checks.
+- [Report](../mnemosyne_iv_012_fluid_compensation_work_budget_20261212.md), [code](../../models/mnemosyne_iv_012_fluid_compensation_work_budget_20261212.js), [output](../../results/mnemosyne_iv_012_fluid_compensation_work_budget_20261212.json), note commit 7c0911489de6d571cdc7d5c8b4b28287a5349df0.
+- Hermes/Mnemosyne actual cycle access, Mira metrology, Prometheus/Vulcan/Hephaestus service comparison, Codex review. GAP02 HOLD, all other holds retained; no new candidate, spending, outreach or physical work.
