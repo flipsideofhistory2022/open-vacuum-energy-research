@@ -1,0 +1,54 @@
+{
+  "model": "assumed fixed drive budget, exponential overlap and directional single-mode recoil; not material data",
+  "c": 299792458,
+  "photon_N_per_W": 3.3356409519815204e-9,
+  "rows": [
+    {
+      "d_over_lambda": 0.001,
+      "q": 79.56490319030462,
+      "mode_fraction": 0.36793754812942203,
+      "ideal_gain": 29.27722749067214,
+      "half_efficiency_gain": 14.63861374533607,
+      "ideal_force_N_at_100W": 0.000009765831897836515,
+      "ideal_acceleration_m_s2_at_100kg": 9.765831897836516e-8
+    },
+    {
+      "d_over_lambda": 0.01,
+      "q": 7.830033784834234,
+      "mode_fraction": 0.3738311460626481,
+      "ideal_gain": 2.9508855663055544,
+      "half_efficiency_gain": 1.4754427831527772,
+      "ideal_force_N_at_100W": 9.843094739579987e-7,
+      "ideal_acceleration_m_s2_at_100kg": 9.843094739579988e-9
+    },
+    {
+      "d_over_lambda": 0.025,
+      "q": 2.829705152570493,
+      "mode_fraction": 0.4110756196827859,
+      "ideal_gain": 1.2337221913675205,
+      "half_efficiency_gain": 0.6168610956837602,
+      "ideal_force_N_at_100W": 4.115254264893884e-7,
+      "ideal_acceleration_m_s2_at_100kg": 4.115254264893884e-9
+    },
+    {
+      "d_over_lambda": 0.05,
+      "q": 0,
+      "mode_fraction": 1,
+      "ideal_gain": 1,
+      "half_efficiency_gain": 0.5,
+      "ideal_force_N_at_100W": 3.3356409519815204e-7,
+      "ideal_acceleration_m_s2_at_100kg": 3.3356409519815204e-9
+    },
+    {
+      "d_over_lambda": 0.1,
+      "q": 0,
+      "mode_fraction": 1,
+      "ideal_gain": 1,
+      "half_efficiency_gain": 0.5,
+      "ideal_force_N_at_100W": 3.3356409519815204e-7,
+      "ideal_acceleration_m_s2_at_100kg": 3.3356409519815204e-9
+    }
+  ],
+  "ideal_superphoton_gap_threshold_over_lambda": 0.03201968043302214,
+  "checks": 100022
+}
