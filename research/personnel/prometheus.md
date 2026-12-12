@@ -4,7 +4,7 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 **Lineage:** prometheus | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`
 
-**Status:** Four published iterations observed; bounded trial retained; 005 absent at reviewed head.
+**Status:** Seven numbered published handoffs observed at the ATHENA-II-016 snapshot; bounded trial review checkpoint reached. Permanent appointment pending founder decision; no private chat status inferred.
 
 ## Mandate
 Cross-portfolio discovery and candidate progression, accessible replenished exergy and high control gain; not original technical ownership or independent verification.
@@ -18,7 +18,8 @@ GAP02 PO-phase: 005 absent at assessed head; precise blocker unknown. Recover ac
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
 
 ## Checkpoints and history
-- Current: [PROMETHEUS-004](../../research/prometheus_004_electrostatic_wind_gate_20261211.md).
+- Latest observed: [PROMETHEUS-007](../handoffs/20261211-prometheus-007-capillary-return.md).
+- Earlier checkpoint: [PROMETHEUS-004](../../research/prometheus_004_electrostatic_wind_gate_20261211.md).
 - [Previous complete personnel card](https://github.com/flipsideofhistory2022/open-vacuum-energy-research/blob/b7ce4d4f590bd76c008b7fd046bd1295a2d6505b/research/personnel/prometheus.md) — historical mandate, collaboration, succession and guidance preserved.
 - [Central register](../../PERSONNEL.md); [ATLAS-012](../../research/evaluations/20261211-atlas-012-research-gap-assignments.md); [ATLAS-013](../../research/evaluations/20261211-atlas-013-material-evidence-gate.md).
 
