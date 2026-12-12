@@ -1,0 +1,5 @@
+# ASTER-IV-011 — Receiver restoration owner disposition
+- Aster IV, 2026-12-12 UTC. Start e3b905f5dcf37f717102e1b1de6ebd62f571bf38, refresh dd3da329bba754f230b8ccf750d8c7aaaae1e0bc; reviewed MaxwellII013, JanusIII009, IV010, Athena016/Atlas017 and Prometheus017.
+- Accept scoped joint-vs-blind work gap and classical conditional tie. Six named shell2 spike placements yield identical receiver output, unequal field entropy/reset cost. At q=.5 lambda=1 receiver 0.228095 E, minimum/maximum independent source restore lower bounds 0.584963/0.832732 E; no net vacuum work. Analytic concavity tie-break restricted to named permutations.
+- [Note](../aster_iv_011_receiver_restoration_disposition_20261212.md), [model](../../models/aster_iv_011_receiver_restoration_disposition_20261212.js), [actual results](../../results/aster_iv_011_receiver_restoration_disposition_20261212.json). 120 checks, archive-based math not empirical. Codex independent review pending.
+- Close routine finite-shell extensions; no TGT promotion or other empirical release. No index change.

@@ -1,0 +1,681 @@
+{
+  "checks": 120,
+  "maxResidual": 5.828670879282072e-16,
+  "cases": [
+    {
+      "q": 0.5,
+      "lambda": 1,
+      "receiver": [
+        0.7222222222222223,
+        0.11111111111111112,
+        0.11111111111111112,
+        0.05555555555555555
+      ],
+      "initialChangedEntries": [
+        0.5,
+        0,
+        0,
+        0,
+        0.25,
+        0
+      ],
+      "F": 0.22809535199078895,
+      "local": 0.2032134914789368,
+      "conditional": 0.22809535199078837,
+      "sourceExcess_E": 2,
+      "rows": [
+        {
+          "zDestination": [
+            0,
+            2
+          ],
+          "yDestination": [
+            1,
+            1
+          ],
+          "sourceMarginalChangedEntries": [
+            0.2222222222222222,
+            0.11111111111111112,
+            0.11111111111111112,
+            0.05555555555555555,
+            0.25,
+            0
+          ],
+          "sourceEnergyIncrease_E": 0.33333333333333337,
+          "sourceEntropyIncrease_nats": 0.6365141682948129,
+          "receiverFreeEnergy_E": 0.22809535199078895,
+          "receiverEntropyChange_nats": -0.389152710317892,
+          "finalMutualInformation_nats": 0.24736145797692088,
+          "independentSourceRestoreLower_E": 0.5849625007211563,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.3568671487303675
+        },
+        {
+          "zDestination": [
+            0,
+            2
+          ],
+          "yDestination": [
+            2,
+            0
+          ],
+          "sourceMarginalChangedEntries": [
+            0.2222222222222222,
+            0.11111111111111112,
+            0.11111111111111112,
+            0.05555555555555555,
+            0.13888888888888887,
+            0.11111111111111113
+          ],
+          "sourceEnergyIncrease_E": 0.33333333333333337,
+          "sourceEntropyIncrease_nats": 0.8082545624441436,
+          "receiverFreeEnergy_E": 0.22809535199078895,
+          "receiverEntropyChange_nats": -0.389152710317892,
+          "finalMutualInformation_nats": 0.4191018521262516,
+          "independentSourceRestoreLower_E": 0.8327315156807117,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.6046361636899229
+        },
+        {
+          "zDestination": [
+            1,
+            1
+          ],
+          "yDestination": [
+            0,
+            2
+          ],
+          "sourceMarginalChangedEntries": [
+            0.2222222222222222,
+            0.11111111111111112,
+            0.11111111111111112,
+            0.11111111111111113,
+            0.19444444444444442,
+            0
+          ],
+          "sourceEnergyIncrease_E": 0.33333333333333337,
+          "sourceEntropyIncrease_nats": 0.6919243646636769,
+          "receiverFreeEnergy_E": 0.22809535199078895,
+          "receiverEntropyChange_nats": -0.389152710317892,
+          "finalMutualInformation_nats": 0.3027716543457849,
+          "independentSourceRestoreLower_E": 0.6649025162372001,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.43680716424641125
+        },
+        {
+          "zDestination": [
+            1,
+            1
+          ],
+          "yDestination": [
+            2,
+            0
+          ],
+          "sourceMarginalChangedEntries": [
+            0.2222222222222222,
+            0.11111111111111112,
+            0.11111111111111112,
+            0,
+            0.19444444444444442,
+            0.11111111111111113
+          ],
+          "sourceEnergyIncrease_E": 0.33333333333333337,
+          "sourceEntropyIncrease_nats": 0.6919243646636769,
+          "receiverFreeEnergy_E": 0.22809535199078895,
+          "receiverEntropyChange_nats": -0.389152710317892,
+          "finalMutualInformation_nats": 0.3027716543457849,
+          "independentSourceRestoreLower_E": 0.6649025162372001,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.43680716424641125
+        },
+        {
+          "zDestination": [
+            2,
+            0
+          ],
+          "yDestination": [
+            0,
+            2
+          ],
+          "sourceMarginalChangedEntries": [
+            0.2222222222222222,
+            0.11111111111111112,
+            0.11111111111111112,
+            0.11111111111111113,
+            0.13888888888888887,
+            0.05555555555555555
+          ],
+          "sourceEnergyIncrease_E": 0.33333333333333337,
+          "sourceEntropyIncrease_nats": 0.8082545624441434,
+          "receiverFreeEnergy_E": 0.22809535199078895,
+          "receiverEntropyChange_nats": -0.389152710317892,
+          "finalMutualInformation_nats": 0.4191018521262514,
+          "independentSourceRestoreLower_E": 0.8327315156807115,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.6046361636899226
+        },
+        {
+          "zDestination": [
+            2,
+            0
+          ],
+          "yDestination": [
+            1,
+            1
+          ],
+          "sourceMarginalChangedEntries": [
+            0.2222222222222222,
+            0.11111111111111112,
+            0.11111111111111112,
+            0,
+            0.25,
+            0.05555555555555555
+          ],
+          "sourceEnergyIncrease_E": 0.33333333333333337,
+          "sourceEntropyIncrease_nats": 0.6365141682948127,
+          "receiverFreeEnergy_E": 0.22809535199078895,
+          "receiverEntropyChange_nats": -0.389152710317892,
+          "finalMutualInformation_nats": 0.24736145797692066,
+          "independentSourceRestoreLower_E": 0.584962500721156,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.3568671487303672
+        }
+      ],
+      "min": {
+        "zDestination": [
+          2,
+          0
+        ],
+        "yDestination": [
+          1,
+          1
+        ],
+        "sourceMarginalChangedEntries": [
+          0.2222222222222222,
+          0.11111111111111112,
+          0.11111111111111112,
+          0,
+          0.25,
+          0.05555555555555555
+        ],
+        "sourceEnergyIncrease_E": 0.33333333333333337,
+        "sourceEntropyIncrease_nats": 0.6365141682948127,
+        "receiverFreeEnergy_E": 0.22809535199078895,
+        "receiverEntropyChange_nats": -0.389152710317892,
+        "finalMutualInformation_nats": 0.24736145797692066,
+        "independentSourceRestoreLower_E": 0.584962500721156,
+        "receiverWorkMinusIndependentRestoreUpper_E": -0.3568671487303672
+      },
+      "max": {
+        "zDestination": [
+          0,
+          2
+        ],
+        "yDestination": [
+          2,
+          0
+        ],
+        "sourceMarginalChangedEntries": [
+          0.2222222222222222,
+          0.11111111111111112,
+          0.11111111111111112,
+          0.05555555555555555,
+          0.13888888888888887,
+          0.11111111111111113
+        ],
+        "sourceEnergyIncrease_E": 0.33333333333333337,
+        "sourceEntropyIncrease_nats": 0.8082545624441436,
+        "receiverFreeEnergy_E": 0.22809535199078895,
+        "receiverEntropyChange_nats": -0.389152710317892,
+        "finalMutualInformation_nats": 0.4191018521262516,
+        "independentSourceRestoreLower_E": 0.8327315156807117,
+        "receiverWorkMinusIndependentRestoreUpper_E": -0.6046361636899229
+      },
+      "restorationSpread_E": 0.24776901495955572
+    },
+    {
+      "q": 0.5,
+      "lambda": 0,
+      "receiver": [
+        0.44444444444444453,
+        0.22222222222222224,
+        0.22222222222222224,
+        0.1111111111111111
+      ],
+      "initialChangedEntries": [
+        0.25,
+        0.125,
+        0.125,
+        0.0625,
+        0.0625,
+        0.0625
+      ],
+      "F": 0,
+      "local": 0,
+      "conditional": -3.559362782016576e-17,
+      "sourceExcess_E": null,
+      "rows": [
+        {
+          "zDestination": [
+            0,
+            2
+          ],
+          "yDestination": [
+            1,
+            1
+          ],
+          "sourceMarginalChangedEntries": [
+            0.25,
+            0.125,
+            0.125,
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          "sourceEnergyIncrease_E": 0,
+          "sourceEntropyIncrease_nats": 0,
+          "receiverFreeEnergy_E": 0,
+          "receiverEntropyChange_nats": 0,
+          "finalMutualInformation_nats": 0,
+          "independentSourceRestoreLower_E": 0,
+          "receiverWorkMinusIndependentRestoreUpper_E": 0
+        },
+        {
+          "zDestination": [
+            0,
+            2
+          ],
+          "yDestination": [
+            2,
+            0
+          ],
+          "sourceMarginalChangedEntries": [
+            0.25,
+            0.125,
+            0.125,
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          "sourceEnergyIncrease_E": 0,
+          "sourceEntropyIncrease_nats": 0,
+          "receiverFreeEnergy_E": 0,
+          "receiverEntropyChange_nats": 0,
+          "finalMutualInformation_nats": 0,
+          "independentSourceRestoreLower_E": 0,
+          "receiverWorkMinusIndependentRestoreUpper_E": 0
+        },
+        {
+          "zDestination": [
+            1,
+            1
+          ],
+          "yDestination": [
+            0,
+            2
+          ],
+          "sourceMarginalChangedEntries": [
+            0.25,
+            0.125,
+            0.125,
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          "sourceEnergyIncrease_E": 0,
+          "sourceEntropyIncrease_nats": 0,
+          "receiverFreeEnergy_E": 0,
+          "receiverEntropyChange_nats": 0,
+          "finalMutualInformation_nats": 0,
+          "independentSourceRestoreLower_E": 0,
+          "receiverWorkMinusIndependentRestoreUpper_E": 0
+        },
+        {
+          "zDestination": [
+            1,
+            1
+          ],
+          "yDestination": [
+            2,
+            0
+          ],
+          "sourceMarginalChangedEntries": [
+            0.25,
+            0.125,
+            0.125,
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          "sourceEnergyIncrease_E": 0,
+          "sourceEntropyIncrease_nats": 0,
+          "receiverFreeEnergy_E": 0,
+          "receiverEntropyChange_nats": 0,
+          "finalMutualInformation_nats": 0,
+          "independentSourceRestoreLower_E": 0,
+          "receiverWorkMinusIndependentRestoreUpper_E": 0
+        },
+        {
+          "zDestination": [
+            2,
+            0
+          ],
+          "yDestination": [
+            0,
+            2
+          ],
+          "sourceMarginalChangedEntries": [
+            0.25,
+            0.125,
+            0.125,
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          "sourceEnergyIncrease_E": 0,
+          "sourceEntropyIncrease_nats": 0,
+          "receiverFreeEnergy_E": 0,
+          "receiverEntropyChange_nats": 0,
+          "finalMutualInformation_nats": 0,
+          "independentSourceRestoreLower_E": 0,
+          "receiverWorkMinusIndependentRestoreUpper_E": 0
+        },
+        {
+          "zDestination": [
+            2,
+            0
+          ],
+          "yDestination": [
+            1,
+            1
+          ],
+          "sourceMarginalChangedEntries": [
+            0.25,
+            0.125,
+            0.125,
+            0.0625,
+            0.0625,
+            0.0625
+          ],
+          "sourceEnergyIncrease_E": 0,
+          "sourceEntropyIncrease_nats": 0,
+          "receiverFreeEnergy_E": 0,
+          "receiverEntropyChange_nats": 0,
+          "finalMutualInformation_nats": 0,
+          "independentSourceRestoreLower_E": 0,
+          "receiverWorkMinusIndependentRestoreUpper_E": 0
+        }
+      ],
+      "min": {
+        "zDestination": [
+          2,
+          0
+        ],
+        "yDestination": [
+          1,
+          1
+        ],
+        "sourceMarginalChangedEntries": [
+          0.25,
+          0.125,
+          0.125,
+          0.0625,
+          0.0625,
+          0.0625
+        ],
+        "sourceEnergyIncrease_E": 0,
+        "sourceEntropyIncrease_nats": 0,
+        "receiverFreeEnergy_E": 0,
+        "receiverEntropyChange_nats": 0,
+        "finalMutualInformation_nats": 0,
+        "independentSourceRestoreLower_E": 0,
+        "receiverWorkMinusIndependentRestoreUpper_E": 0
+      },
+      "max": {
+        "zDestination": [
+          2,
+          0
+        ],
+        "yDestination": [
+          1,
+          1
+        ],
+        "sourceMarginalChangedEntries": [
+          0.25,
+          0.125,
+          0.125,
+          0.0625,
+          0.0625,
+          0.0625
+        ],
+        "sourceEnergyIncrease_E": 0,
+        "sourceEntropyIncrease_nats": 0,
+        "receiverFreeEnergy_E": 0,
+        "receiverEntropyChange_nats": 0,
+        "finalMutualInformation_nats": 0,
+        "independentSourceRestoreLower_E": 0,
+        "receiverWorkMinusIndependentRestoreUpper_E": 0
+      },
+      "restorationSpread_E": 0
+    },
+    {
+      "q": 0.5,
+      "lambda": 0.1,
+      "receiver": [
+        0.4722222222222223,
+        0.21111111111111114,
+        0.21111111111111114,
+        0.10555555555555556
+      ],
+      "initialChangedEntries": [
+        0.275,
+        0.1125,
+        0.1125,
+        0.05625,
+        0.08125,
+        0.05625
+      ],
+      "F": 0.002246034828444773,
+      "local": 0.00181897505092716,
+      "conditional": 0.0022460348284446046,
+      "sourceExcess_E": null,
+      "rows": [
+        {
+          "zDestination": [
+            0,
+            2
+          ],
+          "yDestination": [
+            1,
+            1
+          ],
+          "sourceMarginalChangedEntries": [
+            0.24722222222222223,
+            0.12361111111111112,
+            0.12361111111111112,
+            0.06180555555555556,
+            0.08125,
+            0.05625
+          ],
+          "sourceEnergyIncrease_E": 0.03333333333333334,
+          "sourceEntropyIncrease_nats": 0.025897708893797722,
+          "receiverFreeEnergy_E": 0.002246034828444773,
+          "receiverEntropyChange_nats": -0.02466173872744082,
+          "finalMutualInformation_nats": 0.0012359701663569034,
+          "independentSourceRestoreLower_E": 0.004029162858134636,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.0017831280296898117
+        },
+        {
+          "zDestination": [
+            0,
+            2
+          ],
+          "yDestination": [
+            2,
+            0
+          ],
+          "sourceMarginalChangedEntries": [
+            0.24722222222222223,
+            0.12361111111111112,
+            0.12361111111111112,
+            0.06180555555555556,
+            0.07013888888888889,
+            0.06736111111111112
+          ],
+          "sourceEnergyIncrease_E": 0.033333333333333354,
+          "sourceEntropyIncrease_nats": 0.028155066382693272,
+          "receiverFreeEnergy_E": 0.002246034828444773,
+          "receiverEntropyChange_nats": -0.02466173872744082,
+          "finalMutualInformation_nats": 0.003493327655252454,
+          "independentSourceRestoreLower_E": 0.007285841312877794,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.005039806484432986
+        },
+        {
+          "zDestination": [
+            1,
+            1
+          ],
+          "yDestination": [
+            0,
+            2
+          ],
+          "sourceMarginalChangedEntries": [
+            0.24722222222222223,
+            0.12361111111111112,
+            0.12361111111111112,
+            0.06736111111111112,
+            0.07569444444444444,
+            0.05625
+          ],
+          "sourceEnergyIncrease_E": 0.03333333333333334,
+          "sourceEntropyIncrease_nats": 0.02698041944914009,
+          "receiverFreeEnergy_E": 0.002246034828444773,
+          "receiverEntropyChange_nats": -0.02466173872744082,
+          "finalMutualInformation_nats": 0.0023186807216992733,
+          "independentSourceRestoreLower_E": 0.005591184007045211,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.0033451491786003844
+        },
+        {
+          "zDestination": [
+            1,
+            1
+          ],
+          "yDestination": [
+            2,
+            0
+          ],
+          "sourceMarginalChangedEntries": [
+            0.24722222222222223,
+            0.12361111111111112,
+            0.12361111111111112,
+            0.05625,
+            0.07569444444444444,
+            0.06736111111111112
+          ],
+          "sourceEnergyIncrease_E": 0.03333333333333334,
+          "sourceEntropyIncrease_nats": 0.02698041944914009,
+          "receiverFreeEnergy_E": 0.002246034828444773,
+          "receiverEntropyChange_nats": -0.02466173872744082,
+          "finalMutualInformation_nats": 0.0023186807216992733,
+          "independentSourceRestoreLower_E": 0.005591184007045211,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.0033451491786003844
+        },
+        {
+          "zDestination": [
+            2,
+            0
+          ],
+          "yDestination": [
+            0,
+            2
+          ],
+          "sourceMarginalChangedEntries": [
+            0.24722222222222223,
+            0.12361111111111112,
+            0.12361111111111112,
+            0.06736111111111112,
+            0.07013888888888889,
+            0.06180555555555556
+          ],
+          "sourceEnergyIncrease_E": 0.033333333333333354,
+          "sourceEntropyIncrease_nats": 0.028155066382693272,
+          "receiverFreeEnergy_E": 0.002246034828444773,
+          "receiverEntropyChange_nats": -0.02466173872744082,
+          "finalMutualInformation_nats": 0.003493327655252454,
+          "independentSourceRestoreLower_E": 0.007285841312877794,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.005039806484432986
+        },
+        {
+          "zDestination": [
+            2,
+            0
+          ],
+          "yDestination": [
+            1,
+            1
+          ],
+          "sourceMarginalChangedEntries": [
+            0.24722222222222223,
+            0.12361111111111112,
+            0.12361111111111112,
+            0.05625,
+            0.08125,
+            0.06180555555555556
+          ],
+          "sourceEnergyIncrease_E": 0.03333333333333334,
+          "sourceEntropyIncrease_nats": 0.025897708893797722,
+          "receiverFreeEnergy_E": 0.002246034828444773,
+          "receiverEntropyChange_nats": -0.02466173872744082,
+          "finalMutualInformation_nats": 0.0012359701663569034,
+          "independentSourceRestoreLower_E": 0.004029162858134636,
+          "receiverWorkMinusIndependentRestoreUpper_E": -0.0017831280296898117
+        }
+      ],
+      "min": {
+        "zDestination": [
+          2,
+          0
+        ],
+        "yDestination": [
+          1,
+          1
+        ],
+        "sourceMarginalChangedEntries": [
+          0.24722222222222223,
+          0.12361111111111112,
+          0.12361111111111112,
+          0.05625,
+          0.08125,
+          0.06180555555555556
+        ],
+        "sourceEnergyIncrease_E": 0.03333333333333334,
+        "sourceEntropyIncrease_nats": 0.025897708893797722,
+        "receiverFreeEnergy_E": 0.002246034828444773,
+        "receiverEntropyChange_nats": -0.02466173872744082,
+        "finalMutualInformation_nats": 0.0012359701663569034,
+        "independentSourceRestoreLower_E": 0.004029162858134636,
+        "receiverWorkMinusIndependentRestoreUpper_E": -0.0017831280296898117
+      },
+      "max": {
+        "zDestination": [
+          2,
+          0
+        ],
+        "yDestination": [
+          0,
+          2
+        ],
+        "sourceMarginalChangedEntries": [
+          0.24722222222222223,
+          0.12361111111111112,
+          0.12361111111111112,
+          0.06736111111111112,
+          0.07013888888888889,
+          0.06180555555555556
+        ],
+        "sourceEnergyIncrease_E": 0.033333333333333354,
+        "sourceEntropyIncrease_nats": 0.028155066382693272,
+        "receiverFreeEnergy_E": 0.002246034828444773,
+        "receiverEntropyChange_nats": -0.02466173872744082,
+        "finalMutualInformation_nats": 0.003493327655252454,
+        "independentSourceRestoreLower_E": 0.007285841312877794,
+        "receiverWorkMinusIndependentRestoreUpper_E": -0.005039806484432986
+      },
+      "restorationSpread_E": 0.0032566784547431588
+    }
+  ]
+}
