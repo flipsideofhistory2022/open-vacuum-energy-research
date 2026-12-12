@@ -1,0 +1,83 @@
+{
+  "start": "9cd65d365de4eff32fd49d2ddc19c6095bf8340d",
+  "refresh": "9cd65d365de4eff32fd49d2ddc19c6095bf8340d",
+  "input_blobs": [
+    "4b1b1af03d5eb18a77dc19c684512b96c1bfdfe5",
+    "0f3c10096d34edfe5b55961decd078719e8a6bfa"
+  ],
+  "execution": "actual ECMAScript isolate, standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 2028,
+  "max_relative_error": 1.3782130437126426e-12,
+  "case": {
+    "E_meV": 50,
+    "D_meV": 1,
+    "W_meV": 3,
+    "Th": 330,
+    "Tc": 300,
+    "Tg": 300,
+    "budget_per_s": 1000000000
+  },
+  "coefficients": {
+    "h": 0.147008356157048,
+    "g": 0.49033077385440577,
+    "e": 0.8649145178368977,
+    "delta": 0.007339273371167437,
+    "A": 0.5591796870119786,
+    "Q": 0.9801413053265201,
+    "L": 0.5817519471831436,
+    "M": 0.49294311800644913,
+    "K": 0.0036178442994849796,
+    "S": 1.7378040428756525,
+    "Cstar": 0.3050259108004194
+  },
+  "original_asymmetric_cap_tie": 0.08628200954302064,
+  "optimized_gated_fW": 0.27811034276029845,
+  "unrestricted_direct_fW": 0.8819109229367159,
+  "shared_cap": [
+    {
+      "shared_cold_cap_fraction": 0.01,
+      "gated_fW": 0.028401941534237505,
+      "direct_fW": 0.034923672548293955,
+      "gated_over_direct": 0.813257583232751
+    },
+    {
+      "shared_cold_cap_fraction": 0.05,
+      "gated_fW": 0.1173844925480101,
+      "direct_fW": 0.16756307535797602,
+      "gated_over_direct": 0.7005391390509745
+    },
+    {
+      "shared_cold_cap_fraction": 0.08628200954302064,
+      "gated_fW": 0.1730692259262121,
+      "direct_fW": 0.2781103427602984,
+      "gated_over_direct": 0.62230416966326
+    },
+    {
+      "shared_cold_cap_fraction": 0.1,
+      "gated_fW": 0.18956952730845433,
+      "direct_fW": 0.3174879322572177,
+      "gated_over_direct": 0.5970920720062887
+    },
+    {
+      "shared_cold_cap_fraction": 0.2,
+      "gated_fW": 0.26017388680664977,
+      "direct_fW": 0.5644229906794983,
+      "gated_over_direct": 0.46095550872835866
+    },
+    {
+      "shared_cold_cap_fraction": 0.5,
+      "gated_fW": 0.27811034276029845,
+      "direct_fW": 0.8819109229367159,
+      "gated_over_direct": 0.31534969748895497
+    },
+    {
+      "shared_cold_cap_fraction": 1,
+      "gated_fW": 0.27811034276029845,
+      "direct_fW": 0.8819109229367159,
+      "gated_over_direct": 0.31534969748895497
+    }
+  ],
+  "physical_status": "HOLD",
+  "scope": "positive detuning, cold gate thermal equilibrium with cold contact, fixed E/W, stipulated reallocatable kinetic budget and identical upper bound on cold edge rate sum; not a universal device comparison"
+}
