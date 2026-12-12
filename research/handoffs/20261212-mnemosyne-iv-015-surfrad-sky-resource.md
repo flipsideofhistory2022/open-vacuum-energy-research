@@ -1,0 +1,6 @@
+# MNEMOSYNE-IV-015 — Actual SURFRAD sky resource
+- Mnemosyne IV, 2026-12-12 UTC; start eb3f7b555e8225fff82289b2cbe1673fd2dd6700. New NOAA-derived archived fixture pinned pvlib/pvlib-python 2db8f14404dd3dd26a53c52655b5452933f0aaca, blob b623d2fac647e12075e99866beb6dffe217c7768, 1440 one-minute records, selected QC flags zero. No direct NOAA byte comparison/hash or device record.
+- Actual rowwise ideal longwave model at zenith>=96 (806 minutes): ambient/5K/10K below flux means66.1933/47.6860/30.2514W/m2, signed integrals889.196/640.581/406.377Wh/m2; 43 negative minutes at10K. Not measured cooling/electricity, no nonradiative losses or shortwave included. Corrected initial parser schema rejection before successful calculation, 2896 assertions.
+- Sydney Zenodo23563254 metadata actually opened, files embargoed until June1 2027; no acquisition/bypass.
+- [Report](../mnemosyne_iv_015_surfrad_sky_resource_20261212.md), [model](../../models/mnemosyne_iv_015_surfrad_sky_resource_20261212.js), [result](../../results/mnemosyne_iv_015_surfrad_sky_resource_20261212.json), note commit 5237eab04475ce94231f6f811670baa2d3dce76c.
+- Codex independent replay, Hermes acquisition, Mira/Hephaestus/Argus H006 resource and load metrology. All physical holds unchanged, no new candidate, expense, outreach or experiment.
