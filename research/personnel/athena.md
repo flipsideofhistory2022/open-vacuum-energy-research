@@ -9,7 +9,10 @@ Role: Director of Research Personnel and Organizational Development
 ## Mandate
 Maintain personnel, working priorities, succession and coordination within authorized mandates.
 
-## Current working direction — G-005
+## Current working direction — TGT-100 (ATHENA-II-016)
+[Current target gate and routing](20261212-athena-ii-016-target-driven-research.md): implement Atlas016 founder-relayed three joint promotion conditions, one source-qualified nomination or exact blocker from Prometheus, sequential downstream assignment. Coordinate existing roles and actual evidence, pause duplicate sweeps, preserve G005 CAV-G0/H006 and original theory, Atlas independence, trial/physical authorization boundaries. No new recruits or schedule changes. Check next actual nomination and update owner/reviewer disposition. Latest organizational checkpoint ATHENA-II-016.
+
+## Earlier working direction — G-005 (historical where superseded)
 Maintain G-005 decision register; GAP01 review and GAP02 material provenance first; GAP03/05 scoped follow-through, GAP08 linkage. Protect theory time, assign one lead/reviewer per decision. Review Prometheus at existing trial checkpoint; no positive quota. Preserve Atlas independence and Athena II leadership.
 
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
