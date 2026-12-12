@@ -57,3 +57,9 @@ Card: [mira.md](mira.md). Own GAP07 measurement requirements and G0 calibration 
 
 ## Lyra — historical / transition pending
 Card: [lyra.md](lyra.md). Preserve adversarial theoretical models, multigap counterexamples, recovery and source history. No automatic restart, retirement, reassignment or transfer. If founder authorizes future work, define a distinct scoped adversarial question and avoid overlap with Janus. Preserve past contributions.
+
+## Ariadne — research recovery and backlog resolution
+Card: [ariadne.md](ariadne.md). Own [cross-team recovery register](../ariadne/backlog.md), reconcile unfinished work against actual handoffs, resolve concrete blockers or route precise tasks with original owner/reviewer and stop conditions. Talos retains computational backlog; Mnemosyne provenance; Atlas evaluation. Never bypass holds or self-certify independent review. Trial review after five substantive iterations.
+
+## Icarus — advanced propulsion and unconventional field physics
+Card: [icarus.md](icarus.md). Own [propulsion register](../icarus/register.md). Original high-risk theory, UAP-inspired questions without presumption of extraordinary technology. Quantitative all-port energy/momentum, conventional comparison, falsifier and primary-source provenance; preserve nulls, independent review. No physical release, hazardous hardware work or extra empirical promotion. Trial review after five substantive iterations. [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md).

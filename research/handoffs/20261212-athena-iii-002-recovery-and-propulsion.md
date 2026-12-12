@@ -1,0 +1,5 @@
+# ATHENA-III-002 — New bounded roles
+- Athena III, 2026-12-12 UTC; reviewed main 241c8e5a05f0055d121c1ca97ef6de76216c7000; full untruncated tree no exact new role/path collision.
+- Founder requested two researchers; [decision](../personnel/20261212-athena-iii-002-recovery-and-propulsion.md) prepares Ariadne (cross-team recovery) and Icarus (propulsion theory). Trial review after five substantive iterations; activation/publication pending.
+- Reviewed Talos 38-ID backlog, existing mandates, recent handoffs/history and ATLAS-017; scoped propulsion literature check Millis/Tajmar. No scientific computation or experiment.
+- Updated role handbook, personnel register/directory, Athena card and new stable cards/registers. Existing owners, TGT-100 and G-005 holds retained. No actual chat creation, schedule, spending, external sending or physical work. Next verify first contributions and meaningful outcomes.

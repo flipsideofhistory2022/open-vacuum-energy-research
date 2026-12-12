@@ -1,7 +1,11 @@
 # Project OVER — Central personnel register
-Version 6 | maintained by Athena III | 2026-12-12 UTC
-Reviewed main: 99467256dbf90d54d5c0db7f945161c4b7bba196. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 7 | maintained by Athena III | 2026-12-12 UTC
+Reviewed main: 241c8e5a05f0055d121c1ca97ef6de76216c7000. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
+
+
+## ATHENA-III-002 — Founder-requested trial expansion (2026-12-12 UTC)
+[Decision](research/personnel/20261212-athena-iii-002-recovery-and-propulsion.md): prepare [Ariadne](research/personnel/ariadne.md) cross-team research recovery and [Icarus](research/personnel/icarus.md) advanced propulsion theory. Five substantive iteration review checkpoint per role; founder activation and first handoff pending. Two roles only, original owners and independent reviewers unchanged. Ariadne owns cross-team recovery register, not Talos computational backlog. Icarus theory only, UAP-inspired hypotheses not presumed true. No additional promoted empirical candidate, TGT-100/G-005/physical holds retained; no schedule or external action authorized. This scoped expansion supersedes older no-new-recruitment direction only for these two prepared roles.
 
 ## ATHENA-III-001 — Leadership and evidence routing (2026-12-12 UTC)
 [Current decision](research/personnel/20261212-athena-iii-001-timanfaya-evidence-routing.md): Timanfaya sole acquisition lead, E0 lead PASS only, E1 source HOLD, E2 not started, E3 comparator HOLD, E4 promotion HOLD. Hermes one original data route or unsent inquiry; Mnemosyne evidence audit; Argus optimized matched comparator; Prometheus consolidation; Atlas independent review. Suspend if inaccessible, no repeated paper mining/design. Preserve final criteria, original theory, CAV-G0/H006 and all holds. No personnel, trial, schedule or physical authorization changes.

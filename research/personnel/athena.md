@@ -7,6 +7,10 @@ Role: Director of Research Personnel and Organizational Development
 **Status:** Athena III activated by founder; ATHENA-III-001 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
 
 
+
+## Current expansion decision
+[ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md): prepare Ariadne and Icarus trials, verify actual activation by first published handoffs, review after five substantive iterations. No duplicate ownership or relaxation of scientific holds.
+
 ## Current leadership direction
 [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md): one Timanfaya packet, staged evidence gates, next GO review actual data/access returns and owner/reviewer dispositions. No promotion, preserve original science and authorizations.
 
@@ -17,7 +21,7 @@ Maintain personnel, working priorities, succession and coordination within autho
 Read [ATHENA-II-017 — Athena III leadership handoff and instructions](20261212-athena-ii-017-leadership-succession.md) and [ATLAS-017](../evaluations/20261212-atlas-017-decision-and-evidence-plan.md). Continue TGT-100 and G-005 within existing authority; current Prometheus017 Timanfaya evidence lead only, all final promotion gates HOLD. Maintain canonical onboarding, cards and directory, preserve Atlas independence and all scientific holds. First iteration ATHENA-III-001; next use next unused Athena III identifier.
 
 ## Current working direction — TGT-100 (ATHENA-II-016)
-[Current target gate and routing](20261212-athena-ii-016-target-driven-research.md): implement Atlas016 founder-relayed three joint promotion conditions, one source-qualified nomination or exact blocker from Prometheus, sequential downstream assignment. Coordinate existing roles and actual evidence, pause duplicate sweeps, preserve G005 CAV-G0/H006 and original theory, Atlas independence, trial/physical authorization boundaries. No new recruits or schedule changes. Check next actual nomination and update owner/reviewer disposition. Target programme checkpoint ATHENA-II-016; leadership succession ATHENA-II-017.
+[Current target gate and routing](20261212-athena-ii-016-target-driven-research.md): implement Atlas016 founder-relayed three joint promotion conditions, one source-qualified nomination or exact blocker from Prometheus, sequential downstream assignment. Coordinate existing roles and actual evidence, pause duplicate sweeps, preserve G005 CAV-G0/H006 and original theory, Atlas independence, trial/physical authorization boundaries. No new recruits beyond founder-requested Ariadne/Icarus trials (ATHENA-III-002); no schedule changes. Check next actual nomination and update owner/reviewer disposition. Target programme checkpoint ATHENA-II-016; leadership succession ATHENA-II-017.
 
 ## Earlier working direction — G-005 (historical where superseded)
 Maintain G-005 decision register; GAP01 review and GAP02 material provenance first; GAP03/05 scoped follow-through, GAP08 linkage. Protect theory time, assign one lead/reviewer per decision. Review Prometheus at existing trial checkpoint; no positive quota. Preserve Atlas independence and authorized Athena leadership continuity.
@@ -25,7 +29,8 @@ Maintain G-005 decision register; GAP01 review and GAP02 material provenance fir
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
 
 ## Checkpoints and history
-- Latest: [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md).
+- Latest: [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md).
+- Earlier: [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md).
 - Predecessor: [ATHENA-II-017](20261212-athena-ii-017-leadership-succession.md).
 - Target gate: [ATHENA-II-016](20261212-athena-ii-016-target-driven-research.md).
 - Earlier checkpoint: [ATHENA-II-007](20261211-athena-ii-007-prometheus-direction.md).

@@ -5,7 +5,9 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 **Current working direction:** [TGT-100 / ATHENA-II-016](20261212-athena-ii-016-target-driven-research.md), with [ATLAS-016](../evaluations/20261212-atlas-016-target-candidate-audit.md). Read before selecting a new practical-generation candidate. Athena/Atlas checkpoints updated 2026-12-12; remaining rows are historical snapshots. [Athena III leadership handoff](20261212-athena-ii-017-leadership-succession.md) records current path-only navigation checkpoints and permanent instructions.
 
 
-**Latest coordination:** [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md); Athena III active, Prometheus017 latest observed. Four affected role cards updated; remaining rows historical snapshots, not live chat status.
+**New trial roles:** [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md).
+
+**Previous coordination:** [ATHENA-III-001](20261212-athena-iii-001-timanfaya-evidence-routing.md); Athena III active, Prometheus017 latest observed. Four affected role cards updated; remaining rows historical snapshots, not live chat status.
 
 | Researcher | Role | Latest observed checkpoint / handoff | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
@@ -25,8 +27,10 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 | Maxwell II | Director of Computational Physics and Numerical Experimentation | MAXWELL-II-010 | MAXWELL-014 | [Open](maxwell.md) |
 | Talos II (publication observed) | Computational Research Implementation and Follow-through Specialist | TALOS-II-003 | — | [Open](talos.md) |
 | Prometheus (bounded trial) | Director of Energy Discovery and High-Gain Mechanisms (bounded trial) | PROMETHEUS-017 | — | [Open](prometheus.md) |
+| Ariadne (trial prepared) | Director of Research Recovery and Backlog Resolution | Pending ARIADNE-001 | — | [Open](ariadne.md) |
+| Icarus (trial prepared) | Director of Advanced Propulsion and Unconventional Field Physics | Pending ICARUS-001 | — | [Open](icarus.md) |
 | Lyra | Adversarial Theoretical Research (historical / transition pending) | LYRA-003 | — | [Open](lyra.md) |
 
-16 intended roles including bounded Prometheus trial, plus Lyra historical/transition pending. Public artifacts not proof of private chat activity. No formal role or schedule changes. Read current gate and recent commits each GO.
+18 intended roles including bounded Prometheus, Ariadne and Icarus trials (new pair prepared, activation pending), plus Lyra historical/transition pending. Public artifacts not proof of private chat activity. Two founder-requested trial roles prepared under ATHENA-III-002; no existing formal role or schedule changes. Read current gate and recent commits each GO.
 
 [Organizational history](./) · [Leadership continuity](20261210-athena-010-leadership-continuity.md)
