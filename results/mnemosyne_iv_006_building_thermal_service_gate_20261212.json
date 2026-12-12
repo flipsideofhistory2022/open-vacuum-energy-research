@@ -1,0 +1,98 @@
+{
+  "scope": "Independent published summary values; peak replication and COP hypothetical, not actual matched annual building comparison",
+  "rows": [
+    {
+      "condition": "clear summer",
+      "reported_peak_W_m2": 0.1531,
+      "peak_equivalent_area_for_100W_m2": 653.1678641410842,
+      "hypothetical_24h_peak_Wh_m2": 3.6744000000000003,
+      "area_equivalent_to_8kWh_if_peak_24h_m2": 2177.226213803614,
+      "heat": [
+        {
+          "COP": 1,
+          "incremental_heating_penalty_break_even_W_m2": 0.1531
+        },
+        {
+          "COP": 2,
+          "incremental_heating_penalty_break_even_W_m2": 0.3062
+        },
+        {
+          "COP": 3,
+          "incremental_heating_penalty_break_even_W_m2": 0.45930000000000004
+        },
+        {
+          "COP": 4,
+          "incremental_heating_penalty_break_even_W_m2": 0.6124
+        },
+        {
+          "COP": 5,
+          "incremental_heating_penalty_break_even_W_m2": 0.7655000000000001
+        }
+      ]
+    },
+    {
+      "condition": "clear winter",
+      "reported_peak_W_m2": 0.0503,
+      "peak_equivalent_area_for_100W_m2": 1988.0715705765408,
+      "hypothetical_24h_peak_Wh_m2": 1.2071999999999998,
+      "area_equivalent_to_8kWh_if_peak_24h_m2": 6626.905235255137,
+      "heat": [
+        {
+          "COP": 1,
+          "incremental_heating_penalty_break_even_W_m2": 0.0503
+        },
+        {
+          "COP": 2,
+          "incremental_heating_penalty_break_even_W_m2": 0.1006
+        },
+        {
+          "COP": 3,
+          "incremental_heating_penalty_break_even_W_m2": 0.15089999999999998
+        },
+        {
+          "COP": 4,
+          "incremental_heating_penalty_break_even_W_m2": 0.2012
+        },
+        {
+          "COP": 5,
+          "incremental_heating_penalty_break_even_W_m2": 0.2515
+        }
+      ]
+    },
+    {
+      "condition": "cloudy winter",
+      "reported_peak_W_m2": 0.0054,
+      "peak_equivalent_area_for_100W_m2": 18518.51851851852,
+      "hypothetical_24h_peak_Wh_m2": 0.1296,
+      "area_equivalent_to_8kWh_if_peak_24h_m2": 61728.3950617284,
+      "heat": [
+        {
+          "COP": 1,
+          "incremental_heating_penalty_break_even_W_m2": 0.0054
+        },
+        {
+          "COP": 2,
+          "incremental_heating_penalty_break_even_W_m2": 0.0108
+        },
+        {
+          "COP": 3,
+          "incremental_heating_penalty_break_even_W_m2": 0.0162
+        },
+        {
+          "COP": 4,
+          "incremental_heating_penalty_break_even_W_m2": 0.0216
+        },
+        {
+          "COP": 5,
+          "incremental_heating_penalty_break_even_W_m2": 0.027000000000000003
+        }
+      ]
+    }
+  ],
+  "clear_summer_to_cloudy_winter_peak_ratio": 28.35185185185185,
+  "reported_direct_cooling_savings_Wh": 8000,
+  "reported_window_h": 10,
+  "mean_savings_W_over_window": 800,
+  "conditional_reference_kWh_if_exact_20pct": 40,
+  "checks": 22
+}
