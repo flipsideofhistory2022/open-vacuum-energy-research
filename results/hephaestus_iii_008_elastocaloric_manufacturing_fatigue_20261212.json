@@ -1,0 +1,30 @@
+{
+  "scope": "Reported thermal response endpoints; conditional equal thermal-inventory and installed-cost proxy, not heat delivered or lifetime",
+  "cycles": 10000,
+  "test_frequency_Hz": 10,
+  "test_loading_duration_s": 1000,
+  "claimed_machining_fee_ratio": 0.1,
+  "rows": [
+    {
+      "name": "stamped",
+      "initial_K": 23.3,
+      "after_K": 15.8,
+      "retention": 0.6781115879828327,
+      "loss": 0.32188841201716734,
+      "conditional_active_inventory_ratio": 1.4746835443037973,
+      "conditional_machining_share_tie": 0.3576537911301859,
+      "cost_ratio_if_machining_share_half": 0.8110759493670886
+    },
+    {
+      "name": "laser_cut",
+      "initial_K": 22.7,
+      "after_K": 16.6,
+      "retention": 0.7312775330396477,
+      "loss": 0.2687224669603523,
+      "conditional_active_inventory_ratio": 1.367469879518072,
+      "conditional_machining_share_tie": 0.2985805188448359,
+      "cost_ratio_if_machining_share_half": 0.7521084337349396
+    }
+  ],
+  "checks": 11
+}
