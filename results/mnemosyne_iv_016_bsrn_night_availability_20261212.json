@@ -1,0 +1,954 @@
+{
+  "scope": "June2016 Payerne BSRN fixture, fixed 22:00-02:00 UTC 29 cross-midnight windows; not full astronomical night, not device measurements",
+  "total_rows": 43200,
+  "valid_all": 43187,
+  "selected_minutes": 6960,
+  "valid_selected": 6960,
+  "invalid_selected": 0,
+  "selected_ghi_valid_count": 6960,
+  "selected_ghi_max": 1,
+  "air_C": {
+    "min": 9.4,
+    "mean": 14.037586206896528,
+    "max": 23.2
+  },
+  "downwelling_IR_W_m2": {
+    "min": 293,
+    "mean": 349.33060344827584,
+    "max": 411
+  },
+  "offsets": [
+    {
+      "offset_K": 0,
+      "valid_minutes": 6960,
+      "positive_minutes": 6942,
+      "mean_flux_W_m2": 36.580729908907834,
+      "signed_partial_Wh_m2": 4243.364669433308,
+      "full_windows": 29,
+      "full_windows_all_positive": 28,
+      "full_windows_nonpositive_integral": 0,
+      "complete_window_energy_Wh_m2": {
+        "min": 34.27442947153028,
+        "mean": 146.3229196356315,
+        "max": 284.1935406128216
+      },
+      "max_nonpositive_run_min": 18,
+      "daily": [
+        {
+          "june_start_day": 1,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 24.504881556023633,
+          "signed_partial_Wh_m2": 98.01952622409453,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 2,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 8.56860736788257,
+          "signed_partial_Wh_m2": 34.27442947153028,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 3,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 30.260124594475485,
+          "signed_partial_Wh_m2": 121.04049837790194,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 4,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 16.62235300370012,
+          "signed_partial_Wh_m2": 66.48941201480048,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 5,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 61.261816779679194,
+          "signed_partial_Wh_m2": 245.04726711871677,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 6,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 58.77466472184052,
+          "signed_partial_Wh_m2": 235.0986588873621,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 7,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 59.62116151653961,
+          "signed_partial_Wh_m2": 238.48464606615843,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 8,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 23.542965961336787,
+          "signed_partial_Wh_m2": 94.17186384534715,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 9,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 71.0483851532054,
+          "signed_partial_Wh_m2": 284.1935406128216,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 10,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 23.80952704997979,
+          "signed_partial_Wh_m2": 95.23810819991915,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 11,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 53.22538011276582,
+          "signed_partial_Wh_m2": 212.90152045106328,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 12,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 16.39989430002301,
+          "signed_partial_Wh_m2": 65.59957720009204,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 13,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 14.900722108335797,
+          "signed_partial_Wh_m2": 59.60288843334319,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 14,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 30.939282891977346,
+          "signed_partial_Wh_m2": 123.75713156790938,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 15,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 18.443282636079505,
+          "signed_partial_Wh_m2": 73.77313054431802,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 16,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 16.48342364121555,
+          "signed_partial_Wh_m2": 65.9336945648622,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 17,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 21.858744311395853,
+          "signed_partial_Wh_m2": 87.43497724558341,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 18,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 34.71335231886979,
+          "signed_partial_Wh_m2": 138.85340927547915,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 19,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 57.44934156420324,
+          "signed_partial_Wh_m2": 229.79736625681295,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 20,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 11.250031622489537,
+          "signed_partial_Wh_m2": 45.00012648995815,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 21,
+          "valid": 240,
+          "missing": 0,
+          "positive": 222,
+          "nonpositive": 18,
+          "mean_flux_W_m2": 42.035724659655635,
+          "signed_partial_Wh_m2": 168.14289863862254,
+          "longest_nonpositive_run_min": 18
+        },
+        {
+          "june_start_day": 22,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 52.601470067951155,
+          "signed_partial_Wh_m2": 210.40588027180462,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 23,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 52.30756532519964,
+          "signed_partial_Wh_m2": 209.23026130079856,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 24,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 28.07416986257331,
+          "signed_partial_Wh_m2": 112.29667945029324,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 25,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 58.02576027175939,
+          "signed_partial_Wh_m2": 232.10304108703755,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 26,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 45.63286742052963,
+          "signed_partial_Wh_m2": 182.5314696821185,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 27,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 67.65579514072503,
+          "signed_partial_Wh_m2": 270.62318056290013,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 28,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 41.101399410290334,
+          "signed_partial_Wh_m2": 164.40559764116134,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 29,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 19.72847198762592,
+          "signed_partial_Wh_m2": 78.91388795050368,
+          "longest_nonpositive_run_min": 0
+        }
+      ]
+    },
+    {
+      "offset_K": 5,
+      "valid_minutes": 6960,
+      "positive_minutes": 3924,
+      "mean_flux_W_m2": 10.40559608592869,
+      "signed_partial_Wh_m2": 1207.049145967728,
+      "full_windows": 29,
+      "full_windows_all_positive": 8,
+      "full_windows_nonpositive_integral": 12,
+      "complete_window_energy_Wh_m2": {
+        "min": -69.04143732110211,
+        "mean": 41.622384343714664,
+        "max": 182.7784164287909
+      },
+      "max_nonpositive_run_min": 240,
+      "daily": [
+        {
+          "june_start_day": 1,
+          "valid": 240,
+          "missing": 0,
+          "positive": 62,
+          "nonpositive": 178,
+          "mean_flux_W_m2": -1.21814253088301,
+          "signed_partial_Wh_m2": -4.87257012353204,
+          "longest_nonpositive_run_min": 166
+        },
+        {
+          "june_start_day": 2,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -17.260359330275527,
+          "signed_partial_Wh_m2": -69.04143732110211,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 3,
+          "valid": 240,
+          "missing": 0,
+          "positive": 141,
+          "nonpositive": 99,
+          "mean_flux_W_m2": 4.263896449179985,
+          "signed_partial_Wh_m2": 17.05558579671994,
+          "longest_nonpositive_run_min": 40
+        },
+        {
+          "june_start_day": 4,
+          "valid": 240,
+          "missing": 0,
+          "positive": 34,
+          "nonpositive": 206,
+          "mean_flux_W_m2": -9.583669300012776,
+          "signed_partial_Wh_m2": -38.334677200051104,
+          "longest_nonpositive_run_min": 133
+        },
+        {
+          "june_start_day": 5,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 35.69411601160199,
+          "signed_partial_Wh_m2": 142.77646404640797,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 6,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 32.44831580682791,
+          "signed_partial_Wh_m2": 129.79326322731163,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 7,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 33.068884945270135,
+          "signed_partial_Wh_m2": 132.27553978108054,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 8,
+          "valid": 240,
+          "missing": 0,
+          "positive": 65,
+          "nonpositive": 175,
+          "mean_flux_W_m2": -2.7531661988974774,
+          "signed_partial_Wh_m2": -11.01266479558991,
+          "longest_nonpositive_run_min": 98
+        },
+        {
+          "june_start_day": 9,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 45.694604107197726,
+          "signed_partial_Wh_m2": 182.7784164287909,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 10,
+          "valid": 240,
+          "missing": 0,
+          "positive": 47,
+          "nonpositive": 193,
+          "mean_flux_W_m2": -2.4189226860056445,
+          "signed_partial_Wh_m2": -9.675690744022578,
+          "longest_nonpositive_run_min": 80
+        },
+        {
+          "june_start_day": 11,
+          "valid": 240,
+          "missing": 0,
+          "positive": 222,
+          "nonpositive": 18,
+          "mean_flux_W_m2": 27.380193779419326,
+          "signed_partial_Wh_m2": 109.5207751176773,
+          "longest_nonpositive_run_min": 9
+        },
+        {
+          "june_start_day": 12,
+          "valid": 240,
+          "missing": 0,
+          "positive": 17,
+          "nonpositive": 223,
+          "mean_flux_W_m2": -9.679426024795761,
+          "signed_partial_Wh_m2": -38.717704099183045,
+          "longest_nonpositive_run_min": 122
+        },
+        {
+          "june_start_day": 13,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -11.007823432175137,
+          "signed_partial_Wh_m2": -44.03129372870055,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 14,
+          "valid": 240,
+          "missing": 0,
+          "positive": 135,
+          "nonpositive": 105,
+          "mean_flux_W_m2": 5.219321163461581,
+          "signed_partial_Wh_m2": 20.877284653846324,
+          "longest_nonpositive_run_min": 88
+        },
+        {
+          "june_start_day": 15,
+          "valid": 240,
+          "missing": 0,
+          "positive": 32,
+          "nonpositive": 208,
+          "mean_flux_W_m2": -7.531884063750024,
+          "signed_partial_Wh_m2": -30.127536255000095,
+          "longest_nonpositive_run_min": 208
+        },
+        {
+          "june_start_day": 16,
+          "valid": 240,
+          "missing": 0,
+          "positive": 24,
+          "nonpositive": 216,
+          "mean_flux_W_m2": -8.700209957893913,
+          "signed_partial_Wh_m2": -34.80083983157565,
+          "longest_nonpositive_run_min": 132
+        },
+        {
+          "june_start_day": 17,
+          "valid": 240,
+          "missing": 0,
+          "positive": 84,
+          "nonpositive": 156,
+          "mean_flux_W_m2": -3.6700948509008784,
+          "signed_partial_Wh_m2": -14.680379403603514,
+          "longest_nonpositive_run_min": 101
+        },
+        {
+          "june_start_day": 18,
+          "valid": 240,
+          "missing": 0,
+          "positive": 159,
+          "nonpositive": 81,
+          "mean_flux_W_m2": 9.317332548134607,
+          "signed_partial_Wh_m2": 37.269330192538426,
+          "longest_nonpositive_run_min": 50
+        },
+        {
+          "june_start_day": 19,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 32.09330270783003,
+          "signed_partial_Wh_m2": 128.3732108313201,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 20,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -15.12540814412225,
+          "signed_partial_Wh_m2": -60.501632576489,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 21,
+          "valid": 240,
+          "missing": 0,
+          "positive": 180,
+          "nonpositive": 60,
+          "mean_flux_W_m2": 15.692018185640078,
+          "signed_partial_Wh_m2": 62.768072742560314,
+          "longest_nonpositive_run_min": 60
+        },
+        {
+          "june_start_day": 22,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 25.249901145939315,
+          "signed_partial_Wh_m2": 100.99960458375726,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 23,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 23.995540925073303,
+          "signed_partial_Wh_m2": 95.98216370029321,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 24,
+          "valid": 240,
+          "missing": 0,
+          "positive": 114,
+          "nonpositive": 126,
+          "mean_flux_W_m2": 0.5570592226722132,
+          "signed_partial_Wh_m2": 2.228236890688853,
+          "longest_nonpositive_run_min": 115
+        },
+        {
+          "june_start_day": 25,
+          "valid": 240,
+          "missing": 0,
+          "positive": 235,
+          "nonpositive": 5,
+          "mean_flux_W_m2": 31.96692727902369,
+          "signed_partial_Wh_m2": 127.86770911609476,
+          "longest_nonpositive_run_min": 5
+        },
+        {
+          "june_start_day": 26,
+          "valid": 240,
+          "missing": 0,
+          "positive": 210,
+          "nonpositive": 30,
+          "mean_flux_W_m2": 19.487852224856635,
+          "signed_partial_Wh_m2": 77.95140889942654,
+          "longest_nonpositive_run_min": 18
+        },
+        {
+          "june_start_day": 27,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 41.905080662031985,
+          "signed_partial_Wh_m2": 167.62032264812794,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 28,
+          "valid": 240,
+          "missing": 0,
+          "positive": 191,
+          "nonpositive": 49,
+          "mean_flux_W_m2": 14.24011927978265,
+          "signed_partial_Wh_m2": 56.9604771191306,
+          "longest_nonpositive_run_min": 19
+        },
+        {
+          "june_start_day": 29,
+          "valid": 240,
+          "missing": 0,
+          "positive": 52,
+          "nonpositive": 188,
+          "mean_flux_W_m2": -7.563073432299407,
+          "signed_partial_Wh_m2": -30.25229372919763,
+          "longest_nonpositive_run_min": 151
+        }
+      ]
+    },
+    {
+      "offset_K": 10,
+      "valid_minutes": 6960,
+      "positive_minutes": 2269,
+      "mean_flux_W_m2": -14.41475990649899,
+      "signed_partial_Wh_m2": -1672.112149153883,
+      "full_windows": 29,
+      "full_windows_all_positive": 2,
+      "full_windows_nonpositive_integral": 21,
+      "complete_window_energy_Wh_m2": {
+        "min": -166.9860544144895,
+        "mean": -57.65903962599495,
+        "max": 86.66784172664022
+      },
+      "max_nonpositive_run_min": 240,
+      "daily": [
+        {
+          "june_start_day": 1,
+          "valid": 240,
+          "missing": 0,
+          "positive": 13,
+          "nonpositive": 227,
+          "mean_flux_W_m2": -25.60206632485585,
+          "signed_partial_Wh_m2": -102.4082652994234,
+          "longest_nonpositive_run_min": 227
+        },
+        {
+          "june_start_day": 2,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -41.746513603622375,
+          "signed_partial_Wh_m2": -166.9860544144895,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 3,
+          "valid": 240,
+          "missing": 0,
+          "positive": 27,
+          "nonpositive": 213,
+          "mean_flux_W_m2": -20.38367948452658,
+          "signed_partial_Wh_m2": -81.53471793810633,
+          "longest_nonpositive_run_min": 138
+        },
+        {
+          "june_start_day": 4,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -34.43372703889143,
+          "signed_partial_Wh_m2": -137.73490815556573,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 5,
+          "valid": 240,
+          "missing": 0,
+          "positive": 230,
+          "nonpositive": 10,
+          "mean_flux_W_m2": 11.460069900241589,
+          "signed_partial_Wh_m2": 45.840279600966355,
+          "longest_nonpositive_run_min": 8
+        },
+        {
+          "june_start_day": 6,
+          "valid": 240,
+          "missing": 0,
+          "positive": 224,
+          "nonpositive": 16,
+          "mean_flux_W_m2": 7.482106397398896,
+          "signed_partial_Wh_m2": 29.928425589595584,
+          "longest_nonpositive_run_min": 12
+        },
+        {
+          "june_start_day": 7,
+          "valid": 240,
+          "missing": 0,
+          "positive": 238,
+          "nonpositive": 2,
+          "mean_flux_W_m2": 7.88459333308039,
+          "signed_partial_Wh_m2": 31.53837333232156,
+          "longest_nonpositive_run_min": 2
+        },
+        {
+          "june_start_day": 8,
+          "valid": 240,
+          "missing": 0,
+          "positive": 8,
+          "nonpositive": 232,
+          "mean_flux_W_m2": -27.690200980475467,
+          "signed_partial_Wh_m2": -110.76080392190187,
+          "longest_nonpositive_run_min": 171
+        },
+        {
+          "june_start_day": 9,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 21.666960431660055,
+          "signed_partial_Wh_m2": 86.66784172664022,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 10,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -27.290627400997852,
+          "signed_partial_Wh_m2": -109.16250960399141,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 11,
+          "valid": 240,
+          "missing": 0,
+          "positive": 163,
+          "nonpositive": 77,
+          "mean_flux_W_m2": 2.878386232133743,
+          "signed_partial_Wh_m2": 11.513544928534971,
+          "longest_nonpositive_run_min": 43
+        },
+        {
+          "june_start_day": 12,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -34.40719361250919,
+          "signed_partial_Wh_m2": -137.62877445003676,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 13,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -35.57077522638735,
+          "signed_partial_Wh_m2": -142.2831009055494,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 14,
+          "valid": 240,
+          "missing": 0,
+          "positive": 16,
+          "nonpositive": 224,
+          "mean_flux_W_m2": -19.1616436373757,
+          "signed_partial_Wh_m2": -76.6465745495028,
+          "longest_nonpositive_run_min": 127
+        },
+        {
+          "june_start_day": 15,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -32.15913518891378,
+          "signed_partial_Wh_m2": -128.63654075565512,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 16,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -32.56369150772358,
+          "signed_partial_Wh_m2": -130.25476603089433,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 17,
+          "valid": 240,
+          "missing": 0,
+          "positive": 2,
+          "nonpositive": 238,
+          "mean_flux_W_m2": -27.866639836656613,
+          "signed_partial_Wh_m2": -111.46655934662645,
+          "longest_nonpositive_run_min": 148
+        },
+        {
+          "june_start_day": 18,
+          "valid": 240,
+          "missing": 0,
+          "positive": 41,
+          "nonpositive": 199,
+          "mean_flux_W_m2": -14.751056851051613,
+          "signed_partial_Wh_m2": -59.00422740420645,
+          "longest_nonpositive_run_min": 124
+        },
+        {
+          "june_start_day": 19,
+          "valid": 240,
+          "missing": 0,
+          "positive": 204,
+          "nonpositive": 36,
+          "mean_flux_W_m2": 8.063474632011653,
+          "signed_partial_Wh_m2": 32.25389852804661,
+          "longest_nonpositive_run_min": 36
+        },
+        {
+          "june_start_day": 20,
+          "valid": 240,
+          "missing": 0,
+          "positive": 0,
+          "nonpositive": 240,
+          "mean_flux_W_m2": -40.1389957706241,
+          "signed_partial_Wh_m2": -160.5559830824964,
+          "longest_nonpositive_run_min": 240
+        },
+        {
+          "june_start_day": 21,
+          "valid": 240,
+          "missing": 0,
+          "positive": 166,
+          "nonpositive": 74,
+          "mean_flux_W_m2": -9.290940616706797,
+          "signed_partial_Wh_m2": -37.16376246682719,
+          "longest_nonpositive_run_min": 73
+        },
+        {
+          "june_start_day": 22,
+          "valid": 240,
+          "missing": 0,
+          "positive": 79,
+          "nonpositive": 161,
+          "mean_flux_W_m2": -0.7061225461778846,
+          "signed_partial_Wh_m2": -2.8244901847115385,
+          "longest_nonpositive_run_min": 68
+        },
+        {
+          "june_start_day": 23,
+          "valid": 240,
+          "missing": 0,
+          "positive": 42,
+          "nonpositive": 198,
+          "mean_flux_W_m2": -2.888176423646229,
+          "signed_partial_Wh_m2": -11.552705694584915,
+          "longest_nonpositive_run_min": 177
+        },
+        {
+          "june_start_day": 24,
+          "valid": 240,
+          "missing": 0,
+          "positive": 18,
+          "nonpositive": 222,
+          "mean_flux_W_m2": -25.558842186416154,
+          "signed_partial_Wh_m2": -102.23536874566462,
+          "longest_nonpositive_run_min": 200
+        },
+        {
+          "june_start_day": 25,
+          "valid": 240,
+          "missing": 0,
+          "positive": 168,
+          "nonpositive": 72,
+          "mean_flux_W_m2": 7.258918496523306,
+          "signed_partial_Wh_m2": 29.035673986093222,
+          "longest_nonpositive_run_min": 39
+        },
+        {
+          "june_start_day": 26,
+          "valid": 240,
+          "missing": 0,
+          "positive": 92,
+          "nonpositive": 148,
+          "mean_flux_W_m2": -5.303328462286368,
+          "signed_partial_Wh_m2": -21.21331384914547,
+          "longest_nonpositive_run_min": 78
+        },
+        {
+          "june_start_day": 27,
+          "valid": 240,
+          "missing": 0,
+          "positive": 240,
+          "nonpositive": 0,
+          "mean_flux_W_m2": 17.494432536545116,
+          "signed_partial_Wh_m2": 69.97773014618046,
+          "longest_nonpositive_run_min": 0
+        },
+        {
+          "june_start_day": 28,
+          "valid": 240,
+          "missing": 0,
+          "positive": 53,
+          "nonpositive": 187,
+          "mean_flux_W_m2": -11.24248788937637,
+          "signed_partial_Wh_m2": -44.96995155750548,
+          "longest_nonpositive_run_min": 93
+        },
+        {
+          "june_start_day": 29,
+          "valid": 240,
+          "missing": 0,
+          "positive": 5,
+          "nonpositive": 235,
+          "mean_flux_W_m2": -33.46113465883689,
+          "signed_partial_Wh_m2": -133.84453863534756,
+          "longest_nonpositive_run_min": 235
+        }
+      ]
+    }
+  ],
+  "checks": 86409,
+  "source": {
+    "repo": "pvlib/pvlib-python",
+    "ref": "2db8f14404dd3dd26a53c52655b5452933f0aaca",
+    "path": "tests/data/bsrn-lr0100-pay0616.dat",
+    "blob": "1738ce09f818765b3a293706e8a23f8dd26c6761",
+    "decoded_text_length": 5641870
+  }
+}
