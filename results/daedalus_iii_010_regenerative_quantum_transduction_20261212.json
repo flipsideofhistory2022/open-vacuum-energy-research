@@ -1,0 +1,287 @@
+{
+  "results": [
+    {
+      "id": "Arnold2026_1D_CW",
+      "nu_o": 192810000000000,
+      "nu_m": 5213000000,
+      "eta": 0.1066,
+      "pump_W": 0.000002,
+      "B_Hz": 3220000,
+      "delta": 0.00002703697940978165,
+      "pump_to_signal_event_energy_ratio": 36985.38020333781,
+      "apparent_small_signal_optical_power_ratio": 3942.7481296758106,
+      "minimum_return_for_positive_ideal_net": 0.9999729630205902,
+      "max_return_loss_ppm_positive": 27.03697940978165,
+      "minimum_return_for_1W_at_100W": 0.9999997296229688,
+      "max_return_loss_ppm_1W": 0.27037703120846857,
+      "minimum_recycled_pump_event_power_W_at_100W": 3698538.020333781,
+      "photon_flux_for_100W": 2.8950511790564967e+25,
+      "max_ideal_direct_matched_efficiency_beatable": 0.1066,
+      "roundtrip_microwave_photon_efficiency_if_two_identical_ports": 0.01136356,
+      "modes": [
+        {
+          "r": 1,
+          "net_per_forward_microwave_energy": 1,
+          "pump_makeup_W_at_100W_gross": 0
+        },
+        {
+          "r": 0.9999864815102951,
+          "net_per_forward_microwave_energy": 0.5000000000004781,
+          "pump_makeup_W_at_100W_gross": 49.99932406632935
+        },
+        {
+          "r": 0.9999729630205902,
+          "net_per_forward_microwave_energy": 9.561240688071848e-13,
+          "pump_makeup_W_at_100W_gross": 99.99999999990439
+        },
+        {
+          "r": 0.9999997296229688,
+          "net_per_forward_microwave_energy": 0.9899997323254739,
+          "pump_makeup_W_at_100W_gross": 1.0000000001265255
+        },
+        {
+          "r": 0.1066,
+          "net_per_forward_microwave_energy": -33042.632073662,
+          "pump_makeup_W_at_100W_gross": 30996940.594429642
+        }
+      ],
+      "baselines": [
+        {
+          "eta_direct": 0,
+          "strict_return_threshold": 0.9999729630205902,
+          "feasible": true
+        },
+        {
+          "eta_direct": 0.01,
+          "strict_return_threshold": 0.9999754993225987,
+          "feasible": true
+        },
+        {
+          "eta_direct": 0.05,
+          "strict_return_threshold": 0.9999856445306323,
+          "feasible": true
+        },
+        {
+          "eta_direct": 0.1,
+          "strict_return_threshold": 0.9999983260406744,
+          "feasible": true
+        },
+        {
+          "eta_direct": 0.5,
+          "strict_return_threshold": 1.0000997781210113,
+          "feasible": false
+        },
+        {
+          "eta_direct": 0.9,
+          "strict_return_threshold": 1.0002012302013483,
+          "feasible": false
+        }
+      ],
+      "thermal": [
+        {
+          "T_K": 0.01,
+          "ideal_one_mode_matched_band_power_W": 1.5164323710682908e-28
+        },
+        {
+          "T_K": 4,
+          "ideal_one_mode_matched_band_power_W": 1.7232434520314831e-16
+        },
+        {
+          "T_K": 300,
+          "ideal_one_mode_matched_band_power_W": 1.3331508898666613e-14
+        }
+      ]
+    },
+    {
+      "id": "Arnold2026_2D_CW",
+      "nu_o": 197750000000000,
+      "nu_m": 6460700000,
+      "eta": 0.0837,
+      "pump_W": 0.000002,
+      "B_Hz": 229000,
+      "delta": 0.00003267104930467762,
+      "pump_to_signal_event_energy_ratio": 30607.13843701147,
+      "apparent_small_signal_optical_power_ratio": 2561.90118717786,
+      "minimum_return_for_positive_ideal_net": 0.9999673289506953,
+      "max_return_loss_ppm_positive": 32.671049304677624,
+      "minimum_return_for_1W_at_100W": 0.9999996732789392,
+      "max_return_loss_ppm_1W": 0.32672106076159224,
+      "minimum_recycled_pump_event_power_W_at_100W": 3060713.843701147,
+      "photon_flux_for_100W": 2.335954586410376e+25,
+      "max_ideal_direct_matched_efficiency_beatable": 0.0837,
+      "roundtrip_microwave_photon_efficiency_if_two_identical_ports": 0.007005689999999999,
+      "modes": [
+        {
+          "r": 1,
+          "net_per_forward_microwave_energy": 1,
+          "pump_makeup_W_at_100W_gross": 0
+        },
+        {
+          "r": 0.9999836644753477,
+          "net_per_forward_microwave_energy": 0.5000000000011868,
+          "pump_makeup_W_at_100W_gross": 49.999183210306015
+        },
+        {
+          "r": 0.9999673289506953,
+          "net_per_forward_microwave_energy": -1.0245138071240945e-12,
+          "pump_makeup_W_at_100W_gross": 100.00000000010246
+        },
+        {
+          "r": 0.9999996732789392,
+          "net_per_forward_microwave_energy": 0.989999676541922,
+          "pump_makeup_W_at_100W_gross": 1.0000000004227898
+        },
+        {
+          "r": 0.0837,
+          "net_per_forward_microwave_energy": -28045.237249833608,
+          "pump_makeup_W_at_100W_gross": 33506954.539825097
+        }
+      ],
+      "baselines": [
+        {
+          "eta_direct": 0,
+          "strict_return_threshold": 0.9999673289506953,
+          "feasible": true
+        },
+        {
+          "eta_direct": 0.01,
+          "strict_return_threshold": 0.9999712323018667,
+          "feasible": true
+        },
+        {
+          "eta_direct": 0.05,
+          "strict_return_threshold": 0.9999868457065524,
+          "feasible": true
+        },
+        {
+          "eta_direct": 0.1,
+          "strict_return_threshold": 1.0000063624624094,
+          "feasible": false
+        },
+        {
+          "eta_direct": 0.5,
+          "strict_return_threshold": 1.0001624965092657,
+          "feasible": false
+        },
+        {
+          "eta_direct": 0.9,
+          "strict_return_threshold": 1.000318630556122,
+          "feasible": false
+        }
+      ],
+      "thermal": [
+        {
+          "T_K": 0.01,
+          "ideal_one_mode_matched_band_power_W": 3.352990959900241e-32
+        },
+        {
+          "T_K": 4,
+          "ideal_one_mode_matched_band_power_W": 1.2162913168845791e-17
+        },
+        {
+          "T_K": 300,
+          "ideal_one_mode_matched_band_power_W": 9.480157837959501e-16
+        }
+      ]
+    },
+    {
+      "id": "HBAR2024_CW",
+      "nu_o": 193000000000000,
+      "nu_m": 3480000000,
+      "eta": 0.000016,
+      "pump_W": 0.12589254117941676,
+      "B_Hz": 25000000,
+      "delta": 0.000018031088082901555,
+      "pump_to_signal_event_energy_ratio": 55458.77011494253,
+      "apparent_small_signal_optical_power_ratio": 0.8873563218390804,
+      "minimum_return_for_positive_ideal_net": 0.9999819689119172,
+      "max_return_loss_ppm_positive": 18.031088082901555,
+      "minimum_return_for_1W_at_100W": 0.9999998196859005,
+      "max_return_loss_ppm_1W": 0.1803140995404462,
+      "minimum_recycled_pump_event_power_W_at_100W": 5545877.011494253,
+      "photon_flux_for_100W": 4.336753389776298e+25,
+      "max_ideal_direct_matched_efficiency_beatable": 0.000016,
+      "roundtrip_microwave_photon_efficiency_if_two_identical_ports": 2.56e-10,
+      "modes": [
+        {
+          "r": 1,
+          "net_per_forward_microwave_energy": 1,
+          "pump_makeup_W_at_100W_gross": 0
+        },
+        {
+          "r": 0.9999909844559586,
+          "net_per_forward_microwave_energy": 0.5000000000014779,
+          "pump_makeup_W_at_100W_gross": 49.99954921858609
+        },
+        {
+          "r": 0.9999819689119172,
+          "net_per_forward_microwave_energy": 2.9559688030644793e-12,
+          "pump_makeup_W_at_100W_gross": 99.9999999997044
+        },
+        {
+          "r": 0.9999998196859005,
+          "net_per_forward_microwave_energy": 0.989999821491004,
+          "pump_makeup_W_at_100W_gross": 0.9999999998037464
+        },
+        {
+          "r": 0.000016,
+          "net_per_forward_microwave_energy": -55457.88275862069,
+          "pump_makeup_W_at_100W_gross": 346611767341.37933
+        }
+      ],
+      "baselines": [
+        {
+          "eta_direct": 0,
+          "strict_return_threshold": 0.9999819689119172,
+          "feasible": true
+        },
+        {
+          "eta_direct": 0.01,
+          "strict_return_threshold": 1.0112513989637306,
+          "feasible": false
+        },
+        {
+          "eta_direct": 0.05,
+          "strict_return_threshold": 1.0563291191709845,
+          "feasible": false
+        },
+        {
+          "eta_direct": 0.1,
+          "strict_return_threshold": 1.1126762694300518,
+          "feasible": false
+        },
+        {
+          "eta_direct": 0.5,
+          "strict_return_threshold": 1.5634534715025907,
+          "feasible": false
+        },
+        {
+          "eta_direct": 0.9,
+          "strict_return_threshold": 2.0142306735751294,
+          "feasible": false
+        }
+      ],
+      "thermal": [
+        {
+          "T_K": 0.01,
+          "ideal_one_mode_matched_band_power_W": 3.2170977557029838e-24
+        },
+        {
+          "T_K": 4,
+          "ideal_one_mode_matched_band_power_W": 1.3520261682846692e-15
+        },
+        {
+          "T_K": 300,
+          "ideal_one_mode_matched_band_power_W": 1.0351985426923768e-13
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "cases": 1000,
+    "maxResidual": 1.6653345369377348e-16,
+    "seed_initial": 1891
+  },
+  "target_W": 100,
+  "aux_W": 1
+}
