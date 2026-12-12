@@ -1,0 +1,134 @@
+{
+  "start": "a96ed476eba10e73600458b8458fd0c0d3ba0f03",
+  "refresh": "a96ed476eba10e73600458b8458fd0c0d3ba0f03",
+  "input_blob": "65abbd480394d08b8c6bbb887446cf9c318ec01e",
+  "data_blob": "b623d2fac647e12075e99866beb6dffe217c7768",
+  "execution": "actual ECMAScript isolate; standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 6784,
+  "max_scaled_archive_error": 0,
+  "source_rows": 1440,
+  "night_minutes": 806,
+  "night_utc_minutes": [
+    25,
+    830
+  ],
+  "results": [
+    {
+      "U_W_m2_K": 0,
+      "fixed": [
+        {
+          "d": 5,
+          "mean_W_m2": 0.949340725779959,
+          "minimum_W_m2": 0.08457427844100412,
+          "maximum_W_m2": 1.2994432919589711,
+          "positive_minutes": 806,
+          "night_Wh_m2": 12.752810416310782,
+          "area_for_100W_night_mean_m2": 105.33625839957729,
+          "area_for_2400Wh_m2": 188.19381153274355,
+          "area_for_100W_every_selected_minute_m2": 1182.3925884245798
+        },
+        {
+          "d": 10,
+          "mean_W_m2": 1.247132923887693,
+          "minimum_W_m2": 0,
+          "maximum_W_m2": 1.9010267177486797,
+          "positive_minutes": 763,
+          "night_Wh_m2": 16.75315227755801,
+          "area_for_100W_night_mean_m2": 80.18391470916313,
+          "area_for_2400Wh_m2": 143.2566218128969,
+          "area_for_100W_every_selected_minute_m2": null
+        }
+      ],
+      "adaptive": {
+        "mean_W_m2": 1.272375927535462,
+        "minimum_W_m2": 0.1399837006962954,
+        "maximum_W_m2": 1.9516705479288383,
+        "positive_minutes": 806,
+        "night_Wh_m2": 17.09224995989304,
+        "area_for_100W_night_mean_m2": 78.59312474867058,
+        "area_for_2400Wh_m2": 140.41451568000699,
+        "area_for_100W_every_selected_minute_m2": 714.3688836813732,
+        "mean_offset_K": 9.670897617853216
+      }
+    },
+    {
+      "U_W_m2_K": 2,
+      "fixed": [
+        {
+          "d": 5,
+          "mean_W_m2": 0.7517483768511323,
+          "minimum_W_m2": 0,
+          "maximum_W_m2": 1.1058324497518075,
+          "positive_minutes": 781,
+          "night_Wh_m2": 10.098486529033543,
+          "area_for_100W_night_mean_m2": 133.02323367676902,
+          "area_for_2400Wh_m2": 237.6593753034087,
+          "area_for_100W_every_selected_minute_m2": null
+        },
+        {
+          "d": 10,
+          "mean_W_m2": 0.49116151234667926,
+          "minimum_W_m2": 0,
+          "maximum_W_m2": 1.111293252793102,
+          "positive_minutes": 737,
+          "night_Wh_m2": 6.597936315857058,
+          "area_for_100W_night_mean_m2": 203.59901475630372,
+          "area_for_2400Wh_m2": 363.7501008053069,
+          "area_for_100W_every_selected_minute_m2": null
+        }
+      ],
+      "adaptive": {
+        "mean_W_m2": 0.7946453804006247,
+        "minimum_W_m2": 0.09231107768675484,
+        "maximum_W_m2": 1.2460778458138868,
+        "positive_minutes": 806,
+        "night_Wh_m2": 10.674736276715059,
+        "area_for_100W_night_mean_m2": 125.8422970376855,
+        "area_for_2400Wh_m2": 224.82991034028177,
+        "area_for_100W_every_selected_minute_m2": 1083.2936036055876,
+        "mean_offset_K": 5.969005226223175
+      }
+    },
+    {
+      "U_W_m2_K": 5,
+      "fixed": [
+        {
+          "d": 5,
+          "mean_W_m2": 0.46799500479768424,
+          "minimum_W_m2": 0,
+          "maximum_W_m2": 0.8154161864410623,
+          "positive_minutes": 752,
+          "night_Wh_m2": 6.286732897782225,
+          "area_for_100W_night_mean_m2": 213.67749436392023,
+          "area_for_2400Wh_m2": 381.7563174740014,
+          "area_for_100W_every_selected_minute_m2": null
+        },
+        {
+          "d": 10,
+          "mean_W_m2": 0,
+          "minimum_W_m2": 0,
+          "maximum_W_m2": 0,
+          "positive_minutes": 0,
+          "night_Wh_m2": 0,
+          "area_for_100W_night_mean_m2": null,
+          "area_for_2400Wh_m2": null,
+          "area_for_100W_every_selected_minute_m2": null
+        }
+      ],
+      "adaptive": {
+        "mean_W_m2": 0.5127883053371106,
+        "minimum_W_m2": 0.061236911364562004,
+        "maximum_W_m2": 0.8156982314058737,
+        "positive_minutes": 806,
+        "night_Wh_m2": 6.888456235028519,
+        "area_for_100W_night_mean_m2": 195.0122476647733,
+        "area_for_2400Wh_m2": 348.4089784581558,
+        "area_for_100W_every_selected_minute_m2": 1633.0020207039756,
+        "mean_offset_K": 3.8408966685204455
+      }
+    }
+  ],
+  "physical_status": "HOLD",
+  "scope": "ideal air-to-blackbody-radiator reversible heat engine; zero solar absorption, fixed or freely adapted radiator temperature, stipulated parasitic conductance, no real electrical or storage performance"
+}
