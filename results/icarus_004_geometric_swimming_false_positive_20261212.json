@@ -1,0 +1,72 @@
+{
+  "c": 299792458,
+  "mu": 398600441800000,
+  "r": 6371000,
+  "l": 1,
+  "dl": 0.1,
+  "da": 0.1,
+  "alpha": 0.7853981633974483,
+  "eta": 0.1,
+  "A_m_s2": 7.258194636703436e-14,
+  "curvature": 1.7150372398198484e-23,
+  "geom_unit_coefficient_m": -2.6919435564587165e-32,
+  "sites": [
+    {
+      "name": "Earth",
+      "compactness": 6.961274586591855e-10,
+      "curvature_scale_m_minus2": 1.7150372398198484e-23,
+      "radial_tripod_unit_coefficient_m": -2.691943556458717e-32,
+      "less_suppressed_scale_m": 1.7150372398198486e-25
+    },
+    {
+      "name": "Sun",
+      "compactness": 0.0000021225025704332356,
+      "curvature_scale_m_minus2": 4.3853495708906766e-24,
+      "radial_tripod_unit_coefficient_m": -6.303506642073706e-35,
+      "less_suppressed_scale_m": 4.385349570890677e-26
+    },
+    {
+      "name": "illustrative white dwarf",
+      "compactness": 0.00012656786042146304,
+      "curvature_scale_m_minus2": 2.5830175596216943e-18,
+      "radial_tripod_unit_coefficient_m": -3.6900250851738485e-27,
+      "less_suppressed_scale_m": 2.5830175596216943e-20
+    }
+  ],
+  "rows": [
+    {
+      "T_s": 0.01,
+      "newtonian_odd_displacement_m": 1.1551775555420487e-18,
+      "analytic_m": 1.1551775543544354e-18,
+      "terminal_delta_v_m_s": -1.5070193348253842e-32,
+      "unit_coefficient_GR_displacement_m": -2.6919435564587165e-32,
+      "ratio_newtonian_to_abs_GR": 42912398841738.66
+    },
+    {
+      "T_s": 0.1,
+      "newtonian_odd_displacement_m": 1.155177555542048e-16,
+      "analytic_m": 1.1551775543544354e-16,
+      "terminal_delta_v_m_s": -1.1919699709101852e-30,
+      "unit_coefficient_GR_displacement_m": -2.6919435564587165e-32,
+      "ratio_newtonian_to_abs_GR": 4291239884173863
+    },
+    {
+      "T_s": 1,
+      "newtonian_odd_displacement_m": 1.1551775555420484e-14,
+      "analytic_m": 1.1551775543544353e-14,
+      "terminal_delta_v_m_s": 1.0965377353411144e-30,
+      "unit_coefficient_GR_displacement_m": -2.6919435564587165e-32,
+      "ratio_newtonian_to_abs_GR": 429123988417386430
+    },
+    {
+      "T_s": 10,
+      "newtonian_odd_displacement_m": 1.1551775555420434e-12,
+      "analytic_m": 1.1551775543544354e-12,
+      "terminal_delta_v_m_s": -1.4883730866891292e-29,
+      "unit_coefficient_GR_displacement_m": -2.6919435564587165e-32,
+      "ratio_newtonian_to_abs_GR": 42912398841738460000
+    }
+  ],
+  "checks": 14,
+  "notes": "GR coefficient f unknown, values scale only. Newtonian leading frozen-radius odd acceleration, not complete GR trajectory."
+}
