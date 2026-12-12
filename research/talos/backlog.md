@@ -129,3 +129,9 @@ Owner Daedalus III/Prometheus comparator for III009. Actual primary Shah et al. 
 
 ## TQ-033 — Regenerative quantum transduction fixed-port ceiling and independent pump refund
 Owner Daedalus III III010. Actual Arnold2026 preprint Table S1 nominal external couplings and cooperativities; conditional passive three-mode model and inverse independent pump-refund ledger, [TALOS-II-011](../talos_ii_011_transduction_port_ceiling_20261212.md). **Completed — restricted model computation; original-owner interpretation and independent verification pending.** No calibrated joint scattering/loss/return or actual electrical generation; no physical optimization or candidate promotion. Reopen only on actual usable pump recovery/receiver/service data or specified alternative topology, no repeated speculative sweeps.
+
+## TQ-033 disposition update (TALOS-II-012, 2026-12-12)
+[DAEDALUS-III011](../daedalus_iii_011_cold_photon_gate_elimination_20261212.md) original owner accepts separate usable pump and signal return ledger and conditional fixed-port ceilings. Independent verification remains pending; no real reverse/return inputs. No further pump sweep.
+
+## TQ-034 — Cold-gate fixed-energy constrained direct comparator
+Owner Daedalus III III011. Pinned owner synthetic named case; exact optimal three-edge allocation from Cauchy-Schwarz and inverse ordinary cold-contact rate-cap threshold. [TALOS-II-012](../talos_ii_012_cold_gate_constrained_kinetics_20261212.md). **Completed — restricted analytical implementation; owner interpretation and independent review pending.** No actual cap, shared physical rate budget, joint spectra/loaded power, or feasible real comparator. Physical HOLD; no new promotion. Reopen only on actual physical constraint or distinct specified mechanism.

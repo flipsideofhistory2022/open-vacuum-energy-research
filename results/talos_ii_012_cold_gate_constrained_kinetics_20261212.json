@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "environment": "ECMAScript isolate",
+  "runtime_ms": 1,
+  "checks": 38,
+  "max_scaled_identity_residual": 4.649476495551036e-14,
+  "source_case": {
+    "E_meV": 50,
+    "D_meV": 1,
+    "W_meV": 3,
+    "Th": 330,
+    "Tc": 300,
+    "Tg": 300,
+    "budget_per_s": 1000000000
+  },
+  "forward_fractions": {
+    "h": 0.147008356157048,
+    "g": 0.49033077385440577,
+    "e": 0.8649145178368977
+  },
+  "coefficients_H_G_C": [
+    0.5591796870119786,
+    0.9801413053265201,
+    0.5817519471831436
+  ],
+  "optimized_rates_H_G_C_per_s": [
+    299049790.9325575,
+    395924298.267023,
+    305025910.8004194
+  ],
+  "original_current_per_s": 568555.6952606719,
+  "optimized_current_per_s": 578609.4093465975,
+  "unrestricted_direct_current_per_s": 1834818.3427918593,
+  "original_W": 2.732779950222819e-16,
+  "optimized_W": 2.7811034276029795e-16,
+  "unrestricted_direct_W": 8.819109229367159e-16,
+  "relative_gated_gain_over_equal_allocation": 0.017682901023999387,
+  "gated_fraction_unrestricted_direct": 0.3153496974889544,
+  "direct_cold_cap_threshold_per_s": 86282009.5430205,
+  "direct_cold_cap_threshold_fraction": 0.0862820095430205,
+  "rows": [
+    {
+      "cold_cap_fraction": 0,
+      "direct_W": 0,
+      "optimized_gated_W": 2.7811034276029795e-16,
+      "difference_W": 2.7811034276029795e-16
+    },
+    {
+      "cold_cap_fraction": 0.05,
+      "direct_W": 1.6756307535797603e-16,
+      "optimized_gated_W": 2.7811034276029795e-16,
+      "difference_W": 1.1054726740232189e-16
+    },
+    {
+      "cold_cap_fraction": 0.1,
+      "direct_W": 3.174879322572177e-16,
+      "optimized_gated_W": 2.7811034276029795e-16,
+      "difference_W": -3.937758949691976e-17
+    },
+    {
+      "cold_cap_fraction": 0.0862820095430205,
+      "direct_W": 2.7811034276029795e-16,
+      "optimized_gated_W": 2.7811034276029795e-16,
+      "difference_W": -5.595537254121155e-32
+    },
+    {
+      "cold_cap_fraction": 0.2,
+      "direct_W": 5.644229906794981e-16,
+      "optimized_gated_W": 2.7811034276029795e-16,
+      "difference_W": -2.863126479192002e-16
+    },
+    {
+      "cold_cap_fraction": 0.5,
+      "direct_W": 8.819109229367159e-16,
+      "optimized_gated_W": 2.7811034276029795e-16,
+      "difference_W": -6.038005801764179e-16
+    }
+  ],
+  "physical_status": "HOLD; no measured direct-channel cap, rates, energy or matched device constraints"
+}
