@@ -1,0 +1,2 @@
+# VULCAN-II-009 handoff
+Actual indexed primary evidence and executed three reliability assertions. Conditional sample counts 29/59/299; no population inference from two published tubes. New 2026 stress-dependent functional fatigue evidence precludes transfer across loading regimes. [Report](../vulcan_ii_009_niti_endurance_confidence_20261212.md). GAP02 HOLD.
