@@ -1,0 +1,30 @@
+{
+  "angles": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70
+  ],
+  "e": [
+    0.891,
+    0.889,
+    0.884,
+    0.878,
+    0.878,
+    0.856,
+    0.73
+  ],
+  "hem": 0.834,
+  "missing_projected_weight": 0.14713146804755686,
+  "interpolated_partial_hemispherical": 0.7387914547678439,
+  "conditional_bounds": [
+    0.7387914547678439,
+    0.8859229228154007
+  ],
+  "near_normal_overestimate_relative": 0.06834532374100721,
+  "grazing_reduction_relative": 0.1806958473625141,
+  "checks": 2
+}
