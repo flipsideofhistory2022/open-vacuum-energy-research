@@ -966,5 +966,16 @@
     }
   ],
   "source_commit": "8af4ebd07d5d5891528f3c99517d77ce3de113c0",
-  "connector_blob_sha": "823c5ba0b52808e1c5984254cffe8f3eb473b373"
+  "connector_blob_sha": "823c5ba0b52808e1c5984254cffe8f3eb473b373",
+  "group_and_temporal_audit": {
+    "train_date_labels": 20,
+    "test_date_labels": 16,
+    "overlap_date_labels": 16,
+    "test_traces_with_shared_date_label": 16,
+    "unique_BOD_values": 19,
+    "all_date_labels": 20,
+    "sum_separate_trace_J": 479.59413325672523,
+    "pooled_energy_first_24h_fraction": 0.7017131775287533,
+    "ratio_of_mean_padded_to_mean_unpadded_power": 0.5015915947344982
+  }
 }
