@@ -1,0 +1,70 @@
+{
+  "scope": "Published aggregate COP and extracted Figure 3b cells; conditional equal useful heating duty, not actual wall-plug or identical thermal service",
+  "cases": [
+    {
+      "name": "single stage",
+      "span_K": 14.6,
+      "COP": 2.7,
+      "qh_W_kg": 286,
+      "mass_g": 1.1,
+      "cycle_s": 8,
+      "conditional_heat_W": 0.31460000000000005,
+      "heat_J_cycle": 2.5168000000000004,
+      "net_mechanical_W": 0.11651851851851852,
+      "net_mechanical_J_cycle": 0.9321481481481482
+    },
+    {
+      "name": "three stage low Af",
+      "span_K": 14.9,
+      "COP": 3.5,
+      "qh_W_kg": 228,
+      "mass_g": 5.45,
+      "cycle_s": 16,
+      "conditional_heat_W": 1.2426000000000001,
+      "heat_J_cycle": 19.881600000000002,
+      "net_mechanical_W": 0.35502857142857147,
+      "net_mechanical_J_cycle": 5.6804571428571435
+    },
+    {
+      "name": "three stage high Af maximum span",
+      "span_K": 28.3,
+      "COP": 0.8,
+      "qh_W_kg": 63,
+      "mass_g": 5.44,
+      "cycle_s": 16,
+      "conditional_heat_W": 0.34272,
+      "heat_J_cycle": 5.48352,
+      "net_mechanical_W": 0.4284,
+      "net_mechanical_J_cycle": 6.8544
+    }
+  ],
+  "gain": 0.2962962962962963,
+  "matched_heat_W": 1000,
+  "mechanical_saving_W": 84.65608465608466,
+  "extra_cost_margin_W_per_W_heat": 0.08465608465608465,
+  "additional_cost_margin_fraction_of_three_stage_net_work": 0.2962962962962963,
+  "minimum_retained_useful_heat_fraction_vs_single_stage": 0.7714285714285715,
+  "recovery_cases": [
+    {
+      "illustrative_returned_to_net_work_ratio": 1,
+      "min_recovery_fraction_for_strict_advantage_over_ideal_single_stage": 0.7037037037037037
+    },
+    {
+      "illustrative_returned_to_net_work_ratio": 2,
+      "min_recovery_fraction_for_strict_advantage_over_ideal_single_stage": 0.8518518518518519
+    },
+    {
+      "illustrative_returned_to_net_work_ratio": 5,
+      "min_recovery_fraction_for_strict_advantage_over_ideal_single_stage": 0.9407407407407408
+    },
+    {
+      "illustrative_returned_to_net_work_ratio": 10,
+      "min_recovery_fraction_for_strict_advantage_over_ideal_single_stage": 0.9703703703703703
+    }
+  ],
+  "conditional_rounding_margin_W_per_W_heat": [
+    0.07378129117259552,
+    0.09566834972096733
+  ],
+  "checks": 10
+}
