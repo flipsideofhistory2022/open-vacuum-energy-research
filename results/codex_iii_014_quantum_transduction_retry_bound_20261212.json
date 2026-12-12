@@ -1,0 +1,91 @@
+{
+  "start": "a78760f937eaa6a5f6008eec2b391de5afa1b9e2",
+  "refresh": "f2860b367d16a63c490788fade46dc67727dd381",
+  "input_blob": "0dd1df2a54502d4ce3604d20c50fef122a76b443",
+  "execution": "actual ECMAScript isolate, standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 52,
+  "max_scaled_error": 2.220446049250313e-16,
+  "rows": [
+    {
+      "device": "1D",
+      "K": 36985.38020333781,
+      "single_pass_max": 0.45144,
+      "at_single_pass_optimum": {
+        "Co": 12,
+        "R": 0.21159999999999995,
+        "T": 0.45144000000000006,
+        "loss_optical": 0.24840000000000004,
+        "loss_electrical": 0.04355999999999999,
+        "loss_mechanical": 0.045000000000000005,
+        "ideal_incoherent_reflection_retry_success": 0.5726027397260274
+      },
+      "compatible_roots": [
+        {
+          "Co": 0.8068665220408232,
+          "R": 0.00014297316335664057,
+          "T": 0.10660000000000003,
+          "loss_optical": 0.8723450651141555,
+          "loss_electrical": 0.0102859649122807,
+          "loss_mechanical": 0.010625996810207339,
+          "ideal_incoherent_reflection_retry_success": 0.1066152431185707
+        },
+        {
+          "Co": 178.46818038227437,
+          "R": 0.8685441081763562,
+          "T": 0.1066,
+          "loss_optical": 0.003943930101155683,
+          "loss_electrical": 0.010285964912280699,
+          "loss_mechanical": 0.010625996810207337,
+          "ideal_incoherent_reflection_retry_success": 0.8109183888312176
+        }
+      ],
+      "optimistic_reflection_retry_supremum": 0.836,
+      "reported_forward_times_retry_supremum": 0.08911759999999999,
+      "ideal_pump_event_turnover_at_100W_retry_supremum_W": 4424088.541069116,
+      "allowed_pump_loss_ppm_at_100W_retry_supremum": 0.22603525917642284,
+      "no_return_2uW_pump_microwave_component_bound_W": 5.407542085560355e-11
+    },
+    {
+      "device": "2D",
+      "K": 30605.717226435536,
+      "single_pass_max": 0.2781996212121212,
+      "at_single_pass_optimum": {
+        "Co": 10.56,
+        "R": 0.25,
+        "T": 0.2781996212121212,
+        "loss_optical": 0.25,
+        "loss_electrical": 0.17445189393939392,
+        "loss_mechanical": 0.04734848484848485,
+        "ideal_incoherent_reflection_retry_success": 0.3709328282828283
+      },
+      "compatible_roots": [
+        {
+          "Co": 0.9423654045707387,
+          "R": 0.006712191652577624,
+          "T": 0.08370000000000001,
+          "loss_optical": 0.8428562591682441,
+          "loss_electrical": 0.05248613732508949,
+          "loss_mechanical": 0.01424541185408886,
+          "ideal_incoherent_reflection_retry_success": 0.08426560690325542
+        },
+        {
+          "Co": 118.33371583796213,
+          "R": 0.842856259168244,
+          "T": 0.08370000000000001,
+          "loss_optical": 0.0067121916525776214,
+          "loss_electrical": 0.052486137325089485,
+          "loss_mechanical": 0.014245411854088858,
+          "ideal_incoherent_reflection_retry_success": 0.5326333683860331
+        }
+      ],
+      "optimistic_reflection_retry_supremum": 0.5563992424242424,
+      "reported_forward_times_retry_supremum": 0.04657061659090909,
+      "ideal_pump_event_turnover_at_100W_retry_supremum_W": 5500675.57480593,
+      "allowed_pump_loss_ppm_at_100W_retry_supremum": 0.18179585150961772,
+      "no_return_2uW_pump_microwave_component_bound_W": 6.534726780630744e-11
+    }
+  ],
+  "physical_status": "HOLD",
+  "scope": "nominal passive linear three-port scattering with independent incoherent reflection retries; no coherent feedback, no collection of internal loss ports, no physical pump recovery or power scaling"
+}
