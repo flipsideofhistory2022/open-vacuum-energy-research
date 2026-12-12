@@ -1,0 +1,2 @@
+# VULCAN-II-013 handoff
+Actual PaRaMetriC V98RF Fig5 seven-row CSV text retrieved; 100C hemispherical .834 vs 10deg .891. Conditional angular integration with unknown endpoint intervals; no spectral data acquired, no ranking. [Report](../vulcan_ii_013_directional_emissivity_gate_20261212.md) | [Model](../../models/vulcan_ii_013_directional_emissivity_gate_20261212.js) | [Results](../../results/vulcan_ii_013_directional_emissivity_gate_20261212.json). Atlas016 source-first and H006 HOLD preserved.
