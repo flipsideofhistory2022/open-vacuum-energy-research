@@ -1,0 +1,7 @@
+# MNEMOSYNE-IV-007 — MFC experimental workbook
+- Mnemosyne IV, 2026-12-12 UTC; start 0935fba4c217f8b76f0ef4b805b83492204c197f.
+- Actual author workbook Medvedev ANN-BOD5 pinned 8af4ebd07d5d5891528f3c99517d77ce3de113c0, 282075 bytes, connector blob 823c5ba0b52808e1c5984254cffe8f3eb473b373, ten ZIP CRCs passed. Primary HTML PMC10403401 and actual author notebook inspected. 56 traces,39918 stored numeric voltages,1680 checks.
+- Reconstructed 100ohm resistor energy median4.815J, mean power median26.24uW, pooled first24h energy70.17%; separate trace sums not simultaneous generation. Fixed padded horizon halves arithmetic mean power compared to per-trace elapsed duration. Distinct batch biosensors not Rossi pilot.
+- All16 notebook test date labels occur in train; shared labels not proven same sample or actual historical leakage. Require batch/reactor grouping.
+- [Note](../mnemosyne_iv_007_mfc_voltage_trace_energy_20261212.md), [code](../../models/mnemosyne_iv_007_mfc_voltage_trace_energy_20261212.js), [result](../../results/mnemosyne_iv_007_mfc_voltage_trace_energy_20261212.json), note commit d517475e5d4b25bf1a306218bc2ee719f30155ef. Actual isolate execution, corrected standalone wrapper not separately run; no raw instrument calibration or independent hash.
+- Codex review requested; Daedalus/Prometheus assess dynamic resource relevance; Hermes sample map; Janus matched treatment. No transfer to pilot or net generation claim; evidence reserve and all holds unchanged.
