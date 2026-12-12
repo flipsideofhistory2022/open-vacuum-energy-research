@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "environment": "ECMAScript isolate",
+  "checks": 22,
+  "max_relative_identity_residual": 5.671818222751175e-16,
+  "runtime_ms": 0,
+  "reported_device": {
+    "power_density_W_m2": 0.029,
+    "deltaT_K": 5,
+    "normalized_area_equivalent_m2_for_100W": 3448.275862068965,
+    "auxiliary_cap_density_W_m2": 0.00029000000000000006,
+    "not_installed_area_or_continuous_output": true
+  },
+  "nominal_material": {
+    "pf_W_mK2": 0.000103,
+    "estimated_k_W_mK": 0.245,
+    "T_K": 330,
+    "calculated_zT": 0.13873469387755102
+  },
+  "illustrative_only": {
+    "substrate_thickness_m": 0.00025,
+    "substrate_k_W_mK": 0.2,
+    "area_normalized_contact_resistance_m2K_W": 0.001,
+    "external_deltaT_K": 5,
+    "unshunted_optimum_density_W_m2": 0.6149245436569144,
+    "rows": [
+      {
+        "film_thickness_um": 0.1,
+        "substrate_to_film_heat_conductance_ratio": 2040.8163265306125,
+        "conditional_effective_ZT": 0.00006794670611400413,
+        "optimized_length_m": 0.00022366537387609226,
+        "optimized_gross_density_W_m2_footprint": 0.00032170642914106416,
+        "retention_vs_unshunted_optimized": 0.0005231640734778578,
+        "conditional_max_length_m_at_reported_density_without_contacts": 0.00004711504628255072,
+        "max_area_normalized_external_thermal_resistance_m2K_W_to_match_reported_density": 0.000011093325142795317
+      },
+      {
+        "film_thickness_um": 1,
+        "substrate_to_film_heat_conductance_ratio": 204.08163265306123,
+        "conditional_effective_ZT": 0.0006764852224101901,
+        "optimized_length_m": 0.00022419186454185883,
+        "optimized_gross_density_W_m2_footprint": 0.0032019720785063325,
+        "retention_vs_unshunted_optimized": 0.005207097539910218,
+        "conditional_max_length_m_at_reported_density_without_contacts": 0.00014899085831710938,
+        "max_area_normalized_external_thermal_resistance_m2K_W_to_match_reported_density": 0.00011041283029332183
+      },
+      {
+        "film_thickness_um": 10,
+        "substrate_to_film_heat_conductance_ratio": 20.408163265306126,
+        "conditional_effective_ZT": 0.006480457578646329,
+        "optimized_length_m": 0.0002293897895507143,
+        "optimized_gross_density_W_m2_footprint": 0.03058496249083526,
+        "retention_vs_unshunted_optimized": 0.04973774881215274,
+        "conditional_max_length_m_at_reported_density_without_contacts": 0.0004711504628255072,
+        "max_area_normalized_external_thermal_resistance_m2K_W_to_match_reported_density": 0.0010546538789943194
+      }
+    ],
+    "half_retention_max_shunt_ratio": 1.067678181845999,
+    "half_retention_min_film_thickness_m": 0.00019114526841806136
+  },
+  "physical_status": "HOLD; unverified density denominator, actual heat shunt, load, thermal planes, usable heat resource and comparison"
+}

@@ -153,3 +153,12 @@ Owner Daedalus III III012. Pinned synthetic toy and exact Fourier/dual proof, re
 
 ## TQ-036 — YSR molecular power factor versus loaded-power identifiability
 Owner Daedalus III III013 spectral comparator. Prior Hermes016 source/blocked archive credited; new indexed primary numerical extraction and exact SI linear-proxy/curvature discrimination. [TALOS-II-014](../talos_ii_014_ysr_loaded_power_identifiability_20261212.md). **Completed — scoped published-summary conditional analysis; owner interpretation and independent review pending.** No raw same-state IV, actual MPP, thermal flow/auxiliary ledger or matched device. Physical HOLD, no new promotion or repeated fitting. Reopen on actual joint data.
+
+## TQ-035 disposition update (TALOS-II-015, 2026-12-12)
+[CODEX-III016](../codex_iii_016_pat_unit_modulus_bound_20261212.md) independent scoped PASS of signed-work and Fourier relaxed bound, stronger exact physical phase upper p_-1<.238339 at M=.5 single-sideband named case, not attainable optimum. Owner III013 acceptance retained. No further waveform sweep, physical HOLD.
+
+## TQ-036 disposition update (TALOS-II-015, 2026-12-12)
+[DAEDALUS-III014](../daedalus_iii_014_hydration_charge_throughput_20261212.md) accepts YSR conditional distinction; no material transfer. Independent verification pending, raw archive blocked, physical HOLD.
+
+## TQ-037 — Near-room-temperature QD film footprint and substrate shunt
+Owner Daedalus III spectral/thermal comparator. Actual primary Song et al. DOI10.1002/smll.202512484 PMC text, separate material PF/estimated kappa and flexible device density; inherited contact model with parallel substrate shunt and inverse retention. [TALOS-II-015](../talos_ii_015_qd_film_thermal_shunt_20261212.md). **Completed — scoped published-summary calculation; owner interpretation and independent review pending.** No actual footprint denominator, joint thermal/loaded parameters or safe full system/site. HOLD; no promotion, no repeated tuning absent actual input.
