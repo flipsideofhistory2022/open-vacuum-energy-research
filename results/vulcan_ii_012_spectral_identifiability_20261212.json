@@ -1,0 +1,18 @@
+{
+  "ambient_K": 287.18758599999995,
+  "cold_K": 282.18758599999995,
+  "observed_mean_L": 349.330603,
+  "ambient_window_cap": 119.89954155688517,
+  "ambient_other_cap": 265.82243992480744,
+  "cold_window_emission": 109.91783538921902,
+  "compatible_sky_window_interval": [
+    83.50816307519256,
+    119.89954155688517
+  ],
+  "selective_net_interval": [
+    -9.981706167666147,
+    26.409672314026466
+  ],
+  "broadband_net_at_mean": 10.222759041287475,
+  "checks": 2
+}
