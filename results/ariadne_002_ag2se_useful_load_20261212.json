@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "E": 0.0283,
+    "V": 0.01383,
+    "I": 0.0009,
+    "r": 3,
+    "P": 0.00001244
+  },
+  "ri": 16.077777777777776,
+  "rs": 12.366666666666667,
+  "rt": 28.444444444444443,
+  "usefulAtReportedLoad_W": 0.00000243,
+  "totalAtReportedLoad_W": 0.000012447000000000001,
+  "parasiticAtReportedLoad_W": 0.000010017,
+  "usefulFraction": 0.1952277657266811,
+  "maxUseful_W": 0.000007039072265625,
+  "optimalUsefulLoad_ohm": 28.444444444444443,
+  "maxTotal_W": 0.000012453369039391847,
+  "optimalTotalAdjustableLoad_ohm": 3.7111111111111086,
+  "maxUsefulFractionOfReported": 0.5658418219955788,
+  "rounded": {
+    "Vmin": 0.013825,
+    "Vmax": 0.013835,
+    "Imin": 0.00085,
+    "Imax": 0.00095,
+    "rmin": 2.5,
+    "rmax": 3.5
+  },
+  "impliedMin": 14.552631578947368,
+  "impliedMax": 16.276470588235295,
+  "fractionMax": 0.24050632911392403,
+  "checks": 12
+}
