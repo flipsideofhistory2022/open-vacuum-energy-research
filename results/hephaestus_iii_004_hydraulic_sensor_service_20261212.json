@@ -1,0 +1,42 @@
+{
+  "scope": "Reported sensor energy figures with hypothetical repeated connection cost and continuous idle accounting; not actual new device data",
+  "Ea": 0.0000349,
+  "Ec": 0.0000192,
+  "idle": 0.000013,
+  "delta": 0.000015700000000000002,
+  "rows": [
+    {
+      "hypothetical_connection_energy_J": 0.001,
+      "min_delivered_samples_for_strict_saving": 64,
+      "elapsed_s_at_equal_half_Hz": 128,
+      "elapsed_s_at_equal_8_Hz": 8
+    },
+    {
+      "hypothetical_connection_energy_J": 0.003,
+      "min_delivered_samples_for_strict_saving": 192,
+      "elapsed_s_at_equal_half_Hz": 384,
+      "elapsed_s_at_equal_8_Hz": 24
+    }
+  ],
+  "samples": [
+    {
+      "mode": "advertising",
+      "rate_Hz": 0.5,
+      "demand_W": 0.00003045
+    },
+    {
+      "mode": "connected",
+      "rate_Hz": 1.2,
+      "demand_W": 0.00003604
+    },
+    {
+      "mode": "connected",
+      "rate_Hz": 100,
+      "demand_W": 0.0019329999999999998
+    }
+  ],
+  "quiet": 3600,
+  "buffer_idle_J": 0.046799999999999994,
+  "buffer_1Hz_J": 0.11591999999999998,
+  "checks": 8
+}
