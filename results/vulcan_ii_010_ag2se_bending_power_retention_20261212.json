@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "film_resistance_fraction": 0,
+      "alloy": 1,
+      "pure": 1,
+      "ratio": 1
+    },
+    {
+      "film_resistance_fraction": 0.25,
+      "alloy": 0.9852216748768474,
+      "pure": 0.8888888888888888,
+      "ratio": 1.1083743842364535
+    },
+    {
+      "film_resistance_fraction": 0.5,
+      "alloy": 0.970873786407767,
+      "pure": 0.8,
+      "ratio": 1.2135922330097086
+    },
+    {
+      "film_resistance_fraction": 0.75,
+      "alloy": 0.9569377990430623,
+      "pure": 0.7272727272727273,
+      "ratio": 1.3157894736842106
+    },
+    {
+      "film_resistance_fraction": 1,
+      "alloy": 0.9433962264150942,
+      "pure": 0.6666666666666666,
+      "ratio": 1.4150943396226414
+    }
+  ],
+  "checks": 5
+}
