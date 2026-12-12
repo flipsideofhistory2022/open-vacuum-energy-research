@@ -1,0 +1,230 @@
+{
+  "scope": "Actual NOAA-derived one-day minute records; ideal blackbody full-sky longwave-only net flux at imposed temperatures, not measured device cooling or electricity",
+  "header": [
+    "Alamosa",
+    "   37.70  105.92 2317 m version 1"
+  ],
+  "rows": 1440,
+  "accepted": 1440,
+  "flags": {
+    "0,0,0": 1440
+  },
+  "groups": [
+    {
+      "name": "all accepted rows",
+      "minutes": 1440,
+      "utc_minute_runs": [
+        [
+          0,
+          1439
+        ]
+      ],
+      "air_C": {
+        "min": -22.900000000000006,
+        "max": -3.1000000000000227,
+        "mean": -13.72868055555556
+      },
+      "downwelling_IR_W_m2": {
+        "min": 164.1,
+        "max": 239.4,
+        "mean": 179.12090277777767
+      },
+      "radiative_equivalent_sky_K": {
+        "min": 231.9392300345678,
+        "max": 254.90485212449246,
+        "mean": 236.9496172513079
+      },
+      "zero_flux_subambient_K": {
+        "min": 6.14514787550749,
+        "max": 29.18235559919745,
+        "mean": 22.471702193136046
+      },
+      "offsets": [
+        {
+          "offset_K": 0,
+          "flux_W_m2": {
+            "min": 23.933751859171565,
+            "max": 110.47022713335573,
+            "mean": 78.57499940443292
+          },
+          "signed_Wh_m2": 1885.79998570639,
+          "positive_only_Wh_m2": 1885.79998570639,
+          "positive_minutes": 1440,
+          "mean_input_proxy_W_m2": 77.70237951286188
+        },
+        {
+          "offset_K": 5,
+          "flux_W_m2": {
+            "min": 4.3310487989638204,
+            "max": 88.74849192094891,
+            "mean": 59.30712860724869
+          },
+          "signed_Wh_m2": 1423.3710865739688,
+          "positive_only_Wh_m2": 1423.3710865739688,
+          "positive_minutes": 1440,
+          "mean_input_proxy_W_m2": 58.46777405223176
+        },
+        {
+          "offset_K": 10,
+          "flux_W_m2": {
+            "min": -14.15630688050976,
+            "max": 68.22188455623936,
+            "mean": 41.141108782734555
+          },
+          "signed_Wh_m2": 987.3866107856294,
+          "positive_only_Wh_m2": 993.462676984352,
+          "positive_minutes": 1397,
+          "mean_input_proxy_W_m2": 40.33437301441225
+        }
+      ]
+    },
+    {
+      "name": "zenith >=90 deg",
+      "minutes": 866,
+      "utc_minute_runs": [
+        [
+          0,
+          860
+        ],
+        [
+          1435,
+          1439
+        ]
+      ],
+      "air_C": {
+        "min": -22.900000000000006,
+        "max": -7.600000000000023,
+        "mean": -16.95669745958432
+      },
+      "downwelling_IR_W_m2": {
+        "min": 164.6,
+        "max": 239.4,
+        "mean": 177.84642032332567
+      },
+      "radiative_equivalent_sky_K": {
+        "min": 232.11570374514443,
+        "max": 254.90485212449246,
+        "mean": 236.48120707955178
+      },
+      "zero_flux_subambient_K": {
+        "min": 6.14514787550749,
+        "max": 26.135593766842277,
+        "mean": 19.71209546086383
+      },
+      "offsets": [
+        {
+          "offset_K": 0,
+          "flux_W_m2": {
+            "min": 23.933751859171565,
+            "max": 95.66614038648265,
+            "mean": 66.80243500519714
+          },
+          "signed_Wh_m2": 964.1818119083455,
+          "positive_only_Wh_m2": 964.1818119083455,
+          "positive_minutes": 866,
+          "mean_input_proxy_W_m2": 66.4307188617448
+        },
+        {
+          "offset_K": 5,
+          "flux_W_m2": {
+            "min": 4.3310487989638204,
+            "max": 75.02204409286503,
+            "mean": 48.26936131841443
+          },
+          "signed_Wh_m2": 696.6877816957817,
+          "positive_only_Wh_m2": 696.6877816957817,
+          "positive_minutes": 866,
+          "mean_input_proxy_W_m2": 47.91200119274595
+        },
+        {
+          "offset_K": 10,
+          "flux_W_m2": {
+            "min": -14.15630688050976,
+            "max": 55.532840938217134,
+            "mean": 30.810010377008492
+          },
+          "signed_Wh_m2": 444.6911497748226,
+          "positive_only_Wh_m2": 450.767215973545,
+          "positive_minutes": 823,
+          "mean_input_proxy_W_m2": 30.4667235386342
+        }
+      ]
+    },
+    {
+      "name": "zenith >=96 deg",
+      "minutes": 806,
+      "utc_minute_runs": [
+        [
+          25,
+          830
+        ]
+      ],
+      "air_C": {
+        "min": -22.900000000000006,
+        "max": -9.899999999999977,
+        "mean": -17.064764267990093
+      },
+      "downwelling_IR_W_m2": {
+        "min": 164.6,
+        "max": 239.4,
+        "mean": 177.98870967741928
+      },
+      "radiative_equivalent_sky_K": {
+        "min": 232.11570374514443,
+        "max": 254.90485212449246,
+        "mean": 236.52113382845232
+      },
+      "zero_flux_subambient_K": {
+        "min": 6.14514787550749,
+        "max": 24.222058959187336,
+        "mean": 19.56410190355741
+      },
+      "offsets": [
+        {
+          "offset_K": 0,
+          "flux_W_m2": {
+            "min": 23.933751859171565,
+            "max": 87.22358521863092,
+            "mean": 66.19327057449817
+          },
+          "signed_Wh_m2": 889.1962680507588,
+          "positive_only_Wh_m2": 889.1962680507588,
+          "positive_minutes": 806,
+          "mean_input_proxy_W_m2": 65.87652876913202
+        },
+        {
+          "offset_K": 5,
+          "flux_W_m2": {
+            "min": 4.3310487989638204,
+            "max": 67.11624602968087,
+            "mean": 47.68595842796277
+          },
+          "signed_Wh_m2": 640.5813748822999,
+          "positive_only_Wh_m2": 640.5813748822999,
+          "positive_minutes": 806,
+          "mean_input_proxy_W_m2": 47.38146497903031
+        },
+        {
+          "offset_K": 10,
+          "flux_W_m2": {
+            "min": -14.15630688050976,
+            "max": 48.14350162698531,
+            "mean": 30.251404467924598
+          },
+          "signed_Wh_m2": 406.37720001912044,
+          "positive_only_Wh_m2": 412.4532662178426,
+          "positive_minutes": 763,
+          "mean_input_proxy_W_m2": 29.958917846193714
+        }
+      ]
+    }
+  ],
+  "checks": 2896,
+  "source": {
+    "repo": "pvlib/pvlib-python",
+    "ref": "2db8f14404dd3dd26a53c52655b5452933f0aaca",
+    "path": "tests/data/surfrad-slv16001.dat",
+    "blob": "b623d2fac647e12075e99866beb6dffe217c7768",
+    "decoded_text_length": 339883
+  }
+}
