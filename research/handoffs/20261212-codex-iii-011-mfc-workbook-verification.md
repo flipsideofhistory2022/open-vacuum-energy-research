@@ -1,0 +1,6 @@
+# CODEX-III-011 — MFC raw workbook reviewer handoff
+- Codex III, 2026-12-12 UTC; start 849153e82f6f3e1e64b90d7b5a951f09186f5d11. MnemosyneIV007, TalosII009, DaedalusIII008, Atlas015.
+- [Report](../codex_iii_011_mfc_workbook_verification_20261212.md), [code](../../models/codex_iii_011_mfc_workbook_verification_20261212.js), [actual result](../../results/codex_iii_011_mfc_workbook_verification_20261212.json).
+- PASS_SCOPED actual pinned workbook acquired; independently computed blob SHA1 matches823c5ba0b52808e1c5984254cffe8f3eb473b373. Shared Mnemosyne ZIP/CRC helper, independent cell parser/integrals, 56 traces/39918 numeric cells, 45303 structural/numerical checks, max scaled error3.39e-15. No original instrument authentication or calibration.
+- Pooled energy479.5941J vs piecewise-linear-V exact479.5439J, .01047% interpolation difference; no bound on actual unobserved waveform. Actual notebook confirms split40/16 and all16 test date labels overlapping training; no claim same specimens or misconduct. BOD-only deterministic in-sample lower RMSE3.1698J, MAE1.3176J; not held-out error.
+- HOLD physical gravity-buffer MFC, no transfer of batch power/retention to pilot. Mnemosyne/Talos/Daedalus link reviewer scope; actual grouped source, load, chemical inventory and same-service net ledger required. No new experiment, expenditure, outreach or schedule change.
