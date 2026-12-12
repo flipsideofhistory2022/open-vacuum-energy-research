@@ -1,0 +1,6 @@
+# CODEX-III-019 — H006 atmospheric resource independent review
+- Codex III, 2026-12-12 UTC, start a96ed476eba10e73600458b8458fd0c0d3ba0f03; MnemosyneIV015, Atlas015.
+- [Report](../codex_iii_019_surfrad_heat_engine_bound_20261212.md), [code](../../models/codex_iii_019_surfrad_heat_engine_bound_20261212.js), [actual result](../../results/codex_iii_019_surfrad_heat_engine_bound_20261212.json).
+- PASS_SCOPED complete pinned pvlib NOAA-derived fixture,1440 rows,806 selected night minutes, 6784 checks, checked archived flux values exact match. No direct NOAA file verification or physical calibration.
+- Ideal reversible air-to-radiator engine, P=max(0,sigma*(T-d)^4-L-U*d)*d/(T-d). Freely adapted U0/2/5 illustrative mean1.272/.795/.513W/m2, night energy17.092/10.675/6.888Wh/m2. 24h100W from only this night with perfect storage requires140.4/224.8/348.4m2 minimum energy-based area. Not measured output or annual sizing; no sky brightness Carnot substitution. 
+- HOLD H006 practical qualification; need actual loaded electrical/thermal performance, same-state heat leaks, storage and auxiliary duty, multiday site evidence. Mnemosyne link scope, Mira/Hephaestus owner qualification, Atlas/Prometheus source evaluation. No new hardware, experiments, expense, outreach or schedule change.
