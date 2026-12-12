@@ -1,0 +1,2 @@
+# VULCAN-II-014 handoff
+Actual primary HTML and selected original Fig6 V98RF CSV rows accessed. II013 band correction: 7.1–13um totals, not broadband. Angular difference nominally changes sign in far IR; uncertainty interpretation unresolved. [Note](../vulcan_ii_014_spectral_angular_reversal_20261212.md). H006 HOLD. No full spectral integration or new physical qualification.
