@@ -1,0 +1,15 @@
+{
+  "conditional_one_bar": {
+    "velocity_m_s": 9.694444444444445,
+    "hydraulic_W_m2": 969444.4444444445,
+    "output_W_m2": 1.33,
+    "efficiency": 0.000001371919770773639,
+    "efficiency_percent": 0.0001371919770773639
+  },
+  "array": {
+    "apertureFraction_ideal_periodic": 0.3490658503988659,
+    "active_area_ratio": 1019.1082802547771,
+    "total_power_ratio_if_matched": 825.4777070063695
+  },
+  "checks": 3
+}
