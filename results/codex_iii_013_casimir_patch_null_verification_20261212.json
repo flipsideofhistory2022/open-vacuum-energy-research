@@ -1,0 +1,88 @@
+{
+  "start": "fc943c3446632e24c63c304f9dafacc0ebcee9cb",
+  "refresh": "fc943c3446632e24c63c304f9dafacc0ebcee9cb",
+  "input_blob": "180630994f5d0b99af8026eff02c70d5be148d56",
+  "execution": "actual ECMAScript isolate, standalone Node not separately executed",
+  "status": "PASS_SCOPED",
+  "checks": 1032,
+  "max_relative_archive_or_identity_error": 1.1102230246251554e-15,
+  "spheres": [
+    {
+      "R_m": 0.0000246,
+      "d_m": 2e-7,
+      "ideal_force_N": 8.373154429702465e-12,
+      "ideal_gradient_N_m": 0.000125597316445537,
+      "uniform_bias_example_V": 0.003,
+      "uniform_gradient_fraction": 0.0012258458682066057
+    },
+    {
+      "R_m": 0.0000358,
+      "d_m": 2e-7,
+      "ideal_force_N": 1.2185322300136108e-11,
+      "ideal_gradient_N_m": 0.00018277983450204163,
+      "uniform_bias_example_V": 0.0025,
+      "uniform_gradient_fraction": 0.0008512818529212542
+    }
+  ],
+  "original_two_region": {
+    "force_vertex_mV": -6,
+    "gradient_vertex_mV": -7.777777777777779,
+    "force_residual_ratio": 1.0493827160493827,
+    "gradient_residual_ratio": 1.08,
+    "force_variance_mV2": 64,
+    "gradient_variance_mV2": 39.50617283950617,
+    "force_lower_bound": {
+      "delta": -1.7777777777777786,
+      "chi": 0.049382716049382706,
+      "lower_variance": 64.00000000000007,
+      "actual_variance": 64
+    },
+    "gradient_lower_bound": {
+      "delta": 1.7777777777777786,
+      "chi": 0.08000000000000002,
+      "lower_variance": 39.5061728395062,
+      "actual_variance": 39.50617283950617
+    }
+  },
+  "identical_vertex_counterexamples": [
+    {
+      "patch_amplitude_mV": 0,
+      "force_vertex_mV": 0,
+      "gradient_vertex_mV": 0,
+      "force_weighted_rms_mV": 0,
+      "gradient_weighted_rms_mV": 0,
+      "force_normalized_residual": 0,
+      "gradient_normalized_residual": 0
+    },
+    {
+      "patch_amplitude_mV": 1,
+      "force_vertex_mV": 0,
+      "gradient_vertex_mV": 0,
+      "force_weighted_rms_mV": 1,
+      "gradient_weighted_rms_mV": 1,
+      "force_normalized_residual": 2.5,
+      "gradient_normalized_residual": 2.25
+    },
+    {
+      "patch_amplitude_mV": 10,
+      "force_vertex_mV": 0,
+      "gradient_vertex_mV": 0,
+      "force_weighted_rms_mV": 10,
+      "gradient_weighted_rms_mV": 10,
+      "force_normalized_residual": 250,
+      "gradient_normalized_residual": 225
+    },
+    {
+      "patch_amplitude_mV": 30,
+      "force_vertex_mV": 0,
+      "gradient_vertex_mV": 0,
+      "force_weighted_rms_mV": 30,
+      "gradient_weighted_rms_mV": 30,
+      "force_normalized_residual": 2250,
+      "gradient_normalized_residual": 2025
+    }
+  ],
+  "strict_random_bound_cases": 500,
+  "physical_status": "HOLD",
+  "scope": "local independent parallel-region model; uniform residual ideal PFA; not measured patch maps, force, or CAV-G0 electrical output"
+}
