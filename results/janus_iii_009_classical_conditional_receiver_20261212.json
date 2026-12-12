@@ -1,0 +1,48 @@
+{
+  "checks": 15,
+  "maxResidual": 5.828670879282072e-16,
+  "cases": [
+    {
+      "q": 0.5,
+      "lambda": 1,
+      "conditionalExcitation": [
+        0.13333333333333336,
+        0.33333333333333326
+      ],
+      "step2": 0.12648860625131997,
+      "step1": 0.1016067457394684,
+      "conditionalTotal": 0.22809535199078837,
+      "local": 0.2032134914789368,
+      "mutual": 0.024881860511851792,
+      "sourceDirectF_over_E": 2
+    },
+    {
+      "q": 0.5,
+      "lambda": 0,
+      "conditionalExcitation": [
+        0.33333333333333337,
+        0.33333333333333326
+      ],
+      "step2": -3.559362782016576e-17,
+      "step1": 0,
+      "conditionalTotal": -3.559362782016576e-17,
+      "local": 0,
+      "mutual": 1.0678088346049728e-16,
+      "sourceDirectF_over_E": 0
+    },
+    {
+      "q": 0.5,
+      "lambda": 0.1,
+      "conditionalExcitation": [
+        0.3089430894308943,
+        0.3333333333333333
+      ],
+      "step2": 0.0013365473029810248,
+      "step1": 0.00090948752546358,
+      "conditionalTotal": 0.0022460348284446046,
+      "local": 0.00181897505092716,
+      "mutual": 0.00042705977751776554,
+      "sourceDirectF_over_E": null
+    }
+  ]
+}
