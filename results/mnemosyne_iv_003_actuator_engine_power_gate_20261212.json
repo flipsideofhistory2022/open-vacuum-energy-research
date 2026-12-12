@@ -1,0 +1,72 @@
+{
+  "scope": "Published summary points, not raw curves or independent physical measurements",
+  "rows": [
+    {
+      "name": "SMA BS-2P",
+      "stall_Nmm": 7.4,
+      "no_load_rpm": 51,
+      "reported_peak_mW": 3.6,
+      "correct_linear_peak_mW": 9.8803088955399,
+      "printed_eq6_mW": 19.7606177910798,
+      "reported_to_linear": 0.36436107798462525,
+      "reported_to_endpoint_product": 0.09109026949615631
+    },
+    {
+      "name": "SMA GS-TW",
+      "stall_Nmm": 34,
+      "no_load_rpm": 17,
+      "reported_peak_mW": 20,
+      "correct_linear_peak_mW": 15.132004614790837,
+      "printed_eq6_mW": 30.264009229581678,
+      "reported_to_linear": 1.321701949552072,
+      "reported_to_endpoint_product": 0.330425487388018
+    },
+    {
+      "name": "SMA SS-OA1",
+      "stall_Nmm": 48,
+      "no_load_rpm": 42,
+      "reported_peak_mW": 45,
+      "correct_linear_peak_mW": 52.778756580308524,
+      "printed_eq6_mW": 105.55751316061705,
+      "reported_to_linear": 0.8526157665637251,
+      "reported_to_endpoint_product": 0.21315394164093127
+    },
+    {
+      "name": "SMA SS-OA2",
+      "stall_Nmm": 130,
+      "no_load_rpm": 65,
+      "reported_peak_mW": 111,
+      "correct_linear_peak_mW": 221.22048269028124,
+      "printed_eq6_mW": 442.4409653805625,
+      "reported_to_linear": 0.5017618560908985,
+      "reported_to_endpoint_product": 0.12544046402272463
+    },
+    {
+      "name": "TCP SS-OA1",
+      "stall_Nmm": 39,
+      "no_load_rpm": 25,
+      "reported_peak_mW": 29,
+      "correct_linear_peak_mW": 25.52544031041707,
+      "printed_eq6_mW": 51.05088062083414,
+      "reported_to_linear": 1.1361214399175297,
+      "reported_to_endpoint_product": 0.2840303599793824
+    },
+    {
+      "name": "TCP SS-OA2",
+      "stall_Nmm": 74,
+      "no_load_rpm": 27,
+      "reported_peak_mW": 42,
+      "correct_linear_peak_mW": 52.30751768227005,
+      "printed_eq6_mW": 104.6150353645401,
+      "reported_to_linear": 0.8029438570401928,
+      "reported_to_endpoint_product": 0.2007359642600482
+    }
+  ],
+  "passive_endpoint_product_mW": 48.69468613064179,
+  "passive_linear_peak_mW": 12.173671532660448,
+  "illustrative_carnot": 0.1698994761432819,
+  "ideal_heat_floor_at_42mW_mW": 247.20499999999998,
+  "endurance_ratio_using_first_loss_count": 13.008130081300813,
+  "endurance_ratio_using_conclusion_count": 12.121212121212121,
+  "checks": 30
+}
