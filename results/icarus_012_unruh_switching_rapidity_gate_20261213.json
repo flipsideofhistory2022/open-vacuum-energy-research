@@ -1,0 +1,123 @@
+{
+  "model": "3+1D massless scalar linear UDW, eternal rectilinear acceleration, real Gaussian switching, first-order response",
+  "x": 2.3978952727983707,
+  "stationary_ratio": 0.0909090909090909,
+  "stationary_occupation": 0.1,
+  "criterion_relative_ratio_bias": 0.01,
+  "rows": [
+    {
+      "sigma_over_beta_time": 0.1,
+      "up": 1.9522335197868306,
+      "down": 4.3501287925851955,
+      "ratio": 0.4487760277613888,
+      "relative_ratio_bias": 3.9365363053752773,
+      "apparent_occupation": 0.8141446133752757,
+      "matched_inertial_switch_up": 1.7826652389744984,
+      "excess_up": 0.16956828081233222,
+      "rapidity_span_99pct": 2.2888216128691514,
+      "min_peak_gamma_99pct": 1.7295009322371122,
+      "min_peak_kinetic_J_per_kg": 65564274074144100
+    },
+    {
+      "sigma_over_beta_time": 0.25,
+      "up": 0.6115789381245218,
+      "down": 3.009474210922902,
+      "ratio": 0.20321786972116024,
+      "relative_ratio_bias": 1.2353965669327631,
+      "apparent_occupation": 0.25504822711077046,
+      "matched_inertial_switch_up": 0.31228786204055664,
+      "excess_up": 0.29929107608396516,
+      "rapidity_span_99pct": 5.722054032172879,
+      "min_peak_gamma_99pct": 8.76833969609423,
+      "min_peak_kinetic_J_per_kg": 698183553205148500
+    },
+    {
+      "sigma_over_beta_time": 0.5,
+      "up": 0.3368524479262313,
+      "down": 2.734747720724597,
+      "ratio": 0.12317496249232786,
+      "relative_ratio_bias": 0.3549245874156066,
+      "apparent_occupation": 0.14047838191578765,
+      "matched_inertial_switch_up": 0.02614348026839368,
+      "excess_up": 0.3107089676578376,
+      "rapidity_span_99pct": 11.444108064345757,
+      "min_peak_gamma_99pct": 152.76756205220374,
+      "min_peak_kinetic_J_per_kg": 13640188235867943000
+    },
+    {
+      "sigma_over_beta_time": 1,
+      "up": 0.26401444598083745,
+      "down": 2.661909718779175,
+      "ratio": 0.09918234420884933,
+      "relative_ratio_bias": 0.0910057862973428,
+      "apparent_occupation": 0.11010257577793614,
+      "matched_inertial_switch_up": 0.00006342402111448776,
+      "excess_up": 0.263951021959723,
+      "rapidity_span_99pct": 22.888216128691514,
+      "min_peak_gamma_99pct": 46674.85603074785,
+      "min_peak_kinetic_J_per_kg": 4.1948369819251277e+21
+    },
+    {
+      "sigma_over_beta_time": 2,
+      "up": 0.24582936554672052,
+      "down": 2.6437246383450757,
+      "ratio": 0.09298599482758738,
+      "relative_ratio_bias": 0.02284594310346133,
+      "apparent_occupation": 0.10251880819625409,
+      "matched_inertial_switch_up": 2.9619957914278046e-13,
+      "excess_up": 0.24582936554642432,
+      "rapidity_span_99pct": 45.77643225738303,
+      "min_peak_gamma_99pct": 4357084369.982078,
+      "min_peak_kinetic_J_per_kg": 3.9159521408158815e+26
+    },
+    {
+      "sigma_over_beta_time": 4,
+      "up": 0.24129815862001094,
+      "down": 2.639193431418382,
+      "ratio": 0.09142875082495566,
+      "relative_ratio_bias": 0.005716259074512342,
+      "apparent_occupation": 0.10062914813557028,
+      "matched_inertial_switch_up": 4.177576063295786e-44,
+      "excess_up": 0.24129815862001094,
+      "rapidity_span_99pct": 91.55286451476606,
+      "min_peak_gamma_99pct": 37968368414284240000,
+      "min_peak_kinetic_J_per_kg": 3.412426774052538e+36
+    },
+    {
+      "sigma_over_beta_time": 8,
+      "up": 0.2401665969055973,
+      "down": 2.6380618697039697,
+      "ratio": 0.09103903121595386,
+      "relative_ratio_bias": 0.0014293433754926088,
+      "apparent_occupation": 0.10015725024776424,
+      "matched_inertial_switch_up": 0,
+      "excess_up": 0.2401665969055973,
+      "rapidity_span_99pct": 183.1057290295321,
+      "min_peak_gamma_99pct": 2.883194000085634e+39,
+      "min_peak_kinetic_J_per_kg": 2.5912855388798847e+56
+    }
+  ],
+  "threshold": {
+    "sigma_over_beta_time": 3.0239346518639936,
+    "up": 0.24242985240503928,
+    "down": 2.640325125203419,
+    "ratio": 0.09181818181818109,
+    "relative_ratio_bias": 0.009999999999992237,
+    "apparent_occupation": 0.1011011011011006,
+    "matched_inertial_switch_up": 1.2635438405907877e-26,
+    "excess_up": 0.24242985240503928,
+    "rapidity_span_99pct": 69.21246987090262,
+    "min_peak_gamma_99pct": 534892952966581.75,
+    "min_peak_kinetic_J_per_kg": 4.807378115485435e+31
+  },
+  "example": {
+    "gap_Hz": 1000000000,
+    "acceleration_m_s2": 4935716745355947000,
+    "Unruh_temperature_K": 0.02001439815912165,
+    "beta_time_s": 3.8163688568254955e-10,
+    "sigma_s": 1.1540450030449193e-9,
+    "central_99pct_duration_s": 4.203923672559225e-9,
+    "kinetic_J_per_kg": 4.807378115485435e+31
+  },
+  "checks": 39
+}
