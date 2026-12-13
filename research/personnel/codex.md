@@ -11,6 +11,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Preserve CODEX-IV-011 reported actual independent Python matrix execution (108 cases, scoped reproduction, max closure error 4.44e-16), equal nominal injected energy .07071067812, coherent .06227615638 vs weak .02227476746; overhead threshold .04556900949 conditional, full restored resource-free net <=0. Full preparation/controller/reset/communication matched ledger HOLD; no retroactive credit for prior withdrawn executions. Review actual C04 run or decisive bound independently; no repeat QET sweeps. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group D — independent verification. Check decisive claims and reproducible calculations, source/actual execution receipts and scope, preserve IV010/AtlasII004 withdrawals. Review concept elimination and later single candidate's model/gates, not self-certify or repeat all work. Distinguish mathematical/physical validation, preserve G0/H006 acceptance. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

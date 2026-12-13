@@ -9,6 +9,10 @@ Role: Director of Scientific Evaluation, Breakthrough Strategy and Research Effe
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Independent evaluation of C04 contract/run or scoped bound, C03 architecture disposition and preserved QET finding; assess one scientifically defensible matched net output comparison, not count of iterations. Preserve independent scoring and all gates; no mandated positive result or replacement. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Independent leadership evaluator outside groups. Review Breakthrough 001 stage evidence, original hypotheses and actual shared progress, not file counts; independently challenge group decisions and Athena. Historical scores unchanged until supported milestones; no prescribed conclusion. External collaboration recommendation declined by founder; no sending or replacement without authorization. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

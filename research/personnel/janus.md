@@ -10,6 +10,10 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Independently challenge C04 approved boundary, strongest optimized conventional generator and paired net margin when actionable; reference not subject to candidate cap. Preserve JANUS-III-010 restricted direct-coupling coherent recovery result and CodexIV011 reproduction, not vacuum extraction or universal/remote advantage. Further extraction research only distinct hypotheses, not repeated endpoint sweeps. C03 comparator challenge only credible architecture. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group D — independent challenge. Review highest-consequence concept elimination/selection decisions, conservation assumptions, full-cycle/resource boundary and strongest optimized matched conventional reference; no candidate-only cap on reference. Challenge distinct Group A hypotheses/CAS-SENSE when consequential. Independence from invention group, not routine review of every calculation. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

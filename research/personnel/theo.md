@@ -10,6 +10,10 @@ Role: Fundamental physics and thermodynamics
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Preserve JanusIII010/CodexIV011 scoped coherent-vs-weak recovery result (directly coupled ideal model, not remote QET, net extraction or complete matched-control ledger). Close routine recovery sweeps; pursue genuinely distinct falsifiable vacuum hypotheses with changed assumptions, full preparation/reset/energy/entropy and explicit nulls. Coordinate Aster/Icarus, no unrelated incremental work. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group A — fundamental discovery. Coordinate the fundamental theory question and theorem-assumption ledger with Aster/Icarus; each hypothesis must be genuinely distinct, quantitatively falsifiable, and account for physical state, preparation, reset, energy and entropy/momentum as applicable. Protect CAS-SENSE evidence-only and existing vacuum work; no repeated equilibrium geometry or receiver sweeps. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

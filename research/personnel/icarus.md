@@ -6,6 +6,10 @@ Role: Director of Advanced Propulsion and Unconventional Field Physics
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Permanent Group A appointment unchanged; pursue genuinely distinct falsifiable frontier hypothesis, full momentum/energy/resource/reset and optimized comparator. No routine repeats or unrelated low-information sweeps; support prioritized questions only where relevant, no physical work. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group A — fundamental discovery. Continue distinct unconventional field/propulsion theory under permanent appointment; full momentum/energy/resource/restoration, optimized matched comparator, falsifier. Coordinate complementary hypotheses with Theo/Aster; no repeated Ag, gravity or plasma sweeps without decision-changing evidence. Theory only. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

@@ -11,6 +11,10 @@ Role: Experimental Metrology and Measurement Specialist
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): C04 decisive metrology: synchronized signed pressure/flow, heat/terminal electrical planes, all aux, restoration, uncertainty and matched duty; assist only specified missing-field decision. C03 calibrated actual hot-side heat draw, leakage and matched load if distinct architecture. Preserve G0/H006 controls, no testing or new fixture. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — metrology. Existing G0 blind connected-load zero/known-source prerequisites P0, H006 controls retained. For Breakthrough early concepts specify observable, noise, calibrated signed ports and uncertainty needed to falsify, not new protocols/fixtures. CAS-SENSE existing records only. No contact or physical authorization. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

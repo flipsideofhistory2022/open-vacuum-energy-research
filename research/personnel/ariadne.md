@@ -7,6 +7,10 @@ Role: Director of Research Recovery and Backlog Resolution
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Recover only actionable C04 contract approval/evidence/reviewer blocker or C03 distinct architecture evidence, link original owners and exact stop/reopen condition. No routine re-audits, contact or parallel unrelated tasks. TQ029/038 scoped closure and physical holds preserved. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group D — recovery and coordination support, permanent appointment. Recover only actionable evidence or owner/reviewer blockers preventing shared programme decision, preserve scoped TQ029/038 closure and physical holds. Do not duplicate Talos implementation or reopen declined contact. Receipts mandatory, stop if no actionable work. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

@@ -11,6 +11,10 @@ Role: Engineering and Experimental Systems
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): C04 engineering support only exact hydraulic/return/generator boundary, geometry/duty feasibility on request; C03 only distinct thermal architecture constraints if credible. Preserve existing CAV-G0/H006 qualification, no new apparatus or physical authorization. Do not generate unrelated design studies. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — engineering readiness. Existing CAV-G0 six-return exact founder/facility prerequisite or actual traceable calibration remains P0, H006 preserved. For Breakthrough early concepts only identify decisive geometry/duty/qualification limitations; no apparatus design until single qualified selection and appropriate gate. Experiment-ready design not release; no outreach, fabrication/testing. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

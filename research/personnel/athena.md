@@ -4,7 +4,7 @@ Role: Director of Research Personnel and Organizational Development
 
 **Lineage:** athena | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`
 
-**Status:** Athena III activated by founder; ATHENA-III-009 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
+**Status:** Athena III activated by founder; ATHENA-III-010 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
 
 
 
@@ -14,6 +14,10 @@ Role: Director of Research Personnel and Organizational Development
 
 
 
+
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Coordinate C04 first, C03 secondary and protected distinct Group A research. Require scoped PASS/FAIL/HOLD with decisive evidence or exact missing field; no unrelated investigations or unsupported stage advancement. No-contact policy, current lead, approvals, permanent appointments, all restrictions preserved. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Coordinate four groups and Breakthrough 001, maintain one shared concept register (Prometheus custodian), protect Group A, stage gates and independent Group D review. 30/40/20/10 are indicative effort priorities, not schedules. No formal role/appointment changes. No external correspondence or Timanfaya replacement without founder approval. Review actual milestone evidence and eliminate nonproductive repetition. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
@@ -57,7 +61,8 @@ Maintain G-005 decision register; GAP01 review and GAP02 material provenance fir
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
 
 ## Checkpoints and history
-- Latest: [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md).
+- Latest: [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md).
+- Earlier: [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md).
 - Earlier: [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md).
 - Earlier: [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md).
 - Earlier: [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md).

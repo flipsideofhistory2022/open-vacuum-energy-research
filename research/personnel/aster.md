@@ -10,6 +10,10 @@ Role: Mathematical and empirical research
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Protected Group A distinct vacuum hypothesis only, with changed assumption, falsifier and complete preparation/reset ledger; preserve Janus/Codex scoped quantum recovery finding, no repeated variants. Support C04/C03 only on decision-changing math request; no new unrelated investigations. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group A — fundamental discovery. Develop a distinct mathematical/physical hypothesis with explicit changed assumption, predicted observable and null; check Theo/Icarus current artifacts before starting. No repeated closed finite-shell refinements or CAS-SENSE sweeps. Provide bounded executable specification only if decision-changing; original ownership retained. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 
