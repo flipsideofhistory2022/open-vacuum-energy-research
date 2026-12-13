@@ -1,0 +1,64 @@
+{
+  "numpy": "2.3.5",
+  "nominal": {
+    "coherent": [
+      0.07071067811864973,
+      0.0622761563810692,
+      0.008434521737580525
+    ],
+    "weak": [
+      0.07071067811864924,
+      0.022274767462958853,
+      0.04843591065569038
+    ],
+    "random_projective": [
+      0.07071067811865417,
+      0.01147476339401469,
+      0.059235914724639474
+    ]
+  },
+  "ratio": 2.795816229490586,
+  "same_disturbance_margin": 0.04000138891811035,
+  "grid_cases": 108,
+  "grid_wins": 108,
+  "max_closure_error": 4.440892098500626e-16,
+  "equal_total_input_examples": [
+    {
+      "coherent_overhead": 0,
+      "total_input": 0.07071067811864973,
+      "coherent_system_injection": 0.07071067811864529,
+      "bob_output": 0.062276156381065206,
+      "weak_bob_output": 0.022274767462958853,
+      "bob_margin": 0.040001388918106354,
+      "full_ideal_reset_net": -4.440892098500626e-15
+    },
+    {
+      "coherent_overhead": 0.01,
+      "total_input": 0.07071067811864973,
+      "coherent_system_injection": 0.060710678118645056,
+      "bob_output": 0.05353870439215447,
+      "weak_bob_output": 0.022274767462958853,
+      "bob_margin": 0.031263936929195615,
+      "full_ideal_reset_net": -0.010000000000004672
+    },
+    {
+      "coherent_overhead": 0.03,
+      "total_input": 0.07071067811864973,
+      "coherent_system_injection": 0.04071067811864504,
+      "bob_output": 0.03599516970108274,
+      "weak_bob_output": 0.022274767462958853,
+      "bob_margin": 0.013720402238123888,
+      "full_ideal_reset_net": -0.03000000000000469
+    },
+    {
+      "coherent_overhead": 0.05,
+      "total_input": 0.07071067811864973,
+      "coherent_system_injection": 0.020710678118644577,
+      "bob_output": 0.018359673094062945,
+      "weak_bob_output": 0.022274767462958853,
+      "bob_margin": -0.003915094368895908,
+      "full_ideal_reset_net": -0.05000000000000515
+    }
+  ],
+  "break_even_coherent_overhead": 0.04556900948953879
+}
