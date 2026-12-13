@@ -1,0 +1,60 @@
+{
+  "constants": {
+    "c": 299792458,
+    "h": 6.62607015e-34,
+    "k": 1.380649e-23
+  },
+  "T_K": 0.01,
+  "F_Hz": 900,
+  "occupancy_limit": 0.1,
+  "fmin_Hz": 499640304.9692732,
+  "mmin": 1110312,
+  "balanced_frequency_Hz": 499640400,
+  "balanced_occupation": 0.0999999498317024,
+  "illustrative_R_m": 0.1,
+  "beta_R_point1": 0.0000018862605197565136,
+  "rows": [
+    {
+      "beta": 0.0000018862605197565136,
+      "log10_relative_power_upper_m2": -22.36453535556641,
+      "log10_relative_power_upper_at_mmin": -12415805.989854828,
+      "log10_vector_component_power_upper_at_mmin": -12415793.938998574
+    },
+    {
+      "beta": 0.001,
+      "log10_relative_power_upper_m2": -11.466942489337452,
+      "log10_relative_power_upper_at_mmin": -6365941.924610623,
+      "log10_vector_component_power_upper_at_mmin": -6365935.322551239
+    },
+    {
+      "beta": 0.01,
+      "log10_relative_power_upper_m2": -7.466985485033992,
+      "log10_relative_power_upper_at_mmin": -4145341.793929531,
+      "log10_vector_component_power_upper_at_mmin": -4145337.191891648
+    },
+    {
+      "beta": 0.1,
+      "log10_relative_power_upper_m2": -3.471290446723878,
+      "log10_relative_power_upper_at_mmin": -1927107.719241441,
+      "log10_vector_component_power_upper_at_mmin": -1927105.1193615037
+    },
+    {
+      "beta": 0.5,
+      "log10_relative_power_upper_m2": -0.7833499739269684,
+      "log10_relative_power_upper_at_mmin": -434881.43812540005,
+      "log10_vector_component_power_upper_at_mmin": -434880.29423075647
+    },
+    {
+      "beta": 0.9,
+      "log10_relative_power_upper_m2": -0.05429621488351346,
+      "log10_relative_power_upper_at_mmin": -30142.86946987179,
+      "log10_vector_component_power_upper_at_mmin": -30142.46371350985
+    }
+  ],
+  "near_field": {
+    "amplitude_e_fold_gap_over_R": 9.006481514421245e-7,
+    "amplitude_e_fold_gap_m_at_R_point1": 9.006481514421245e-8,
+    "light_cylinder_radius_m": 53014.9462137438
+  },
+  "checks": 368
+}
