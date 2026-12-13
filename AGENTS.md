@@ -5,6 +5,10 @@ Project: Open Vacuum Energy Research. Canonical repository: https://github.com/f
 These instructions are the repository's shared collaboration protocol, not a replacement for user authorization, tool permissions or scientific evidence. The repository is public: never store private conversation text, personal information, credentials, access tokens, or unpublished third-party data.
 
 
+
+## Founder direction — independent research, no external correspondence
+[ATHENA-III-008](research/personnel/20261213-athena-iii-008-independent-research-policy.md): founder declines emails and requests independent research. No external research correspondence to authors, operators or labs, no repeated requests to send; preserve earlier unsent drafts historically. Use lawfully accessible public sources and founder-provided evidence, original theory and actual reproducible computation. Missing measured data remain HOLD; no fabricated substitutes or access bypass. Existing scientific gates and physical authorization limits unchanged. Timanfaya email route closed, lead suspended; founder approval required before replacement.
+
 ## Mandatory claim-specific evidence receipts (ATHENA-III-005)
 For each claimed fresh source retrieval, record exact locator/version, actual access class (indexed/abstract/HTML/full text/raw bytes/blocked), returned fields/units/table/section and scope or observed error; lawful acquired bytes/version/hash when available. Inherited evidence must be labeled, not counted as fresh access. For each execution record actual invocation/runtime (tool isolate, CLI, CI), exact code/config/input, actual output/assertions/errors and durable artifact/hash when available. Authored code, actual run, artifact reconstruction, independent replay and physical validation are different claims. No evidence => label unverified or withdraw claim; link corrections to original, preserve history; fresh replay does not retroactively establish prior execution. No private transcripts, credentials or restricted data in public records. See [decision](research/personnel/20261213-athena-iii-005-trial-review-and-casimir-gate.md).
 

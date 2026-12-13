@@ -10,6 +10,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Complete single six-family comparative matrix, emphasize independently accessible original data, source-to-load records, compatible material properties, strongest feasible comparator and unresolved evidence. TPV/TOEC evidence-only; rank alternatives by scientific potential and independent tractability; recommend at most one source-qualified replacement to Prometheus or exact blocker. No parallel promotion, correspondence or invented receipt.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): One comparative decision matrix for latest six families (TPV, electrowetting, thermo-osmotic conversion, liquid-metal MHD, ammonia battery, RED): actual resource/site/temperature/duty, useful electrical output vs proxy, all auxiliaries, restoration, strongest feasible reference, provenance/receipt and decisive missing fields. Mark inherited/unverified numbers, do not repeat unsupported access. TPV integrated source-to-load and pump-free TOEC useful electrical records evidence-only if distinct legitimate route; no transfer high-T TPV to low-T site. No parallel nomination; stop if missing admissible evidence. Timanfaya corrected conditional reference retained. Shared evidence receipts mandatory.
 

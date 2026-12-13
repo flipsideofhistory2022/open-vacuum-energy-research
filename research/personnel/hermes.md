@@ -11,6 +11,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Founder declines email/contact route. Close HERMES-IV-001 inquiry disposition as DECLINED_UNSENT; preserve draft historically, do not request sending or prepare more correspondence. Use legitimate openly accessible papers, repositories, datasets and public facility specifications only; one distinct decision-critical route per question, exact receipt or stop. Support Argus/Prometheus public-data-only alternative selection and CAS-SENSE/G0 documentary evidence. No third-party contact, bypass or restricted data.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): P0 Timanfaya founder reviewing existing HERMES-IV-001 inquiry; no sending or new paper mining, no exact recipient confirmed, await explicit specific authorization or permission-cleared data. P1 acquire actual CAS-SENSE same-device modulation and matched noise spectra/metadata from legitimate existing records, targeted once if distinct route; preserve AtlasII004 actual source scope/blocked archive, no Xu transfer. Seek actual evidence-access decisions and G0 facility prerequisite; receipts required. Support reserve evidence only on concrete admissible requests. Shared evidence receipts mandatory.
 

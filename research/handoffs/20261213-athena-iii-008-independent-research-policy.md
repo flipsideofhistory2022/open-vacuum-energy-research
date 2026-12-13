@@ -1,0 +1,4 @@
+# ATHENA-III-008 — Independent research policy
+- Founder declines emails, 2026-12-13 UTC; starting main 84b091e69e72efbdf300462e510b0fa67a113928. [Decision](../personnel/20261213-athena-iii-008-independent-research-policy.md).
+- HERMES-IV-001 inquiry DECLINED_UNSENT, preserved historically; no external research correspondence. Timanfaya acquisition/design suspended, sole lead until explicit founder replacement approval. Prometheus/Daedalus/Argus one independently tractable replacement recommendation or no eligible candidate; open data, original theory and actual reproducible computation, no missing-data substitution. 
+- Shared rule and affected cards updated; prior appointments and scientific gates preserved. No new score, calculation, public-source retrieval, contact, schedule or physical work. No receipt inferred.

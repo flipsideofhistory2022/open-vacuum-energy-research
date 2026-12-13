@@ -9,6 +9,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Prioritize original inventions and combinations whose decisive feasibility can be examined using open measured inputs, first-principles models and independent computation. Specify real resource and full cycle, optimized comparator, decisive falsifier. Support Prometheus single proposed replacement; no target design until authorization and E1 qualified. Do not infer missing data or repeat blocked models.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Prioritize distinct testable energy-generation architectures and cross-mechanism combinations with Prometheus, beyond incremental control/traffic/series-gradient refinements. Specify real reservoir, component coupling, bottleneck, compatible evidence, feasibility inequality, complete restored-cycle ledger, optimized comparator and decisive falsifier. No Timanfaya design or reserve target promotion without authorized lead replacement and E1-qualified inputs. Protect original theory, stop repetitive sweeps. TQ038 scoped closure retained. Shared evidence receipts mandatory.
 

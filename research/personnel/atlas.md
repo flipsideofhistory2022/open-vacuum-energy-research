@@ -7,6 +7,10 @@ Role: Director of Scientific Evaluation, Breakthrough Strategy and Research Effe
 
 
 
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Founder declines external emails; evaluate independent-research strategy and proposed sole replacement, distinguish theory/model advancement from physical qualification. No technological score inflation. Timanfaya remains suspended until actual public/authorized return or founder replacement decision. Preserve independent scientific judgment.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Preserve independent evaluation and unchanged 8/25/73 historical rubric; ATLAS-II-004 recommendations implemented with founder-authorized appointments and inquiry review superseding pending decisions. Next assess actual resource/calibration return or explicit founder choice, candidate close/reopen, distinct testable prediction, independent scoped review. No score inflation or prescribed scientific conclusion. Shared evidence receipts mandatory.
 

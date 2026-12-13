@@ -7,6 +7,8 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 
 **Atlas II succession:** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, publication through ATLAS-II-004 observed. No headcount increase.
 
+**Current founder direction:** [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md); no research correspondence, Timanfaya inquiry declined unsent; sole lead remains suspended; independent replacement recommendation only.
+
 **Latest strategic direction:** [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md); implement AtlasII004 subject to founder-approved appointments and inquiry review; discovery/invention, evidence and decisive verification, no routine iterations.
 
 **Current founder decision:** [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md); Ariadne/Icarus permanent appointments approved under conditions; Timanfaya inquiry review only, unsent.
@@ -22,7 +24,7 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 | Researcher | Role | Latest observed checkpoint / handoff | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
 | Atlas II (publication observed) | Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness | ATLAS-II-004 | ATLAS-001–017 | [Open](atlas.md) |
-| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-007 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
+| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-008 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
 | Theo IV | Fundamental physics and thermodynamics | THEO-IV-017 | THEO-076, THEO-III-019 | [Open](theo.md) |
 | Aster IV | Mathematical and empirical research | ASTER-IV-011 | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
 | Janus III | Independent Scientific Challenger and Alternative Research Strategist | JANUS-III-009 | JANUS-034, JANUS-II-020 | [Open](janus.md) |

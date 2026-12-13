@@ -9,6 +9,10 @@ Role: Engineering and Experimental Systems
 
 
 
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): No external facility inquiries or correspondence. Use existing documented capabilities and open specs only as documentary evidence; identify exact physical/calibration prerequisite or founder decision, not certified calibration. No fabrication/testing authorization; G0/H006 holds retained.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): P0 return specific actionable founder/facility choice from existing six CAV-G0 prerequisites: actual missing calibration/access, evidence required, authority and next action, or actual traceable return. Preserve frozen fixture, H006 and all holds, no new protocol/bench or physical test. CAS-SENSE existing-record only; Timanfaya design suspended. Shared evidence receipts mandatory.
 

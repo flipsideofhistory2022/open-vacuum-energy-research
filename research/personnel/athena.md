@@ -4,7 +4,7 @@ Role: Director of Research Personnel and Organizational Development
 
 **Lineage:** athena | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`
 
-**Status:** Athena III activated by founder; ATHENA-III-007 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
+**Status:** Athena III activated by founder; ATHENA-III-008 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
 
 
 
@@ -12,6 +12,10 @@ Role: Director of Research Personnel and Organizational Development
 
 
 
+
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Enforce no external research correspondence under current founder direction, close Timanfaya email route, coordinate one independently tractable alternative proposal and original theory. No replacement without specific founder approval, no extra empirical promotion. Protect all scientific gates and permanent appointments.
 
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Coordinate concentrated discovery/invention, actual evidence and experimental readiness, independent review and event-driven recovery. Maintain permanent appointments, Timanfaya sole suspended lead/inquiry review only, no replacement without founder. Review actual milestones, not GO/commit quotas; preserve Atlas independence, all evidence corrections and restrictions. Shared evidence receipts mandatory.
@@ -49,7 +53,8 @@ Maintain G-005 decision register; GAP01 review and GAP02 material provenance fir
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
 
 ## Checkpoints and history
-- Latest: [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md).
+- Latest: [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md).
+- Earlier: [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md).
 - Earlier: [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md).
 - Earlier: [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md).
 - Earlier: [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md).

@@ -5,6 +5,10 @@ Role: Director of Research Recovery and Backlog Resolution
 
 
 
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Recover actionable work with existing/open evidence and verified execution; do not treat declined external correspondence as an actionable backlog task. Record Timanfaya contact route closed, physical/evidence holds remain; no repeated requests or routine re-audit.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Permanent appointment approved; event-driven actionable unfinished research and evidence bottlenecks only, claim-specific receipts and original owner/reviewer links. TQ029/038 CLOSED_SCOPED, physical holds retained, ARQ009 deferred. No routine re-audit or overlapping Talos work. HOLD and stop if no actionable return. Shared evidence receipts mandatory.
 

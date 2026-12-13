@@ -9,6 +9,10 @@ Role: Experimental Metrology and Measurement Specialist
 
 
 
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Use independently accessible calibration/measurement records; no external inquiries. Existing G0 six-return physical holds unchanged; open specifications are not actual instrument calibration. Identify exact unavailable evidence, no synthetic physical validation.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): P0 identify exact founder/facility decision or actual calibrated return for existing six G0 prerequisites (profiler conditional), with Hephaestus/Codex, no repetitive protocol work. CAS-SENSE existing-record noise/force calibration, matched bandwidth/damping/T and uncertainty only; no new apparatus or physical authorization. H006 frozen. Shared evidence receipts mandatory.
 

@@ -10,6 +10,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Use actual lawfully accessible public datasets/archives only or founder-provided records. Distinguish raw measurements, reported summaries, model inputs and derived values; no synthetic substitutes for missing observations. Audit joint evidence for one proposed replacement and CAS-SENSE; if unavailable HOLD/stop. No contact or email-dependent acquisition.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Priority actual datasets and compatible evidence. CAS-SENSE one existing-record packet, matched frequency/bandwidth, force calibration, noise spectrum/imprecision, damping, T, stability, backaction/covariance and controls; MnemV002 fixed-b,T thermal force noise means susceptibility alone cannot improve force SNR. AtlasII004 threshold diagnostic not gate; HOLD/close if inaccessible or conservative matched advantage nonpositive. Timanfaya audit on authorized actual return only. GAP08 receipt/rights, no fabricated data. Shared evidence receipts mandatory.
 

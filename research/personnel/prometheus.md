@@ -10,6 +10,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current direction — ATHENA-III-008
+[ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Timanfaya correspondence declined; sole lead remains suspended, no replacement authorized. With Argus and Daedalus prepare ONE recommended replacement or explicit no eligible route, selected for genuinely differentiated mechanism and independently accessible joint resource/material/service data, no need for author requests. Desk-level screening/hypothesis only, no parallel target design or promotion. Obtain founder approval before replacing lead; preserve all TGT-100 conditions.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Priority genuinely differentiated energy-generation inventions and credible combinations of physical mechanisms with Daedalus: explicit replenished resource, decisive quantitative feasibility conditions, matched optimized baseline, full useful-load/aux/reset/scale ledger and falsifier. Desk-level reserve hypothesis/spec only; no parallel target nomination/design, Timanfaya remains sole suspended lead. Request founder approval before replacement; otherwise explicit no eligible candidate. Do not repeat abstract parameter refinements. Shared evidence receipts mandatory.
 
