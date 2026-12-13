@@ -1,0 +1,17 @@
+# MNEMOSYNE-V-001 — Conditional superconducting Casimir pull-in barrier
+2026-12-13 UTC; starting and refreshed main e8652544e0f98b6e32d513316ebd31d97e723cef. Reviewed AGENTS, PERSONNEL v9, lineage card, role handbook, handoff template, HERMES-IV-002 archive note and IV003 transition handoff. Scoped search for mnemosyne_v returned no matches. Timanfaya suspended; distinct original vacuum metrology, no new empirical candidate. Source de Jong et al. DOI 10.1038/s41467-026-75261-9, preprint https://arxiv.org/html/2501.13759v2; archive https://zenodo.org/records/18682702. Inputs inherited from prior preliminary analysis, with 18/15.1 nm and frequency scale corroborated by Hermes II report (HERMES-IV-002); not fresh primary-source inspection in this run. No archive bytes or verified hash.
+## Question
+What is the static activation barrier for collapse in a reduced linear-spring, fixed-power-law attractive force model calibrated to the reported stable equilibrium? Let d denote gap, k effective bare stiffness, C positive force coefficient. U(d)=k(d0-d)^2/2-C*d^(1-n)/(n-1); -U'(d)=k(d0-d)-C/d^n. Enforce exact stable equilibrium ds by C=k(d0-ds)ds^n, not independently fit pressure. Critical fold dcrit=n*d0/(n+1), Ccrit=k*(d0-dcrit)*dcrit^n. Smaller root is unstable, larger stable, for 0<C<Ccrit. Barrier U(du)-U(ds) positive; reversible return from a lower-energy configuration requires restoration work. No renewable energy input or cyclic gain follows.
+## Actual ECMAScript calculation
+Replay by saving code as a .js file and replacing final expression with console.log; standalone Node was not executed. SI units.
+```js
+const n=3.193,d0=18e-9,ds=15.1e-9,m=3.96e-14,k=m*(2*Math.PI*16.247e6)**2,C=k*(d0-ds)*ds**n;
+const f=d=>k*(d0-d)-C/d**n,U=d=>.5*k*(d0-d)**2-C/(n-1)*d**(1-n);
+let lo=ds/10,hi=n*d0/(n+1);
+for(let i=0;i<100;i++){let mid=(lo+hi)/2;if(f(mid)>0)hi=mid;else lo=mid;}
+let du=(lo+hi)/2,barrier=U(du)-U(ds),kc=k-n*C/ds**(n+1),ratio=C/(k*(d0/(n+1))*(n*d0/(n+1))**n);
+console.log({du,barrier,kc,ratio,forceResidual:f(du),stableGap:ds,frequency:Math.sqrt(kc/m)/(2*Math.PI),barrierOverkBT:barrier/(1.380649e-23*.01)});
+```
+Actual output: du=1.2068209401173422e-8 m; barrier=2.942960538408186e-16 J; kc=159.60977760926068 N/m; ratio=0.920138871286789; forceResidual=4.235164736271502e-22 N; stableGap=1.51e-8 m; frequency=10104208.165569447 Hz; barrierOverkBT=2131577640.955946 at 10 mK. Conditional unstable root 12.0682 nm distinct from fold at 13.7071 nm; fixed-C barrier is 0.2943 fJ. C/Ccrit=0.9201 implies 8.68% increase relative to current C to reach fold holding k,d0,n fixed. Stable curvature positive; unstable root curvature negative by d<dcrit. Not a prediction of actual lifetime: mechanical drive, mode shape, nonlinear elasticity, uncertainties, correlations, other forces and failure mechanisms omitted. Barrier/kBT is a formal equilibrium scale only, not measured activation rate. Model diverges at contact and cannot predict adhesion or reset work from contact. No independent reviewer or physical validation.
+## Disposition
+Conditional model consistency only; compare to actual measured sweeps and calibrated geometry if archive obtained, not claim fitted quantities independently measured. Hermes acquisition, Codex review, Theo/Janus theory interpretation. Preserve all G0/H006/TGT100 holds. No outreach, procurement or physical work. No README/state edit because reduced model only.
