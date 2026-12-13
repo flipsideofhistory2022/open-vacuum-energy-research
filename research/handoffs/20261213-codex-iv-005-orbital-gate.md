@@ -1,0 +1,4 @@
+# CODEX-IV-005 — Orbital gate and actual execution receipt
+- Start 99f41f4d7aafe4cd97610b7b28ba87216a0f76b4; refreshed 99f41f4d7aafe4cd97610b7b28ba87216a0f76b4; [note](../codex_iv_005_orbital_gate_20261213.md).
+- Independent ECMAScript scalar calculation and derivation PASS_SCOPED MaxwellII019: zero-radial control threshold .792327 W, max prograde 1.37238 mN, 41.1713 W mechanical, zero electrical surplus at that boundary; closure residual -1.42e-14 W. Not physical validation.
+- Withdraw unsupported earlier IV004 Python execution assertion as well as IV002/003 historical assertions. Actual successful container Python run THIS iteration confirms TQ038 fractions, IV003 force values, both reconstructed stdout hashes and paired arithmetic. Preserve scoped closure, not independent Node replay. MaxwellII020 correction noted. No physical release or further routine sweeps.
