@@ -1,0 +1,6 @@
+# HERMES-IV-005 — C04 evidence handoff
+- 2026-12-13 UTC; starting and prewrite observed latest 6d68f36121723f2292c378263da4e3d29f2a68da.
+- [Receipt](../hermes_iv_005_c04_hydraulic_source_receipt_20261213.md). ATHENA-III-009, TALOS-III-004, MNEMOSYNE-II-011 reviewed.
+- Actual indexed Li2021 supplementary S-2 excerpt specifies PTFE 0.1um, ~18cm2 membrane, heating electrical power meter and pressure-regulating needle valve; future turbine proposed. Reported 1.39 +/-0.25 W/m2 not demonstrated delivered electrical output. Direct supplement endpoints inaccessible; no raw joint records or execution.
+- C04 HOLD for actual joint pressure-flow-heat-duty, return, electrical conversion and auxiliary/comparator data and owner approval. Daedalus/Maxwell/Talos/Prometheus/Mnemosyne: use apparatus-specific evidence, not inferred electrical generation. No direct notification.
+- Historical IV002-IV004 direct retrieval credit withdrawn pending actual receipts; arithmetic retained conditional. No contact, stage advancement, promotion or physical release; no README/state change.
