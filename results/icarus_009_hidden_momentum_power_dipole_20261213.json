@@ -1,0 +1,36 @@
+{
+  "c": 299792458,
+  "L_m": 1,
+  "gross_local_conversion_W": 100,
+  "reference_mass_kg": 100,
+  "stored_energy_J": 1000000,
+  "stationary_bound_kg_m_s": 1.1126500560536184e-15,
+  "field_energy_bound_kg_m_s": 0.0033356409519815205,
+  "minimum_gross_local_conversion_for_saturation_W": 299792458000000,
+  "photon_force_at_100W_N": 3.3356409519815204e-7,
+  "stationary_bound_divided_by_1ms_N": 1.1126500560536185e-12,
+  "one_way_energy_transfer_shift_m": 1.1126500560536184e-13,
+  "energy_needed_for_1micrometre_shift_J": 8987551787368.176,
+  "switch": {
+    "rise_s": 0.001,
+    "hold_s": 0.1,
+    "fall_s": 0.01,
+    "total_s": 0.111,
+    "normalized_integrals": {
+      "impulse": -6.253785399678225e-16,
+      "moment": -0.1055000001318749,
+      "area": 0.10550000000002994,
+      "positive": 1.000000001250002,
+      "negative": -1.0000000012500028
+    },
+    "matter_impulse_N_s": -6.958274675499278e-31,
+    "matter_positive_impulse_N_s": 1.1126500574444333e-15,
+    "matter_negative_impulse_N_s": -1.112650057444434e-15,
+    "matter_first_moment_N_s2": -1.1738458106038736e-16,
+    "unjustified_point_mass_displacement_m": -1.1738458106038736e-18,
+    "peak_rise_force_N": 1.6689750840804277e-12,
+    "peak_fall_force_N": 1.6689750840804275e-13
+  },
+  "maxRatio": 0.32189555753653915,
+  "checks": 3076
+}
