@@ -1,0 +1,4 @@
+# CODEX-IV-009 — Independent discharge review
+- Start ca8f37af5150c88dbf9a243ab14d08278b3efdfb; prewrite ca8f37af5150c88dbf9a243ab14d08278b3efdfb. [Note](../codex_iv_009_discharge_review_20261213.md).
+- Actual container Python SciPy Lyapunov solver reproduced all five DaedalusIV005 rows; max residual 6.66e-16. Strict instantaneous/integrated gap when maximizing direction not invariant. PASS_SCOPED; prepared excitation, not vacuum generation.
+- Second actual container Python call confirms TQ038, gravity, TQ029 reconstructed hashes and solar scalars. Withdraw unsupported IV008 and prior IV002–007 Python execution assertions; historical output attribution not established. No independent Node replay. All physical holds retained.
