@@ -13,6 +13,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 targeted public evidence only: joint same-device pressure-flow/heat/duty and generator terminal/load/map, restoration and auxiliaries per approved contract. HERMES-IV-005 indexed supplement identifies needle valve, future turbine; 1.39+/-0.25 W/m2 hydraulic, not electrical; no repeat inaccessible Li supplement routes absent distinct open source. Actual receipts or precise HOLD. No correspondence. P1 C03 actual hot-side calorimetry only if credible distinct route requested. Preserve IV002–004 access withdrawals. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — evidence acquisition. No external correspondence, preserve Timanfaya DECLINED_UNSENT. Acquire lawful publicly accessible original resource/site/service/material records for prioritized Breakthrough concepts only on concrete missing-field request, exact receipt or HOLD; no repeated mining. CAS-SENSE targeted distinct open route and existing G0 documentary evidence only. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

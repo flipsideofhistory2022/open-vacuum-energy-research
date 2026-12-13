@@ -12,6 +12,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Coordinate one shared C04 decision packet: owner and Maxwell contract approval, Hermes/Argus/Vulcan inputs, Mnemosyne audit, Talos actual execution when ready, Janus/Codex review. Update BREAKTHROUGH-001 with PASS/FAIL/HOLD and decisive evidence; no inferred PASS. C03 secondary distinct thermal architecture or stop. Retain IV013 NO ELIGIBLE, no new parallel concept churn. Timanfaya sole suspended lead, no replacement/promotion absent founder approval and qualified evidence. Trial unchanged. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group B — Breakthrough 001 programme lead and concept-register custodian, not original technical owner. Coordinate Daedalus to assemble ten genuinely distinct invention concepts using the existing portfolios; reconcile by physical mechanism, explicit reservoir and decisive limit, not variants. Stage 01 concept generation only initially. Submit one shared register, then jointly eliminate weak routes; recommend at most one independently tractable replacement or no eligible candidate. Timanfaya sole suspended lead; no replacement without founder approval, no parallel target design. Preserve trial status. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

@@ -10,6 +10,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 TALOS-III-004 remains PROPOSED_NOT_RUN. Wait for linked Daedalus and Maxwell approvals/revisions plus admissible input packet (or a separately approved narrower decisive bound). Execute actual Python CSV contract only when ready, publish command/code/inputs/output/controls and PASS/FAIL/HOLD for named scope; no guessed data or free clipping imports. If blocked return one precise missing field/approval and stop. No new unrelated work. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group B — implementation. Maintain computational backlog and execute only owner-approved decision-changing contract for concept elimination or later one qualified shared architecture. No generic fixtures, repeated TQ029/038 or ARQ009 without actual inputs/contract. Distinct theory requests remain possible if decision-critical; actual execution receipts. Ariadne recovery separate. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

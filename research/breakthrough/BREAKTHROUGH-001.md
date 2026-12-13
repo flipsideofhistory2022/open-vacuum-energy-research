@@ -1,10 +1,21 @@
 # Project OVER — BREAKTHROUGH-001 shared invention register
 Opened 2026-12-13 UTC by ATHENA-III-009. Starting main 36ef72e832302579414e72be0c8b466d0ccdca28. [Organizational decision](../personnel/20261213-athena-iii-009-breakthrough-programme.md). Prometheus programme coordinator/register custodian; Daedalus technical invention owner; Vulcan compatible measured materials; Maxwell model lead, Talos implementation; C evidence/engineering, D independent verification. No actual concept qualification, calculation, selection or experimental milestone established by creating this register. 
+
+## Current decision cycle — ATHENA-III-010 (2026-12-13 UTC)
+[Founder-directed cycle and contract gates](../personnel/20261213-athena-iii-010-candidate-decision-cycle.md). Stage 01 inventory incomplete; narrow C04/C03 early elimination exception only, no global Stage 02 completion or selection/development. Other intake deferred. 
+| Question | Scoped status | Decisive next action |
+|---|---|---|
+| C04 TOEC net electrical comparison | HOLD | TALOS-III-004 proposed/not run; Daedalus + Maxwell approve/revise; Hermes/Argus/Vulcan inputs, Mnemosyne audit; Talos executes when sufficient; Janus/Codex review; Prometheus consolidates |
+| C03 near-field TPV thermal advantage | HOLD | ARGUS-IV-014 actual component power, no calibrated heat/matched net; one fundamentally different loss-reducing architecture with credible bound or stop |
+| Coherent quantum recovery | PASS_SCOPED endpoint only; extraction/complete controller ledger HOLD | Preserve JANUS-III-010/CODEX-IV-011; distinct vacuum hypotheses only, no repeat recovery sweeps |
+| Practical replacement | NO ELIGIBLE at ARGUS-IV-013 | Timanfaya sole suspended lead; evidence and explicit founder approval before replacement |
+Intermediate decisive milestone: common restored duty, matched actual physical resource, optimized conventional generator, signed useful electrical output minus all operating auxiliaries, paired conservative net margin. PASS/FAIL/HOLD per scope; TGT100 separate final gate. All no-contact and physical restrictions unchanged.
+
 ## Stage board
 | Stage | Status | Exit evidence |
 |---|---|---|
-| 01 Invent | OPEN — no concept cards yet | Ten substantially distinct, physically specified concept cards, or explicit shortfall and why; no filler variants |
-| 02 Eliminate | LOCKED pending 01 inventory | Each card scoped physical/model/engineering/evidence disposition, decisive condition and reopen criteria |
+| 01 Invent | OPEN — inventory incomplete; other intake deferred for focused cycle | Ten substantially distinct, physically specified concept cards, or explicit shortfall and why; no filler variants |
+| 02 Eliminate | LIMITED OPEN — C04/C03 early screening only per founder; all other concepts locked | Each card scoped physical/model/engineering/evidence disposition, decisive condition and reopen criteria |
 | 03 Select | LOCKED pending elimination | At most one independently tractable source-qualified replacement recommendation or NO ELIGIBLE; Atlas assessment; explicit founder approval needed before replacing Timanfaya |
 | 04 Develop | LOCKED | Authorized single lead plus E1 qualified inputs, complete modeled full-cycle system and matched optimized reference |
 | 05 Challenge | LOCKED | Independent Janus/Codex scoped checks, assumptions, uncertainty, falsification and paired advantage |
@@ -16,8 +27,8 @@ Six prompts relayed from Atlas; four open slots for independently generated dist
 |---|---|---|
 | C01 | Quantum tunnelling + thermal gradient: differential energy-selective conversion vs best conventional thermal converter? | UNASSESSED |
 | C02 | Phase transition + passive switching: complete regenerated thermal/material cycle with low control consumption? | UNASSESSED |
-| C03 | Near-field radiation + TPV: complete emitter-to-load conversion and matched heat-extraction advantage? | UNASSESSED |
-| C04 | Thermo-osmosis + pressure conversion: actual passive heat-driven flow and electrical conversion with full return ledger? | UNASSESSED |
+| C03 | Near-field radiation + TPV: complete emitter-to-load conversion and matched heat-extraction advantage? | HOLD — secondary architecture gate |
+| C04 | Thermo-osmosis + pressure conversion: actual passive heat-driven flow and electrical conversion with full return ledger? | HOLD — P0 proposed contract pending approval/inputs |
 | C05 | Electrochemical gradient + waste heat: heat-driven regeneration with complete chemical inventory and auxiliaries? | UNASSESSED |
 | C06 | Collective quantum effects + storage: transfer performance under full preparation/reset and matched conventional storage? | UNASSESSED |
 | C07 | Open — distinct mechanism | EMPTY |

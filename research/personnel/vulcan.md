@@ -10,6 +10,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 compatible same-specimen membrane flux/pressure retention, wetting/deformation, thermal transport, actual duty/durability and restoration/geometry; no transferring nominal pore data across specimens; III001 source claims withdrawn in III002, conditional capillary argument retained. Actual public input packet or exact HOLD. P1 C03 assess distinct architecture's thermal bridges/gap stability and compatible properties only; stop routine area scaling. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group B — material feasibility owner. At concept/elimination stages supply decisive compatible measured properties or conservative admissible bounds, state missing same-specimen/duty/kinetic/restoration evidence; no abstract material sweeps or incompatible joins. Later only the single qualified shared architecture, actual operating state/uncertainty/durability. Coordinate Group C evidence, no parallel design. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

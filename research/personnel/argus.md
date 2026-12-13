@@ -12,6 +12,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 strongest independently optimized feasible conventional generator (TEG/ORC or other justified class) matched resource temperature/heat/sink, duty, space/service and useful net output; no comparator 1W cap. Obtain actual accessible reference and feasible-domain bounds, not forced strawman. ARGUS-IV-013 matrix delivered NO ELIGIBLE; do not repeat matrix. C03 IV014 measured component point, >9% screening TEG not matched result; support one fundamentally distinct architecture if credible. No correspondence. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — alternatives and conventional benchmark. Complete one six-family comparative matrix from ATHENA-III-007 (TPV, TOEC, electrowetting, liquid-metal MHD, ammonia battery, RED), actual evidence/receipts and missing fields. Give strongest feasible reference and independently accessible evidence to Group B; TPV/TOEC reserve evidence only. No parallel candidate promotion, author contact, restricted comparator or repeated paper mining. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

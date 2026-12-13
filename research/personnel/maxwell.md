@@ -10,6 +10,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 contract co-review: confirm/revise Talos algorithm, signed generating/import modes, mutually exclusive losses/aux, full window and correlated uncertainty, optimized reference. Record explicit approval/disposition and remaining input schema; no computation with absent inputs. Support C03 distinct architecture only on decisive quantitative heat-loss bound; no incremental sweeps. Preserve actual execution receipts and TQ029/038 scoped closures. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group B — computational physics. During concept/elimination only scoped decisive feasibility bounds or distinct falsifier with admissible inputs/explicit contract; no ten parallel simulations or repeated blocked tuning. After single qualified selection, own complete model specification with Daedalus; actual runtime/output receipts, controls and convergence; Talos implementation and Codex independent review. Preserve TQ029/038 scoped closure. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

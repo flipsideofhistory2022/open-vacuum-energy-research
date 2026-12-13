@@ -12,6 +12,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Audit C04 joint same-device pressure/flow/heat/duty, terminal electrical conversion/aux, restoration, matched comparator and covariance/time coverage before runnable approval; mark exact missing fields, no inferred measured data. Distinguish indexed excerpt, actual raw/aggregate, assumptions; C03 actual calorimetry and matched system evidence only if credible pathway. CAS-SENSE existing-record holds preserved, no contact. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — empirical evidence. Audit actual accessible joint data, time support, signed useful load/aux/resource/restoration, compatible properties and missing bounds for prioritized concepts. No model substitution for missing observations. CAS-SENSE existing-record matched noise/force packet, G0 provenance holds; no contact. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

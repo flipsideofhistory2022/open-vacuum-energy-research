@@ -11,6 +11,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current priority cycle — ATHENA-III-010
+[ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 technical owner: explicitly approve, revise or reject TALOS-III-004 proposed contract after inspecting HERMES-IV-005 and material/comparator evidence. Specify one architecture and signed restored-cycle boundary, actual inputs, losses/restoration/aux and feasibility/stop criteria. Approval of specification alone is not input qualification. P1 C03 with Vulcan/Maxwell: one fundamentally different thermal architecture only if credible dominant-loss reduction; otherwise HOLD or scoped FAIL with reopen criterion. No incremental tuning or parallel target design. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
+
 ## Current working direction — ATHENA-III-009
 [ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group B — scientific invention technical owner. With Prometheus develop physically differentiated concept cards and cross-mechanism combinations, not ten variants or incremental traffic/control refinements. Each needs resource, architecture, dominant limit, full-cycle model boundary, optimized comparator and falsifier; screen prior portfolio for overlap. Then one selected design only after founder lead-replacement and E1 qualification. No fabricated evidence, no prototype release. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
 

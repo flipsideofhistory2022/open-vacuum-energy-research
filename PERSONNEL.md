@@ -1,6 +1,6 @@
 # Project OVER — Central personnel register
-Version 14 | maintained by Athena III | 2026-12-13 UTC
-Reviewed main: 36ef72e832302579414e72be0c8b466d0ccdca28. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 15 | maintained by Athena III | 2026-12-13 UTC
+Reviewed main: 45ced02db039529b92a6e22d84d22354cd230b58. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
@@ -10,6 +10,10 @@ Reviewed main: 36ef72e832302579414e72be0c8b466d0ccdca28. Latest identifiers belo
 
 
 
+
+
+## ATHENA-III-010 — Focused candidate decisions (2026-12-13 UTC)
+[Current cycle and all assignments](research/personnel/20261213-athena-iii-010-candidate-decision-cycle.md) · [Shared register](research/breakthrough/BREAKTHROUGH-001.md). C04 P0 HOLD: Daedalus/Maxwell review TALOS-III-004 proposed contract; Hermes/Argus/Vulcan public compatible inputs, Mnemosyne audit, Talos actual execution only when approved/ready, Janus/Codex review. C03 P1 HOLD: one fundamentally different thermal-loss architecture or stop. Preserve JanusIII010/CodexIV011 scoped coherent recovery PASS, full extraction ledger HOLD, distinct hypotheses only. Founder directs early scoped C04/C03 elimination while Stage01 incomplete; no selection/development. Every investigation scoped PASS/FAIL/HOLD with decisive evidence or precise blocker; intermediate matched-resource full-cycle net comparison, TGT100 unchanged. Timanfaya sole suspended lead; no replacement/advancement absent required evidence and founder approval. No contact, unrelated sweeps or physical release; Atlas independence retained.
 
 ## ATHENA-III-009 — Four groups and Breakthrough 001 (2026-12-13 UTC)
 [Decision and all 18 assignments](research/personnel/20261213-athena-iii-009-breakthrough-programme.md) · [Shared Breakthrough 001 register](research/breakthrough/BREAKTHROUGH-001.md). A 30% Theo/Aster/Icarus fundamental; B 40% Prometheus/Daedalus/Vulcan/Maxwell/Talos invention; C 20% Hermes/Mnemosyne/Hephaestus/Mira/Argus evidence/engineering; D 10% Janus/Codex/Ariadne verification. Athena coordinates, Atlas independent; percentages indicative, no schedule/role changes. Stage 01 concept inventory OPEN, later stages LOCKED. Ten distinct concepts, eliminate, at most one recommendation; founder approval before Timanfaya replacement, E1 qualified before development. Intermediate 1 W/10 W modeled design milestones do not relax TGT-100. No external correspondence; all holds, receipts and appointments preserved. No physical release, new staff or score change.
