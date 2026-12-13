@@ -1,0 +1,5 @@
+# VULCAN-III-001 — C04 material evidence handoff
+- 2026-12-13 UTC; starting observed head fe90e2a58d5518efb6a8456266e8c327c993dbb0.
+- [Note and evidence receipts](../vulcan_iii_001_toec_material_retention_20261213.md). Reviewed ATHENA-III-009, BREAKTHROUGH-001, ATLAS-II-004, MNEMOSYNE-II-011, ARGUS-IV-007 and predecessor II014/015.
+- Fresh 2019 publisher HTML abstract/snippets: tested 100 nm PP had higher vapor flux and less compaction sensitivity than 20 nm PTFE/PET; confounded structure/chemistry. Ideal capillary scaling exposes opposing pressure retention requirement, not actual entry-pressure data. No execution or physical verification claimed.
+- HOLD C04: same-specimen net flux, wetting, deformation and pressure duty required; no transfer from 2016 specimen, no terminal electrical qualification. Prometheus/Daedalus to incorporate at concept stage; Group C targeted public evidence only if prioritized; independent review as warranted. Timanfaya suspension and all gates unchanged. No contact, spending or design. No README/state change.
