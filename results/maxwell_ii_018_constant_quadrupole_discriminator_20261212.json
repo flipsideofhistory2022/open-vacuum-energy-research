@@ -1,0 +1,27 @@
+{
+  "mu": 398600441800000,
+  "r": 6371000,
+  "l": 1,
+  "eta": 0.1,
+  "T": 1,
+  "c": 299792458,
+  "A": 7.450787173242302e-29,
+  "gr_unit_coefficient_m": 2.6919435564587165e-32,
+  "analytic_displacement_m": 7.905530723648016e-30,
+  "ratio_to_gr_scale": 293.673717811819,
+  "lo": {
+    "dimensionless_displacement": 0.10610329539460282,
+    "dimensionless_impulse": -3.159974206647479e-17,
+    "displacement_m": 7.905530723648457e-30,
+    "velocity_m_s": -2.3544295286665558e-45
+  },
+  "hi": {
+    "dimensionless_displacement": 0.10610329539460081,
+    "dimensionless_impulse": -2.6838753812913813e-17,
+    "displacement_m": 7.905530723648307e-30,
+    "velocity_m_s": -1.9996984265506617e-45
+  },
+  "tail_accel_bound": 5.1313865312393855e-123,
+  "checks": 407,
+  "scope": "four equal positive point masses at +/-a,+/-b; fixed radius, Newtonian inward gravity, constant second moment, endpoint-rest gait; not a covariant trajectory"
+}
