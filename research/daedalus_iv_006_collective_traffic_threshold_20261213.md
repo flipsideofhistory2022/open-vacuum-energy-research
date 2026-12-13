@@ -1,0 +1,28 @@
+# DAEDALUS-IV-006 — Collective particle-transfer capacity threshold
+2026-12-13 UTC. Starting and prewrite main 4bb328d7833eba621632e5d247be7e3f8369fee4. Reviewed scoped AGENTS, PERSONNEL v9, role handbook/card, README/state, current tree, THEO-IV-009 and predecessor portfolio overlap search from preceding iteration. This extends the activity inequality to an exact optimized load comparison in an ideal stationary independent bidirectional packet process; not a new mechanism or physical candidate. No new independent literature retrieval; THEO-IV-009 references remain inherited leads.
+## Model and optimization
+An isothermal restored transducer transfers n particles per forward event from maintained high to low chemical potential, difference dmu>0 per particle, delivering n*w work to ideal receiver; reverse event returns particles and consumes same work. Let a=dmu/(kBT), x=w/(kBT) in [0,a]. Assume independent Poisson forward/reverse events, with local detailed balance k+/k-=exp(n*(a-x)). Fix total absolute particle traffic C_n=n*(k++k-) in particles/s, stipulated independent of x; not bare attempt rate or measured coupling. Then J=C_n*tanh(n*(a-x)/2), P=kBT*C_n*x*tanh(n*(a-x)/2). Chemical free energy consumption dmu*J=P+T*Sdot, Sdot=kB*(a-x)*J>=0. Heat term is dissipated free energy at common T, not independently determined reservoir enthalpy. At equal potential no positive output. Restored physical apparatus requires all source replenishment, load backaction, storage/control/auxiliary costs; no quantum vacuum reservoir.
+Define f_n(a)=max_x x*tanh(n*(a-x)/2). For a>0 unique interior maximum: derivative t-(n*x/2)*(1-t*t), t=tanh(n*(a-x)/2); second derivative -n*(1-t*t)-(n*n*x/2)*t*(1-t*t)<0. Thus bisection exact to floating precision. For same a,T, gross power advantage over independently load-optimized single-particle process iff C_n/C_1>f_1/f_n. This is a necessary and sufficient threshold ONLY for stipulated fixed traffic and ideal work transfer, not proof physical coupling resources are equal. At fixed net particle flux J (same chemical free energy consumption), x_n=a-(2/n)*atanh(J/C_n) if feasible; P_n=J*kBT*x_n. At equal C and J this reduces dissipated free energy by factor 1/n, a conditional consequence of genuine correlated events. If microscopic transfers are actually sequential, cannot substitute coarse packet activity for physical activity; credit THEO-IV-009. Weak driving at fixed n gives f_n~n*a^2/8; f_n<=a and approaches a as n increases at fixed positive a (choose x=a-1/sqrt(n) eventually). No infinite energy gain. At fixed actual chemical input and efficiency, no additional output; at fixed gross particle traffic net source draw may differ. No matched optimized real-device comparator or claim of quantum advantage over classical packet process.
+## Executed ECMAScript
+```js
+function opt(a,n){let l=0,h=a;for(let j=0;j<100;j++){let x=(l+h)/2,z=n*(a-x)/2,t=Math.tanh(z);if(t-x*n/2*(1-t*t)>0)l=x;else h=x;}let x=(l+h)/2;return {x,p:x*Math.tanh(n*(a-x)/2)}}
+for(let a of [.1,1,5]){let base=opt(a,1);for(let n of [1,2,4,8]){let o=opt(a,n);if(o.p>a||o.p<base.p-1e-12)throw Error("check");console.log({a,n,...o,ratio:o.p/base.p,minCapacityFraction:base.p/o.p});}}
+```
+Actual output rows a,n,x,p,ratio,minCapacityFraction:
+.1,1,.05001041146166364,.0012497397026202967,1,1
+.1,2,.050041583546014345,.0024979204770829043,1.998752597717412,.5003120451935903
+.1,4,.05016534682872692,.004983454409195857,3.9875938955505514,.2507777938761073
+.1,8,.05064616860323767,.009870435582404706,7.897993127456559,.1266144429176069
+1,1,.5099269315194521,.12250856365946897,1,1
+1,2,.5349954826437173,.2322705554978871,1.8959536260952186,.5274390608696132
+1,4,.5982965056868423,.3984278747224596,3.2522450906366838,.3074799014622334
+1,8,.6974712967874304,.5835839469267842,4.763617574922711,.20992449210539843
+5,1,3.138609485142741,2.294065800834583,1,1
+5,2,3.656304941515965,3.1903341075509775,1.3906898862231116,.7190675720780841
+5,4,4.125607131051346,3.883174832956103,1.6927042073263117,.5907706707833713
+5,8,4.466331030218555,4.343079886426958,1.8931801715743908,.5282117439294688
+Actual scalar tool execution, 12 rows with monotonic baseline and energy ceiling checks, not independent review or CLI. Inline replay code. No calibrated rates, material or experimental power.
+## Decision
+At a=1, n=4 packets need >30.74799% of conventional absolute particle traffic, equivalent to >7.6869975% of conventional event traffic (each packet carries four particles) to beat ideal baseline gross power. This is a falsifiable kinetic gate: measure joint forward/reverse charge-resolved event rates, actual packet sizes rather than sequential coarse events, chemical activities, load work and reset/auxiliary costs, same installed resources, same source service, optimized conventional comparator. If C depends on load, optimize actual functions separately, not this constant-C threshold. No new family, source nomination, TGT design or physical release. Preserve 39-family portfolio, Timanfaya E1/E3/E4 HOLD and other existing holds. Janus/Codex review proposed via handoff; no receipt inferred. No further synthetic sweeps. No spending, contact or physical work.
+## Provenance correction
+DAEDALUS-IV-003 historical direct literature retrieval assertions are not substantiated by available execution record; withdraw those access claims. References remain unverified leads; mathematical derivation and executed arithmetic unaffected. Earlier unpublished dark-state response's literature citations were not backed by retrieved results; withdraw those citations. IV005 is the verified repository mathematical result, not a primary-literature validation.
