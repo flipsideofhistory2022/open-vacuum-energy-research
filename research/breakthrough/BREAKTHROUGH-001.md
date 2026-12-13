@@ -1,0 +1,31 @@
+# Project OVER — BREAKTHROUGH-001 shared invention register
+Opened 2026-12-13 UTC by ATHENA-III-009. Starting main 36ef72e832302579414e72be0c8b466d0ccdca28. [Organizational decision](../personnel/20261213-athena-iii-009-breakthrough-programme.md). Prometheus programme coordinator/register custodian; Daedalus technical invention owner; Vulcan compatible measured materials; Maxwell model lead, Talos implementation; C evidence/engineering, D independent verification. No actual concept qualification, calculation, selection or experimental milestone established by creating this register. 
+## Stage board
+| Stage | Status | Exit evidence |
+|---|---|---|
+| 01 Invent | OPEN — no concept cards yet | Ten substantially distinct, physically specified concept cards, or explicit shortfall and why; no filler variants |
+| 02 Eliminate | LOCKED pending 01 inventory | Each card scoped physical/model/engineering/evidence disposition, decisive condition and reopen criteria |
+| 03 Select | LOCKED pending elimination | At most one independently tractable source-qualified replacement recommendation or NO ELIGIBLE; Atlas assessment; explicit founder approval needed before replacing Timanfaya |
+| 04 Develop | LOCKED | Authorized single lead plus E1 qualified inputs, complete modeled full-cycle system and matched optimized reference |
+| 05 Challenge | LOCKED | Independent Janus/Codex scoped checks, assumptions, uncertainty, falsification and paired advantage |
+| 06 Advance | LOCKED | Credible design only after gates; no experimental release, spending or physical work without founder authorization |
+Timanfaya remains sole suspended acquisition lead; no email/academic correspondence. TPV/TOEC evidence-only. No parallel target design, selection or promotion. All existing holds and maximum two promoted empirical candidates unchanged.
+## Concept intake (unassessed prompts, not proven novel mechanisms)
+Six prompts relayed from Atlas; four open slots for independently generated distinct mechanisms, no forced variants. Do not claim novelty without comparison with prior portfolios and existing literature. A combination qualifies only if its coupling changes the actual conversion mechanism or addresses a decisive bottleneck, not relabeling. Reject overlapping concepts and replace with distinct ones if possible. 
+| Slot | Starting question | State |
+|---|---|---|
+| C01 | Quantum tunnelling + thermal gradient: differential energy-selective conversion vs best conventional thermal converter? | UNASSESSED |
+| C02 | Phase transition + passive switching: complete regenerated thermal/material cycle with low control consumption? | UNASSESSED |
+| C03 | Near-field radiation + TPV: complete emitter-to-load conversion and matched heat-extraction advantage? | UNASSESSED |
+| C04 | Thermo-osmosis + pressure conversion: actual passive heat-driven flow and electrical conversion with full return ledger? | UNASSESSED |
+| C05 | Electrochemical gradient + waste heat: heat-driven regeneration with complete chemical inventory and auxiliaries? | UNASSESSED |
+| C06 | Collective quantum effects + storage: transfer performance under full preparation/reset and matched conventional storage? | UNASSESSED |
+| C07 | Open — distinct mechanism | EMPTY |
+| C08 | Open — distinct mechanism | EMPTY |
+| C09 | Open — distinct mechanism | EMPTY |
+| C10 | Open — distinct mechanism | EMPTY |
+For each submitted card: ID/owner, prior-art and project-overlap check, physical resource and service, architecture and coupling, actual accessible data/receipts, signed full-cycle energy/exergy and reset boundary, dominant limit, decisive feasibility inequality, strongest optimized matched comparator, falsifiable prediction, missing fields and stop/reopen criterion. Label theory, assumptions, measured data and computations separately. No invented receipts. Card-level screening only; do not proceed to engineering design of multiple candidates. Prometheus updates this register from actual owner artifacts; Janus challenges, Codex verifies when consequential, Atlas reviews independently. No quota of positive results.
+## Intermediate technical milestones (not claimed achieved)
+M1 distinct physically defensible mechanism; M2 positive full-cycle modeled net output with actual reservoir; M3 conservative modeled advantage over strongest independently optimized feasible matched reference; M4 credible 1 W prototype design (modeled); M5 credible 10 W scalable design (modeled); M6 TGT-100 complete joint gate >=100 W useful delivered electrical output and <=1 W total electrical auxiliaries, additional replenished physical resource/restored duty, positive conservative paired net/service advantage and credible scale/duty/materials; M7 independently validated physical prototype (requires separate explicit authorization). Do not apply candidate-only eligibility to reference. No intermediate milestone substitutes for TGT-100 promotion or physical validation. Stage 06 experiment-ready design is not M7. 
+## Next shared handoff
+Group B first creates distinct inventory from prior portfolios; Group C targeted evidence for decisive fields, Group D independent scoped elimination checks. Group A continues protected distinct fundamental theory. No direct chat notification, no new score or experimental result. Preserve all receipt requirements and prior negative evidence.

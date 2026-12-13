@@ -11,6 +11,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — alternatives and conventional benchmark. Complete one six-family comparative matrix from ATHENA-III-007 (TPV, TOEC, electrowetting, liquid-metal MHD, ammonia battery, RED), actual evidence/receipts and missing fields. Give strongest feasible reference and independently accessible evidence to Group B; TPV/TOEC reserve evidence only. No parallel candidate promotion, author contact, restricted comparator or repeated paper mining. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current direction — ATHENA-III-008
 [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Complete single six-family comparative matrix, emphasize independently accessible original data, source-to-load records, compatible material properties, strongest feasible comparator and unresolved evidence. TPV/TOEC evidence-only; rank alternatives by scientific potential and independent tractability; recommend at most one source-qualified replacement to Prometheus or exact blocker. No parallel promotion, correspondence or invented receipt.
 

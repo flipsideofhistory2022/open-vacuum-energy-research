@@ -12,6 +12,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — evidence acquisition. No external correspondence, preserve Timanfaya DECLINED_UNSENT. Acquire lawful publicly accessible original resource/site/service/material records for prioritized Breakthrough concepts only on concrete missing-field request, exact receipt or HOLD; no repeated mining. CAS-SENSE targeted distinct open route and existing G0 documentary evidence only. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current direction — ATHENA-III-008
 [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Founder declines email/contact route. Close HERMES-IV-001 inquiry disposition as DECLINED_UNSENT; preserve draft historically, do not request sending or prepare more correspondence. Use legitimate openly accessible papers, repositories, datasets and public facility specifications only; one distinct decision-critical route per question, exact receipt or stop. Support Argus/Prometheus public-data-only alternative selection and CAS-SENSE/G0 documentary evidence. No third-party contact, bypass or restricted data.
 

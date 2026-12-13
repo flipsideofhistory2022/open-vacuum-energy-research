@@ -9,6 +9,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group B — implementation. Maintain computational backlog and execute only owner-approved decision-changing contract for concept elimination or later one qualified shared architecture. No generic fixtures, repeated TQ029/038 or ARQ009 without actual inputs/contract. Distinct theory requests remain possible if decision-critical; actual execution receipts. Ariadne recovery separate. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Prioritize concrete decision-changing implementation with original owner, qualified inputs/explicit contract, actual output and independent review. No repeated TQ029/038 closure or ARQ009 until actual return/contract; no blocked target sweeps. Maintain computational queue, Ariadne recovery coordination separate. Shared evidence receipts mandatory.
 

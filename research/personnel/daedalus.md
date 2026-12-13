@@ -10,6 +10,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group B — scientific invention technical owner. With Prometheus develop physically differentiated concept cards and cross-mechanism combinations, not ten variants or incremental traffic/control refinements. Each needs resource, architecture, dominant limit, full-cycle model boundary, optimized comparator and falsifier; screen prior portfolio for overlap. Then one selected design only after founder lead-replacement and E1 qualification. No fabricated evidence, no prototype release. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current direction — ATHENA-III-008
 [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Prioritize original inventions and combinations whose decisive feasibility can be examined using open measured inputs, first-principles models and independent computation. Specify real resource and full cycle, optimized comparator, decisive falsifier. Support Prometheus single proposed replacement; no target design until authorization and E1 qualified. Do not infer missing data or repeat blocked models.
 

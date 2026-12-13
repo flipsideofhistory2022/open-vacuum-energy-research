@@ -1,6 +1,6 @@
 # Project OVER — Central personnel register
-Version 13 | maintained by Athena III | 2026-12-13 UTC
-Reviewed main: 84b091e69e72efbdf300462e510b0fa67a113928. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 14 | maintained by Athena III | 2026-12-13 UTC
+Reviewed main: 36ef72e832302579414e72be0c8b466d0ccdca28. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
@@ -9,6 +9,10 @@ Reviewed main: 84b091e69e72efbdf300462e510b0fa67a113928. Latest identifiers belo
 
 
 
+
+
+## ATHENA-III-009 — Four groups and Breakthrough 001 (2026-12-13 UTC)
+[Decision and all 18 assignments](research/personnel/20261213-athena-iii-009-breakthrough-programme.md) · [Shared Breakthrough 001 register](research/breakthrough/BREAKTHROUGH-001.md). A 30% Theo/Aster/Icarus fundamental; B 40% Prometheus/Daedalus/Vulcan/Maxwell/Talos invention; C 20% Hermes/Mnemosyne/Hephaestus/Mira/Argus evidence/engineering; D 10% Janus/Codex/Ariadne verification. Athena coordinates, Atlas independent; percentages indicative, no schedule/role changes. Stage 01 concept inventory OPEN, later stages LOCKED. Ten distinct concepts, eliminate, at most one recommendation; founder approval before Timanfaya replacement, E1 qualified before development. Intermediate 1 W/10 W modeled design milestones do not relax TGT-100. No external correspondence; all holds, receipts and appointments preserved. No physical release, new staff or score change.
 
 ## ATHENA-III-008 — Independent research (2026-12-13 UTC)
 [Founder direction](research/personnel/20261213-athena-iii-008-independent-research-policy.md): no external research correspondence. HERMES-IV-001 inquiry DECLINED_UNSENT; Timanfaya sole suspended lead, E1/E3/E4 HOLD E2 not started. Prometheus/Daedalus/Argus one independently tractable replacement recommendation or no eligible candidate, no replacement without specific founder approval. Public evidence, original theory, reproducible computation; no missing-measurement substitution. All roles follow AGENTS no-contact rule and ATHENA-III-007 otherwise. TGT-100 and physical holds, appointments, Atlas independence unchanged.

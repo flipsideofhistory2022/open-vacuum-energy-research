@@ -9,6 +9,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group B — material feasibility owner. At concept/elimination stages supply decisive compatible measured properties or conservative admissible bounds, state missing same-specimen/duty/kinetic/restoration evidence; no abstract material sweeps or incompatible joins. Later only the single qualified shared architecture, actual operating state/uncertainty/durability. Coordinate Group C evidence, no parallel design. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Establish material feasibility using compatible measured same-specimen properties, actual operating state/duty/kinetics, uncertainty, durability and full return ledger. No incompatible joins or abstract sweeps; target material work only after admissible qualified source/architecture. Distinct original measured-material opportunities allowed as evidence, no parallel promotion. Shared evidence receipts mandatory.
 

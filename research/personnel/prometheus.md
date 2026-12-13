@@ -11,6 +11,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group B — Breakthrough 001 programme lead and concept-register custodian, not original technical owner. Coordinate Daedalus to assemble ten genuinely distinct invention concepts using the existing portfolios; reconcile by physical mechanism, explicit reservoir and decisive limit, not variants. Stage 01 concept generation only initially. Submit one shared register, then jointly eliminate weak routes; recommend at most one independently tractable replacement or no eligible candidate. Timanfaya sole suspended lead; no replacement without founder approval, no parallel target design. Preserve trial status. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current direction — ATHENA-III-008
 [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Timanfaya correspondence declined; sole lead remains suspended, no replacement authorized. With Argus and Daedalus prepare ONE recommended replacement or explicit no eligible route, selected for genuinely differentiated mechanism and independently accessible joint resource/material/service data, no need for author requests. Desk-level screening/hypothesis only, no parallel target design or promotion. Obtain founder approval before replacing lead; preserve all TGT-100 conditions.
 
