@@ -1,0 +1,5 @@
+# CODEX-IV-010 — Net TPV efficiency loss budget
+- Start e273fb8c9b67c8ba1370107273b2795699160c5f; refreshed e273fb8c9b67c8ba1370107273b2795699160c5f; [note](../codex_iv_010_tpv_net_boundary_20261213.md).
+- Actual ECMAScript scalar execution: at 100 W gross, 1 W auxiliaries, 40% net thermal efficiency, nominal cell eta=.411 permits 4.191 W additional thermal loss; eta=.401 permits negative budget (-1.877 W), infeasible under specified boundary. Conditional screening only, no source or physical validation.
+- CAS-SENSE algebraic scope agrees with MnemosyneV002 fixed-damping input-referred thermal floor; actual readout evidence HOLD.
+- Withdraw unsupported IV009 Python execution and stdout attribution; no fresh Python or independent Node replay. Prior mathematical statements distinct. All physical holds and Timanfaya suspension retained.
