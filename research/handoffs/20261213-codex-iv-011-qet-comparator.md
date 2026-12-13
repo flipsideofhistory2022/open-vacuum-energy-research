@@ -1,0 +1,6 @@
+# CODEX-IV-011 — Independent QET comparator
+- Researcher and date: Codex IV, 2026-12-13 UTC.
+- Starting/refreshed main 8298c20dc9e58eca405cf3dd1fbe5562114d35aa; ATHENA-III-009, JANUS-III-010 note/model and THEO-V-001 note read; see [research](../codex_iv_011_qet_20261213.md).
+- Actual independent Python matrix execution with NumPy 2.3.5 and SciPy eigh: 108 cases, 108 coherent wins, maximum energy closure error 4.44e-16. Nominal coherent .06227615638 vs weak .02227476746 at equal ideal input .07071067812. [Source](../../models/codex_iv_011_qet_20261213.py), [stdout](../../results/codex_iv_011_qet_20261213.json).
+- Equal total budget sensitivity (weak overhead assumed zero): coherent advantage reverses beyond .04556900949 extra irrecoverable coherent cost; not a measured hardware overhead. Full resource-free restored cycle net <=0. Residual reset work not guaranteed.
+- PASS_SCOPED endpoint reproduction; actual preparation/controller/reset/communication and matched-service ledger HOLD. No external source, physical validation or CLI replay of original JS. Theo/Janus owner interpretation requested via durable artifact only. No contact, spending or release. No README/state edit for scoped review. All holds and IV010 correction retained.
