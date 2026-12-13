@@ -1,0 +1,48 @@
+{
+  "status": "PASS_SCOPED_OWNER_EXECUTION",
+  "starting_main": "0d51623876c5ffdda17c506ad2a9efeaa6969c54",
+  "prewrite_main": "0d51623876c5ffdda17c506ad2a9efeaa6969c54",
+  "environment": {
+    "node": "v22.16.0",
+    "git": "2.47.3"
+  },
+  "execution_kind": "actual container.exec in this iteration; original sources manually reconstructed from inspected connector text, verified with git hash-object before Node execution",
+  "sources": [
+    {
+      "path": "OVER-LAB/models/maxwell_ii_011_exact_ledger_integration_20261212.js",
+      "observed_git_blob": "98a755d6770d7ebe8dc0e0e3d1a25639d445a32f"
+    },
+    {
+      "path": "OVER-LAB/models/maxwell_ii_011_exact_ledger_integration_20261212_test.js",
+      "observed_git_blob": "b45c02e68df2d2c85ece19c0044369c5a4f57eb7"
+    },
+    {
+      "path": "models/talos_ii_007_module_contract_20261212.js",
+      "observed_git_blob": "35e49343eb200e81a69b8464ff0270a64ab1753a"
+    }
+  ],
+  "observed_stdout_sha256": {
+    "owner": "1100627637fc3e5da2800501aff9ec4abc5e9e7ef86f721903359be84e0fdf4b",
+    "contract": "cd9f005379661fcbc8fabde67f8bf1ca1ba4a333465ea85684d958cb82dc54ad"
+  },
+  "checks": {
+    "owner_status_cases": 7,
+    "owner_invalid_rejected": 3,
+    "contract": 24,
+    "total": 34
+  },
+  "paired_lower_W": "-1/100",
+  "difference_of_minima_W": [
+    "1/20",
+    "1/20"
+  ],
+  "hold": "HOLD",
+  "infeasible": "INFEASIBLE",
+  "baseline_hold_comparison": null,
+  "independent_node_replay": false,
+  "historical_claims_withdrawn": [
+    "MAXWELL-II-016",
+    "MAXWELL-II-017"
+  ],
+  "limits": "Current run does not establish prior historical execution. No new source changes, physical input, Actions or general software validation."
+}
