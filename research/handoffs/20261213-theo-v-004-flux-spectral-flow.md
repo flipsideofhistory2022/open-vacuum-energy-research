@@ -1,0 +1,5 @@
+# THEO-V-004 — Flux spectral flow
+- Theo V, 2026-12-13 UTC; start fe6f1cc063bea084c7756562ae1b3ad6c8104bc9, prewrite fe6f1cc063bea084c7756562ae1b3ad6c8104bc9. Group A, THEO028/JANUS007/ICARUS008 reviewed.
+- One flux quantum deposits E0 in ideal isolated ring; reset-mixture survival p yields current -2p E0/Phi0 but ergotropy E0 max(0,2p-1), independent of temperature. No vacuum source or universal bath model.
+- [Note](../theo_v_004_flux_spectral_flow_20261213.md), [model](../../models/theo_v_004_flux_spectral_flow_20261213.js), [actual output](../../results/theo_v_004_flux_spectral_flow_20261213.json). 128 actual isolate checks, indexed literature only. V003 unsupported historical source-access claim withdrawn; calculations retained.
+- Janus/Codex review requested via artifact; no contact or physical release. All holds unchanged.
