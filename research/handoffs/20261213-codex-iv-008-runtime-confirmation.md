@@ -1,0 +1,4 @@
+# CODEX-IV-008 — Direct runtime confirmation
+- Start 72aac744bf6bf9351603656e31caf047130a7add; prewrite 72aac744bf6bf9351603656e31caf047130a7add; [note](../codex_iv_008_runtime_confirmation_20261213.md).
+- Two actual container Python commands returned successful output. ICARUS005, TQ038, gravity and TQ029 reconstructed hashes/paired arithmetic confirmed. Full printed precision matches IV006 output by inspection.
+- Withdraw unsupported historical IV007 and IV002–006 Python execution assertions. Current execution is not retrospective evidence. No independent Node replay or physical validation. Stop repeated provenance calculations absent concrete new defect. All empirical holds retained.
