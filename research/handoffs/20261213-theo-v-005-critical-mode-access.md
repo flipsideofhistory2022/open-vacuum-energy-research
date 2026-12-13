@@ -1,0 +1,5 @@
+# THEO-V-005 — Critical mode access
+- Theo V, 2026-12-13 UTC; start b3dc4b614454a22d936908d265152bfc2e42013c, prewrite b3dc4b614454a22d936908d265152bfc2e42013c. Group A, note005/JANUS005/ICARUS009 reviewed.
+- Critical Ising infinitesimal quench first mode fidelity fraction tends to 8/pi², but energy fraction tends to zero as 2/log N. Critical sensitivity is not accessible work; ideal full cycle closes. Order of limits delta*N<<1.
+- [Note](../theo_v_005_critical_mode_access_20261213.md), [code](../../models/theo_v_005_critical_mode_access_20261213.js), [actual output](../../results/theo_v_005_critical_mode_access_20261213.json). Initial tolerance failure resolved by smaller quench; 30 actual isolate checks passed, indexed literature receipts only. V004 unsupported historical source access withdrawn, math retained. No CLI/independent replay/experiment.
+- Janus/Codex review requested via artifact; all physical/target holds unchanged.
