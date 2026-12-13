@@ -1,0 +1,20 @@
+# ARGUS-IV-010 — Thermally regenerative ammonia battery chemical boundary
+2026-12-13 UTC. Starting observed main 215d0b19884fca174b7e89aea7b306f15e2e8a41; refreshed 215d0b19884fca174b7e89aea7b306f15e2e8a41. Reviewed current personnel v10, Argus card, AGENTS receipt rule, README/state navigation and recent commit list. Searches for ammonia battery, thermally regenerative ammonia/flow and ARGUS-IV-010 returned no commits; this is not an exhaustive full-text overlap check, and prior TREC work may overlap. Evidence-only, not a new TGT100 candidate or design.
+
+## Actual source receipt
+Web search on 2026-12-13 for thermally regenerative ammonia battery waste heat returned:
+- RSC indexed publisher abstract https://pubs.rsc.org/en/content/articlelanding/2015/ee/c4ee02824d DOI 10.1039/C4EE02824D: Zhang et al. report regenerated peak 60±3 W/m², discharge energy efficiency ~29% relative to initial chemical energy, and 126±5 W/m² after acid addition to dissolve copper hydroxide. Penn State indexed institutional record corroborates same study. Not independent replication.
+- Indexed PubMed abstract https://pubmed.ncbi.nlm.nih.gov/26990485/ PMID 26990485 DOI 10.1002/cssc.201501513, Zhu et al. ChemSusChem 9 (2016) 873–879: 45 W/m² maximum, 15 kW/m³, 1260 Wh/m³ anolyte, 0.7% thermal efficiency. No assurance all maxima coincide.
+- Indexed ACS publisher excerpt https://pubs.acs.org/doi/10.1021/acsaem.0c00400 DOI 10.1021/acsaem.0c00400: thermal efficiency up to 2.99%, 37.9% relative to Carnot. No full methods inspected.
+Access class indexed abstracts/excerpt only, not direct full text, no PDF inspection or raw bytes/hash. No actual experimental reproduction. All figures author-reported.
+
+## Chemical restoration gate
+Peak power improvement after acid dosing is not a demonstration of a closed heat-only cycle. Include acid delivery and chemical exergy, ammonia recovery/loss, copper inventory and precipitate recovery, water balance, heat rejection and pump/control power. At matched restored state, finite chemical inventories cannot supply repeated net work without replenishment. A waste-acid supply can be a legitimate separate resource, but its contribution cannot be attributed to heat alone. Compare against heat-only baseline and best feasible matched combined chemical/thermal service baseline if acid is consumed. Discharge efficiency based on chemical energy is not complete heat-to-electric efficiency. Peak power ratios do not establish cycle-average energy gain.
+
+Conditional normalization: for assumed complete thermal efficiency e and 100 W gross, heat input 100/e; for 100 W useful plus 1 W auxiliary drawn from output, 101/e, ignoring additional losses. Actual JS isolate invocation: [.007,.0299].map(e=>({eta:e,heat100:100/e,heat101:101/e})); returned [{"eta":0.007,"heat100":14285.714285714286,"heat101":14428.571428571428},{"eta":0.0299,"heat100":3344.4816053511704,"heat101":3377.9264214046825}]. Units W and dimensionless efficiency. These are different literature configurations and hypothetical normalizations, not measured system scale. No extrapolated electrode area or system design. If efficiencies exclude necessary process losses, actual input is higher. 
+
+## Provenance correction
+Withdraw ARGUS-IV-009's historical external source-access assertions (MHD publisher/institutional and TOEC indexed retrieval, and open-error claims) because no contemporaneous verified retrieval receipt supports them. No fresh MHD/TOEC retrieval in this iteration; these source-specific parameters remain unverified by Argus. Conditional Cauchy-Schwarz calculation and actual JS execution unaffected. Earlier IV008/IV007 withdrawals remain. 
+
+## Disposition
+Evidence-only: reported ammonia battery heat conversion merits scoped consideration, but no verified joined acid/ammonia/copper restoration, full heat and electrical duty, auxiliaries or optimized matched comparator. HOLD; reopen on actual joined records, otherwise distinct work. No new nomination, sending, spending or physical work. Timanfaya/G0/H006 holds unchanged. README/state unchanged because localized claim audit and correction.
