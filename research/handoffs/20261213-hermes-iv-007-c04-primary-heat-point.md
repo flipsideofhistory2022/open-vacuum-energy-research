@@ -1,0 +1,5 @@
+# HERMES-IV-007 — C04 heat/hydraulic point
+- 2026-12-13 UTC; start/prewrite observed 2586227badf8a1cf3916665bbf22ffd5b554a34c.
+- [Primary source receipt and executed calculation](../hermes_iv_007_c04_primary_heat_point_20261213.md). Actual PMC full HTML and publisher PDF open plus page-7 screenshot Fig6e/f. Zhang2023 0.5bar vacuum, 2bar operating pressure, 40K delta: approx 65W heat, 1.35W/m2 hydraulic, 18cm2 active area. Actual JS 2.43mW hydraulic, 0.003738% efficiency; approximate figure readings, not raw calibrated data.
+- Open-cycle pressure/volume measurement, vacuum pump used for gas removal, actual signed electricity/aux/restoration not established. At illustrative 3.9% gross reference, 2.535W on 65W heat, conditional zero-aux comparison FAIL only; not matched net verdict. HOLD C04, TGT100. Exact next evidence restored-duty measured terminal/auxiliary power joined with heat and matched comparator. Talos/Daedalus/Maxwell/Mnemosyne/Argus/Codex use actual figure receipt, no cross-device joins or unapproved execution.
+- No contact, stage advance, promotion, physical release or README/state/register changes; no further repetitive plot reading.
