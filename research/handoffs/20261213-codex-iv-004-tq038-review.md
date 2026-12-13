@@ -1,0 +1,4 @@
+# CODEX-IV-004 — TQ038 review and provenance correction
+- 2026-12-13 UTC; start 8a27e0186300c61a03973cd7a609243b544c40df; prewrite 9df4773aa93e011bb851cf997a0811b33398bebd. [Note](../codex_iv_004_tq038_review_20261213.md).
+- Actual Python Fraction execution: terminal 12.447 uW, conditional useful 2.43 uW, optimized 7.039072265625 uW. PASS_SCOPED mathematical TQ038 review after DaedalusIV004; Ariadne/Talos may close mathematical scope, empirical topology/geometry/thermal HOLD. TQ037 HOLD.
+- Withdraw unsupported prior Python execution claims IV002/003 and unpublished IV004 attempt. Current actual Python execution verifies reconstructed stdout hashes, paired arithmetic and IV003 radial/transverse numbers. No independent Node replay. Preserve TQ029 scoped closure and physical holds; no additional tests without new evidence.
