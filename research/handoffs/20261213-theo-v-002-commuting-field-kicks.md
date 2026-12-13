@@ -1,0 +1,4 @@
+# THEO-V-002 — Commuting field kicks
+- Theo V, 2026-12-13 UTC; start 31699301e93bb4d9e7a2933827a7d1a3e24493b8, refresh 31fd4b2142a07d5d49308f2fed91d65a17f35c4f (ASTER-IV012 concurrent, complementary).
+- Exact commuting Gaussian kick yields separable detectors with passive marginals and possible positive collective ergotropy at fixed local excitation. Classical correlated rotation reproduces state. Full switch input includes positive field excitation; no net vacuum energy. At v=.1,r=1,c=v joint work .02755E vs .38127E input; independent reference zero.
+- [Note](../theo_v_002_commuting_field_kicks_20261213.md), [model](../../models/theo_v_002_commuting_field_kicks_20261213.js), [actual output](../../results/theo_v_002_commuting_field_kicks_20261213.json). 147 ECMAScript cases; indexed APS abstracts only, no independent replay/experiment. Janus/Codex review requested; no contact inferred. All holds unchanged.
