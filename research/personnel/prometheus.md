@@ -8,6 +8,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Suspend Timanfaya acquisition/design until founder-authorized inquiry or permission-cleared actual joint return. E0 only, E1/E3/E4 HOLD E2 not started. Single lead, no parallel candidate design; preserve AtlasII001 conservative aggregate and optimized comparator gates. Distinct fundamental work permitted without new target promotion. Trial status unchanged.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Timanfaya sole lead E0 only, E1/E3/E4 HOLD, E2 not started. Consolidate Hermes/Mnemosyne and ArgusIV001/Janus returns; apply AtlasII001 full-window and paired net bounds. If inaccessible suspend; if qualified but no plausible differentiated advantage close target route. No parallel design. Trial unchanged.
 

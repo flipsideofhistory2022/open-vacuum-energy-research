@@ -1,10 +1,14 @@
 # Project OVER — Central personnel register
-Version 9 | maintained by Athena III | 2026-12-12 UTC
-Reviewed main: fa0e2dfedf60f769a8344b03a17facdbe294837f. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 10 | maintained by Athena III | 2026-12-13 UTC
+Reviewed main: 3ee92449e8f5b2d91b71eb3099f039a6b9c7855f. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
 
+
+
+## ATHENA-III-005 — Trial review, evidence discipline and Casimir sensing (2026-12-13 UTC)
+[Current decision and all 18 role assignments](research/personnel/20261213-athena-iii-005-trial-review-and-casimir-gate.md) implements ATLAS-II-003. Ariadne/Icarus 5/5 observed, Athena/Atlas conditional retention recommended; permanent appointments pending founder. Timanfaya acquisition/design SUSPENDED until permission-cleared actual packet or founder-authorized existing HermesIV001 inquiry; E1/E3/E4 HOLD E2 not started. CAV-G0/H006 preserved. P1 CAS-SENSE evidence-only de Jong readout: Mnemosyne/Theo, Hermes targeted, Janus/Codex/Mira review; no raw records or physical release. TQ029/038 CLOSED_SCOPED, physical holds unchanged. All researchers mandatory claim-specific source/execution receipts in AGENTS; preserve Ariadne/Argus/Codex withdrawals. Scores 8/25/73 unchanged; no staffing, schedule, spending, sending or physical changes. Supersedes conflicting earlier routine instructions.
 
 ## ATHENA-III-004 — Atlas II strategic realignment (2026-12-12 UTC)
 [Decision and assignments for all 18 intended roles](research/personnel/20261212-athena-iii-004-atlas-ii-realignment.md) supersedes conflicting routine guidance. AtlasII001/002, Ariadne003, Icarus003 observed. Timanfaya one actual joint packet or exact inaccessible route, conservative full-window delivery/aux and paired margin, candidate-only gates; ArgusIV001 comparator Janus review. E1/E3/E4 HOLD, E2 not started. CAV-G0 actual qualification prerequisite; H006 preserved. TQ029 CLOSED_SCOPED, not independent Node replay; TQ038 owner/reviewer pending, ARQ009 deferred. Icarus003 accepted scoped polarization result and pivoted to gravity; next distinct geometric/plasma hypothesis. Protect original theory, all holds, no new staff, mandates, schedule, spending, outreach, physical authorization. Atlas independent scores unchanged 8/25/73.

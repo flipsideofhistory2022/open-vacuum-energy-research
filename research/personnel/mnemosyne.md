@@ -8,6 +8,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): P1 Casimir sensing evidence owner with Theo theory owner: consolidate existing de Jong record, MnemosyneV001 pull-in and AtlasII003 readout; seek actual compatible gap/force-modulation, dynamic response, uncertainty/noise and null controls, no inferred raw data or transfer from Xu. One evidence packet or precise HOLD, no routine synthetic sweeps. Timanfaya audit only on authorized actual return; retain GAP08/G0.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): P0 audit actual Timanfaya joint record/aggregate: common interval, coverage f, lower delivery L, upper all aux U, conservative missing bounds l/u, signed import/storage/restoration, paired net difference and missing lower bound. Unknown necessary bound => HOLD; no imputation. Preserve G0/GAP08.
 

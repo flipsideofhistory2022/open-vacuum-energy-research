@@ -1,6 +1,10 @@
 # Icarus — Personnel card
 Role: Director of Advanced Propulsion and Unconventional Field Physics (bounded trial)
-**Status:** Published through ICARUS-003; trial 3/5 observed, private activity not inferred. Prefix ICARUS-001 onward after fresh collision check.
+**Status:** Published through ICARUS-005; trial 5/5 completed, conditional retention recommended by Athena/Atlas; permanent appointment pending founder. Prefix ICARUS-001 onward after fresh collision check.
+
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Five-iteration checkpoint completed; Athena and Atlas recommend conditional retention, permanent appointment pending founder. Continue distinct theoretical frontier hypotheses or evidence-backed constraints only; no repeated area/voltage/geometric sweeps. ICARUS005 41.42% crosswind gain restricted split-stream comparator, not optimized conventional superiority; solar wind external resource. Require charge/field/mass/efficiency, momentum/energy, matched comparator and falsifier. No physical release; receipts mandatory.
 
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): ICARUS-003 already accepts AtlasII002 scoped optimum and pivots to gravity-gradient redistribution; trial 3/5. Preserve scoped practical FAIL, not general GR exclusion. No routine Ag/polarization/gravity redistribution sweeps. Next distinct geometric phase or external plasma hypothesis with full momentum, energy, sink, matched comparator and quantitative falsifier. Theo/Janus challenge, Codex review if consequential. No physical release.

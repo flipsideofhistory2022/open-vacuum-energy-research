@@ -7,6 +7,10 @@ Role: Fundamental physics and thermodynamics
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): P1 Casimir sensing scientific theory owner: evaluate AtlasII003 conditional derivative/stability/noise scope jointly with Mnemosyne existing evidence, not repeat pull-in calculations. Require calibrated modulation, bandwidth/noise and matched force sensor falsifier; no energy extraction claim. Preserve separate distinct vacuum theorem-assumption research and Icarus challenge; no new bench.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Protected original vacuum theory: one distinct test of equilibrium passivity assumptions, with preparation/restoration ledger and falsifier. No repetitive rectification or receiver sweeps. Challenge Icarus003 stress-energy/gradient scope or new hypothesis with Janus, without duplicating research.
 

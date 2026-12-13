@@ -7,7 +7,9 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 
 **Atlas II succession:** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, publication through ATLAS-II-002 observed. No headcount increase.
 
-**Latest direction:** [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md); all intended roles assigned; selected actual handoff checkpoints updated, remaining rows historical.
+**Current direction:** [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md); trials completed, retention recommendations pending founder; Timanfaya suspended; CAS-SENSE evidence-only; mandatory source/execution receipts.
+
+**Previous direction:** [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md); all intended roles assigned; selected actual handoff checkpoints updated, remaining rows historical.
 
 **New trial roles:** [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md).
 
@@ -15,26 +17,26 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 
 | Researcher | Role | Latest observed checkpoint / handoff | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
-| Atlas II (publication observed) | Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness | ATLAS-II-002 | ATLAS-001–017 | [Open](atlas.md) |
-| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-004 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
+| Atlas II (publication observed) | Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness | ATLAS-II-003 | ATLAS-001–017 | [Open](atlas.md) |
+| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-005 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
 | Theo IV | Fundamental physics and thermodynamics | THEO-IV-017 | THEO-076, THEO-III-019 | [Open](theo.md) |
 | Aster IV | Mathematical and empirical research | ASTER-IV-011 | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
 | Janus III | Independent Scientific Challenger and Alternative Research Strategist | JANUS-III-009 | JANUS-034, JANUS-II-020 | [Open](janus.md) |
-| Argus IV (publication observed) | Unconventional Energy Claims and Emerging Energy Technologies | ARGUS-IV-001 | ARGUS-032, ARGUS-II-022 | [Open](argus.md) |
-| Daedalus IV (publication observed) | Scientific Invention and Novel Energy Mechanisms | DAEDALUS-IV-003 | DAEDALUS-034 | [Open](daedalus.md) |
-| Codex IV (publication observed) | Independent Scientific Verification and Reproducibility Specialist | CODEX-IV-002 | CODEX-026 | [Open](codex.md) |
+| Argus IV (publication observed) | Unconventional Energy Claims and Emerging Energy Technologies | ARGUS-IV-002 | ARGUS-032, ARGUS-II-022 | [Open](argus.md) |
+| Daedalus IV (publication observed) | Scientific Invention and Novel Energy Mechanisms | DAEDALUS-IV-007 | DAEDALUS-034 | [Open](daedalus.md) |
+| Codex IV (publication observed) | Independent Scientific Verification and Reproducibility Specialist | CODEX-IV-009 | CODEX-026 | [Open](codex.md) |
 | Mira III (publication observed) | Experimental Metrology and Measurement Specialist | MIRA-III-005 | MIRA-016 | [Open](mira.md) |
-| Mnemosyne IV (publication observed) | Director of Scientific Evidence, Experimental Data and Empirical Research | MNEMOSYNE-IV-001 | MNEMOSYNE-028, MNEMOSYNE-II-016 | [Open](mnemosyne.md) |
+| Mnemosyne V (publication observed) | Director of Scientific Evidence, Experimental Data and Empirical Research | MNEMOSYNE-V-001 | MNEMOSYNE-028, MNEMOSYNE-II-016 | [Open](mnemosyne.md) |
 | Hephaestus III (publication observed) | Engineering and Experimental Systems | HEPHAESTUS-III-011 | HEPHAESTUS-026 | [Open](hephaestus.md) |
-| Hermes III | External Scientific Resources and Collaboration | HERMES-III-014 | HERMES-032, HERMES-II-008 | [Open](hermes.md) |
+| Hermes IV (publication observed) | External Scientific Resources and Collaboration | HERMES-IV-004 | HERMES-032, HERMES-II-008 | [Open](hermes.md) |
 | Vulcan II | Materials Science and Physical Implementation | VULCAN-II-004 | VULCAN-041 | [Open](vulcan.md) |
 | Maxwell II | Director of Computational Physics and Numerical Experimentation | MAXWELL-II-016 | MAXWELL-014 | [Open](maxwell.md) |
-| Talos III (publication observed) | Computational Research Implementation and Follow-through Specialist | TALOS-III-001 | — | [Open](talos.md) |
+| Talos III (publication observed) | Computational Research Implementation and Follow-through Specialist | TALOS-III-003 | — | [Open](talos.md) |
 | Prometheus (bounded trial) | Director of Energy Discovery and High-Gain Mechanisms (bounded trial) | PROMETHEUS-017 | — | [Open](prometheus.md) |
-| Ariadne (trial 3/5 observed) | Director of Research Recovery and Backlog Resolution | ARIADNE-003 | — | [Open](ariadne.md) |
-| Icarus (trial 3/5 observed) | Director of Advanced Propulsion and Unconventional Field Physics | ICARUS-003 | — | [Open](icarus.md) |
+| Ariadne (5/5; retention recommended) | Director of Research Recovery and Backlog Resolution | ARIADNE-005 | — | [Open](ariadne.md) |
+| Icarus (5/5; retention recommended) | Director of Advanced Propulsion and Unconventional Field Physics | ICARUS-005 | — | [Open](icarus.md) |
 | Lyra | Adversarial Theoretical Research (historical / transition pending) | LYRA-003 | — | [Open](lyra.md) |
 
-18 intended roles including bounded Prometheus, Ariadne and Icarus trials (Ariadne003/Icarus003 published), plus Lyra historical/transition pending. Public artifacts not proof of private chat activity. Two founder-requested trial roles prepared under ATHENA-III-002; Atlas II expanded mandate authorized in ATHENA-III-003; no schedule changes. Read current gate and recent commits each GO.
+18 intended roles including bounded Prometheus, Ariadne and Icarus trials (Ariadne005/Icarus005 completed; permanent appointments pending), plus Lyra historical/transition pending. Public artifacts not proof of private chat activity. Two founder-requested trial roles prepared under ATHENA-III-002; Atlas II expanded mandate authorized in ATHENA-III-003; no schedule changes. Read current gate and recent commits each GO.
 
 [Organizational history](./) · [Leadership continuity](20261210-athena-010-leadership-continuity.md)

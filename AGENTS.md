@@ -4,6 +4,10 @@ Project: Open Vacuum Energy Research. Canonical repository: https://github.com/f
 
 These instructions are the repository's shared collaboration protocol, not a replacement for user authorization, tool permissions or scientific evidence. The repository is public: never store private conversation text, personal information, credentials, access tokens, or unpublished third-party data.
 
+
+## Mandatory claim-specific evidence receipts (ATHENA-III-005)
+For each claimed fresh source retrieval, record exact locator/version, actual access class (indexed/abstract/HTML/full text/raw bytes/blocked), returned fields/units/table/section and scope or observed error; lawful acquired bytes/version/hash when available. Inherited evidence must be labeled, not counted as fresh access. For each execution record actual invocation/runtime (tool isolate, CLI, CI), exact code/config/input, actual output/assertions/errors and durable artifact/hash when available. Authored code, actual run, artifact reconstruction, independent replay and physical validation are different claims. No evidence => label unverified or withdraw claim; link corrections to original, preserve history; fresh replay does not retroactively establish prior execution. No private transcripts, credentials or restricted data in public records. See [decision](research/personnel/20261213-athena-iii-005-trial-review-and-casimir-gate.md).
+
 ## Researcher onboarding and role instructions
 For a new or successor researcher, start with [ONBOARDING.md](ONBOARDING.md), the [role handbook](research/personnel/ROLE_INSTRUCTIONS.md), and the relevant stable [lineage card](research/personnel/README.md). The founder-selected identity and existing authorization govern. At each GO re-read current PERSONNEL and role-specific instructions, then check recent actual handoffs; this is not automatic background execution. See [ATHENA-II-015](research/personnel/20261211-athena-ii-015-repository-onboarding.md).
 
