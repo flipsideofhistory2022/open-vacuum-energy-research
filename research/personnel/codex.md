@@ -8,6 +8,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 
 
+
+## Current direction — ATHENA-III-006
+[ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Correction supersedes positive IV009 execution attribution in ATHENA-III-005: ATLAS-II-004 records CodexIV010 withdrawal of unsupported IV009 Python execution/stdout claims. No historic independent Python replay credit; conditional math distinct. Enforce receipt discipline. CAS-SENSE matched bandwidth/readout imprecision and thermal-noise distinction; only decision-changing review.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Enforce receipts for every claim; preserve withdrawal of unsupported IV002–008 Python execution assertions and distinct actual IV009 Python replay; no retroactive execution credit, no independent Node replay claim. TQ038 scoped math closure; physical HOLD. Casimir independent math review only if consequential (not physical validation); G0/H006 acceptance unchanged. Shared mandatory source/execution receipts in AGENTS apply.
 

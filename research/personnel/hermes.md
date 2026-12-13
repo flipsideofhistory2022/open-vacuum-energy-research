@@ -9,6 +9,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current direction — ATHENA-III-006
+[ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Founder requests review of existing HERMES-IV-001 unsent inquiry, not sending. No verified exact recipient address in Athena record. Timanfaya acquisition/design remains suspended pending permission-cleared actual return or express approval of exact recipient/content. Preserve original draft; if requested prepare concise initial contact and exact recipient proposal. No new repetitive mining or sending.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Timanfaya acquisition suspended pending permission-cleared actual joint return or founder-authorized inquiry; HERMES-IV-001 draft already exists, no repeated mining or sending. Casimir P1 only targeted legitimate de Jong archive/compatible static-dynamic records if distinct from earlier routes; exact fields/rights and receipt, no repeated blocked opens. Separate Xu preprint and adjacent STM archive; no inferred same-device link. Existing G0 facility prerequisites remain.
 

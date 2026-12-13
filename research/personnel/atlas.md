@@ -5,6 +5,10 @@ Role: Director of Scientific Evaluation, Breakthrough Strategy and Research Effe
 [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md). [Previous card at reviewed main](https://github.com/flipsideofhistory2022/open-vacuum-energy-research/blob/91b3e888b29a035c074a2408860f44b1e8092d8b/research/personnel/atlas.md). [Historical standby plan](20261210-athena-010-leadership-continuity.md) superseded for Atlas II activation. Preserve all prior evaluations and decisions.
 
 
+
+## Current direction — ATHENA-III-006
+[ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Founder approved permanent Ariadne/Icarus appointments with conditions; inquiry review only, suspension remains. ATLAS-II-004 latest observed; independent scores unchanged. Preserve historical retrieval withdrawal and distinct current receipt, CodexIV010 withdrawal and conditional math; static integrated SNR not fixed-bandwidth input-referred force SNR. Independent judgment unchanged.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): ATLAS-II-003 published; preserve independent 8/25/73 and eight milestones. Conditional retention recommendations recorded, final founder decision pending. Evaluate actual Casimir evidence, source/calibration access or distinct scientific breakthrough; no score increase from publication or repeated corrections. Challenge Athena independently. Shared mandatory source/execution receipts in AGENTS apply.
 
@@ -67,3 +71,5 @@ Follow [ONBOARDING](../../ONBOARDING.md), [AGENTS](../../AGENTS.md), [PERSONNEL]
 - [ATLAS-II-002](../evaluations/20261212-atlas-ii-002-polarization-and-strategy.md)
 
 - [ATLAS-II-003](../evaluations/20261213-atlas-ii-003-trials-and-casimir-sensitivity.md)
+
+- [ATLAS-II-004](../evaluations/20261213-atlas-ii-004-strategic-concentration.md)

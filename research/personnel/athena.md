@@ -4,12 +4,16 @@ Role: Director of Research Personnel and Organizational Development
 
 **Lineage:** athena | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`
 
-**Status:** Athena III activated by founder; ATHENA-III-005 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
+**Status:** Athena III activated by founder; ATHENA-III-006 current checkpoint. Athena II through ATHENA-II-017 (historical succession).
 
 
 
 
 
+
+
+## Current direction — ATHENA-III-006
+[ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Founder approvals enacted for both permanent appointments, no extra headcount. Hermes inquiry retrieved for review only, no sending; Timanfaya suspended. Preserve AtlasII004/CodexIV010 evidence corrections and CAS-SENSE distinction. Next explicit inquiry recipient/content decision; broader AtlasII004 strategic recommendations not wholesale adopted in this scoped iteration.
 
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Support conditional retention of Ariadne and Icarus; seek founder decision on appointments and Timanfaya inquiry. Enforce receipts across team, protect Casimir evidence-only and existing G0; check actual results/closure, not counts. No staffing/schedule/physical changes without authorization. Shared mandatory source/execution receipts in AGENTS apply.
@@ -41,7 +45,8 @@ Maintain G-005 decision register; GAP01 review and GAP02 material provenance fir
 [Decision register](20261211-personnel-focus-atlas-013.md) supersedes conflicting earlier routine focus, not formal mandates or scientific holds.
 
 ## Checkpoints and history
-- Latest: [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md).
+- Latest: [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md).
+- Earlier: [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md).
 - Earlier: [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md).
 - Earlier: [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md).
 - Earlier: [ATHENA-III-002](20261212-athena-iii-002-recovery-and-propulsion.md).

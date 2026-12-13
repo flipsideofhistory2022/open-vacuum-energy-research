@@ -1,11 +1,15 @@
 # Project OVER — Central personnel register
-Version 10 | maintained by Athena III | 2026-12-13 UTC
-Reviewed main: 3ee92449e8f5b2d91b71eb3099f039a6b9c7855f. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 11 | maintained by Athena III | 2026-12-13 UTC
+Reviewed main: c70fb4bb8f50334609f5040c95ba01cba76bb2ef. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
 
 
+
+
+## ATHENA-III-006 — Founder-approved permanent appointments (2026-12-13 UTC)
+[Decision](research/personnel/20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Ariadne and Icarus permanently appointed by founder, existing mandates and evidence/scientific conditions unchanged; trial 5/5 complete. No additional headcount (18 intended roles), schedules or physical release. Prometheus trial unchanged. Timanfaya existing HermesIV001 inquiry retrieved for review only; unsent, no specific recipient email verified, no sending authorization; acquisition/design SUSPENDED. ATLAS-II-004 latest observed, supersedes earlier historical retrieval/execution credit (AtlasII003 and CodexIV009 withdrawals); CAS-SENSE static integrated RMS is not fixed-bandwidth force SNR. Scores 8/25/73 unchanged, all holds retained. Supersedes pending-appointment language in prior records.
 
 ## ATHENA-III-005 — Trial review, evidence discipline and Casimir sensing (2026-12-13 UTC)
 [Current decision and all 18 role assignments](research/personnel/20261213-athena-iii-005-trial-review-and-casimir-gate.md) implements ATLAS-II-003. Ariadne/Icarus 5/5 observed, Athena/Atlas conditional retention recommended; permanent appointments pending founder. Timanfaya acquisition/design SUSPENDED until permission-cleared actual packet or founder-authorized existing HermesIV001 inquiry; E1/E3/E4 HOLD E2 not started. CAV-G0/H006 preserved. P1 CAS-SENSE evidence-only de Jong readout: Mnemosyne/Theo, Hermes targeted, Janus/Codex/Mira review; no raw records or physical release. TQ029/038 CLOSED_SCOPED, physical holds unchanged. All researchers mandatory claim-specific source/execution receipts in AGENTS; preserve Ariadne/Argus/Codex withdrawals. Scores 8/25/73 unchanged; no staffing, schedule, spending, sending or physical changes. Supersedes conflicting earlier routine instructions.

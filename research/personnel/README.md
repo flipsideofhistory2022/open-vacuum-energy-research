@@ -5,9 +5,11 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 **Current working direction:** [TGT-100 / ATHENA-II-016](20261212-athena-ii-016-target-driven-research.md), with [ATLAS-016](../evaluations/20261212-atlas-016-target-candidate-audit.md). Read before selecting a new practical-generation candidate. Athena/Atlas checkpoints updated 2026-12-12; remaining rows are historical snapshots. [Athena III leadership handoff](20261212-athena-ii-017-leadership-succession.md) records current path-only navigation checkpoints and permanent instructions.
 
 
-**Atlas II succession:** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, publication through ATLAS-II-002 observed. No headcount increase.
+**Atlas II succession:** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, publication through ATLAS-II-004 observed. No headcount increase.
 
-**Current direction:** [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md); trials completed, retention recommendations pending founder; Timanfaya suspended; CAS-SENSE evidence-only; mandatory source/execution receipts.
+**Current founder decision:** [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md); Ariadne/Icarus permanent appointments approved under conditions; Timanfaya inquiry review only, unsent.
+
+**Previous direction:** [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md); trials completed, retention recommendations pending founder; Timanfaya suspended; CAS-SENSE evidence-only; mandatory source/execution receipts.
 
 **Previous direction:** [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md); all intended roles assigned; selected actual handoff checkpoints updated, remaining rows historical.
 
@@ -17,8 +19,8 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 
 | Researcher | Role | Latest observed checkpoint / handoff | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
-| Atlas II (publication observed) | Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness | ATLAS-II-003 | ATLAS-001–017 | [Open](atlas.md) |
-| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-005 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
+| Atlas II (publication observed) | Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness | ATLAS-II-004 | ATLAS-001–017 | [Open](atlas.md) |
+| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-006 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
 | Theo IV | Fundamental physics and thermodynamics | THEO-IV-017 | THEO-076, THEO-III-019 | [Open](theo.md) |
 | Aster IV | Mathematical and empirical research | ASTER-IV-011 | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
 | Janus III | Independent Scientific Challenger and Alternative Research Strategist | JANUS-III-009 | JANUS-034, JANUS-II-020 | [Open](janus.md) |
@@ -33,10 +35,10 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 | Maxwell II | Director of Computational Physics and Numerical Experimentation | MAXWELL-II-016 | MAXWELL-014 | [Open](maxwell.md) |
 | Talos III (publication observed) | Computational Research Implementation and Follow-through Specialist | TALOS-III-003 | — | [Open](talos.md) |
 | Prometheus (bounded trial) | Director of Energy Discovery and High-Gain Mechanisms (bounded trial) | PROMETHEUS-017 | — | [Open](prometheus.md) |
-| Ariadne (5/5; retention recommended) | Director of Research Recovery and Backlog Resolution | ARIADNE-005 | — | [Open](ariadne.md) |
-| Icarus (5/5; retention recommended) | Director of Advanced Propulsion and Unconventional Field Physics | ICARUS-005 | — | [Open](icarus.md) |
+| Ariadne (permanent, founder approved) | Director of Research Recovery and Backlog Resolution | ARIADNE-005 | — | [Open](ariadne.md) |
+| Icarus (permanent, founder approved) | Director of Advanced Propulsion and Unconventional Field Physics | ICARUS-005 | — | [Open](icarus.md) |
 | Lyra | Adversarial Theoretical Research (historical / transition pending) | LYRA-003 | — | [Open](lyra.md) |
 
-18 intended roles including bounded Prometheus, Ariadne and Icarus trials (Ariadne005/Icarus005 completed; permanent appointments pending), plus Lyra historical/transition pending. Public artifacts not proof of private chat activity. Two founder-requested trial roles prepared under ATHENA-III-002; Atlas II expanded mandate authorized in ATHENA-III-003; no schedule changes. Read current gate and recent commits each GO.
+18 intended roles including bounded Prometheus trial and permanently appointed Ariadne/Icarus (five-iteration trials completed), plus Lyra historical/transition pending. Public artifacts not proof of private chat activity. Two founder-requested trial roles prepared under ATHENA-III-002; Atlas II expanded mandate authorized in ATHENA-III-003; no schedule changes. Read current gate and recent commits each GO.
 
 [Organizational history](./) · [Leadership continuity](20261210-athena-010-leadership-continuity.md)
