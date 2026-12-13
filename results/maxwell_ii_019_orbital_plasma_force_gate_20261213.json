@@ -1,0 +1,43 @@
+{
+  "inputs": {
+    "V": 420000,
+    "U": 30000,
+    "n": 5000000,
+    "A": 1000000,
+    "mp": 1.67262192369e-27,
+    "eta": 0.5,
+    "C": 1
+  },
+  "relative_speed_m_s": 421070.065428546,
+  "mass_flux_kg_s": 3.5214551142268436e-9,
+  "K_W": 312.17699587620973,
+  "h": 0.006406621969009777,
+  "Jr_N": 0.0014790111479752743,
+  "Jt_N": -0.0001056436534268053,
+  "R_N": 0.001478021900002701,
+  "zero_radial_any_force_possible": false,
+  "zero_radial_max_control_W": 0.7923274007010398,
+  "zero_radial_h_max": 0.005076142131979695,
+  "minimum_radial_N_for_nonnegative_prograde": 0.000004769595386882762,
+  "max_prograde_N": 0.0013723782465758956,
+  "at_max_prograde": {
+    "radial_N": 0.0014790111479752743,
+    "prograde_N": 0.0013723782465758956,
+    "relative_particle_out_W": 310.1769958762096,
+    "heliocentric_particle_out_W": 267.42099367753065,
+    "removed_relative_kinetic_W": 2.0000000000001137,
+    "mechanical_W": 41.17134739727687,
+    "net_electric_W": 5.684341886080802e-14
+  },
+  "at_min_radial_nonnegative_prograde": {
+    "radial_N": 0.000004769595386882762,
+    "prograde_N": 0,
+    "relative_particle_out_W": 310.1769958762097,
+    "heliocentric_particle_out_W": 308.5923410748076,
+    "removed_relative_kinetic_W": 2.000000000000057,
+    "mechanical_W": 0,
+    "net_electric_W": 2.842170943040401e-14
+  },
+  "checks": 1619,
+  "scope": "cold proton beam, instantaneous circular-orbit velocity example, external solar wind, no other momentum or energy ports; kinematic not device or trajectory"
+}
