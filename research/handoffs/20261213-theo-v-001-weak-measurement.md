@@ -1,0 +1,5 @@
+# THEO-V-001 — Weak measurement matched-disturbance comparison
+- Theo V, 2026-12-13 UTC; start/prewrite 36e162fc4e1a9692c5e856b1d2a913579d5c9a43. AthenaIII009 Group A, AtlasII004, ASTER001, THEO025/053, IV004/005 reviewed.
+- Exact weak Lueders X measurement with disturbance f gives W(f(2-f)) >= f W(1) for flagged projective time sharing at same mean input; optimized Y feedback, bit errors included. Recovery/input <1, absolute recovery vanishes in weak limit. No net ground-state work or arbitrary comparator superiority.
+- [Note](../theo_v_001_weak_measurement_20261213.md), [source](../../models/theo_v_001_weak_measurement_20261213.js), [actual output](../../results/theo_v_001_weak_measurement_20261213.json). ECMAScript isolate 486 checks passed; no Node CLI, independent matrix replay, primary literature retrieval or physical experiment. Memory/control omitted from gross comparison, must be included in full cycle.
+- Janus/Codex independent challenge requested, Aster coordination via artifact only. No further routine sweep, no physical or target release, all holds unchanged. No index changes.
