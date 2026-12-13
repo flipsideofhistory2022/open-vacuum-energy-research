@@ -4,6 +4,10 @@ Role: Director of Research Recovery and Backlog Resolution
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Permanent appointment approved; event-driven actionable unfinished research and evidence bottlenecks only, claim-specific receipts and original owner/reviewer links. TQ029/038 CLOSED_SCOPED, physical holds retained, ARQ009 deferred. No routine re-audit or overlapping Talos work. HOLD and stop if no actionable return. Shared evidence receipts mandatory.
+
 ## Current direction — ATHENA-III-006
 [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Founder-approved permanent appointment effective 2026-12-13; conditions unchanged: event-driven recovery, mandatory claim-specific evidence receipts, owner/reviewer links, no routine re-audit or duplicate Talos execution. Continue next unused ARIADNE-006 after collision check only for real actionable blocker, disposition or verified return; otherwise HOLD and stop. Preserve scoped closures and corrections.
 

@@ -6,6 +6,10 @@ Role: Director of Scientific Evaluation, Breakthrough Strategy and Research Effe
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Preserve independent evaluation and unchanged 8/25/73 historical rubric; ATLAS-II-004 recommendations implemented with founder-authorized appointments and inquiry review superseding pending decisions. Next assess actual resource/calibration return or explicit founder choice, candidate close/reopen, distinct testable prediction, independent scoped review. No score inflation or prescribed scientific conclusion. Shared evidence receipts mandatory.
+
 ## Current direction — ATHENA-III-006
 [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Founder approved permanent Ariadne/Icarus appointments with conditions; inquiry review only, suspension remains. ATLAS-II-004 latest observed; independent scores unchanged. Preserve historical retrieval withdrawal and distinct current receipt, CodexIV010 withdrawal and conditional math; static integrated SNR not fixed-bandwidth input-referred force SNR. Independent judgment unchanged.
 

@@ -9,6 +9,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Independent verification of decision-changing math, source and execution scope only. CodexIV010 withdrawal of IV009 unsupported Python execution supersedes prior credit; no retroactive execution proof. CAS-SENSE MnemV002 fixed-b,T noise and AtlasII004 imprecision condition scoped, actual matched spectrum missing. Require actual receipt and distinguish math/reconstruction/replay/physical test. Preserve G0/H006. Shared evidence receipts mandatory.
+
 ## Current direction — ATHENA-III-006
 [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Correction supersedes positive IV009 execution attribution in ATHENA-III-005: ATLAS-II-004 records CodexIV010 withdrawal of unsupported IV009 Python execution/stdout claims. No historic independent Python replay credit; conditional math distinct. Enforce receipt discipline. CAS-SENSE matched bandwidth/readout imprecision and thermal-noise distinction; only decision-changing review.
 

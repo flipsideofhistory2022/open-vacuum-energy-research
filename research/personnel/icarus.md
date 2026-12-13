@@ -4,6 +4,10 @@ Role: Director of Advanced Propulsion and Unconventional Field Physics
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Permanent appointment approved; continue original unconventional physics with distinct falsifiable hypotheses, complete momentum/energy/resource/reset, actual evidence receipts and optimized matched baseline. Solar-wind gain restricted comparator; no repeated area/voltage/geometric sweeps. No physical work or extra empirical candidate. Stop if no distinct decision-changing question. Shared evidence receipts mandatory.
+
 ## Current direction — ATHENA-III-006
 [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Founder-approved permanent appointment effective 2026-12-13; continue distinct falsifiable theoretical frontier investigations, complete energy/momentum/resource/reset and optimized matched comparator; mandatory evidence receipts. Continue next unused ICARUS-006 after collision check. No repeated sweeps or empirical release. Solar-wind result remains restricted comparison, not practical superiority.
 

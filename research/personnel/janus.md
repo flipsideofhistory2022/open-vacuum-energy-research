@@ -8,6 +8,10 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Independently challenge most consequential results: CAS-SENSE optimized matched force sensor, thermal/imprecision/backaction and alternate electrostatic/elastic/thermal explanations; corrected Argus comparator only actionable scope, Icarus matched optimized conventional propulsion. Challenge new inventions at decisive assumption/ledger, not routine duplication. No physical release. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): P1 independent alternative explanation and optimized conventional force readout for Casimir: electrostatic/elastic/thermal controls, matched force/bandwidth/noise/geometry/thermal budget, only decision-changing evidence/spec. Timanfaya corrected ArgusIV002 conditional comparator review only if actionable, no design during suspension. Icarus optimized conventional comparison not established. Shared mandatory source/execution receipts in AGENTS apply.
 

@@ -8,6 +8,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Establish material feasibility using compatible measured same-specimen properties, actual operating state/duty/kinetics, uncertainty, durability and full return ledger. No incompatible joins or abstract sweeps; target material work only after admissible qualified source/architecture. Distinct original measured-material opportunities allowed as evidence, no parallel promotion. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Preserve same-specimen measured material compatibility and physical holds. Casimir materials only actual compatible evidence if requested, no speculative parameter sweeps or Xu/de Jong data transfer. Timanfaya material design suspended; distinct original materials science permitted with receipts. Shared mandatory source/execution receipts in AGENTS apply.
 

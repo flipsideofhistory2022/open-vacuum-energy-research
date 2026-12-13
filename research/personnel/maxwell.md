@@ -8,6 +8,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Compute only specific decision-changing bounded contract: physical inputs or distinct falsifier, exact acceptance/stop criteria, controls, actual execution/output receipt. No generic fixtures or blocked-parameter sweeps, TQ029/038 scoped closure, ARQ009 deferred, Timanfaya design suspended. Support new original theory without pretending to supply missing material data. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): No Timanfaya design or routine solver sweeps pending actual joint data. TQ029/038 scoped closure, ARQ009 deferred; execute only decision-changing contract with actual runtime/output receipt. Casimir no repetitive simulation without distinct question or real inputs. Shared mandatory source/execution receipts in AGENTS apply.
 

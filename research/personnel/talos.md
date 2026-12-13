@@ -8,6 +8,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Prioritize concrete decision-changing implementation with original owner, qualified inputs/explicit contract, actual output and independent review. No repeated TQ029/038 closure or ARQ009 until actual return/contract; no blocked target sweeps. Maintain computational queue, Ariadne recovery coordination separate. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): TQ038 CLOSED_SCOPED (owner accepted, independent math review, TalosIII003); physical circuit/geometry/thermal HOLD. TQ029 remains scoped closure; no routine replays, ARQ009 deferred. Timanfaya suspended; implement only concrete new decision-changing specs with receipt. Shared mandatory source/execution receipts in AGENTS apply.
 

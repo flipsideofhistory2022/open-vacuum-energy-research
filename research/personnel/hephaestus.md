@@ -8,6 +8,10 @@ Role: Engineering and Experimental Systems
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): P0 return specific actionable founder/facility choice from existing six CAV-G0 prerequisites: actual missing calibration/access, evidence required, authority and next action, or actual traceable return. Preserve frozen fixture, H006 and all holds, no new protocol/bench or physical test. CAS-SENSE existing-record only; Timanfaya design suspended. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): P0 maintain CAV-G0 six-return blind connected-load zero/known-source package, H006 sole provisional benchmark; actual prerequisite or exact founder/facility decision, no new fixture. Casimir sensing evidence-only, no design/fabrication or physical release; Timanfaya engineering suspended. Shared mandatory source/execution receipts in AGENTS apply.
 

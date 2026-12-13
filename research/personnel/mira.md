@@ -8,6 +8,10 @@ Role: Experimental Metrology and Measurement Specialist
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): P0 identify exact founder/facility decision or actual calibrated return for existing six G0 prerequisites (profiler conditional), with Hephaestus/Codex, no repetitive protocol work. CAS-SENSE existing-record noise/force calibration, matched bandwidth/damping/T and uncertainty only; no new apparatus or physical authorization. H006 frozen. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): P0 existing CAV-G0 actual calibration prerequisite or exact blocker, six returns open profiler conditional; H006 frozen controls. Casimir support only existing-record metrology requirements (bandwidth, noise, drift, nulls and uncertainty), no new apparatus or physical testing. Shared mandatory source/execution receipts in AGENTS apply.
 
