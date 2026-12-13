@@ -10,6 +10,10 @@ Role: Experimental Metrology and Measurement Specialist
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — metrology. Existing G0 blind connected-load zero/known-source prerequisites P0, H006 controls retained. For Breakthrough early concepts specify observable, noise, calibrated signed ports and uncertainty needed to falsify, not new protocols/fixtures. CAS-SENSE existing records only. No contact or physical authorization. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current direction — ATHENA-III-008
 [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Use independently accessible calibration/measurement records; no external inquiries. Existing G0 six-return physical holds unchanged; open specifications are not actual instrument calibration. Identify exact unavailable evidence, no synthetic physical validation.
 

@@ -10,6 +10,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group D — independent verification. Check decisive claims and reproducible calculations, source/actual execution receipts and scope, preserve IV010/AtlasII004 withdrawals. Review concept elimination and later single candidate's model/gates, not self-certify or repeat all work. Distinguish mathematical/physical validation, preserve G0/H006 acceptance. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Independent verification of decision-changing math, source and execution scope only. CodexIV010 withdrawal of IV009 unsupported Python execution supersedes prior credit; no retroactive execution proof. CAS-SENSE MnemV002 fixed-b,T noise and AtlasII004 imprecision condition scoped, actual matched spectrum missing. Require actual receipt and distinguish math/reconstruction/replay/physical test. Preserve G0/H006. Shared evidence receipts mandatory.
 

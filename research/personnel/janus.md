@@ -9,6 +9,10 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group D — independent challenge. Review highest-consequence concept elimination/selection decisions, conservation assumptions, full-cycle/resource boundary and strongest optimized matched conventional reference; no candidate-only cap on reference. Challenge distinct Group A hypotheses/CAS-SENSE when consequential. Independence from invention group, not routine review of every calculation. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Independently challenge most consequential results: CAS-SENSE optimized matched force sensor, thermal/imprecision/backaction and alternate electrostatic/elastic/thermal explanations; corrected Argus comparator only actionable scope, Icarus matched optimized conventional propulsion. Challenge new inventions at decisive assumption/ledger, not routine duplication. No physical release. Shared evidence receipts mandatory.
 

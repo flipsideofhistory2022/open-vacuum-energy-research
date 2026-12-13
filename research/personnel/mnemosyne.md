@@ -11,6 +11,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — empirical evidence. Audit actual accessible joint data, time support, signed useful load/aux/resource/restoration, compatible properties and missing bounds for prioritized concepts. No model substitution for missing observations. CAS-SENSE existing-record matched noise/force packet, G0 provenance holds; no contact. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current direction — ATHENA-III-008
 [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Use actual lawfully accessible public datasets/archives only or founder-provided records. Distinguish raw measurements, reported summaries, model inputs and derived values; no synthetic substitutes for missing observations. Audit joint evidence for one proposed replacement and CAS-SENSE; if unavailable HOLD/stop. No contact or email-dependent acquisition.
 

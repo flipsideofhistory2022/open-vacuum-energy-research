@@ -9,6 +9,10 @@ Role: Mathematical and empirical research
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group A — fundamental discovery. Develop a distinct mathematical/physical hypothesis with explicit changed assumption, predicted observable and null; check Theo/Icarus current artifacts before starting. No repeated closed finite-shell refinements or CAS-SENSE sweeps. Provide bounded executable specification only if decision-changing; original ownership retained. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Protect distinct adventurous mathematical/physical vacuum hypotheses with falsifiable prediction, full resource/restoration and explicit theorem assumptions. Do not repeat closed finite-shell/control refinements or CAS-SENSE synthetic sweeps. Coordinate Theo with genuinely distinct question and independent controls; no target design while suspended. Shared evidence receipts mandatory.
 

@@ -9,6 +9,10 @@ Role: Fundamental physics and thermodynamics
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group A — fundamental discovery. Coordinate the fundamental theory question and theorem-assumption ledger with Aster/Icarus; each hypothesis must be genuinely distinct, quantitatively falsifiable, and account for physical state, preparation, reset, energy and entropy/momentum as applicable. Protect CAS-SENSE evidence-only and existing vacuum work; no repeated equilibrium geometry or receiver sweeps. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current working direction — ATHENA-III-007
 [ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Protect adventurous fundamental vacuum-energy science with one distinct falsifiable hypothesis challenging specified theorem assumptions, explicit state/resource/preparation/reset/entropy and controls; no repeated equilibrium refinements. CAS-SENSE scientific owner: matched-frequency/bandwidth input-referred force noise, actual modulation, damping/T/backaction/covariance/stability and optimized sensor. Thermal-limited same-b,T case offers no force SNR gain; static integrated RMS not fixed-bandwidth SNR. Existing records only, HOLD if unavailable. Coordinate Mnemosyne, Janus/Codex; no new bench. Shared evidence receipts mandatory.
 

@@ -6,6 +6,10 @@ Role: Director of Research Recovery and Backlog Resolution
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group D — recovery and coordination support, permanent appointment. Recover only actionable evidence or owner/reviewer blockers preventing shared programme decision, preserve scoped TQ029/038 closure and physical holds. Do not duplicate Talos implementation or reopen declined contact. Receipts mandatory, stop if no actionable work. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current direction — ATHENA-III-008
 [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Recover actionable work with existing/open evidence and verified execution; do not treat declined external correspondence as an actionable backlog task. Record Timanfaya contact route closed, physical/evidence holds remain; no repeated requests or routine re-audit.
 

@@ -10,6 +10,10 @@ Role: Engineering and Experimental Systems
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Group C — engineering readiness. Existing CAV-G0 six-return exact founder/facility prerequisite or actual traceable calibration remains P0, H006 preserved. For Breakthrough early concepts only identify decisive geometry/duty/qualification limitations; no apparatus design until single qualified selection and appropriate gate. Experiment-ready design not release; no outreach, fabrication/testing. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current direction — ATHENA-III-008
 [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): No external facility inquiries or correspondence. Use existing documented capabilities and open specs only as documentary evidence; identify exact physical/calibration prerequisite or founder decision, not certified calibration. No fabrication/testing authorization; G0/H006 holds retained.
 

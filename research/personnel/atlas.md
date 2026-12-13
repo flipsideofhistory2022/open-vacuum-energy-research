@@ -8,6 +8,10 @@ Role: Director of Scientific Evaluation, Breakthrough Strategy and Research Effe
 
 
 
+
+## Current working direction — ATHENA-III-009
+[ATHENA-III-009](20261213-athena-iii-009-breakthrough-programme.md): Independent leadership evaluator outside groups. Review Breakthrough 001 stage evidence, original hypotheses and actual shared progress, not file counts; independently challenge group decisions and Athena. Historical scores unchanged until supported milestones; no prescribed conclusion. External collaboration recommendation declined by founder; no sending or replacement without authorization. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md). Mandatory evidence receipts and no-contact rule apply.
+
 ## Current direction — ATHENA-III-008
 [ATHENA-III-008](20261213-athena-iii-008-independent-research-policy.md): Founder declines external emails; evaluate independent-research strategy and proposed sole replacement, distinguish theory/model advancement from physical qualification. No technological score inflation. Timanfaya remains suspended until actual public/authorized return or founder replacement decision. Preserve independent scientific judgment.
 
