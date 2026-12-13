@@ -1,0 +1,316 @@
+{
+  "A_m2": 1000000,
+  "eta": 0.5,
+  "control_W": 1,
+  "source": [
+    [
+      220,
+      9.9
+    ],
+    [
+      260,
+      9.2
+    ],
+    [
+      300,
+      8.8
+    ],
+    [
+      340,
+      7.4
+    ],
+    [
+      380,
+      6
+    ],
+    [
+      420,
+      5
+    ],
+    [
+      460,
+      4.3
+    ],
+    [
+      500,
+      3.8
+    ],
+    [
+      540,
+      3.5
+    ],
+    [
+      580,
+      3.3
+    ],
+    [
+      620,
+      3
+    ],
+    [
+      660,
+      2.8
+    ],
+    [
+      700,
+      2.8
+    ],
+    [
+      740,
+      2.7
+    ],
+    [
+      780,
+      2.6
+    ]
+  ],
+  "rows": [
+    {
+      "speed_km_s": 220,
+      "density_cm3": 9.9,
+      "mdot_kg_s": 3.64297054979682e-9,
+      "incident_momentum_N": 0.0008014535209553004,
+      "incident_kinetic_W": 88.15988730508305,
+      "harvest_fraction": 0.022686054407928966,
+      "max_cross_force_N": 0.0007923104593860041,
+      "split_channel_cross_N": 0.0007832717027734823,
+      "max_radial_N": 0.0015937639803413047,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 623866496.2180465,
+      "area_for_1W_selfpower_m2": 22686.054407928965
+    },
+    {
+      "speed_km_s": 260,
+      "density_cm3": 9.2,
+      "mdot_kg_s": 4.00091164146648e-9,
+      "incident_momentum_N": 0.001040237026781285,
+      "incident_kinetic_W": 135.23081348156705,
+      "harvest_fraction": 0.014789528721370996,
+      "max_cross_force_N": 0.0010325160654057165,
+      "split_channel_cross_N": 0.0010248524113966697,
+      "max_radial_N": 0.0020727530921870016,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 480659683.4445574,
+      "area_for_1W_selfpower_m2": 14789.528721370996
+    },
+    {
+      "speed_km_s": 300,
+      "density_cm3": 8.8,
+      "mdot_kg_s": 4.415721878541601e-9,
+      "incident_momentum_N": 0.0013247165635624802,
+      "incident_kinetic_W": 198.70748453437204,
+      "harvest_fraction": 0.010065046138984481,
+      "max_cross_force_N": 0.0013180330368631206,
+      "split_channel_cross_N": 0.001311383230229147,
+      "max_radial_N": 0.0026427496004256005,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 377439230.2119181,
+      "area_for_1W_selfpower_m2": 10065.046138984482
+    },
+    {
+      "speed_km_s": 340,
+      "density_cm3": 7.4,
+      "mdot_kg_s": 4.208316760004041e-9,
+      "incident_momentum_N": 0.001430827698401374,
+      "incident_kinetic_W": 243.24070872823359,
+      "harvest_fraction": 0.008222307895980304,
+      "max_cross_force_N": 0.0014249332038634502,
+      "split_channel_cross_N": 0.001419062992519021,
+      "max_radial_N": 0.002855760902264824,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 349448085.5791629,
+      "area_for_1W_selfpower_m2": 8222.307895980302
+    },
+    {
+      "speed_km_s": 380,
+      "density_cm3": 6,
+      "mdot_kg_s": 3.8135779860132e-9,
+      "incident_momentum_N": 0.0014491596346850161,
+      "incident_kinetic_W": 275.3403305901531,
+      "harvest_fraction": 0.007263737919226299,
+      "max_cross_force_N": 0.0014438868843702254,
+      "split_channel_cross_N": 0.0014386333188955425,
+      "max_radial_N": 0.0028930465190552417,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 345027551.16324925,
+      "area_for_1W_selfpower_m2": 7263.7379192263
+    },
+    {
+      "speed_km_s": 420,
+      "density_cm3": 5,
+      "mdot_kg_s": 3.512506039749e-9,
+      "incident_momentum_N": 0.00147525253669458,
+      "incident_kinetic_W": 309.8030327058618,
+      "harvest_fraction": 0.00645571472471308,
+      "max_cross_force_N": 0.0014704829216501624,
+      "split_channel_cross_N": 0.0014657287271707706,
+      "max_radial_N": 0.0029457354583447425,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 338925023.0474367,
+      "area_for_1W_selfpower_m2": 6455.71472471308
+    },
+    {
+      "speed_km_s": 460,
+      "density_cm3": 4.3,
+      "mdot_kg_s": 3.3084461650588203e-9,
+      "incident_momentum_N": 0.0015218852359270574,
+      "incident_kinetic_W": 350.0336042632232,
+      "harvest_fraction": 0.005713737125924664,
+      "max_cross_force_N": 0.001517531181449831,
+      "split_channel_cross_N": 0.0015131895837531442,
+      "max_radial_N": 0.0030394164173768883,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 328539884.7406682,
+      "area_for_1W_selfpower_m2": 5713.737125924664
+    },
+    {
+      "speed_km_s": 500,
+      "density_cm3": 3.8,
+      "mdot_kg_s": 3.177981655011e-9,
+      "incident_momentum_N": 0.0015889908275055,
+      "incident_kinetic_W": 397.24770687637505,
+      "harvest_fraction": 0.005034642026574133,
+      "max_cross_force_N": 0.0015849857801496423,
+      "split_channel_cross_N": 0.0015809908275055,
+      "max_radial_N": 0.0031739766076551426,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 314665126.6608833,
+      "area_for_1W_selfpower_m2": 5034.642026574133
+    },
+    {
+      "speed_km_s": 540,
+      "density_cm3": 3.5,
+      "mdot_kg_s": 3.1612554357741004e-9,
+      "incident_momentum_N": 0.0017070779353180142,
+      "incident_kinetic_W": 460.9110425358638,
+      "harvest_fraction": 0.004339232119491645,
+      "max_cross_force_N": 0.0017033702050659797,
+      "split_channel_cross_N": 0.0016996705279106069,
+      "max_radial_N": 0.003410448140383994,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 292898168.065686,
+      "area_for_1W_selfpower_m2": 4339.232119491645
+    },
+    {
+      "speed_km_s": 580,
+      "density_cm3": 3.3,
+      "mdot_kg_s": 3.20139836194266e-9,
+      "incident_momentum_N": 0.0018568110499267427,
+      "incident_kinetic_W": 538.4752044787554,
+      "harvest_fraction": 0.0037141914490491767,
+      "max_cross_force_N": 0.0018533595662154395,
+      "split_channel_cross_N": 0.0018499144982026049,
+      "max_radial_N": 0.003710170616142182,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 269278880.05606526,
+      "area_for_1W_selfpower_m2": 3714.1914490491768
+    },
+    {
+      "speed_km_s": 620,
+      "density_cm3": 3,
+      "mdot_kg_s": 3.1110767780634003e-9,
+      "incident_momentum_N": 0.0019288676023993083,
+      "incident_kinetic_W": 597.9489567437855,
+      "harvest_fraction": 0.0033447671033515623,
+      "max_cross_force_N": 0.0019256390940343424,
+      "split_channel_cross_N": 0.0019224159894960825,
+      "max_radial_N": 0.0038545066964336505,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 259219450.50974604,
+      "area_for_1W_selfpower_m2": 3344.767103351562
+    },
+    {
+      "speed_km_s": 660,
+      "density_cm3": 2.8,
+      "mdot_kg_s": 3.0910053149791203e-9,
+      "incident_momentum_N": 0.0020400635078862196,
+      "incident_kinetic_W": 673.2209576024525,
+      "harvest_fraction": 0.002970792839133554,
+      "max_cross_force_N": 0.0020370309509060267,
+      "split_channel_cross_N": 0.0020340029018256134,
+      "max_radial_N": 0.004077094458792246,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 245090409.22851825,
+      "area_for_1W_selfpower_m2": 2970.7928391335545
+    },
+    {
+      "speed_km_s": 700,
+      "density_cm3": 2.8,
+      "mdot_kg_s": 3.2783389704324002e-9,
+      "incident_momentum_N": 0.00229483727930268,
+      "incident_kinetic_W": 803.193047755938,
+      "harvest_fraction": 0.0024900613938179023,
+      "max_cross_force_N": 0.002291978355612373,
+      "split_channel_cross_N": 0.0022891229935883945,
+      "max_radial_N": 0.004586815634915053,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 217880371.95906645,
+      "area_for_1W_selfpower_m2": 2490.0613938179026
+    },
+    {
+      "speed_km_s": 740,
+      "density_cm3": 2.7,
+      "mdot_kg_s": 3.34189860353262e-9,
+      "incident_momentum_N": 0.002473004966614139,
+      "incident_kinetic_W": 915.0118376472315,
+      "harvest_fraction": 0.0021857640717988925,
+      "max_cross_force_N": 0.0024703007854275697,
+      "split_channel_cross_N": 0.0024675995612087336,
+      "max_radial_N": 0.004943305752041709,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 202183176.6413976,
+      "area_for_1W_selfpower_m2": 2185.764071798893
+    },
+    {
+      "speed_km_s": 780,
+      "density_cm3": 2.6,
+      "mdot_kg_s": 3.39207726124332e-9,
+      "incident_momentum_N": 0.0026458202637697895,
+      "incident_kinetic_W": 1031.8699028702179,
+      "harvest_fraction": 0.0019382288352793903,
+      "max_cross_force_N": 0.0026432549175457645,
+      "split_channel_cross_N": 0.0026406920586415842,
+      "max_radial_N": 0.0052890751813155544,
+      "solar_reflect_N": 9.0796146712937,
+      "photon_100W_N": 3.3356409519815204e-7,
+      "area_for_1N_radial_ideal_m2": 188977311.43974054,
+      "area_for_1W_selfpower_m2": 1938.2288352793903
+    }
+  ],
+  "reference": {
+    "speed_km_s": 420,
+    "density_cm3": 5,
+    "mdot_kg_s": 3.512506039749e-9,
+    "incident_momentum_N": 0.00147525253669458,
+    "incident_kinetic_W": 309.8030327058618,
+    "harvest_fraction": 0.00645571472471308,
+    "max_cross_force_N": 0.0014704829216501624,
+    "split_channel_cross_N": 0.0014657287271707706,
+    "max_radial_N": 0.0029457354583447425,
+    "solar_reflect_N": 9.0796146712937,
+    "photon_100W_N": 3.3356409519815204e-7,
+    "area_for_1N_radial_ideal_m2": 338925023.0474367,
+    "area_for_1W_selfpower_m2": 6455.71472471308
+  },
+  "half_harvest": {
+    "transverse_N": 0.0010431610726593936,
+    "split_N": 0.00073762626834729,
+    "relative_gain": 0.41421356237309515,
+    "net_harvest_W": 76.45075817646546
+  },
+  "checks": 2187
+}

@@ -1,0 +1,6 @@
+function calc(){const mp=1.67262192369e-27,c=299792458,A=1e6,eta=.5,H=1;let checks=0;function ck(x){if(!x)throw Error("check "+checks);checks++}
+ const source=[[220,9.9],[260,9.2],[300,8.8],[340,7.4],[380,6],[420,5],[460,4.3],[500,3.8],[540,3.5],[580,3.3],[620,3],[660,2.8],[700,2.8],[740,2.7],[780,2.6]];
+ const rows=source.map(([speed,density])=>{let v=speed*1e3,n=density*1e6,m=mp*n*v*A,J=m*v,K=.5*m*v*v,h=H/(eta*K),s=Math.sqrt(1-h);ck(h<1);return {speed_km_s:speed,density_cm3:density,mdot_kg_s:m,incident_momentum_N:J,incident_kinetic_W:K,harvest_fraction:h,max_cross_force_N:J*s,split_channel_cross_N:J*(1-h),max_radial_N:J*(1+s),solar_reflect_N:2*1361*A/c,photon_100W_N:100/c,area_for_1N_radial_ideal_m2:A/(2*J),area_for_1W_selfpower_m2:A*H/(eta*K)}});
+ for(const h of [0,.01,.25,.5,.75,1]){let s=Math.sqrt(1-h);ck(s+1e-15>=1-h);for(let i=0;i<=360;i++){const a=i*Math.PI/180,fx=1-s*Math.cos(a),fy=-s*Math.sin(a);ck(Math.abs((fx-1)**2+fy**2-(1-h))<1e-12)}}
+ const ref=rows.find(x=>x.speed_km_s===420),h=.5;return {A_m2:A,eta,control_W:H,source,rows,reference:ref,half_harvest:{transverse_N:ref.incident_momentum_N*Math.sqrt(1-h),split_N:ref.incident_momentum_N*(1-h),relative_gain:Math.sqrt(1-h)/(1-h)-1,net_harvest_W:eta*h*ref.incident_kinetic_W-H},checks}}
+console.log(JSON.stringify(calc(),null,2));
