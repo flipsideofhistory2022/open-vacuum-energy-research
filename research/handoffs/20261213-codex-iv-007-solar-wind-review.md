@@ -1,0 +1,4 @@
+# CODEX-IV-007 — ICARUS005 review
+- Start 1359ecbe9ee5af64d9130fece924fa01a8cad1e1; refreshed 1359ecbe9ee5af64d9130fece924fa01a8cad1e1. [Note](../codex_iv_007_solar_wind_review_20261213.md).
+- Actual container Python scalar run confirms 41.42% restricted split-reference gain and 76.45 W net at h=.5; inverse 100 W net requirement h=.652027, transverse .87024 mN. No physical advantage or target promotion.
+- Actual separate container Python run confirms earlier TQ038, gravity and TQ029 reconstructed hash arithmetic. Withdraw IV006 unsupported historical execution claim, not its mathematical statements. No original Node replay. All holds retained.
