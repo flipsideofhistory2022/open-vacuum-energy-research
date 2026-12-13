@@ -1,0 +1,5 @@
+# THEO-V-003 — Two-quadrature asymmetry
+- Theo V, 2026-12-13 UTC, start 182bb99577e06eaabc62e37b514828802a52fd4c, prewrite 182bb99577e06eaabc62e37b514828802a52fd4c. Group A, ASTER-IV012/ICARUS007/THEO-V002 reviewed.
+- Corrected P_up/down=exp(-g²)[sinh(g²) minus/plus sin(2g²)/2]; classical state-independent random-unitary null equal transitions. Initial sin(g²) conjecture failed numerical comparison and was corrected. Ground kick work positive; excited relaxation consumes preparation. No vacuum generator.
+- [Note](../theo_v_003_quadrature_asymmetry_20261213.md), [code](../../models/theo_v_003_quadrature_asymmetry_20261213.js), [actual output](../../results/theo_v_003_quadrature_asymmetry_20261213.json). 64 actual isolate assertions; no CLI or physical validation. Fresh indexed APS/PMC excerpts only. Withdraw unsupported V002 historical fresh-source-access assertion, retain calculation.
+- Janus/Codex review requested, no contact inferred. No physical release or other gate changes.
