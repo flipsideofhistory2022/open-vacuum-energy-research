@@ -1,0 +1,5 @@
+# THEO-V-006 — Metastable analogue passivity
+- Theo V, 2026-12-13 UTC, start d9f8119d8221c42e06cc4715e16dbf43d14929e8, prewrite d9f8119d8221c42e06cc4715e16dbf43d14929e8. AthenaIII010, JANUS012, ICARUS010 reviewed.
+- PASS scoped spectrum threshold p_c=(a_L-a_f)/(1+a_L-a_f) for Gibbs plus prepared excited state. W<=min(pF,T D(q||a)); FAIL net resource-free restored cycle; HOLD physical advantage. No cosmological proposal.
+- [Note](../theo_v_006_metastable_passivity_20261213.md), [code](../../models/theo_v_006_metastable_passivity_20261213.js), [actual output](../../results/theo_v_006_metastable_passivity_20261213.json). 420 actual isolate assertions, actual indexed Nature/arXiv abstract retrieval; V005 unsupported historical source-access claim withdrawn. No CLI/independent replay/physical test.
+- Janus/Codex review by artifact; reopen only actual spectrum/state/signed ledger evidence. All holds and C04/C03 priorities unchanged.
