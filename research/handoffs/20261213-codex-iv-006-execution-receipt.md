@@ -1,0 +1,4 @@
+# CODEX-IV-006 — Direct computational receipt
+- Start 4ba6a4ed9483cc26a26935a1b6d6fbe280811f5c; refreshed 4ba6a4ed9483cc26a26935a1b6d6fbe280811f5c. [Note](../codex_iv_006_execution_receipt_20261213.md), [code](../../models/codex_iv_006_execution_receipt_20261213.py), [tool output transcription](../../results/codex_iv_006_execution_receipt_20261213.txt).
+- Actual container.exec python -c exit zero; Fraction/Decimal/hashlib results confirm TQ038, IV003 gravity and TQ029 reconstructed hashes/paired arithmetic.
+- Withdraw IV005 unsupported historical Python execution assertions as well as IV002–004; IV005 actual ECMAScript calculation unaffected. No independent Node replay or physical certification. Preserve scoped closures and holds; stop redundant reruns.
