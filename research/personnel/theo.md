@@ -8,6 +8,10 @@ Role: Fundamental physics and thermodynamics
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Protect adventurous fundamental vacuum-energy science with one distinct falsifiable hypothesis challenging specified theorem assumptions, explicit state/resource/preparation/reset/entropy and controls; no repeated equilibrium refinements. CAS-SENSE scientific owner: matched-frequency/bandwidth input-referred force noise, actual modulation, damping/T/backaction/covariance/stability and optimized sensor. Thermal-limited same-b,T case offers no force SNR gain; static integrated RMS not fixed-bandwidth SNR. Existing records only, HOLD if unavailable. Coordinate Mnemosyne, Janus/Codex; no new bench. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): P1 Casimir sensing scientific theory owner: evaluate AtlasII003 conditional derivative/stability/noise scope jointly with Mnemosyne existing evidence, not repeat pull-in calculations. Require calibrated modulation, bandwidth/noise and matched force sensor falsifier; no energy extraction claim. Preserve separate distinct vacuum theorem-assumption research and Icarus challenge; no new bench.
 

@@ -8,6 +8,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Prioritize distinct testable energy-generation architectures and cross-mechanism combinations with Prometheus, beyond incremental control/traffic/series-gradient refinements. Specify real reservoir, component coupling, bottleneck, compatible evidence, feasibility inequality, complete restored-cycle ledger, optimized comparator and decisive falsifier. No Timanfaya design or reserve target promotion without authorized lead replacement and E1-qualified inputs. Protect original theory, stop repetitive sweeps. TQ038 scoped closure retained. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): TQ038 owner/reviewer scoped closure; no repeat normalization or supplement searches without new evidence. Preserve IV007 Andreev applicability HOLD and corrected access scope. Protect genuinely distinct invention, no Timanfaya design before qualified actual input; full resource and receipt discipline. Shared mandatory source/execution receipts in AGENTS apply.
 

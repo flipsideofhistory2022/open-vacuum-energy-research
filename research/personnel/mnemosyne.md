@@ -9,6 +9,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Priority actual datasets and compatible evidence. CAS-SENSE one existing-record packet, matched frequency/bandwidth, force calibration, noise spectrum/imprecision, damping, T, stability, backaction/covariance and controls; MnemV002 fixed-b,T thermal force noise means susceptibility alone cannot improve force SNR. AtlasII004 threshold diagnostic not gate; HOLD/close if inaccessible or conservative matched advantage nonpositive. Timanfaya audit on authorized actual return only. GAP08 receipt/rights, no fabricated data. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): P1 Casimir sensing evidence owner with Theo theory owner: consolidate existing de Jong record, MnemosyneV001 pull-in and AtlasII003 readout; seek actual compatible gap/force-modulation, dynamic response, uncertainty/noise and null controls, no inferred raw data or transfer from Xu. One evidence packet or precise HOLD, no routine synthetic sweeps. Timanfaya audit only on authorized actual return; retain GAP08/G0.
 

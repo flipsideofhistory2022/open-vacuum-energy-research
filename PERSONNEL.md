@@ -1,12 +1,16 @@
 # Project OVER — Central personnel register
-Version 11 | maintained by Athena III | 2026-12-13 UTC
-Reviewed main: c70fb4bb8f50334609f5040c95ba01cba76bb2ef. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 12 | maintained by Athena III | 2026-12-13 UTC
+Reviewed main: 9cb32614e14ceadafea07a30cc50bcaa761c59bd. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
 
 
 
+
+
+## ATHENA-III-007 — Strategic concentration (2026-12-13 UTC)
+[Decision and all 18 role assignments](research/personnel/20261213-athena-iii-007-strategic-concentration.md) implements ATLAS-II-004 after ATHENA-III-006. Ariadne/Icarus permanent founder-approved appointments remain. Timanfaya sole suspended lead, inquiry review only/unsent; founder authorization before replacement. Prometheus/Daedalus differentiated inventions and decisive feasibility; Argus six-family matrix, TPV/TOEC reserve evidence-only. Theo/Aster protected distinct vacuum hypotheses; Hermes/Mnemosyne actual evidence, CAS-SENSE matched force/noise packet with Janus/Codex/Mira; thermal-limited no force SNR gain, no new bench. Hephaestus/Mira exact G0 founder/facility prerequisite; Vulcan measured material compatibility; Maxwell/Talos decision-changing contracts; Ariadne event-driven; Icarus distinct frontier theory. Mandatory receipts, corrections retained, no repetitive sweeps. Scores 8/25/73 unchanged, all holds and TGT100 preserved, no schedules/staff/spend/outreach/physical authorization changes. Atlas scientific independence retained.
 
 ## ATHENA-III-006 — Founder-approved permanent appointments (2026-12-13 UTC)
 [Decision](research/personnel/20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Ariadne and Icarus permanently appointed by founder, existing mandates and evidence/scientific conditions unchanged; trial 5/5 complete. No additional headcount (18 intended roles), schedules or physical release. Prometheus trial unchanged. Timanfaya existing HermesIV001 inquiry retrieved for review only; unsent, no specific recipient email verified, no sending authorization; acquisition/design SUSPENDED. ATLAS-II-004 latest observed, supersedes earlier historical retrieval/execution credit (AtlasII003 and CodexIV009 withdrawals); CAS-SENSE static integrated RMS is not fixed-bandwidth force SNR. Scores 8/25/73 unchanged, all holds retained. Supersedes pending-appointment language in prior records.

@@ -8,6 +8,10 @@ Role: Mathematical and empirical research
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): Protect distinct adventurous mathematical/physical vacuum hypotheses with falsifiable prediction, full resource/restoration and explicit theorem assumptions. Do not repeat closed finite-shell/control refinements or CAS-SENSE synthetic sweeps. Coordinate Theo with genuinely distinct question and independent controls; no target design while suspended. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Protect new falsifiable mathematical/physical hypotheses; retain finite-shell closure and physical holds. No duplicate Casimir synthetic sweeps; contribute only distinct decision-changing theory. No Timanfaya design during suspension. Receipts mandatory. Shared mandatory source/execution receipts in AGENTS apply.
 

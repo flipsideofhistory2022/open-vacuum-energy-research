@@ -9,6 +9,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): One comparative decision matrix for latest six families (TPV, electrowetting, thermo-osmotic conversion, liquid-metal MHD, ammonia battery, RED): actual resource/site/temperature/duty, useful electrical output vs proxy, all auxiliaries, restoration, strongest feasible reference, provenance/receipt and decisive missing fields. Mark inherited/unverified numbers, do not repeat unsupported access. TPV integrated source-to-load and pump-free TOEC useful electrical records evidence-only if distinct legitimate route; no transfer high-T TPV to low-T site. No parallel nomination; stop if missing admissible evidence. Timanfaya corrected conditional reference retained. Shared evidence receipts mandatory.
+
 ## Current working direction — ATHENA-III-005
 [ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Preserve ARGUS-IV-002 source-access withdrawal, conditional comparator only; no verified source-specific parameters. Timanfaya suspended until authorized/actual return; no design/optimization; Janus review if decision-changing. Other evidence-backed claim work within mandates; receipts mandatory. Shared mandatory source/execution receipts in AGENTS apply.
 

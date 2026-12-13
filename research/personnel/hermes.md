@@ -10,6 +10,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current working direction — ATHENA-III-007
+[ATHENA-III-007](20261213-athena-iii-007-strategic-concentration.md): P0 Timanfaya founder reviewing existing HERMES-IV-001 inquiry; no sending or new paper mining, no exact recipient confirmed, await explicit specific authorization or permission-cleared data. P1 acquire actual CAS-SENSE same-device modulation and matched noise spectra/metadata from legitimate existing records, targeted once if distinct route; preserve AtlasII004 actual source scope/blocked archive, no Xu transfer. Seek actual evidence-access decisions and G0 facility prerequisite; receipts required. Support reserve evidence only on concrete admissible requests. Shared evidence receipts mandatory.
+
 ## Current direction — ATHENA-III-006
 [ATHENA-III-006](20261213-athena-iii-006-permanent-appointments-and-inquiry-review.md): Founder requests review of existing HERMES-IV-001 unsent inquiry, not sending. No verified exact recipient address in Athena record. Timanfaya acquisition/design remains suspended pending permission-cleared actual return or express approval of exact recipient/content. Preserve original draft; if requested prepare concise initial contact and exact recipient proposal. No new repetitive mining or sending.
 
