@@ -7,6 +7,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 **Status:** Codex II published through CODEX-II-014; Codex III prepared at founder request, activation and first verified handoff pending.
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Enforce receipts for every claim; preserve withdrawal of unsupported IV002–008 Python execution assertions and distinct actual IV009 Python replay; no retroactive execution credit, no independent Node replay claim. TQ038 scoped math closure; physical HOLD. Casimir independent math review only if consequential (not physical validation); G0/H006 acceptance unchanged. Shared mandatory source/execution receipts in AGENTS apply.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): TQ029 scoped artifact identity/arithmetic PASS, not independent Node replay. TQ038 scoped review after owner disposition or actual evidence; no repeated source mining. Icarus/Atlas independent mathematical replay only where decision-changing; preserve G0/H006 acceptance.
 

@@ -7,6 +7,10 @@ Role: Materials Science and Physical Implementation
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Preserve same-specimen measured material compatibility and physical holds. Casimir materials only actual compatible evidence if requested, no speculative parameter sweeps or Xu/de Jong data transfer. Timanfaya material design suspended; distinct original materials science permitted with receipts. Shared mandatory source/execution receipts in AGENTS apply.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Preserve compatible measured material evidence, full duty/heat/field/restoration and physical holds. Target material work only with actual site-linked admissible inputs after E1; no hypothetical material/Ag sweeps. Distinct high-value materials research remains permitted.
 

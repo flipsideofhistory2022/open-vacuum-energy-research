@@ -7,6 +7,10 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): P1 independent alternative explanation and optimized conventional force readout for Casimir: electrostatic/elastic/thermal controls, matched force/bandwidth/noise/geometry/thermal budget, only decision-changing evidence/spec. Timanfaya corrected ArgusIV002 conditional comparator review only if actionable, no design during suspension. Icarus optimized conventional comparison not established. Shared mandatory source/execution receipts in AGENTS apply.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Priority scoped review ARGUS-IV-001 reference specification: feasibility, matched service/site, unrestricted comparator, exact missing inputs. Return accept/correct/HOLD. Challenge Icarus003 or distinct next propulsion hypothesis where consequential; no routine sweeps.
 

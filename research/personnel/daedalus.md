@@ -7,6 +7,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 **Status:** Daedalus II published through DAEDALUS-II-020; Daedalus III prepared at founder request, activation and first verified handoff pending.
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): TQ038 owner/reviewer scoped closure; no repeat normalization or supplement searches without new evidence. Preserve IV007 Andreev applicability HOLD and corrected access scope. Protect genuinely distinct invention, no Timanfaya design before qualified actual input; full resource and receipt discipline. Shared mandatory source/execution receipts in AGENTS apply.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): P1 TQ038 Ag2Se useful-load discrepancy original-owner accept/correct/withdraw; actual circuit supplement unavailable, no inferred cause or repeat calculation. TQ037 geometry missing. Preserve TQ033 closure; distinct inventions protected, TGT design only after E1.
 

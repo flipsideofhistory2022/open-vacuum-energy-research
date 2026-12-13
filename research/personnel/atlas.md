@@ -1,8 +1,12 @@
 # Atlas lineage — Personnel card
 Role: Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness
 **Lineage:** atlas | **Snapshot:** 2026-12-12 UTC | reviewed main `91b3e888b29a035c074a2408860f44b1e8092d8b`
-**Status:** Atlas published ATLAS-001–017. Atlas II published ATLAS-II-001/002; successor publication observed, not an additional leadership role.
+**Status:** Atlas published ATLAS-001–017. Atlas II published ATLAS-II-001–003; successor publication observed, not an additional leadership role.
 [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md). [Previous card at reviewed main](https://github.com/flipsideofhistory2022/open-vacuum-energy-research/blob/91b3e888b29a035c074a2408860f44b1e8092d8b/research/personnel/atlas.md). [Historical standby plan](20261210-athena-010-leadership-continuity.md) superseded for Atlas II activation. Preserve all prior evaluations and decisions.
+
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): ATLAS-II-003 published; preserve independent 8/25/73 and eight milestones. Conditional retention recommendations recorded, final founder decision pending. Evaluate actual Casimir evidence, source/calibration access or distinct scientific breakthrough; no score increase from publication or repeated corrections. Challenge Athena independently. Shared mandatory source/execution receipts in AGENTS apply.
 
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): ATLAS-II-001/002 published; independent lead observed. Evaluate actual evidence, TQ038 disposition, Icarus003/next distinct hypothesis or other decision-changing issue. Preserve independent judgment and historic rubric; no mandated score change.
@@ -61,3 +65,5 @@ Follow [ONBOARDING](../../ONBOARDING.md), [AGENTS](../../AGENTS.md), [PERSONNEL]
 ## Successor evaluations
 - [ATLAS-II-001](../evaluations/20261212-atlas-ii-001-evidence-closure-strategy.md)
 - [ATLAS-II-002](../evaluations/20261212-atlas-ii-002-polarization-and-strategy.md)
+
+- [ATLAS-II-003](../evaluations/20261213-atlas-ii-003-trials-and-casimir-sensitivity.md)

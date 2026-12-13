@@ -7,6 +7,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): No Timanfaya design or routine solver sweeps pending actual joint data. TQ029/038 scoped closure, ARQ009 deferred; execute only decision-changing contract with actual runtime/output receipt. Casimir no repetitive simulation without distinct question or real inputs. Shared mandatory source/execution receipts in AGENTS apply.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): TQ029 owner Node replay and independent artifact/arithmetic review complete; no independent Node execution. ARQ009 deferred: net-vs-net, candidate-only eligibility, no comparator 1W cap or 100W floor. No generic fixtures until real joint inputs/explicit contract; distinct decision-critical physics permitted.
 

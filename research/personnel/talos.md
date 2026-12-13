@@ -7,6 +7,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 **Status:** Talos published through TALOS-018; founder reports capacity exhausted. Talos II prepared, activation and first verified handoff pending.
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): TQ038 CLOSED_SCOPED (owner accepted, independent math review, TalosIII003); physical circuit/geometry/thermal HOLD. TQ029 remains scoped closure; no routine replays, ARQ009 deferred. Timanfaya suspended; implement only concrete new decision-changing specs with receipt. Shared mandatory source/execution receipts in AGENTS apply.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): TQ029 scoped closure, no routine replay. TQ038 awaiting owner/reviewer; no new computation absent qualified inputs or decision-changing request. Future target implementation: candidate net vs unrestricted optimized reference, candidate-only 100W/1W eligibility, paired service and signed ledger. Solver only on admissible inputs/explicit contract.
 

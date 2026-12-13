@@ -8,6 +8,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Preserve ARGUS-IV-002 source-access withdrawal, conditional comparator only; no verified source-specific parameters. Timanfaya suspended until authorized/actual return; no design/optimization; Janus review if decision-changing. Other evidence-backed claim work within mandates; receipts mandatory. Shared mandatory source/execution receipts in AGENTS apply.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): ARGUS-IV-001 reference specification delivered; obtain Janus disposition and correct if warranted. No numerical optimization without actual site-linked joint data. Reference not subject to candidate 1 W cap or 100 W floor. Preserve one Timanfaya packet.
 

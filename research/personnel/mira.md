@@ -7,6 +7,10 @@ Role: Experimental Metrology and Measurement Specialist
 **Status:** Mira II published through MIRA-II-013; Mira III prepared at founder request, activation and first verified handoff pending.
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): P0 existing CAV-G0 actual calibration prerequisite or exact blocker, six returns open profiler conditional; H006 frozen controls. Casimir support only existing-record metrology requirements (bandwidth, noise, drift, nulls and uncertainty), no new apparatus or physical testing. Shared mandatory source/execution receipts in AGENTS apply.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): P0 existing CAV-G0 blind connected-load zero/known-source qualification; one actual traceable return or exact missing prerequisite with Hephaestus/Codex. Six physical returns open, profiler conditional. H006 frozen thresholds; no simulated calibration or redesign.
 

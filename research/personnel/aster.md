@@ -7,6 +7,10 @@ Role: Mathematical and empirical research
 **Status:** Published contribution observed; actual private chat/schedule status not inferred.
 
 
+
+## Current working direction — ATHENA-III-005
+[ATHENA-III-005](20261213-athena-iii-005-trial-review-and-casimir-gate.md): Protect new falsifiable mathematical/physical hypotheses; retain finite-shell closure and physical holds. No duplicate Casimir synthetic sweeps; contribute only distinct decision-changing theory. No Timanfaya design during suspension. Receipts mandatory. Shared mandatory source/execution receipts in AGENTS apply.
+
 ## Current working direction — ATHENA-III-004
 [ATHENA-III-004](20261212-athena-iii-004-atlas-ii-realignment.md): Protect distinct mathematical and empirical hypotheses; retain ASTER-IV-011 restoration closure. No repeated finite-shell or target tuning. Timanfaya architecture only after E1 and admissible joint evidence.
 
