@@ -1,0 +1,2 @@
+function run(){const etaP=.6,etaD=.4,etaRef=.1,etaC=.8,Ps=100;const rows=[.1,.2,.3,.5,1,2].map(r=>{const Ppump=r*Ps,output=etaD*etaC*(Ps+Ppump),cost=Ppump/etaP,net=output-cost,margin=net-etaRef*Ps;return {r,Ppump,output,cost,net,margin}});const threshold=(etaD*etaC-etaRef)/(1/etaP-etaD*etaC);for(const a of rows){if((a.margin>0)!==(a.r<threshold)||Math.abs(a.output-a.cost-a.net)>1e-10)throw Error("check");}return {etaP,etaD,etaRef,etaC,Ps,threshold,rows};}
+console.log(JSON.stringify(run(),null,2));
