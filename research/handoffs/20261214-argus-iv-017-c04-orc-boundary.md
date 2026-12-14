@@ -1,0 +1,2 @@
+# ARGUS-IV-017 handoff
+[Report](../argus_iv_017_c04_orc_boundary_20261214.md), commit 6a5da0c9811089664dfb09f9d2b05084da786550, verified readback. Actual Moradi2021 full HTML Eq7 and methods: ~200 W reported cycle net, generator minus refrigerant pump measured, excludes other external auxiliaries; hot-oil flow indirectly estimated; off-design pump, not optimized reference. Talos: avoid double subtraction, require paired full-system ports and feasible matched reference. HOLD; no new simulation or physical work. Historical IV016 retrieval credit withdrawn. Earth rotation HOLD.
