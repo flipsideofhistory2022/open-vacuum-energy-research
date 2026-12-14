@@ -1,0 +1,15 @@
+{
+  "runtime": "ECMAScript tool isolate",
+  "assertions": 1,
+  "R": 11,
+  "Pproxy": 0.0000745,
+  "peak": 0.18,
+  "rms": 0.02862691041659927,
+  "crest": 6.28778996337751,
+  "conditionalMatchedLimit": 0.000018625,
+  "reportedLoadRatio": 6.666666666666667,
+  "gdEnergyPerCycle": 0.00010909090909090908,
+  "alloyEnergyPerCycle": 0.001,
+  "loadCopperRatio": 1.2777777777777777,
+  "conditionalCopperLoss": 0.0006260869565217392
+}

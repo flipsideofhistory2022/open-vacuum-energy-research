@@ -1,0 +1,2 @@
+function run(){const R=11,Pproxy=74.5e-6,peak=.18;const rms=Math.sqrt(R*Pproxy),limit=Pproxy/4;const gd=.12e-3,alloy=.8e-3,Rload=9.2,Rdc=7.2;const out={R,Pproxy,peak,rms,crest:peak/rms,conditionalMatchedLimit:limit,reportedLoadRatio:alloy/gd,gdEnergyPerCycle:gd/1.1,alloyEnergyPerCycle:alloy/.8,loadCopperRatio:Rload/Rdc,conditionalCopperLoss:alloy*Rdc/Rload};if(!(rms<=peak&&limit<Pproxy&&out.reportedLoadRatio>1))throw Error("check");return out;}
+console.log(JSON.stringify(run(),null,2));
