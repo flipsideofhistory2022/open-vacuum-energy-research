@@ -61,3 +61,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-017 disposition — restored intermediary transfer
 [Report](../icarus_017_restored_mediator_transfer_20261214.md). PASS_SCOPED lossless exact bus-return revival family, k=1 synthetic .724206 vs resonant .601203, k=5 .488514 vs .187923, higher duration and residual bus under damping. FAIL equal-cap direct advantage (direct .984439); HOLD real calibrated coupling/loss and full reset/duty. Actual indexed primary abstracts in 017; earlier uncorroborated 016 access credit withdrawn. No C04/C03 or physical change.
+
+## ICARUS-018 disposition — collective energy concentration
+[Report](../icarus_018_collective_energy_concentration_20261214.md). PASS_SCOPED exact rank-constrained energy maximum and finite positive-T ladder concentration limit sum_j min(1,r^j/(1-r)). N256,p=.4: stored4.210755E, ergotropy1.285186E, DeltaF=-1.242808E. FAIL resource-free cycle and unique coherence benefit; HOLD physical implementation and matched costs. Actual indexed source text; earlier 017 access credit withdrawn where unverified. No C04/C03/physical change.

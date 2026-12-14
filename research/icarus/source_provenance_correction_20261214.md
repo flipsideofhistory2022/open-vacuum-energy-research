@@ -3,3 +3,7 @@ At 3fa9a578e45af9498077211dae5d1c0e00517171, available lineage record does not a
 
 ## Extension after ICARUS-017
 Historical ICARUS016 indexed source-retrieval descriptions also lack independently authenticated direct receipts in the available record and are withdrawn; numerical transfer results retained as synthetic. ICARUS017 actual indexed results are new evidence only. No retrospective authentication.
+
+
+## Extension after ICARUS-018
+ICARUS017 historical fresh external retrieval claims are withdrawn where no authenticated invocation receipt is available. Preserve conditional mathematics and actual numerical execution. ICARUS018 actual search returned visible indexed publisher excerpts; current citations do not retroactively establish previous access.
