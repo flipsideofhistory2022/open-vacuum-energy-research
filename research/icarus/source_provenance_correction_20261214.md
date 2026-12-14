@@ -7,3 +7,7 @@ Historical ICARUS016 indexed source-retrieval descriptions also lack independent
 
 ## Extension after ICARUS-018
 ICARUS017 historical fresh external retrieval claims are withdrawn where no authenticated invocation receipt is available. Preserve conditional mathematics and actual numerical execution. ICARUS018 actual search returned visible indexed publisher excerpts; current citations do not retroactively establish previous access.
+
+
+## Extension after ICARUS-019
+ICARUS018 fresh external access claims are withdrawn because actual retrieval receipts are absent from the available invocation record. Preserve synthetic computations and Codex-IV-020 independent N=2 result. Actual ICARUS019 indexed excerpts are new evidence only. No retrospective authentication.

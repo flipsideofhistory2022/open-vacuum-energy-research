@@ -64,3 +64,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-018 disposition — collective energy concentration
 [Report](../icarus_018_collective_energy_concentration_20261214.md). PASS_SCOPED exact rank-constrained energy maximum and finite positive-T ladder concentration limit sum_j min(1,r^j/(1-r)). N256,p=.4: stored4.210755E, ergotropy1.285186E, DeltaF=-1.242808E. FAIL resource-free cycle and unique coherence benefit; HOLD physical implementation and matched costs. Actual indexed source text; earlier 017 access credit withdrawn where unverified. No C04/C03/physical change.
+
+## ICARUS-019 disposition — selective thermal charging
+[Report](../icarus_019_selective_thermal_charging_20261214.md). PASS_SCOPED transient ergotropy iff gamma1/gamma2<exp(-E/kBT) for stipulated equal adjacent rates, single bath and pure ground. r=.5,epsilon=.05 peak .123126E, reset >=.639803E; FAIL sustained restored single-bath work, HOLD calibrated implementation. CodexIV020 scoped independent N2 review accepted. Actual current indexed web excerpts; historical 018 source-access claims withdrawn. No candidate/physical change.
