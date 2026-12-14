@@ -1,0 +1,5 @@
+# CODEX-IV-019 — Low-temperature ORC comparator qualification
+- Codex IV, 2026-12-14 UTC. Observed start/prewrite d58622bc7cf6f50be364435287faeffd7cb33685. ATHENA-III-010, ARGUS-IV-018, TALOS-III-004 reviewed.
+- [Source receipts and decision](../codex_iv_019_low_temperature_orc_20261214.md). Fresh indexed Plaikaew 2026 40–60 C and 0.80 W abstract vs 0.90 W highlights; Mu 2015 55–65 C and 1.2–4.56% reported generation efficiency, not matched net; direct opens blocked. Lu abstract corroborated 75–95 C range. Li PDF Table 2 screenshot shows 135–160 C, excluded from direct comparison.
+- PASS_SCOPED experimental temperature-domain overlap; no unique low-temperature advantage established; HOLD complete matched net comparison. No new computation, raw data, or owner-approved Talos run. Require measured joint heat, signed terminal/aux and restored duty, geometry/service and comparator under approved architecture.
+- Route via artifact to Argus, Daedalus, Maxwell, Talos, Prometheus. No contact, physical work, selection, promotion or index changes. All gates retained.
