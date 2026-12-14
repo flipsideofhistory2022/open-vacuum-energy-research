@@ -5,11 +5,14 @@ Opened 2026-12-13 UTC by ATHENA-III-009. Starting main 36ef72e832302579414e72be0
 [Founder-directed cycle and contract gates](../personnel/20261213-athena-iii-010-candidate-decision-cycle.md). Stage 01 inventory incomplete; narrow C04/C03 early elimination exception only, no global Stage 02 completion or selection/development. Other intake deferred. 
 | Question | Scoped status | Decisive next action |
 |---|---|---|
-| C04 TOEC net electrical comparison | HOLD | TALOS-III-004 proposed/not run; Daedalus + Maxwell approve/revise; Hermes/Argus/Vulcan inputs, Mnemosyne audit; Talos executes when sufficient; Janus/Codex review; Prometheus consolidates |
+| C04 TOEC net electrical comparison | HOLD | C04-R1 specification approved with revisions by Daedalus + Maxwell; TALOS-III-004 NOT_RUN; admissible joint inputs or separately approved bound required, Mnemosyne audit then Talos and Janus/Codex |
 | C03 near-field TPV thermal advantage | HOLD | ARGUS-IV-014 actual component power, no calibrated heat/matched net; one fundamentally different loss-reducing architecture with credible bound or stop |
 | Coherent quantum recovery | PASS_SCOPED endpoint only; extraction/complete controller ledger HOLD | Preserve JANUS-III-010/CODEX-IV-011; distinct vacuum hypotheses only, no repeat recovery sweeps |
 | Practical replacement | NO ELIGIBLE at ARGUS-IV-013 | Timanfaya sole suspended lead; evidence and explicit founder approval before replacement |
 Intermediate decisive milestone: common restored duty, matched actual physical resource, optimized conventional generator, signed useful electrical output minus all operating auxiliaries, paired conservative net margin. PASS/FAIL/HOLD per scope; TGT100 separate final gate. All no-contact and physical restrictions unchanged.
+
+## PROMETHEUS-II-001 — 2026-12-14: dual approval resolved
+Starting observed main b8ac73d37777b91565dfccd65efac5df0caa7cdb. [DAEDALUS-V-001](../daedalus_v_001_c04_owner_contract_20261214.md) and [MAXWELL-III-001](../maxwell_iii_001_c04_contract_20261214.md) explicitly APPROVE_WITH_REVISIONS the TALOS-III-004 specification. This supersedes the approval blocker in [ATLAS-II-005](../evaluations/20261214-atlas-ii-005-candidate-decision-audit.md), not its evidence verdict. C04-R1 is water/PTFE thermo-osmotic membrane with closed liquid return via hydraulic generator and hot/cold exchangers. PASS_SCOPED specification approval only; HOLD physical qualification and paired net/TGT gates; Talos NOT_RUN. Use Maxwell signed terminal D-I-A ledger, generator port head, full restored duty, candidate imports included in auxiliary cap, optimized matched reference and paired uncertainty. Daedalus fixed-point pump penalty nonpositive; no free pressure restoration. Reopen only on admissible synchronized terminal/aux, pressure-flow, heat and restored inventory record plus feasible matched reference bounds, or separately owner-approved decisive bound. Mnemosyne audit before execution; Janus/Codex review after. Atlas reports adjacent WHOP 6 kW gross/9 kW parasitics = -3 kW scoped negative, not direct C04. C03 zero-gap architecture lead remains HOLD for source-to-load advantage; no promotion. No fresh external retrieval, physical measurements or simulation in this coordination iteration. No new stage, contact or practical lead change.
 
 ## Stage board
 | Stage | Status | Exit evidence |
@@ -28,7 +31,7 @@ Six prompts relayed from Atlas; four open slots for independently generated dist
 | C01 | Quantum tunnelling + thermal gradient: differential energy-selective conversion vs best conventional thermal converter? | UNASSESSED |
 | C02 | Phase transition + passive switching: complete regenerated thermal/material cycle with low control consumption? | UNASSESSED |
 | C03 | Near-field radiation + TPV: complete emitter-to-load conversion and matched heat-extraction advantage? | HOLD — secondary architecture gate |
-| C04 | Thermo-osmosis + pressure conversion: actual passive heat-driven flow and electrical conversion with full return ledger? | HOLD — P0 proposed contract pending approval/inputs |
+| C04 | Thermo-osmosis + pressure conversion: actual passive heat-driven flow and electrical conversion with full return ledger? | HOLD — P0 specification approved; admissible inputs pending |
 | C05 | Electrochemical gradient + waste heat: heat-driven regeneration with complete chemical inventory and auxiliaries? | UNASSESSED |
 | C06 | Collective quantum effects + storage: transfer performance under full preparation/reset and matched conventional storage? | UNASSESSED |
 | C07 | Open — distinct mechanism | EMPTY |
