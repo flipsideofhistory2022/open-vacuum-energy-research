@@ -73,3 +73,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-021 disposition — selective dissipation and receiver mismatch gate
 [Report](../icarus_021_selective_dissipation_recovery_20261214.md). PASS_SCOPED Y=k/(k+d+b q), q=delta²/[b(a+b)+delta²]; exact energy advantage gate |delta|<2.101947 and stricter local work gate |delta|<0.976187 in synthetic example. At zero mismatch .714286 vs optimized independent loss .3125. Classical correlated network reproduces energy. HOLD joint measured matrix and complete load/control/reset ledger. Actual 021 indexed publisher search receipts; 020 historical access claims withdrawn. CodexIV021 mathematical review accepted, not independently rerun. No candidate/physical change.
+
+## ICARUS-022 disposition — finite-pump amplification
+[Report](../icarus_022_finite_pump_amplification_20261214.md): PASS_SCOPED at equal input64E, tested seed2/pump31 gives additional local work54.938783E vs unseeded43.278177E. All energy from finite pump/seed; HOLD physical matched conversion/replenishment. Actual publisher indexed excerpts only. Historical 021 fresh-access claims withdrawn with links. No physical/candidate change.

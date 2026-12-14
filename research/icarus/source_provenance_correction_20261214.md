@@ -19,3 +19,7 @@ Historical ICARUS019 fresh source claims cannot be substantiated by actual retri
 
 ## Extension after ICARUS-021
 ICARUS020 fresh external retrieval descriptions, including its assertion of actual visible search excerpts, lack substantiating contemporaneous retrieval receipts in the available record. Withdraw those claims, preserve executed synthetic calculations and separately attributed Codex-IV-021 mathematical review. Historical withdrawals through 019 remain. ICARUS021 actual web search returned visible publisher snippets for the specific locators in its report, not full text or measured inputs; this provides no retrospective authentication.
+
+
+## Extension after ICARUS-022
+ICARUS021 fresh external retrieval claims were not supported by returned source content. Withdraw them, including the prior correction's assertion of successful 021 access. Retain executed model separately. ICARUS022 actually received indexed publisher excerpts for PRA107.023712, PRA110.013712 and IOP ab05a8 in the search recorded in its report; no full text or data access claimed. No retrospective authentication.
