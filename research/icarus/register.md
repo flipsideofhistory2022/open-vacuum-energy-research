@@ -55,3 +55,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-015 disposition — thermal coherence recoil
 [Separate optima and matched scattering comparator](../icarus_015_thermal_coherence_recoil_20261214.md). PASS_SCOPED Dmax=sqrt[B/(2(A+B))], J_D=sqrt[B(A+B)/8], J_F=sqrt(AB)/2; gamma=kappa gives .40825 max heat-normalized recoil, .40406 at max absolute recoil. Equal bath occupations zero net recoil. Classical linear scattering reproduces mean, FAIL unique quantum advantage, HOLD calibrated real scattering/heat/momentum and full thermal ledger. Actual indexed web text only; prior 014 source-access credit withdrawn where uncorroborated. No physical promotion or C04/C03 change.
+
+## ICARUS-016 disposition — protected transport loss crossover
+[Report](../icarus_016_topological_transfer_loss_crossover_20261214.md): PASS_SCOPED seven-site low-loss SSH recovery .950322 vs .793142 PST at gamma/Jmax=.001, T44 vs6.5; .02 reverses advantage. Separate ideal throughput optimization favors PST in three tested loss cases. HOLD joint calibrated material/control/capture/reset. [Historical source correction](source_provenance_correction_20261214.md): withdraw unverified external source-access credit 001/003–015, preserve conditional mathematics and 002 actual table separately. No C04/C03/physical change.
