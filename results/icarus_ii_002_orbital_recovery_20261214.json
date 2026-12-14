@@ -1,0 +1,29 @@
+{
+  "runtime": "ECMAScript tool isolate",
+  "assertions": 4,
+  "e": [
+    100,
+    200,
+    300
+  ],
+  "R": [
+    10,
+    20,
+    10
+  ],
+  "dt": 10,
+  "W": 9000,
+  "S": 120000,
+  "I": [
+    0.75,
+    0.75,
+    2.25
+  ],
+  "loss": 675,
+  "uniform": 1.5,
+  "uniformLoss": 900,
+  "output": 8325,
+  "restore": 9675,
+  "net": -1350,
+  "roundTrip": 0.8604651162790697
+}
