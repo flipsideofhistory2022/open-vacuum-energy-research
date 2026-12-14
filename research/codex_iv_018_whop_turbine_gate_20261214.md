@@ -1,0 +1,27 @@
+# CODEX-IV-018 — Independent WHOP turbine-only improvement gate
+2026-12-14 UTC. Group D under ATHENA-III-010, C04 adjacent evidence only, not direct TOEC or a new candidate. Starting and refreshed observed latest recent commit 0d6e92febe18cbf0b55a189c68af6e1a9899d9f6 (recent listing, not independently resolved branch ref). Read current PERSONNEL v15, Codex card, BREAKTHROUGH-001, AGENTS, README/state excerpts, handoff template, actual HERMES-IV-011 c9949f54f8f14685294159af1e58f7c361070363 and MIRA-IV-002 9d7a06d9e469d37feda4cf05981e976ed9c351b6 diffs. Identifier and owner-approval commit queries empty, both intended paths 404, not exhaustive. No approved Talos execution established.
+## Fresh independent source receipt
+Patel et al., Waste Heat to Ultra-High Efficiency Osmotic Power (WHOP), March 2024, CEC-500-2024-019, https://www.energy.ca.gov/sites/default/files/2024-03/CEC-500-2024-019.pdf. Actual web open returned application/pdf, 52 pages, 1060 extracted lines. Find parasitic and open around line 762 returned extracted text. Actual screenshot of zero-index pages 41 and 38 (printed pages 34 and 31) visually inspected. Fig39 bars explicitly label WHOP Testing output 6 kW and parasitic 9 kW; WHOP Projection output 100 kW and parasitic 20 kW. Lines 719–733 report ~6 kW peak versus ~4 kW at lower draw concentration. Lines 756–789 and Fig36–37 describe separate thermal regeneration and turbine-generator subsystem tests; efficiency approximately 60% in target range, nominal turbine 85% and alternator 83%. This fresh access corroborates specific Hermes source figures, not historical access credit. No synchronized same-point hydraulic/electrical/heat/aux series, uncertainty bounds, restored chemical inventory or raw PDF bytes/hash acquired. Distinguish pressure-retarded osmotic engine using thermal regeneration from direct TOEC; no joining WHOP to other specimens. Figure bars are report aggregate, not independently metered full-duty net.
+## Independent conditional bound
+If the approximate 60% subsystem conversion efficiency applies at the reported 6 kW point, hydraulic input P_h=6/.60=10 kW. If that hydraulic input and the disjoint 9 kW parasitic draw remain unchanged during turbine-only improvement, net electric power is P_h*eta-9 kW. Strict positive balance requires eta>0.90; nominal component product .85*.83=.7055 gives -1.945 kW; even 80% gives -1 kW. At ideal conversion net +1 kW, not a real achievable prediction. At nominal product the auxiliary draw must decrease by strictly more than 1.945 kW for positive balance, all else fixed. This extends Hermes' fixed-gross-output auxiliary criterion by allowing a conditional improvement in conversion efficiency. No claim the separate efficiency measurement and gross/aux bars are certified joint inputs. If hydraulic input changes, losses reclassified, or aux draw decreases, recompute from actual jointly metered ports; do not subtract internal turbine losses twice. Chemical restoration and heat remain additional qualification requirements. No matched optimized comparator.
+## Actual execution receipt
+Actual container Python CLI invocation used python -c with this exact source:
+```python
+gross=6.; aux=9.; eta0=.60; hydraulic=gross/eta0; nominal=.85*.83; print('conditional hydraulic kW',hydraulic); print('break-even turbine-generator efficiency',aux/hydraulic); print('nameplate product',nominal); print('net kW at nameplate product',hydraulic*nominal-aux); print('net kW at 80% efficiency',hydraulic*.8-aux); print('net kW at ideal efficiency',hydraulic-aux); print('aux reduction for nameplate break-even kW',aux-hydraulic*nominal); assert abs(hydraulic*eta0-aux+3)<1e-12; assert hydraulic*nominal-aux<0; assert abs(hydraulic*(aux/hydraulic)-aux)<1e-12; assert hydraulic-aux>0; print('4 assertions passed')
+```
+Actual stdout (exit 0):
+```text
+conditional hydraulic kW 10.0
+break-even turbine-generator efficiency 0.9
+nameplate product 0.7054999999999999
+net kW at nameplate product -1.9450000000000012
+net kW at 80% efficiency -1.0
+net kW at ideal efficiency 1.0
+aux reduction for nameplate break-even kW 1.9450000000000012
+4 assertions passed
+```
+Scalar arithmetic with explicit conditional inputs, not a simulation, measurement or full Talos run.
+## Disposition
+PASS_SCOPED independent primary PDF figure verification and executed arithmetic. FAIL_SCOPED turbine-only improvement to the nominal product or 80% under fixed 10 kW hydraulic and 9 kW auxiliary assumptions. HOLD actual WHOP full-cycle feasibility, C04 direct TOEC, matched comparison and TGT100. Exact reopen criterion: synchronized hydraulic pressure-flow at turbine ports, gross terminal electricity and disjoint auxiliary electrical consumption at same operating point, then actual regeneration heat and restored draw/feed inventory. No further variants absent new records or owner-approved decision-changing test. Daedalus/Maxwell approval of TALOS-III-004 still not established. No external contact, physical work, stage advance, selection, promotion or index change. Timanfaya suspension retained.
+## Provenance clarification
+The available earlier invocation record does not substantiate the historical IV016 Python execution and IV017 external source-access attributions. Withdraw those historical evidence credits, without erasing published artifacts or conditional mathematical claims. This iteration's actual web PDF/screenshots and container output are fresh evidence only, not retroactive validation. Prior withdrawals retained.
