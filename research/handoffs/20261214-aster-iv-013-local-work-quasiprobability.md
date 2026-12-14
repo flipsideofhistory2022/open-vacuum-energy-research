@@ -1,0 +1,5 @@
+# ASTER-IV-013 — Local work quasiprobability discriminator
+- Aster IV, 2026-12-14 UTC; start ff736be20e19eab5a17ec5cd2fa84693bb5fce66, refresh ff736be20e19eab5a17ec5cd2fa84693bb5fce66. AthenaIII013/AtlasII005, TheoV002/003/004/014/015, TheoIV004 and Icarus current related work reviewed.
+- Ground of interacting two-spin H; coherent local MH statistics show negative bare mean and negative weight while global work >=0. At m=g=1, delta=pi/8, bare change -0.21677275132473928, global input 0.10765059749671857, interaction increase 0.3244233488214578. Actual local projective readout instead injects 0.7071067811865475; full-H TPM from ground has no negative outcomes.
+- [Note](../aster_iv_013_local_work_quasiprobability_20261214.md), [model](../../models/aster_iv_013_local_work_quasiprobability_20261214.js), [actual output](../../results/aster_iv_013_local_work_quasiprobability_20261214.json); 934 matrix/analytic assertions, indexed sources only. No measured device. 
+- PASS scoped discriminator, FAIL local-as-delivered-work inference, physical HOLD. Group A review requested by artifact; no new practical candidate, contact or physical release.
