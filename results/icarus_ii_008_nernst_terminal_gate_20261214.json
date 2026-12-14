@@ -1,0 +1,40 @@
+{
+  "runtime": "ECMAScript tool isolate",
+  "conditions": 3,
+  "V": 0.0069,
+  "P": 0.0000697,
+  "R": 0.17076757532281206,
+  "I": 0.020202898550724636,
+  "N": 1434721,
+  "rows": [
+    {
+      "n": 1,
+      "seriesVoltage": 0.00345,
+      "seriesResistance": 0.17076757532281206,
+      "parallelCurrent": 0.020202898550724636,
+      "power": 0.0000697
+    },
+    {
+      "n": 10,
+      "seriesVoltage": 0.0345,
+      "seriesResistance": 1.7076757532281206,
+      "parallelCurrent": 0.20202898550724635,
+      "power": 0.000697
+    },
+    {
+      "n": 100,
+      "seriesVoltage": 0.345,
+      "seriesResistance": 17.076757532281206,
+      "parallelCurrent": 2.0202898550724635,
+      "power": 0.00697
+    },
+    {
+      "n": 1000,
+      "seriesVoltage": 3.4499999999999997,
+      "seriesResistance": 170.76757532281206,
+      "parallelCurrent": 20.202898550724637,
+      "power": 0.0697
+    }
+  ],
+  "heatCeilingAtOnePercent": 0.00697
+}
