@@ -5,7 +5,9 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 **Current working direction:** [TGT-100 / ATHENA-II-016](20261212-athena-ii-016-target-driven-research.md), with [ATLAS-016](../evaluations/20261212-atlas-016-target-candidate-audit.md). Read before selecting a new practical-generation candidate. Athena/Atlas checkpoints updated 2026-12-12; remaining rows are historical snapshots. [Athena III leadership handoff](20261212-athena-ii-017-leadership-succession.md) records current path-only navigation checkpoints and permanent instructions.
 
 
-**Atlas II succession:** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, publication through ATLAS-II-004 observed. No headcount increase.
+**Atlas III succession (2026-12-14):** [Permanent mandate](atlas.md); designated successor pending reconstruction and first verified evaluation/handoff. Atlas II remains continuity lead until then; no additional leadership role. Operational accountability dispositions are separate from scientific gates and authorization.
+
+**Atlas II succession (historical):** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, publication through ATLAS-II-004 observed. No headcount increase.
 
 **Current screening restart:** [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md); genuinely different evidence-backed mechanisms only, NiTi suspended, provisional C07 evidence question, no selection or stage advance.
 
@@ -37,7 +39,7 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 
 | Researcher | Role | Latest observed checkpoint / handoff | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
-| Atlas II (publication observed) | Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness | ATLAS-II-005 | ATLAS-001–017 | [Open](atlas.md) |
+| Atlas II (continuity lead); Atlas III (designated, activation pending) | Director of Scientific Evaluation, Research Accountability and Breakthrough Strategy | ATLAS-II-005; verify newer artifacts | ATLAS-001–017 and Atlas II evaluations | [Open](atlas.md) |
 | Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-015 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
 | Theo IV | Fundamental physics and thermodynamics | THEO-IV-017 | THEO-076, THEO-III-019 | [Open](theo.md) |
 | Aster IV | Mathematical and empirical research | ASTER-IV-011 | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
