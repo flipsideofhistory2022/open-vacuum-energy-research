@@ -1,0 +1,2 @@
+function run(){const rho=.45*1.602176634e-10*1e6,v=220000,c=299792458,P=5e-23,V=.03,Q=1e5,Qa=1e6,B=10,mu0=4*Math.PI*1e-7;const flux=rho*v,kin=flux*.5*(v/c)**2,enh=Qa/Q,pmax=P*enh,vol=100/pmax*V,stored=B*B*V/(2*mu0);if(!(kin<flux&&pmax>P&&vol>V))throw Error("check");return {rho,v,flux,kin,idealArea:100/flux,kinArea:100/kin,P,V,Q,Qa,pmax,vol,stored,ratio:100/pmax};}
+console.log(JSON.stringify(run(),null,2));
