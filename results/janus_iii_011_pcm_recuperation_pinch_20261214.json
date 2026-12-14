@@ -1,0 +1,74 @@
+{
+  "Q": 1838,
+  "W": 4.43,
+  "heat": [
+    {
+      "lo": 27,
+      "hi": 50,
+      "q": 430.4
+    },
+    {
+      "lo": 50,
+      "hi": 60,
+      "q": 698.8
+    },
+    {
+      "lo": 60,
+      "hi": 70,
+      "q": 579.6
+    },
+    {
+      "lo": 70,
+      "hi": 80,
+      "q": 129.2
+    }
+  ],
+  "cases": [
+    {
+      "delta_K": 5,
+      "cut": {
+        "lo": 50,
+        "hi": 60,
+        "n": 2,
+        "q": 349.4
+      },
+      "externalHeatLower_J": 349.4,
+      "recoveredHeatUpper_J": 1488.6,
+      "eta1": 0.01267887807670292,
+      "etaHalf": 0.00633943903835146,
+      "beatsIllustrative1pctUpper_eta1": true,
+      "beatsIllustrative1pctUpper_etaHalf": false
+    },
+    {
+      "delta_K": 10,
+      "cut": {
+        "lo": 50,
+        "hi": 60,
+        "n": 1,
+        "q": 698.8
+      },
+      "externalHeatLower_J": 698.8,
+      "recoveredHeatUpper_J": 1139.2,
+      "eta1": 0.00633943903835146,
+      "etaHalf": 0.00316971951917573,
+      "beatsIllustrative1pctUpper_eta1": false,
+      "beatsIllustrative1pctUpper_etaHalf": false
+    },
+    {
+      "delta_K": 20,
+      "cut": {
+        "lo": 50,
+        "hi": 70,
+        "n": 1,
+        "q": 1278.4
+      },
+      "externalHeatLower_J": 1278.4,
+      "recoveredHeatUpper_J": 559.5999999999999,
+      "eta1": 0.003465269086357947,
+      "etaHalf": 0.0017326345431789734,
+      "beatsIllustrative1pctUpper_eta1": false,
+      "beatsIllustrative1pctUpper_etaHalf": false
+    }
+  ],
+  "checks": 8
+}
