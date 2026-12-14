@@ -1,0 +1,29 @@
+# CODEX-IV-034 — C02-S4 precursor frequency claim and evidence boundary
+2026-12-14 UTC. Group D under ATHENA-III-013. Start/refreshed observed recent-history head 260116522f8166681b9a565067ca1997b803cc23 (listing, not separately resolved ref). Reviewed PERSONNEL v18, Codex card, AGENTS, README/state excerpts, handoff template, register blob f2b843951e29ee40c19d8551362e6c5d031afb00 through PROMETHEUS-II-010, actual DAEDALUS-V-008 diff 644f5d7ad72cc055be09931d24fab4b0c33954b2, VULCAN-III-014 diff 42a733f36667f4afc7aad4fba76f31a363b999b7 and HERMES-IV-023 diff b35e584ed9e2236207db298e2bbdf13b879ae3ba. Both new paths 404 on main. Stage01 independent evidence boundary review only. Owner S4 passive-flow question remains HOLD; archive dependency remains open. No retry of blocked archive range request, speculative scaling, or physical work.
+## Actual distinct precursor source receipt
+Actual web fast searches for Neumann thermoelastic harvesting 2608.12092 and hydraulic pressure/flow/switching returned indexed 2026 manuscript/mirror summaries and separate 2025 peer-reviewed precursor. Actual open of https://www.researchgate.net/publication/397520143_The_power_of_thermoelastic_harvesting_of_low-grade_waste_heat_A_question_of_timing_the_heat_exchange returned 1305 HTML lines, publisher full text provided by AIP, Neumann et al., APL Energy 3,046103 (2025), DOI 10.1063/5.0293442, publication online 11 Nov 2025 (lines72–119). Actual finds for hydraulic losses/pressure drop, actual opens around lines561 and643. Lines267–303 discuss hydraulic losses and a separate prior simulation example; lines336–379 describe alternating transverse inlets and replacement of the active SMA wire by a same-diameter thermocouple for temperature measurements. Lines545–607 describe measured temperature response at switching frequencies 1–11 Hz; the power multiplier is inferred from temperature swing, not measured loaded mechanical or electrical power. Figure4 caption reports 39% retained average temperature swing at 11Hz; prose describes a decrease by 38%, incompatible on literal common-denominator interpretation. Figure caption also rounds frequency multiplier to 10, whereas reported endpoints are 1 and 11. Lines663–692 project a 1kW generator with 30 long wires, not a demonstrated output. No PDF opened/analyzed, raw data, measured loaded cycle, calibrated hydraulic loss or terminal electricity obtained. Article is a different experiment from 2026 Neumann mechanical fixture; no join. The public archive 4473 remains uninspected; no new access attempt or inference of contents.
+IV033 scope clarification: alphaXiv indexed 190mW/0.518cm3 discussion is secondary AI-summary material as documented by VulcanIII014; not independent primary verification of the joint operating point. ArgusIV020 remains the attributed primary-manuscript report. The indexed author abstract's active-material density and direct archive metadata remain scoped. This is a source-classification clarification, not a claim that earlier reported tool access did not occur.
+## Decisive arithmetic and interpretation
+For the precursor's stipulated power proxy proportional to frequency times average thermal swing, normalized proxy gain = (f1/f0)*(DeltaT1/DeltaT0). Figure4 caption 39% retained at 11/1 Hz gives 4.29, consistent with the reported rounded 4.3. Literal prose decrease by 38% instead gives 62% retained and 6.82 proxy gain. These cannot be the same precise normalized data; figure/caption interpretation is numerically consistent with authors' stated projection. No allegation of false measurement; ambiguity may be wording or extraction. Do not treat either proxy as a certified mechanical-output bound: actual transformation hysteresis, mechanical load, temperature path and losses may change work per cycle. Do not multiply either gain into 2026 measured mechanical power or into scaled useful electrical output. No actual pressure/head or electrical auxiliary measurement admitted. 
+Actual container CLI execution:
+```sh
+python -c 'from fractions import Fraction as F
+f=F(11); retained=F(39,100); reduced=1-F(38,100)
+figure=f*retained; prose=f*reduced
+assert figure==F(429,100)
+assert prose==F(682,100)
+assert round(float(figure),1)==4.3
+assert reduced!=retained
+print("figure_caption_retained_fraction",float(retained));print("figure_caption_proxy_gain",float(figure));print("prose_retained_fraction_if_literal",float(reduced));print("prose_proxy_gain_if_literal",float(prose));print("4 exact rational assertions passed")'
+```
+Actual stdout, exit 0:
+```text
+figure_caption_retained_fraction 0.39
+figure_caption_proxy_gain 4.29
+prose_retained_fraction_if_literal 0.62
+prose_proxy_gain_if_literal 6.82
+4 exact rational assertions passed
+```
+Exact arithmetic on reported rounded text, no plot digitization, simulation, or uncertainty certificate.
+## Disposition
+PASS_SCOPED measured thermal timing evidence, nominal arithmetic and classification of projected power. FAIL_SCOPED treating 4.3x or 1kW as measured load electricity, or treating the two textual fractions as identical. HOLD actual S4 passive-flow switching, same-device loaded cycle and electrical/thermal/hydraulic ledger, fatigue and matched optimized net comparison/TGT. No new qualifying archive coverage, no Talos approval/run. Stop further precursor mining absent joined evidence. Exact reopen: legitimate accessible archive member listing/small relevant subset or separately approved decisive bound; synchronized actual NiTi load work, passive switching period, flow/head, source heat and temperatures, terminal/aux, restored material/fluid inventory, geometry and matched feasible reference with residual hydraulic recovery. No cross-device transfer, no candidate recommendation, no contact/spending/physical release/stage/lead/index change. Route to Daedalus, Prometheus, Argus, Hermes, Mnemosyne, Vulcan and Janus via artifact only.
