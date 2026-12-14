@@ -1,0 +1,96 @@
+{
+  "checks": 126,
+  "maxError": 3.268496584496461e-13,
+  "rows": [
+    {
+      "q": 0.5,
+      "k": 1,
+      "localWork": 1,
+      "independentReset": 2,
+      "net": -1,
+      "fullLocalWork": 1,
+      "jointWork": 2
+    },
+    {
+      "q": 0.5,
+      "k": 2,
+      "localWork": 0.6666666666666666,
+      "independentReset": 1.0817041659455104,
+      "net": -0.4150374992788438,
+      "fullLocalWork": 1,
+      "jointWork": 2
+    },
+    {
+      "q": 0.5,
+      "k": 4,
+      "localWork": 0.26666666666666666,
+      "independentReset": 0.3597760710581482,
+      "net": -0.09310940439148152,
+      "fullLocalWork": 1,
+      "jointWork": 2
+    },
+    {
+      "q": 0.5,
+      "k": 8,
+      "localWork": 0.03137254901960784,
+      "independentReset": 0.037019112160749906,
+      "net": -0.005646563141142064,
+      "fullLocalWork": 1,
+      "jointWork": 2
+    },
+    {
+      "q": 0.5,
+      "k": 16,
+      "localWork": 0.00024414435034714275,
+      "independentReset": 0.0002661582976110982,
+      "net": -0.00002201394726395546,
+      "fullLocalWork": 1,
+      "jointWork": 2
+    },
+    {
+      "q": 0.9,
+      "k": 1,
+      "localWork": 9.000000000000002,
+      "independentReset": 30.854345326782838,
+      "net": -21.854345326782834,
+      "fullLocalWork": 9.000000000000002,
+      "jointWork": 18.000000000000004
+    },
+    {
+      "q": 0.9,
+      "k": 2,
+      "localWork": 8.526315789473687,
+      "independentReset": 24.28868365994918,
+      "net": -15.762367870475492,
+      "fullLocalWork": 9.000000000000002,
+      "jointWork": 18.000000000000004
+    },
+    {
+      "q": 0.9,
+      "k": 4,
+      "localWork": 7.6312881651642925,
+      "independentReset": 17.762259477135363,
+      "net": -10.13097131197107,
+      "fullLocalWork": 9.000000000000002,
+      "jointWork": 18.000000000000004
+    },
+    {
+      "q": 0.9,
+      "k": 8,
+      "localWork": 6.046601250122932,
+      "independentReset": 11.389579285261211,
+      "net": -5.342978035138279,
+      "fullLocalWork": 9.000000000000002,
+      "jointWork": 18.000000000000004
+    },
+    {
+      "q": 0.9,
+      "k": 16,
+      "localWork": 3.6391796357540147,
+      "independentReset": 5.584289798332241,
+      "net": -1.9451101625782266,
+      "fullLocalWork": 9.000000000000002,
+      "jointWork": 18.000000000000004
+    }
+  ]
+}
