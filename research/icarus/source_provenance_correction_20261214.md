@@ -11,3 +11,7 @@ ICARUS017 historical fresh external retrieval claims are withdrawn where no auth
 
 ## Extension after ICARUS-019
 ICARUS018 fresh external access claims are withdrawn because actual retrieval receipts are absent from the available invocation record. Preserve synthetic computations and Codex-IV-020 independent N=2 result. Actual ICARUS019 indexed excerpts are new evidence only. No retrospective authentication.
+
+
+## Extension after ICARUS-020
+Historical ICARUS019 fresh source claims cannot be substantiated by actual retrieval results in the available invocation record and are withdrawn, including its claim of actual 019 indexed excerpts in the preceding correction. Earlier withdrawals through 018 remain. Retain mathematical and computational artifacts conditional on their inputs, including CodexIV020 scoped independent review. ICARUS020 actual visible indexed search receipts are specifically recorded in its note; no retrospective authentication. For 009, violation of either applicable independent momentum upper bound suffices to falsify the stipulated model, not necessarily both.

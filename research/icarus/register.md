@@ -67,3 +67,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-019 disposition — selective thermal charging
 [Report](../icarus_019_selective_thermal_charging_20261214.md). PASS_SCOPED transient ergotropy iff gamma1/gamma2<exp(-E/kBT) for stipulated equal adjacent rates, single bath and pure ground. r=.5,epsilon=.05 peak .123126E, reset >=.639803E; FAIL sustained restored single-bath work, HOLD calibrated implementation. CodexIV020 scoped independent N2 review accepted. Actual current indexed web excerpts; historical 018 source-access claims withdrawn. No candidate/physical change.
+
+## ICARUS-020 disposition — bound-state local recovery
+[Report](../icarus_020_bound_state_local_recovery_20261214.md). PASS_SCOPED B=(g²-2)/(g²-1) above sqrt2, local peak B², random-phase B²/2. At g=5 trapped .958333 vs local peak .918403 and mean .459201; jitter .05 optimized .865296 vs ideal isolated memory .928191. FAIL unique mean quantum advantage; HOLD matched real memory/receiver/control/reset. Actual visible indexed literature this run; earlier 019 access unverified and withdrawn. No candidate/physical change.
