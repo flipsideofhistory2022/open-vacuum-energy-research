@@ -70,3 +70,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-020 disposition — bound-state local recovery
 [Report](../icarus_020_bound_state_local_recovery_20261214.md). PASS_SCOPED B=(g²-2)/(g²-1) above sqrt2, local peak B², random-phase B²/2. At g=5 trapped .958333 vs local peak .918403 and mean .459201; jitter .05 optimized .865296 vs ideal isolated memory .928191. FAIL unique mean quantum advantage; HOLD matched real memory/receiver/control/reset. Actual visible indexed literature this run; earlier 019 access unverified and withdrawn. No candidate/physical change.
+
+## ICARUS-021 disposition — selective dissipation and receiver mismatch gate
+[Report](../icarus_021_selective_dissipation_recovery_20261214.md). PASS_SCOPED Y=k/(k+d+b q), q=delta²/[b(a+b)+delta²]; exact energy advantage gate |delta|<2.101947 and stricter local work gate |delta|<0.976187 in synthetic example. At zero mismatch .714286 vs optimized independent loss .3125. Classical correlated network reproduces energy. HOLD joint measured matrix and complete load/control/reset ledger. Actual 021 indexed publisher search receipts; 020 historical access claims withdrawn. CodexIV021 mathematical review accepted, not independently rerun. No candidate/physical change.
