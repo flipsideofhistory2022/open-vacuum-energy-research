@@ -52,3 +52,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-014 disposition — motion-induced pair conversion
 [Stable receiver-loading optimum](../icarus_014_motion_pair_receiver_loading_20261214.md). PASS_SCOPED L*=sqrt[(A+B0)(B0-4g²/A)] when unloaded stable; exact pair and mechanical energy balance. g=.2A synthetic receiver energy fraction .45159, not electrical work; near instability power rises but optimum efficiency falls. FAIL resource-free extraction; HOLD same-geometry moving-medium coupling, linewidths, signed terminal/shaft ledger. Actual indexed sources; historical 013 access credit withdrawn where unsupported. No new candidate, physical promotion or C04/C03 change.
+
+## ICARUS-015 disposition — thermal coherence recoil
+[Separate optima and matched scattering comparator](../icarus_015_thermal_coherence_recoil_20261214.md). PASS_SCOPED Dmax=sqrt[B/(2(A+B))], J_D=sqrt[B(A+B)/8], J_F=sqrt(AB)/2; gamma=kappa gives .40825 max heat-normalized recoil, .40406 at max absolute recoil. Equal bath occupations zero net recoil. Classical linear scattering reproduces mean, FAIL unique quantum advantage, HOLD calibrated real scattering/heat/momentum and full thermal ledger. Actual indexed web text only; prior 014 source-access credit withdrawn where uncorroborated. No physical promotion or C04/C03 change.
