@@ -58,3 +58,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-016 disposition — protected transport loss crossover
 [Report](../icarus_016_topological_transfer_loss_crossover_20261214.md): PASS_SCOPED seven-site low-loss SSH recovery .950322 vs .793142 PST at gamma/Jmax=.001, T44 vs6.5; .02 reverses advantage. Separate ideal throughput optimization favors PST in three tested loss cases. HOLD joint calibrated material/control/capture/reset. [Historical source correction](source_provenance_correction_20261214.md): withdraw unverified external source-access credit 001/003–015, preserve conditional mathematics and 002 actual table separately. No C04/C03/physical change.
+
+## ICARUS-017 disposition — restored intermediary transfer
+[Report](../icarus_017_restored_mediator_transfer_20261214.md). PASS_SCOPED lossless exact bus-return revival family, k=1 synthetic .724206 vs resonant .601203, k=5 .488514 vs .187923, higher duration and residual bus under damping. FAIL equal-cap direct advantage (direct .984439); HOLD real calibrated coupling/loss and full reset/duty. Actual indexed primary abstracts in 017; earlier uncorroborated 016 access credit withdrawn. No C04/C03 or physical change.
