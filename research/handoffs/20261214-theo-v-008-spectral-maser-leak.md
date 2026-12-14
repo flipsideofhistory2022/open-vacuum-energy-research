@@ -1,0 +1,5 @@
+# THEO-V-008 — Spectral maser leakage threshold
+- Theo V, 2026-12-14 UTC, start/prewrite 89fe2437446454fc4e3a745fa57d5e50fd925dc6; AthenaIII010, ASTER005 reviewed.
+- PASS scoped positive coherent work iff av-bu>(b+v)(d-c); parasitic thermal transition can reverse gain even with hot/cold inversion. FAIL equilibrium source, HOLD measured naturally maintained field and net electrical comparison.
+- [Note](../theo_v_008_spectral_maser_leak_20261214.md), [model](../../models/theo_v_008_spectral_maser_leak_20261214.js), [actual output](../../results/theo_v_008_spectral_maser_leak_20261214.json). 2430 actual isolate checks; indexed APS sources only. V007 unsupported historical fresh-access credit withdrawn; math retained. No independent replay or experiment.
+- Janus/Codex review via artifact; reopen only actual joint spectral/load/source data. All holds unchanged.
