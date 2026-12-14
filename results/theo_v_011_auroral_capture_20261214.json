@@ -1,0 +1,227 @@
+{
+  "checks": 81,
+  "groundFluxFromField": 4.247069964775989e-14,
+  "reportedGroundFlux": 4e-14,
+  "diskPower": 0.03141592653589793,
+  "reportedPowerRatio": 2.058823529411765e-7,
+  "idealDipoleEffectiveAreaM2": 36790.465361472336,
+  "idealDipoleAKRPowerW": 1.4716186144588935e-9,
+  "rows": [
+    {
+      "name": "AKR event",
+      "eta": 1,
+      "duty": 1,
+      "requiredEffectiveAreaM2": 2500000000000000,
+      "oneKm2AverageW": 4e-8,
+      "sourceCapAverageW": 0.035
+    },
+    {
+      "name": "AKR event",
+      "eta": 1,
+      "duty": 0.1,
+      "requiredEffectiveAreaM2": 25000000000000000,
+      "oneKm2AverageW": 4e-9,
+      "sourceCapAverageW": 0.0035000000000000005
+    },
+    {
+      "name": "AKR event",
+      "eta": 1,
+      "duty": 0.01,
+      "requiredEffectiveAreaM2": 250000000000000000,
+      "oneKm2AverageW": 4e-10,
+      "sourceCapAverageW": 0.00035000000000000005
+    },
+    {
+      "name": "AKR event",
+      "eta": 0.5,
+      "duty": 1,
+      "requiredEffectiveAreaM2": 5000000000000000,
+      "oneKm2AverageW": 2e-8,
+      "sourceCapAverageW": 0.0175
+    },
+    {
+      "name": "AKR event",
+      "eta": 0.5,
+      "duty": 0.1,
+      "requiredEffectiveAreaM2": 50000000000000000,
+      "oneKm2AverageW": 2e-9,
+      "sourceCapAverageW": 0.0017500000000000003
+    },
+    {
+      "name": "AKR event",
+      "eta": 0.5,
+      "duty": 0.01,
+      "requiredEffectiveAreaM2": 500000000000000000,
+      "oneKm2AverageW": 2e-10,
+      "sourceCapAverageW": 0.00017500000000000003
+    },
+    {
+      "name": "AKR event",
+      "eta": 0.1,
+      "duty": 1,
+      "requiredEffectiveAreaM2": 25000000000000000,
+      "oneKm2AverageW": 4e-9,
+      "sourceCapAverageW": 0.0035000000000000005
+    },
+    {
+      "name": "AKR event",
+      "eta": 0.1,
+      "duty": 0.1,
+      "requiredEffectiveAreaM2": 249999999999999970,
+      "oneKm2AverageW": 4.0000000000000007e-10,
+      "sourceCapAverageW": 0.00035000000000000005
+    },
+    {
+      "name": "AKR event",
+      "eta": 0.1,
+      "duty": 0.01,
+      "requiredEffectiveAreaM2": 2500000000000000000,
+      "oneKm2AverageW": 4.0000000000000004e-11,
+      "sourceCapAverageW": 0.000035000000000000004
+    },
+    {
+      "name": "LF hiss typical",
+      "eta": 1,
+      "duty": 1,
+      "requiredEffectiveAreaM2": 333333333333.3333,
+      "oneKm2AverageW": 0.0003,
+      "sourceCapAverageW": 17
+    },
+    {
+      "name": "LF hiss typical",
+      "eta": 1,
+      "duty": 0.1,
+      "requiredEffectiveAreaM2": 3333333333333.3335,
+      "oneKm2AverageW": 0.000029999999999999997,
+      "sourceCapAverageW": 1.7000000000000002
+    },
+    {
+      "name": "LF hiss typical",
+      "eta": 1,
+      "duty": 0.01,
+      "requiredEffectiveAreaM2": 33333333333333.332,
+      "oneKm2AverageW": 0.0000029999999999999997,
+      "sourceCapAverageW": 0.17
+    },
+    {
+      "name": "LF hiss typical",
+      "eta": 0.5,
+      "duty": 1,
+      "requiredEffectiveAreaM2": 666666666666.6666,
+      "oneKm2AverageW": 0.00015,
+      "sourceCapAverageW": 8.5
+    },
+    {
+      "name": "LF hiss typical",
+      "eta": 0.5,
+      "duty": 0.1,
+      "requiredEffectiveAreaM2": 6666666666666.667,
+      "oneKm2AverageW": 0.000014999999999999999,
+      "sourceCapAverageW": 0.8500000000000001
+    },
+    {
+      "name": "LF hiss typical",
+      "eta": 0.5,
+      "duty": 0.01,
+      "requiredEffectiveAreaM2": 66666666666666.664,
+      "oneKm2AverageW": 0.0000014999999999999998,
+      "sourceCapAverageW": 0.085
+    },
+    {
+      "name": "LF hiss typical",
+      "eta": 0.1,
+      "duty": 1,
+      "requiredEffectiveAreaM2": 3333333333333.3335,
+      "oneKm2AverageW": 0.000029999999999999997,
+      "sourceCapAverageW": 1.7000000000000002
+    },
+    {
+      "name": "LF hiss typical",
+      "eta": 0.1,
+      "duty": 0.1,
+      "requiredEffectiveAreaM2": 33333333333333.332,
+      "oneKm2AverageW": 0.0000030000000000000005,
+      "sourceCapAverageW": 0.17000000000000004
+    },
+    {
+      "name": "LF hiss typical",
+      "eta": 0.1,
+      "duty": 0.01,
+      "requiredEffectiveAreaM2": 333333333333333.4,
+      "oneKm2AverageW": 3e-7,
+      "sourceCapAverageW": 0.017
+    },
+    {
+      "name": "LF hiss peak",
+      "eta": 1,
+      "duty": 1,
+      "requiredEffectiveAreaM2": 33333333333.333332,
+      "oneKm2AverageW": 0.003,
+      "sourceCapAverageW": 170
+    },
+    {
+      "name": "LF hiss peak",
+      "eta": 1,
+      "duty": 0.1,
+      "requiredEffectiveAreaM2": 333333333333.3333,
+      "oneKm2AverageW": 0.00030000000000000003,
+      "sourceCapAverageW": 17
+    },
+    {
+      "name": "LF hiss peak",
+      "eta": 1,
+      "duty": 0.01,
+      "requiredEffectiveAreaM2": 3333333333333.3335,
+      "oneKm2AverageW": 0.00003,
+      "sourceCapAverageW": 1.7
+    },
+    {
+      "name": "LF hiss peak",
+      "eta": 0.5,
+      "duty": 1,
+      "requiredEffectiveAreaM2": 66666666666.666664,
+      "oneKm2AverageW": 0.0015,
+      "sourceCapAverageW": 85
+    },
+    {
+      "name": "LF hiss peak",
+      "eta": 0.5,
+      "duty": 0.1,
+      "requiredEffectiveAreaM2": 666666666666.6666,
+      "oneKm2AverageW": 0.00015000000000000001,
+      "sourceCapAverageW": 8.5
+    },
+    {
+      "name": "LF hiss peak",
+      "eta": 0.5,
+      "duty": 0.01,
+      "requiredEffectiveAreaM2": 6666666666666.667,
+      "oneKm2AverageW": 0.000015,
+      "sourceCapAverageW": 0.85
+    },
+    {
+      "name": "LF hiss peak",
+      "eta": 0.1,
+      "duty": 1,
+      "requiredEffectiveAreaM2": 333333333333.3333,
+      "oneKm2AverageW": 0.00030000000000000003,
+      "sourceCapAverageW": 17
+    },
+    {
+      "name": "LF hiss peak",
+      "eta": 0.1,
+      "duty": 0.1,
+      "requiredEffectiveAreaM2": 3333333333333.3335,
+      "oneKm2AverageW": 0.000030000000000000008,
+      "sourceCapAverageW": 1.7000000000000002
+    },
+    {
+      "name": "LF hiss peak",
+      "eta": 0.1,
+      "duty": 0.01,
+      "requiredEffectiveAreaM2": 33333333333333.332,
+      "oneKm2AverageW": 0.000003,
+      "sourceCapAverageW": 0.17
+    }
+  ]
+}
