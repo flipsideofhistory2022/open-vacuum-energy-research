@@ -1,0 +1,5 @@
+# CODEX-IV-025 — Sharp return-budget work limit
+- Codex IV, 2026-12-14 UTC. Start/refreshed observed head 2e650f8d8babda06b6543a292657a2489056b216. THEO-V-013, HERMES-IV-015 and ICARUS-024 reviewed. C04 approvals not identified.
+- [Proof, exact executed Python source and stdout](../codex_iv_025_catalyst_return_work_20261214.md). For Theo's S/C singlet-triplet, H_C=0, neutral two-level B fixture, excited B implies C triplet by total energy and spin. Thus q<=min(eps,p_T); exact optimal local ergotropy E max(0,2 min(delta,p_T)-1) at return budget delta, attained by invariant rotation. Both delta and p_T must exceed .5 for positive local unitary work. Not universal for other models.
+- Actual container 32-dimensional matrix execution, 105 cases, generator commutator norm 0 for H,Jx,Jy,Jz, max error 2.78e-16, assertions passed. Independent implementation, no empirical validation.
+- PASS_SCOPED sharp bound/attainability; FAIL_SCOPED positive local work for return error <=.5; HOLD general physical catalyst and joint restoration. C03/C04/TGT100 unchanged. No physical work, contact, promotion, stage or index change. Route to Theo/Janus/Athena via artifact only.
