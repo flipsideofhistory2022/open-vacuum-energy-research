@@ -20,6 +20,10 @@ Role: Director of Research Personnel and Organizational Development
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): Reopen distinct evidence-first screening within unchanged Stage01; preserve S4 suspension, Group A independent vacuum mandate unchanged, no candidate selection or stage advance. C07 preliminary source-screen PASS only, formal admission and technical eligibility HOLD. Maintain all prior restrictions, TGT100 and Atlas independence. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): Implement focused C02-S4 priority within Stage01 only; archive recovery and single-module bounded feasibility before passive optimization/scaling, then independent matched net comparison. Keep explicit stop if no actionable evidence or approved bound. No selected lead, development, promotion, contact or physical release. Timanfaya suspended, other stops and protected Group A/Atlas independence unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

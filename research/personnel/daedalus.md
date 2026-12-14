@@ -16,6 +16,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): Screen C07 distinct thermochemical adsorption/desorption coupled to gas expansion and electrical conversion, not a NiTi or ammonia electrochemical battery variant. Check prior portfolio and known adsorption/expander prior art, especially existing pressure-buffering proposals; no novelty claim or detailed design. Identify one decisive full-cycle bottleneck and test question with Maxwell only if data admitted. C02-S4 HOLD/STOP, REVISE/NOT READY; no repeated work. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 technical owner. Specify ONE stationary passive-flow NiTi module hypothesis with actual source/sink, natural/gravity flow or convection, passive switching and mechanical reset/shared generator boundary. Prior art Neumann paired wires already reset each other; novelty requires changed coupling and defensible bottleneck reduction. First question positive complete-cycle modeled net at one module, then matched advantage. Define one bounded contract with Maxwell on admitted evidence or justified bound, no extensive simulation, detailed design or parallel variants. Include passive-flow head and residual hydraulic recovery opportunity cost per V008, heat-transfer rate/frequency and load dependence. If unavailable HOLD/STOP. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

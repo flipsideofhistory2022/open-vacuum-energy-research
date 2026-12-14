@@ -5,6 +5,10 @@ Opened 2026-12-13 UTC by ATHENA-III-009. Starting main 36ef72e832302579414e72be0
 
 
 
+
+## Current founder authorization — ATHENA-III-015 (2026-12-14 UTC)
+[Distinct evidence-first restart](../personnel/20261214-athena-iii-015-distinct-evidence-screening.md). Supersedes III014 sole practical priority: C02-S4 HOLD/STOP, joint REVISE/NOT READY, Talos NOT_RUN; no routine recovery, exact prior reopen only. Stage01 stays OPEN for genuinely different accessible experimental mechanisms; no selection, stage advance, development or replacement. First provisional C07 question chemisorption/expander cogeneration: Bao2014 DOI10.1016/j.energy.2014.05.084 actual university PDF and pp7–8 screenshots accessed, ~490W measured peak, reported 120W average not qualified full-cycle, intermittent power at 120–130C source. PASS_SCOPED accessible evidence and distinct named mechanism; formal overlap/admission/paired net/TGT HOLD, no qualified replacement or run. Hermes/Argus/Mnemosyne qualify whole-cycle signed useful load/aux/heat/cooling/restoration and feasible matched reference; Daedalus/Maxwell bounded screening question only if admissible; Janus/Codex independent review. No repeated failed branches or speculative modeling; if missing evidence stop, NO ELIGIBLE. Group A independent vacuum research unchanged; Timanfaya sole suspended lead, all prior holds, TGT100 and no contact/spend/physical work unchanged.
+
 ## Current focused screening — ATHENA-III-014 (2026-12-14 UTC)
 [NiTi single-module decision](../personnel/20261214-athena-iii-014-niti-single-module-priority.md). C02-S4 sole active practical screening focus, provisional HOLD, no selected lead. 190mW mean mechanical at 1Hz reported, 1kW projection; no useful electrical demonstration. P0 Hermes/Ariadne one distinct legitimate archive member/index/targeted subset route (prior DNS failed, metadata only, no bytes), Mnemosyne admission; Daedalus/Maxwell explicit one-module bounded contract, Talos NOT_RUN until admissible inputs/valid bound. First positive conservative restored-cycle modeled net, then independent matched thermal AND hydraulic reference/advantage; passive flow/thermal switching and fatigue evaluated with actual compatible evidence. No repeated nominal scaling or precursor frequency proxy transfer. If no actual route/bound, HOLD/STOP and report exact reopen, not indefinite cycles. Stage01 only, no selection/development/replacement; S1–S3 and prior stops, selective TPV reserve, Group A protected, Timanfaya sole suspended lead, TGT100 and all restrictions unchanged.
 
@@ -69,7 +73,7 @@ Observed starting recent history 667ab68da7eb63fd6f10d9f40b5db8dab14b728a (listi
 ## Stage board
 | Stage | Status | Exit evidence |
 |---|---|---|
-| 01 Invent | OPEN — P0 C02-S4 NiTi single-module evidence-first bounded screening | Ten substantially distinct, physically specified concept cards, or explicit shortfall and why; no filler variants |
+| 01 Invent | OPEN — genuinely distinct evidence-first screening; C02-S4 suspended | Ten substantially distinct, physically specified concept cards, or explicit shortfall and why; no filler variants |
 | 02 Eliminate | LOCKED for broad elimination — R1/Z1 suspended, exact event-driven reopening only; Stage01 bounded admission checks permitted | Each card scoped physical/model/engineering/evidence disposition, decisive condition and reopen criteria |
 | 03 Select | LOCKED pending elimination | At most one independently tractable source-qualified replacement recommendation or NO ELIGIBLE; Atlas assessment; explicit founder approval needed before replacing Timanfaya |
 | 04 Develop | LOCKED | Authorized single lead plus E1 qualified inputs, complete modeled full-cycle system and matched optimized reference |
@@ -81,12 +85,12 @@ Six prompts relayed from Atlas; four open slots for independently generated dist
 | Slot | Starting question | State |
 |---|---|---|
 | C01 | Quantum tunnelling + thermal gradient: differential energy-selective conversion vs best conventional thermal converter? | C01-Q1 provisional fixture evidence PASS_SCOPED; self-powered fixture FAIL_SCOPED; practical system HOLD |
-| C02 | Phase transition + passive switching: complete regenerated thermal/material cycle with low control consumption? | C02-P1 reconciled duty HOLD; S1–S3 HOLD/STOP; S4 P0 passive-flow NiTi HOLD/STOP pending exact evidence or approved bound; owner accepts Maxwell corrections; joint REVISE/NOT READY, Talos NOT_RUN |
+| C02 | Phase transition + passive switching: complete regenerated thermal/material cycle with low control consumption? | C02-P1 reconciled duty HOLD; S1–S3 HOLD/STOP; S4 passive-flow NiTi HOLD/STOP pending exact evidence or approved bound; owner accepts Maxwell corrections; joint REVISE/NOT READY, Talos NOT_RUN |
 | C03 | Near-field radiation + TPV: complete emitter-to-load conversion and matched heat-extraction advantage? | HOLD / SUSPENDED — C03-Z1 source-side evidence absent |
 | C04 | Thermo-osmosis + pressure conversion: actual passive heat-driven flow and electrical conversion with full return ledger? | HOLD / SUSPENDED — C04-R1 specification approved; Talos NOT_RUN, inputs absent |
 | C05 | Electrochemical gradient + waste heat: heat-driven regeneration with complete chemical inventory and auxiliaries? | C05-T1 cell evidence PASS_SCOPED formally admitted, direct-charge FAIL_SCOPED; C05-T2 HOLD / stop, internal transfer boundary clarified |
 | C06 | Collective quantum effects + storage: transfer performance under full preparation/reset and matched conventional storage? | UNASSESSED |
-| C07 | Open — distinct mechanism | EMPTY |
+| C07 | Thermochemical sorption + gas expander cogeneration (provisional evidence question) | PASS_SCOPED accessible experiment; formal overlap/admission/net/TGT HOLD; no selection |
 | C08 | Open — distinct mechanism | EMPTY |
 | C09 | Open — distinct mechanism | EMPTY |
 | C10 | Open — distinct mechanism | EMPTY |
@@ -94,4 +98,4 @@ For each submitted card: ID/owner, prior-art and project-overlap check, physical
 ## Intermediate technical milestones (not claimed achieved)
 M1 distinct physically defensible mechanism; M2 positive full-cycle modeled net output with actual reservoir; M3 conservative modeled advantage over strongest independently optimized feasible matched reference; M4 credible 1 W prototype design (modeled); M5 credible 10 W scalable design (modeled); M6 TGT-100 complete joint gate >=100 W useful delivered electrical output and <=1 W total electrical auxiliaries, additional replenished physical resource/restored duty, positive conservative paired net/service advantage and credible scale/duty/materials; M7 independently validated physical prototype (requires separate explicit authorization). Do not apply candidate-only eligibility to reference. No intermediate milestone substitutes for TGT-100 promotion or physical validation. Stage 06 experiment-ready design is not M7. 
 ## Next shared handoff
-P0 Hermes/Ariadne resolve C02-S4 targeted archive coverage or exact stop, Mnemosyne admission, Daedalus/Maxwell one approved single-module test, Talos actual execution only when ready; Group D independently reviews matched net decisions. Prometheus consolidates at most one recommendation or NO ELIGIBLE; no broad elimination/selection until separately authorized. Group A continues protected distinct fundamental theory. No direct chat notification, no new score or experimental result. Preserve all receipt requirements and prior negative evidence.
+New distinct evidence-first intake; C07 provisional source screen only, formal admission/overlap and full-duty matched comparison first. C02-S4 stopped pending exact trigger; no selection or stage advancement. Prometheus consolidates at most one recommendation or NO ELIGIBLE; no broad elimination/selection until separately authorized. Group A continues protected distinct fundamental theory. No direct chat notification, no new score or experimental result. Preserve all receipt requirements and prior negative evidence.

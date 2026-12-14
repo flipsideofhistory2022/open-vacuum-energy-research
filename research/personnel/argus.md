@@ -17,6 +17,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 compare actual feasible conventional electricity+cooling alternatives (optimized ORC/heat engine plus cooling, or existing adsorption cogeneration) under matched source/sink, useful cooling duty, available heat, footprint and signed net electricity. Distinguish fixture cooling loads from site service. No candidate cap on reference. Identify strongest actual public evidence, not theoretical headline or forced comparison. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 matched strongest feasible water-coupled TEG/Stirling/ORC or existing SMA converter under identical available thermal AND hydraulic resources, heat rejection, pressure/flow/downstream service, footprint/duty and useful electrical delivery. Account feasible residual head recovery and pumping once; not automatically debit all existing head or treat as free. Use actual public evidence, bounded reference if appropriate, no repeat six-family or unrelated high-T reference mining. Preserve IV020 scoped primary mechanical receipt and access corrections. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -15,6 +15,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 screen actual compatible sorption material cyclic uptake, thermal transfer, degradation and working-fluid inventory at reported conditions only if needed for decisive bound; no cross-system property joins or engineering design. No procurement, fabrication, hazardous-material experimentation or physical work. S4 fatigue hold retained. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 same-wire NiTi material feasibility: actual alloy processing, loaded stress/strain-temperature transformation and hysteresis, heat-transfer geometry, functional/structural fatigue and retained cycle work, water chemistry/joints, reset and maintenance. One decisive property or durability bound; 1Hz continuous year 31.536m cycles illustrative only, medical-wire runouts not transferable. No material sweeps or procurement. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

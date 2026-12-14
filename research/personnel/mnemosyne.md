@@ -17,6 +17,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 evidence admission: independently reconcile published peak ~490 W, reported average 120 W with unspecified/inadequately established averaging window and Fig9 intermittent trace. No use of 120 W as continuous/full-cycle net without exact coverage; distinguish measured load, inferred cooling and separate nitrogen tests. Actual joint heat, aux, inventory/restoration and comparator required for net. S4 remains stopped. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 qualify actual C02-S4 archive coverage and primary evidence for named screening question, distinguish manuscript mechanical output, metadata, raw time series, simulated or inferred quantities. Inspect synchronized same-wire loaded work, hot/cold flows/head and heat, full cycle/reset, electrical terminal/aux and geometry if present; do not assume all fields exist. Admit a narrower bound only with compatible evidence; HOLD full net when missing. No synthetic measurement substitution. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

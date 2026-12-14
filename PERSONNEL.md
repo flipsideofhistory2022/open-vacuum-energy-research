@@ -1,6 +1,6 @@
 # Project OVER — Central personnel register
-Version 19 | maintained by Athena III | 2026-12-14 UTC
-Reviewed main: 57a5011c817f45a8c7950968f32a6d09df6a3ee0. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 20 | maintained by Athena III | 2026-12-14 UTC
+Reviewed main: e2db77faf853d65e2f1beefc3e0ac8c7fd92212a. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
@@ -15,6 +15,10 @@ Reviewed main: 57a5011c817f45a8c7950968f32a6d09df6a3ee0. Latest identifiers belo
 
 
 
+
+
+## ATHENA-III-015 — Distinct evidence-first screening (2026-12-14 UTC)
+[Current instructions](research/personnel/20261214-athena-iii-015-distinct-evidence-screening.md) · [Register](research/breakthrough/BREAKTHROUGH-001.md). Founder authorizes Stage01 screening only of genuinely different mechanisms with accessible experimental evidence. C02-S4 HOLD/STOP, REVISE/NOT READY, Talos NOT_RUN; exact prior triggers only. First provisional C07 thermochemical sorption/expander cogeneration, accessible primary PDF, measured peak 490W intermittent, not qualified full-cycle net; formal overlap/admission/advantage/TGT HOLD. Prometheus/Daedalus coordinate, actual evidence and one bounded admission check only if ready. No selected candidate, stage advance, development or replacement. Independent vacuum research unchanged; all prior stops, Timanfaya sole suspended lead, TGT100 and no contact/spending/physical work, staff/schedules/appointments and Atlas independence retained.
 
 ## ATHENA-III-014 — NiTi single-module priority (2026-12-14 UTC)
 [Current instructions](research/personnel/20261214-athena-iii-014-niti-single-module-priority.md) · [Register](research/breakthrough/BREAKTHROUGH-001.md). P0 existing C02-S4 provisional HOLD, 190mW mechanical not electrical, 1kW projection. Hermes/Ariadne targeted distinct legitimate RODARE archive coverage or exact stop (prior DNS failure, no bytes); Mnemosyne admission; Daedalus/Maxwell explicit one-module bounded contract; Talos NOT_RUN until ready; Vulcan fatigue, Argus/Janus/Codex matched thermal/hydraulic comparison. Positive complete restored-cycle modeled net first, then paired advantage; passive flow/switching and actual load/heat transfer, no repeated scaling. If no evidence/approved bound, HOLD/STOP. Stage01 only, no selection/development/replacement. Other stops, selective TPV reserve and Group A protected; Timanfaya sole suspended lead, all TGT100/no contact/physical holds, appointments/schedules and Atlas independence unchanged.

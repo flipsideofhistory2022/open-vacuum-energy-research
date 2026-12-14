@@ -15,6 +15,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 review one bounded evidence-admitted screening question with Daedalus, full restored-cycle signed electricity, heat and useful cooling matched, uncertainty and expander/sorption interaction. No extensive modeling, detailed design, or speculative peak-to-average extrapolation. If missing inputs HOLD/STOP. S4 contract REVISE/NOT READY, Talos NOT_RUN. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 single-module bounded contract with Daedalus once Mnemosyne admits evidence or owner-approved decisive bound: integrate signed useful delivered/import/aux over full restored cycle; mechanical-to-electrical efficiency/load map, passive heat-transfer and switching frequency vs actual loaded work, pressure-flow/head and residual hydraulic service, heat/exergy, material/geometry/uncertainty. Positive lower net separate from positive matched margin; no 1W per-module permission or measured electricity inferred from 190mW mechanical. No arbitrary scaling or precursor frequency gain transfer. Explicit APPROVE/REVISE/REJECT and stop if inputs insufficient. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

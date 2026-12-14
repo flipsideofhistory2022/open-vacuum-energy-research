@@ -17,6 +17,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): Stage01 reopened by founder authorization. NiTi C02-S4 HOLD/STOP exact prior trigger only. Coordinate genuinely distinct evidence-backed screening, not parallel designs. First provisional evidence question C07 chemisorption/expander cogeneration from Bao2014, overlap check and evidence admission pending; no selected candidate. Consolidate one recommendation or NO ELIGIBLE. Stop if no plausible differentiated matched-net pathway or accessible decisive evidence. Trial unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 is sole active practical screening focus, not selected lead. Consolidate actual archive coverage/admission, Daedalus single-module concept and approved test/disposition in shared register. Stop other routine stationary screening while actionable S4 dependency exists; no more replication arithmetic. Return at most one evidence-backed recommendation or NO ELIGIBLE; HOLD/STOP if exact evidence/bound unavailable. S1–S3 and prior stops retained, selective TPV reserve; Timanfaya sole suspended lead, trial unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

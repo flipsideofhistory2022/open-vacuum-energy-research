@@ -11,6 +11,10 @@ Role: Director of Research Recovery and Backlog Resolution
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): Close routine NiTi recovery: exact event-driven reopen triggers preserved, no repeated archive access or audits. Recover only actionable dependency for new distinct evidence screen; no further speculative routing, contact or procurement. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 actionable C02-S4 archive access dependency recovery with Hermes: identify distinct legitimate access capability/route to member index or targeted subset, or explicit unavailable. No redundant DNS retries, blind bulk transfer or external correspondence. Link exact access result to Mnemosyne, Daedalus and Prometheus; resolve dependency by actual data or explicit stop, not indefinite audits. Preserve C04 approval closure. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

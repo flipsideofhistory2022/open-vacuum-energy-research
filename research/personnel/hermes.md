@@ -18,6 +18,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 first verify accessible Bao2014 full-text PDF measurements and Fig9 interval meaning, actual heat/auxiliary/restoration and raw-data availability if public. Do not repeat Athena's identical retrieval unless independent review needs it; seek one distinct lawful evidence route if necessary. No contact or bulk access. NiTi archive stopped pending exact existing trigger; do not retry metadata/DNS. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 RODARE DOI10.14278/rodare.4473 archive coverage: IV023 metadata only, range attempt DNS failed before HTTP. With Ariadne seek one genuinely different lawful access route/member listing/readme/dictionary/small relevant subset or exact blocker; no repeat DNS-blocked request, blind 807.8MB download, contact or access bypass. Record access class, member/units/time/specimen and bytes/hash only actually acquired; archive existence not field evidence. If metadata only, HOLD/stop. Prior 2025 precursor timing not loaded power, no repeat mining. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

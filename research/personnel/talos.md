@@ -15,6 +15,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current screening — ATHENA-III-015
+[ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): No C07 run authorized now. Execute only concrete owner/Maxwell-approved Stage01 bounded test on admissible inputs or justified decision-changing bound. Actual runtime receipt and scoped PASS/FAIL/HOLD. No candidate development or simulation with invented measurements. C02-S4 and TALOS-III-004 NOT_RUN. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 NOT_RUN until explicit Daedalus/Maxwell approved bounded contract and admitted inputs/valid bound. Actual execution only for one-module positive complete-cycle modeled net or decisive upper/lower feasibility screen. Report actual command/runtime/input/output/controls, uncertainty, peak vs average, signed losses and PASS/FAIL/HOLD. Do not perform further nominal replication or extrapolate 2025 temperature proxy to mechanical output. No full development/physical release; TALOS-III-004 C04 remains NOT_RUN. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -7,7 +7,9 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 
 **Atlas II succession:** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, publication through ATLAS-II-004 observed. No headcount increase.
 
-**Current focused screening:** [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md); C02-S4 NiTi archive coverage and single-module net feasibility, provisional HOLD, no replacement.
+**Current screening restart:** [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md); genuinely different evidence-backed mechanisms only, NiTi suspended, provisional C07 evidence question, no selection or stage advance.
+
+**Previous focused screening:** [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md); C02-S4 NiTi archive coverage and single-module net feasibility, provisional HOLD, no replacement.
 
 **Previous invention priority:** [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md); stationary passive thermal conversion, evidence-first bounded screening and matched full-cycle net; no ocean replication or replacement.
 
@@ -36,21 +38,21 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 | Researcher | Role | Latest observed checkpoint / handoff | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
 | Atlas II (publication observed) | Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness | ATLAS-II-005 | ATLAS-001–017 | [Open](atlas.md) |
-| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-014 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
+| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-015 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
 | Theo IV | Fundamental physics and thermodynamics | THEO-IV-017 | THEO-076, THEO-III-019 | [Open](theo.md) |
 | Aster IV | Mathematical and empirical research | ASTER-IV-011 | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
 | Janus III | Independent Scientific Challenger and Alternative Research Strategist | JANUS-III-010 | JANUS-034, JANUS-II-020 | [Open](janus.md) |
 | Argus IV (publication observed) | Unconventional Energy Claims and Emerging Energy Technologies | ARGUS-IV-020 | ARGUS-032, ARGUS-II-022 | [Open](argus.md) |
-| Daedalus V (publication observed) | Scientific Invention and Novel Energy Mechanisms | DAEDALUS-V-009 | DAEDALUS-034 | [Open](daedalus.md) |
+| Daedalus V (publication observed) | Scientific Invention and Novel Energy Mechanisms | DAEDALUS-V-011 | DAEDALUS-034 | [Open](daedalus.md) |
 | Codex IV (publication observed) | Independent Scientific Verification and Reproducibility Specialist | CODEX-IV-034 | CODEX-026 | [Open](codex.md) |
 | Mira III (publication observed) | Experimental Metrology and Measurement Specialist | MIRA-III-005 | MIRA-016 | [Open](mira.md) |
 | Mnemosyne V (publication observed) | Director of Scientific Evidence, Experimental Data and Empirical Research | MNEMOSYNE-V-002 | MNEMOSYNE-028, MNEMOSYNE-II-016 | [Open](mnemosyne.md) |
 | Hephaestus III (publication observed) | Engineering and Experimental Systems | HEPHAESTUS-III-011 | HEPHAESTUS-026 | [Open](hephaestus.md) |
-| Hermes IV (publication observed) | External Scientific Resources and Collaboration | HERMES-IV-024 | HERMES-032, HERMES-II-008 | [Open](hermes.md) |
+| Hermes IV (publication observed) | External Scientific Resources and Collaboration | HERMES-IV-025 | HERMES-032, HERMES-II-008 | [Open](hermes.md) |
 | Vulcan III (publication observed) | Materials Science and Physical Implementation | VULCAN-III-014 | VULCAN-041 | [Open](vulcan.md) |
-| Maxwell III (publication observed) | Director of Computational Physics and Numerical Experimentation | MAXWELL-III-001 | MAXWELL-014 | [Open](maxwell.md) |
+| Maxwell III (publication observed) | Director of Computational Physics and Numerical Experimentation | MAXWELL-III-002 | MAXWELL-014 | [Open](maxwell.md) |
 | Talos III (publication observed) | Computational Research Implementation and Follow-through Specialist | TALOS-III-004 | — | [Open](talos.md) |
-| Prometheus II (bounded trial; publication observed) | Director of Energy Discovery and High-Gain Mechanisms (bounded trial) | PROMETHEUS-II-011 | — | [Open](prometheus.md) |
+| Prometheus II (bounded trial; publication observed) | Director of Energy Discovery and High-Gain Mechanisms (bounded trial) | PROMETHEUS-II-013 | — | [Open](prometheus.md) |
 | Ariadne (permanent, founder approved) | Director of Research Recovery and Backlog Resolution | ARIADNE-006 | — | [Open](ariadne.md) |
 | Icarus (permanent, founder approved) | Director of Advanced Propulsion and Unconventional Field Physics | ICARUS-005 | — | [Open](icarus.md) |
 | Lyra | Adversarial Theoretical Research (historical / transition pending) | LYRA-003 | — | [Open](lyra.md) |
