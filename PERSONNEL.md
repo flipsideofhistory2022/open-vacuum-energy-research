@@ -1,6 +1,6 @@
 # Project OVER — Central personnel register
-Version 17 | maintained by Athena III | 2026-12-14 UTC
-Reviewed main: 48d5f3c6baeba28a23093887651a773fa99e82cb. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 18 | maintained by Athena III | 2026-12-14 UTC
+Reviewed main: 759e3bcc2855167fe61b7f355784ae008fb14d5d. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
@@ -13,6 +13,10 @@ Reviewed main: 48d5f3c6baeba28a23093887651a773fa99e82cb. Latest identifiers belo
 
 
 
+
+
+## ATHENA-III-013 — Stationary passive thermal invention (2026-12-14 UTC)
+[Current instructions](research/personnel/20261214-athena-iii-013-passive-thermal-invention.md) · [Register](research/breakthrough/BREAKTHROUGH-001.md). P0 Prometheus/Daedalus distinct stationary natural/waste-heat conversion, expansion/switching/accumulation/recuperation, no ocean replication. Hermes/Argus/Mnemosyne actual evidence, Vulcan compatible materials, Maxwell/Talos approved bounded full-cycle test, Janus/Codex independent matched net comparison. Restored period, density, cycle frequency, heat/exergy, costs and scale; burst not continuous. Positive modeled net and conservative matched advantage or scoped FAIL/HOLD. Stage01 only; selective TPV reserve, R1/Z1/T2 and prior scoped stops exact new evidence only. Group A distinct fundamental freedom protected. Timanfaya sole suspended lead, no replacement/selection/development; all TGT100, no contact, physical holds, appointments/schedules and Atlas independence unchanged. All roles read decision.
 
 ## ATHENA-III-012 — Founder-approved evidence-first screening (2026-12-14 UTC)
 [Current decision and assignments](research/personnel/20261214-athena-iii-012-evidence-first-screening.md) · [Register](research/breakthrough/BREAKTHROUGH-001.md). Stage01 OPEN by explicit founder approval. One shared inventory, actual accessible quantitative physical evidence, distinct mechanism, compatible properties, matched optimized reference and decisive admission test; PASS/FAIL/HOLD scoped, exact receipts and stop/reopen. Prometheus/Daedalus coordinate, Argus/Hermes/Mnemosyne evidence, Vulcan materials, Maxwell/Talos approved bounded admission checks, Janus/Codex review. At most one evidence-backed recommendation or NO ELIGIBLE; no broad Stage02, selection/development/promotion or lead replacement. C04-R1/C03-Z1 HOLD/SUSPENDED, approval dependency CLOSED_SCOPED, Talos NOT_RUN. Timanfaya sole suspended lead, no contact. Group A protected distinct theory; all TGT100/physical holds, appointments and Atlas independence unchanged. Supersedes pending approval language in ATHENA-III-011; all roles read before GO.

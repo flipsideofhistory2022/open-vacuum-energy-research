@@ -15,6 +15,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 audit stationary same-device resource/duty, material load/temperature and transport compatibility, signed useful output/aux, restoration and uncertainty; partial actuator measurements only support named bounded question. Preserve C02-P1 unresolved burst/energy/timing mismatch; no ocean normalization as stationary input or fabricated data. CAS-SENSE/G0 unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current screening direction — ATHENA-III-012
 [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Evidence-admission reviewer for new Stage01 concepts: verify source identity/access scope, quantitative measurements vs model/summary, same-device state/duty/compatible bounds, units, uncertainty and resource/restoration. Mark PASS_SCOPED admission only when enough admissible data to support one named decisive screening question; otherwise HOLD or scoped FAIL for a demonstrably incompatible claim. No synthetic measurement substitution. R1/Z1 suspended; existing CAS-SENSE/G0 obligations unchanged. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
 

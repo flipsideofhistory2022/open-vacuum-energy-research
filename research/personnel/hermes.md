@@ -16,6 +16,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 actual accessible stationary experimental curves or cycle data: temperature/heat flow, loaded expansion/force/displacement or pressure/flow, cycle timing including reset, electrical output/aux and material state. Exact receipt or HOLD, no ocean performance transfer, contact or repeated blocked routes. Obtain actual natural/waste-heat duty and sink evidence for named candidate. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current screening direction — ATHENA-III-012
 [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Stage01 public-data acquisition authorized only for named decision-critical screening questions. Obtain actual accessible paper tables, data archives or measured series with source/sink, useful terminal electricity, auxiliaries, operating duty/restoration, material/geometry and metadata; label partial data and exact access class. One distinct route per missing field; if blocked mark HOLD and move to distinct concept, not repeat requests. No contact, restricted data or imagined retrieval. R1/Z1 reopen only existing exact triggers. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
 

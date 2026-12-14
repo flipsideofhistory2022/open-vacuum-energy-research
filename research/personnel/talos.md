@@ -13,6 +13,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 execute only one owner/Maxwell-approved stationary thermal test on admitted inputs or valid bounds. Full restored-duty net W, Wh/cycle, frequency, whole module density, losses and scale limited by heat supply/rejection, accumulator reset, comparator and uncertainty. Actual runtime/code/input/output/controls, scoped PASS/FAIL/HOLD and exact stop/reopen. No guessed duty, burst-as-continuous or arbitrary replication. R1 NOT_RUN/SUSPENDED. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current screening direction — ATHENA-III-012
 [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Stage01 execution only for a concrete Daedalus/Maxwell-approved narrow evidence-backed screening test, not a full candidate model or arbitrary synthetic sweep. Require admitted inputs/valid bounds and actual runtime receipt; return scoped PASS/FAIL/HOLD with exact stop/reopen criteria. TALOS-III-004 C04-R1 remains NOT_RUN/SUSPENDED. Existing TQ029/038 closures and ARQ009 deferral unchanged. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -15,6 +15,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 coordinate one shared stationary passive thermal screen under Stage01. With Daedalus reconcile distinct expansion/switching/accumulation/recuperation hypotheses, actual accessible stationary evidence and at most one highest-potential recommendation or NO ELIGIBLE. C02 stationary subcard if related family, new slot only genuinely distinct. No ocean replication or transfer. Seek positive restored-cycle modeled net and conservative matched advantage. Selective TPV reserve; existing stops retained. No selection/development/replacement. Trial unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current screening direction — ATHENA-III-012
 [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Founder APPROVES evidence-first Stage01 intake. Custodian of one shared inventory; reconcile existing C01/C02/C05/C06 and genuinely distinct C07–10 with prior portfolio, not mandatory variants. First obtain actual open quantitative evidence from Argus/Hermes/Mnemosyne; with Daedalus choose at most one best independently tractable screening recommendation or NO ELIGIBLE. Record candidate ID, owner/reviewer, receipt, differentiated mechanism, decisive feasibility test and PASS/FAIL/HOLD scoped admission. No selection, lead replacement, development or broad Stage02 advance. R1/Z1 remain suspended. Trial unchanged. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
 

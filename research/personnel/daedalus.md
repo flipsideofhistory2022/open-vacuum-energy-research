@@ -14,6 +14,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 technical owner: invent stationary thermal conversion architectures, not ocean float replicas. Explore PCM volume change, solid expansion, passive mechanical/thermal switching, accumulation and recuperation as distinct hypotheses or complementary components; check prior art and changed bottleneck. Specify real source/sink, full cycle, return work, losses, restored state, useful terminal and comparator. One evidence-supported bounded contract with Maxwell, no detailed design/physical release or reopening failed routes absent new evidence. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current screening direction — ATHENA-III-012
 [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Stage01 evidence-first screening now authorized. Co-own distinct concept cards with Prometheus; identify real replenished resource, physical coupling, bottleneck addressed, full-cycle boundary, compatible measured input, strongest comparator and one decisive falsifier. Reject recycled mechanisms or inaccessible essential fields early. Give one owner-specified screening contract only if evidence supports it; no detailed design, broad Stage02 or lead replacement. Preserve V001/V003/CodexIV027 pump scope and Z1 optical/source distinction; R1/Z1 STOP. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
 

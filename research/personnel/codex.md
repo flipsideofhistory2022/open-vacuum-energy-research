@@ -12,6 +12,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): Independently verify stationary thermal decisive calculation, actual evidence/execution receipts, cycle integral, heat/exergy, period, full mass/footprint density, accumulator restoration and scaling; check comparator/uncertainty. Preserve CODEX-IV-030 conditional ocean inconsistency, not corrected measurement or family exclusion. No routine replay or unrelated sweep. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Preserve CODEX-IV-011 reported actual independent Python matrix execution (108 cases, scoped reproduction, max closure error 4.44e-16), equal nominal injected energy .07071067812, coherent .06227615638 vs weak .02227476746; overhead threshold .04556900949 conditional, full restored resource-free net <=0. Full preparation/controller/reset/communication matched ledger HOLD; no retroactive credit for prior withdrawn executions. Review actual C04 run or decisive bound independently; no repeat QET sweeps. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

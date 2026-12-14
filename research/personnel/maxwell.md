@@ -13,6 +13,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 approve one bounded stationary thermal screening contract with Daedalus: signed cyclic mechanical work, actual terminal electrical energy minus all imports/aux, complete restoration/heat/exergy ledger, full period including dwell/reset, complete mass/footprint/volume power density, heat-transfer and resource-constrained scale. Storage state restored; burst not mean. Matched optimized reference and joint uncertainty, zero-gradient/no-reset controls. Only admissible inputs or justified bounds, no extensive speculative model. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current screening direction — ATHENA-III-012
 [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Stage01 bounded decision-screening support only: review owner-specified feasibility inequality, full signed resource/net/uncertainty boundary, physically admissible inputs and matched reference. Perform a scoped hand/actual numerical check only if it changes admission/disposition and is within screening authorization. No broad Stage02, candidate development, speculative parameter optimization or duplicate approval; C04 approved spec remains NOT_RUN pending actual qualified evidence. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
 

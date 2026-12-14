@@ -18,6 +18,10 @@ Role: Director of Research Personnel and Organizational Development
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): Coordinate P0 stationary passive thermal invention within existing Stage01, evidence admission and one approved bounded test, independent comparison; no selection/development/replacement. Preserve all stops, selective TPV reserve, Group A distinct fundamental freedom, authorizations/TGT100 and Atlas independence. Review actual decisions. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current screening direction — ATHENA-III-012
 [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Implement founder-approved Stage01 evidence-first restart, coordinate one shared screening intake and review actual decisions. Preserve both suspended architectures, no new practical lead selection or replacement, broad elimination/development or physical release. All roles read current central decision, no contact, final TGT100, all holds and permanent appointments; Atlas independent. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -13,6 +13,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 compatible measured PCM or solid expansion properties: reversible volume/strain under load, latent/sensible heat, conductivity and thermal geometry, hysteresis, creep/seal/friction/fatigue, usable pressure/stress and heating/cooling/reset time. Same specimen or justified conservative compatibility; distinguish useful work from free expansion. No ocean data transfer or arbitrary sweeps. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current screening direction — ATHENA-III-012
 [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Screen material feasibility for evidence-admitted Stage01 concepts using compatible same-specimen measured properties, actual operating state, durability, heat/field/fluid restoration and geometry. Identify one decisive material constraint or missing field; no arbitrary sweeps or incompatible joins. No routine R1/Z1 tuning; only exact reopen evidence. No fabrication or procurement. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
 

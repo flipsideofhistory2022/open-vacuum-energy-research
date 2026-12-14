@@ -11,6 +11,10 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 
 
 
+
+## Current priority — ATHENA-III-013
+[ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): Independently challenge consequential stationary thermal result: complete energy/exergy/restoration, passive switching work, heat access/sink, accumulator losses, matched useful service and strongest optimized feasible reference. Burst vs cycle average; no reference candidate cap. Review decisive result only, preserve negative findings and TPV reserve. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Independently challenge C04 approved boundary, strongest optimized conventional generator and paired net margin when actionable; reference not subject to candidate cap. Preserve JANUS-III-010 restricted direct-coupling coherent recovery result and CodexIV011 reproduction, not vacuum extraction or universal/remote advantage. Further extraction research only distinct hypotheses, not repeated endpoint sweeps. C03 comparator challenge only credible architecture. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 
