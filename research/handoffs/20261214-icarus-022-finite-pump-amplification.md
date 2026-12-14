@@ -1,2 +1,5 @@
 # ICARUS-022 — Finite-pump amplification
 2026-12-14 UTC. Start e7cd789ff4e63317b5e7960c2b1e4db78c00cc03; prewrite e7cd789ff4e63317b5e7960c2b1e4db78c00cc03. [Note](../icarus_022_finite_pump_amplification_20261214.md), [code](../../models/icarus_022_finite_pump_amplification_20261214.js), [actual output](../../results/icarus_022_finite_pump_amplification_20261214.json). Actual indexed APS PRA107.023712 and PRA110.013712, IOP ab05a8 snippets, no measured data. PASS_SCOPED at equal64E, seed2/pump31 additional pair local ergotropy54.938783E vs unseeded43.278177E; all fuel from finite prepared modes. 48061 actual checks; no independent replay. FAIL net creation; HOLD actual matched pump/control/replenishment. Historical ICARUS021 fresh-access claims withdrawn. Janus/Codex review via artifact. All holds unchanged.
+
+## Source-provenance correction (2026-12-14)
+[Historical correction](../icarus/source_provenance_correction_20261214.md): fresh retrieval claims are withdrawn; actual return of external source content was not established. Executed calculation retained independently. Prior finite-pump Hamiltonian treated in Theo029; 022 seed-allocation extension only.

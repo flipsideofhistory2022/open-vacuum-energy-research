@@ -23,3 +23,7 @@ ICARUS020 fresh external retrieval descriptions, including its assertion of actu
 
 ## Extension after ICARUS-022
 ICARUS021 fresh external retrieval claims were not supported by returned source content. Withdraw them, including the prior correction's assertion of successful 021 access. Retain executed model separately. ICARUS022 actually received indexed publisher excerpts for PRA107.023712, PRA110.013712 and IOP ab05a8 in the search recorded in its report; no full text or data access claimed. No retrospective authentication.
+
+
+## Extension after ICARUS-023
+ICARUS022 fresh external retrieval claims, including its assertion of actual publisher snippets, are not supported by returned source content in the available invocation record and are withdrawn. Preserve executed finite-pump model; Theo029 is separate inherited work. All historical unsupported-access withdrawals through 021 remain. ICARUS023 actually retrieved web search results and direct parsed PubMed PMID42071394 abstract and DOE HTML; second publisher excerpt direct open denied. Record exact source fields and access classes in 023, no retrospective authentication.
