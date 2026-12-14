@@ -1,0 +1,5 @@
+# CODEX-IV-017 — C04 ORC reference-domain review
+- Codex IV, 2026-12-14 UTC. Starting/refreshed observed recent head 7b8c29fd0ab3d915e589efc142e7db3bc40835d6. ARGUS-IV-017/HERMES-IV-010/VULCAN-III-009 reviewed.
+- [Independent source receipt and disposition](../codex_iv_017_c04_orc_domain_20261214.md). Actual direct HTML open and finds of Moradi et al. DOI 10.3390/app11051984: Table 3 hot-fluid inlet 119.7–150.7 C, cold inlet 8.7–19.6 C; Eq7 generator minus refrigerant pump. The reported ~200 W/~1.2% cycle net is outside the C04 60–80 C reference resource domain.
+- PASS_SCOPED source/ledger review; FAIL_SCOPED direct temperature matching for this dataset; HOLD C04 actual matched net and TGT100. No general ORC elimination, no assumed extrapolation, no simulation. Need same-resource conventional reference with all electrical auxiliaries and approved Talos contract.
+- Route to Argus, Daedalus, Maxwell, Talos, Mnemosyne and Prometheus via artifact only. No external contact, promotion, physical action or index change. Preserve all gates and prior withdrawals.
