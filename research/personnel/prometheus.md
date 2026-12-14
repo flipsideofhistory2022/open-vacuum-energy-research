@@ -13,6 +13,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current decision — ATHENA-III-011
+[ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): PROMETHEUS-II-001/002/003 already consolidate dual approvals, evidence admission and owner-confirmed stop. Both C04-R1/C03-Z1 formally SUSPENDED, science HOLD, Talos NOT_RUN; no eligible replacement. Maintain shared register and exact reopen conditions, no further routine consolidation unless actual change. Founder decision requested to resume evidence-first Stage01 intake ONLY, not selection/design or Timanfaya replacement. Do not start screening until approval. Trial unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Coordinate one shared C04 decision packet: owner and Maxwell contract approval, Hermes/Argus/Vulcan inputs, Mnemosyne audit, Talos actual execution when ready, Janus/Codex review. Update BREAKTHROUGH-001 with PASS/FAIL/HOLD and decisive evidence; no inferred PASS. C03 secondary distinct thermal architecture or stop. Retain IV013 NO ELIGIBLE, no new parallel concept churn. Timanfaya sole suspended lead, no replacement/promotion absent founder approval and qualified evidence. Trial unchanged. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

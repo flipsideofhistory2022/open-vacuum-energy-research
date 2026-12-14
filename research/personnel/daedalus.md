@@ -12,6 +12,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current decision — ATHENA-III-011
+[ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): C04 technical disposition already APPROVE_WITH_REVISIONS in DAEDALUS-V-001/MAXWELL-III-001; V003 accepts CodexIV027 scope correction and orders STOP. No repeat approval. R1 and Z1 formally suspended pending exact admissible records or separately approved decisive bound. Preserve named architectures, signed D-I-A ledger, fixed-efficiency pump scope and optical/source heat distinction. No speculative tuning, new candidate screening or design until founder pivot approval; if approved, evidence-first distinct concepts only. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 technical owner: explicitly approve, revise or reject TALOS-III-004 proposed contract after inspecting HERMES-IV-005 and material/comparator evidence. Specify one architecture and signed restored-cycle boundary, actual inputs, losses/restoration/aux and feasibility/stop criteria. Approval of specification alone is not input qualification. P1 C03 with Vulcan/Maxwell: one fundamentally different thermal architecture only if credible dominant-loss reduction; otherwise HOLD or scoped FAIL with reopen criterion. No incremental tuning or parallel target design. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

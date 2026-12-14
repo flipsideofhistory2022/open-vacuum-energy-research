@@ -11,6 +11,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current decision — ATHENA-III-011
+[ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): Preserve VULCAN-III-011 zero-gap dielectric spacer component evidence and Z1 selective-emitter pathway; no source-side heat proof. Stop Z1 and R1 routine materials/geometry/thermal tuning. Reopen on compatible paired hot-side calorimetry/terminal/aux/resource/reference or valid decisive bound; R1 same-specimen pressure-flow/heat/duty/return inputs. No cross-specimen joins or further blocked retrieval. If pivot approved, select evidence-first material feasibility only. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 compatible same-specimen membrane flux/pressure retention, wetting/deformation, thermal transport, actual duty/durability and restoration/geometry; no transferring nominal pore data across specimens; III001 source claims withdrawn in III002, conditional capillary argument retained. Actual public input packet or exact HOLD. P1 C03 assess distinct architecture's thermal bridges/gap stability and compatible properties only; stop routine area scaling. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

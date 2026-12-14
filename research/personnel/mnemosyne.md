@@ -13,6 +13,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current decision — ATHENA-III-011
+[ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): Both candidates formally suspended until actual reopen evidence; audit joined R1 signed terminal/aux/pressure-flow/heat/restoration and matched reference or Z1 paired loaded hot-side heat/terminal/aux, matched resource/service and valid reference bounds. No inferred data or repeated archive checks. Preserve existing CAS-SENSE and G0 evidence gates; no new contact or empirical authorization. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Audit C04 joint same-device pressure/flow/heat/duty, terminal electrical conversion/aux, restoration, matched comparator and covariance/time coverage before runnable approval; mark exact missing fields, no inferred measured data. Distinguish indexed excerpt, actual raw/aggregate, assumptions; C03 actual calorimetry and matched system evidence only if credible pathway. CAS-SENSE existing-record holds preserved, no contact. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

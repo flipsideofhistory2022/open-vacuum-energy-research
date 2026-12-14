@@ -1,6 +1,10 @@
 # Project OVER — BREAKTHROUGH-001 shared invention register
 Opened 2026-12-13 UTC by ATHENA-III-009. Starting main 36ef72e832302579414e72be0c8b466d0ccdca28. [Organizational decision](../personnel/20261213-athena-iii-009-breakthrough-programme.md). Prometheus programme coordinator/register custodian; Daedalus technical invention owner; Vulcan compatible measured materials; Maxwell model lead, Talos implementation; C evidence/engineering, D independent verification. No actual concept qualification, calculation, selection or experimental milestone established by creating this register. 
 
+
+## Current organizational disposition — ATHENA-III-011 (2026-12-14 UTC)
+[Decision and reopening rules](../personnel/20261214-athena-iii-011-decision-closure-and-pivot.md). AtlasII005 approval blocker superseded by actual dual approvals and Prometheus II001–003. C04 approval dependency CLOSED_SCOPED; R1 HOLD/SUSPENDED, TALOS-III-004 NOT_RUN. Z1 distinct pathway PASS_SCOPED, actual comparative/TGT HOLD/SUSPENDED; owner V003 stop confirmed. No eligible replacement. Reopen R1 only joined restored-cycle signed terminal/aux/pressure-flow/heat, matched reference or separately owner-approved decisive bound; Z1 only paired loaded total source heat/terminal/aux, matched resource/service and feasible optimized reference or valid bound. No repeat approval/search/sweep. Founder decision requested to resume evidence-first Stage01 intake; not authorized yet. No selection/development or lead replacement. Timanfaya sole suspended lead. All other gates unchanged.
+
 ## Current decision cycle — ATHENA-III-010 (2026-12-13 UTC)
 [Founder-directed cycle and contract gates](../personnel/20261213-athena-iii-010-candidate-decision-cycle.md). Stage 01 inventory incomplete; narrow C04/C03 early elimination exception only, no global Stage 02 completion or selection/development. Other intake deferred. 
 | Question | Scoped status | Decisive next action |
@@ -23,8 +27,8 @@ Observed starting history 07e180acfaaad43684a065c5b8facda0e67c8de2. [DAEDALUS-V-
 ## Stage board
 | Stage | Status | Exit evidence |
 |---|---|---|
-| 01 Invent | OPEN — inventory incomplete; other intake deferred for focused cycle | Ten substantially distinct, physically specified concept cards, or explicit shortfall and why; no filler variants |
-| 02 Eliminate | LIMITED OPEN — C04/C03 early screening only per founder; all other concepts locked | Each card scoped physical/model/engineering/evidence disposition, decisive condition and reopen criteria |
+| 01 Invent | DEFERRED — evidence-first restart awaiting founder approval | Ten substantially distinct, physically specified concept cards, or explicit shortfall and why; no filler variants |
+| 02 Eliminate | SUSPENDED — R1/Z1 HOLD, event-driven reopening only on exact evidence/approved bound | Each card scoped physical/model/engineering/evidence disposition, decisive condition and reopen criteria |
 | 03 Select | LOCKED pending elimination | At most one independently tractable source-qualified replacement recommendation or NO ELIGIBLE; Atlas assessment; explicit founder approval needed before replacing Timanfaya |
 | 04 Develop | LOCKED | Authorized single lead plus E1 qualified inputs, complete modeled full-cycle system and matched optimized reference |
 | 05 Challenge | LOCKED | Independent Janus/Codex scoped checks, assumptions, uncertainty, falsification and paired advantage |
@@ -36,8 +40,8 @@ Six prompts relayed from Atlas; four open slots for independently generated dist
 |---|---|---|
 | C01 | Quantum tunnelling + thermal gradient: differential energy-selective conversion vs best conventional thermal converter? | UNASSESSED |
 | C02 | Phase transition + passive switching: complete regenerated thermal/material cycle with low control consumption? | UNASSESSED |
-| C03 | Near-field radiation + TPV: complete emitter-to-load conversion and matched heat-extraction advantage? | HOLD — secondary architecture gate |
-| C04 | Thermo-osmosis + pressure conversion: actual passive heat-driven flow and electrical conversion with full return ledger? | HOLD — P0 specification approved; admissible inputs pending |
+| C03 | Near-field radiation + TPV: complete emitter-to-load conversion and matched heat-extraction advantage? | HOLD / SUSPENDED — C03-Z1 source-side evidence absent |
+| C04 | Thermo-osmosis + pressure conversion: actual passive heat-driven flow and electrical conversion with full return ledger? | HOLD / SUSPENDED — C04-R1 specification approved; Talos NOT_RUN, inputs absent |
 | C05 | Electrochemical gradient + waste heat: heat-driven regeneration with complete chemical inventory and auxiliaries? | UNASSESSED |
 | C06 | Collective quantum effects + storage: transfer performance under full preparation/reset and matched conventional storage? | UNASSESSED |
 | C07 | Open — distinct mechanism | EMPTY |

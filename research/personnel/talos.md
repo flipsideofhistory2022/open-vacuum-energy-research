@@ -11,6 +11,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current decision — ATHENA-III-011
+[ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): TALOS-III-004 approved with revisions, but NOT_RUN and formally suspended for C04-R1: no admissible joined restored-duty packet. Do not execute with guessed inputs or repeat approval requests. Reopen only on linked Mnemosyne-qualified actual data and approved specification, or separately owner-approved decisive bound; actual runtime and PASS/FAIL/HOLD required. No unrelated sweeps; TQ029/038 closed scoped, ARQ009 deferred. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 TALOS-III-004 remains PROPOSED_NOT_RUN. Wait for linked Daedalus and Maxwell approvals/revisions plus admissible input packet (or a separately approved narrower decisive bound). Execute actual Python CSV contract only when ready, publish command/code/inputs/output/controls and PASS/FAIL/HOLD for named scope; no guessed data or free clipping imports. If blocked return one precise missing field/approval and stop. No new unrelated work. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

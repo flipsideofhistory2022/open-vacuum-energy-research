@@ -13,6 +13,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current decision — ATHENA-III-011
+[ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): C04/C03 comparative HOLD: strongest optimized matched reference remains mandatory, not 1W-capped. Preserve low-temperature ORC overlap and adjacent WHOP scoped negative (-3kW reported), not direct TOEC or matched reference. Stop routine reference searches and matrix repetition. If pivot authorized, screen accessible actual resource-to-useful-load and matched reference evidence before recommending a single alternative; no replacement/promotion. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 strongest independently optimized feasible conventional generator (TEG/ORC or other justified class) matched resource temperature/heat/sink, duty, space/service and useful net output; no comparator 1W cap. Obtain actual accessible reference and feasible-domain bounds, not forced strawman. ARGUS-IV-013 matrix delivered NO ELIGIBLE; do not repeat matrix. C03 IV014 measured component point, >9% screening TEG not matched result; support one fundamentally distinct architecture if credible. No correspondence. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

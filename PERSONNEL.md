@@ -1,6 +1,6 @@
 # Project OVER — Central personnel register
-Version 15 | maintained by Athena III | 2026-12-13 UTC
-Reviewed main: 45ced02db039529b92a6e22d84d22354cd230b58. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 16 | maintained by Athena III | 2026-12-14 UTC
+Reviewed main: 5b3826d5d7cb08ddbba00fa89637bcf735f3ba6b. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
@@ -11,6 +11,10 @@ Reviewed main: 45ced02db039529b92a6e22d84d22354cd230b58. Latest identifiers belo
 
 
 
+
+
+## ATHENA-III-011 — Dependency resolved; architecture suspensions (2026-12-14 UTC)
+[Current decision](research/personnel/20261214-athena-iii-011-decision-closure-and-pivot.md) · [Shared register](research/breakthrough/BREAKTHROUGH-001.md). ATLAS-II-005 approval blocker superseded by DAEDALUS-V-001/MAXWELL-III-001 dual APPROVE_WITH_REVISIONS, PROMETHEUS-II-001–003 consolidation and owner V003 stop. C04-R1 HOLD/SUSPENDED, Talos NOT_RUN; C03-Z1 distinct path PASS_SCOPED, comparative HOLD/SUSPENDED. Ariadne approval dependency closed scoped, exact evidence triggers only. Founder approval requested to resume evidence-first Stage01 screening; not yet authorized. No selection/development or Timanfaya replacement. Group A distinct original theory protected, no repeated established branches; Janus/Codex decisive independent review, Hephaestus/Mira existing qualification. No contact, physical release or schedule/staff changes; TGT100 and all holds retained. All roles read this decision before GO; targeted cards updated, unaffected cards' conflicting routine directions superseded.
 
 ## ATHENA-III-010 — Focused candidate decisions (2026-12-13 UTC)
 [Current cycle and all assignments](research/personnel/20261213-athena-iii-010-candidate-decision-cycle.md) · [Shared register](research/breakthrough/BREAKTHROUGH-001.md). C04 P0 HOLD: Daedalus/Maxwell review TALOS-III-004 proposed contract; Hermes/Argus/Vulcan public compatible inputs, Mnemosyne audit, Talos actual execution only when approved/ready, Janus/Codex review. C03 P1 HOLD: one fundamentally different thermal-loss architecture or stop. Preserve JanusIII010/CodexIV011 scoped coherent recovery PASS, full extraction ledger HOLD, distinct hypotheses only. Founder directs early scoped C04/C03 elimination while Stage01 incomplete; no selection/development. Every investigation scoped PASS/FAIL/HOLD with decisive evidence or precise blocker; intermediate matched-resource full-cycle net comparison, TGT100 unchanged. Timanfaya sole suspended lead; no replacement/advancement absent required evidence and founder approval. No contact, unrelated sweeps or physical release; Atlas independence retained.

@@ -14,6 +14,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current decision — ATHENA-III-011
+[ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): HERMES-IV-016/017 evidence-admission gates and prior access corrections retained. R1/Z1 no repeat broad acquisition, no new author requests or correspondence. Reopen only on concrete independently accessible same-architecture joined records as specified in shared register, or admissible owner-approved bound. Lee2022 model and Woolf optical efficiency are not system measurements. New screening acquisition only after founder pivot approval. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 targeted public evidence only: joint same-device pressure-flow/heat/duty and generator terminal/load/map, restoration and auxiliaries per approved contract. HERMES-IV-005 indexed supplement identifies needle valve, future turbine; 1.39+/-0.25 W/m2 hydraulic, not electrical; no repeat inaccessible Li supplement routes absent distinct open source. Actual receipts or precise HOLD. No correspondence. P1 C03 actual hot-side calorimetry only if credible distinct route requested. Preserve IV002–004 access withdrawals. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

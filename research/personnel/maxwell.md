@@ -11,6 +11,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+
+## Current decision — ATHENA-III-011
+[ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): C04 computational specification APPROVE_WITH_REVISIONS complete (MAXWELL-III-001); no repeat approval or generic computation. R1 signed generator ports D-I-A including imports in auxiliary cap, full restored duty, shared uncertainty and optimized matched reference unchanged. Only approve a narrower decisive bound if actual defensible inputs and scoped decision exist. C03-Z1 source-side loss gate HOLD; no synthetic sweep. Both routine tracks suspended. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): P0 C04 contract co-review: confirm/revise Talos algorithm, signed generating/import modes, mutually exclusive losses/aux, full window and correlated uncertainty, optimized reference. Record explicit approval/disposition and remaining input schema; no computation with absent inputs. Support C03 distinct architecture only on decisive quantitative heat-loss bound; no incremental sweeps. Preserve actual execution receipts and TQ029/038 scoped closures. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

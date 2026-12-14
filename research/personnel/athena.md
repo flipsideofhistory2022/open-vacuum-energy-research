@@ -16,6 +16,10 @@ Role: Director of Research Personnel and Organizational Development
 
 
 
+
+## Current decision — ATHENA-III-011
+[ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): AtlasII005 technical approval blocker superseded by subsequent owner approvals and Prometheus consolidation. Formalize both scoped architecture suspensions, preserve reopening triggers and request founder approval to resume evidence-first Stage01 screening, not replacement. No repeat instructions or indefinite HOLD cycles. Preserve distinct Group A vacuum hypotheses, all gates, permanent appointments and Atlas independence. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Coordinate C04 first, C03 secondary and protected distinct Group A research. Require scoped PASS/FAIL/HOLD with decisive evidence or exact missing field; no unrelated investigations or unsupported stage advancement. No-contact policy, current lead, approvals, permanent appointments, all restrictions preserved. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 
