@@ -79,3 +79,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-023 — Solar pump and residual heat gate
 [Report](../icarus_023_solar_pump_heat_recovery_gate_20261214.md). PASS_SCOPED reported 97.28W solar laser at 2.7m²/802Wm^-2 (direct PubMed abstract). FAIL laser-only electrical conversion at measured point vs stipulated equal-area 20% PV even ideal downstream. HOLD hybrid residual heat/exergy, measured aux/duty. Actual direct DOE HTML and indexed second optical point (direct open denied); historical 022 source claims withdrawn. No physical/candidate change.
+
+## ICARUS-024 — Mechanical vibration control ceiling
+[Report](../icarus_024_vibration_control_ceiling_20261214.md). PASS_SCOPED exact stroke/viscous-loss upper bound; relative gain <=4/pi vs optimized harmonic reference. Synthetic example .143006W vs .132406W, max extra overhead .010601W. FAIL larger same-boundary gain; HOLD real source/load/controls. Actual indexed Halvorsen primary abstract, direct meta open denied. ICARUS023 source facts freshly corroborated, prior access claims withdrawn. No physical/candidate change.

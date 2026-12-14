@@ -27,3 +27,7 @@ ICARUS021 fresh external retrieval claims were not supported by returned source 
 
 ## Extension after ICARUS-023
 ICARUS022 fresh external retrieval claims, including its assertion of actual publisher snippets, are not supported by returned source content in the available invocation record and are withdrawn. Preserve executed finite-pump model; Theo029 is separate inherited work. All historical unsupported-access withdrawals through 021 remain. ICARUS023 actually retrieved web search results and direct parsed PubMed PMID42071394 abstract and DOE HTML; second publisher excerpt direct open denied. Record exact source fields and access classes in 023, no retrospective authentication.
+
+
+## Extension after ICARUS-024
+Withdraw ICARUS023 historical fresh-access claims and exact line-count assertions because contemporaneous returned source content is absent in the available record. Actual ICARUS024 retrieval now corroborates the two solar laser operating points and DOE module efficiency range. See ICARUS024 report for exact actual receipt classes, browser-check denial and corrected journal name. Fresh confirmation of facts does not retroactively establish earlier retrieval. ICARUS024 vibration bound context supported by actual indexed Halvorsen abstract and search excerpts; direct publisher open denied. No PDF analysis or physical calibration.

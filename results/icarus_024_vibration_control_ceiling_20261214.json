@@ -1,0 +1,140 @@
+{
+  "model": "harmonic prescribed base, one proof mass, stroke constraint, parasitic viscous loss, arbitrary ideal net work control",
+  "rows": [
+    {
+      "lambda": 0.0001,
+      "alpha": 0.06695329938549888,
+      "normalized_ceiling": 0.0002543055731100013,
+      "normalized_linear": 0.00019999000000000001,
+      "gain": 1.2715914451222625,
+      "relative_gain_pct": 27.159144512226252,
+      "quadrature": 0.00025430562906345294,
+      "travel": 0.00010000002202207143
+    },
+    {
+      "lambda": 0.001,
+      "alpha": 0.1443251606434463,
+      "normalized_ceiling": 0.00253059235731457,
+      "normalized_linear": 0.001999,
+      "gain": 1.2659291432288997,
+      "relative_gain_pct": 26.59291432288997,
+      "quadrature": 0.0025305925556008803,
+      "travel": 0.0010000000786854757
+    },
+    {
+      "lambda": 0.01,
+      "alpha": 0.3117327969893887,
+      "normalized_ceiling": 0.024728061851376194,
+      "normalized_linear": 0.0199,
+      "gain": 1.2426161734359895,
+      "relative_gain_pct": 24.26161734359895,
+      "quadrature": 0.024728060780096928,
+      "travel": 0.009999999558008493
+    },
+    {
+      "lambda": 0.05,
+      "alpha": 0.5364724211118701,
+      "normalized_ceiling": 0.11657706555666318,
+      "normalized_linear": 0.0975,
+      "gain": 1.195662210837571,
+      "relative_gain_pct": 19.566221083757096,
+      "quadrature": 0.11657706554999477,
+      "travel": 0.04999999999694373
+    },
+    {
+      "lambda": 0.1,
+      "alpha": 0.679898074380948,
+      "normalized_ceiling": 0.2205979636937431,
+      "normalized_linear": 0.19,
+      "gain": 1.1610419141775952,
+      "relative_gain_pct": 16.104191417759516,
+      "quadrature": 0.22059796292097708,
+      "travel": 0.09999999960974677
+    },
+    {
+      "lambda": 0.2,
+      "alpha": 0.8649672448442143,
+      "normalized_ceiling": 0.4015486544031047,
+      "normalized_linear": 0.36,
+      "gain": 1.1154129288975132,
+      "relative_gain_pct": 11.54129288975132,
+      "quadrature": 0.4015486525897562,
+      "travel": 0.19999999890221992
+    },
+    {
+      "lambda": 0.3141592653589793,
+      "alpha": 1.0152469221400522,
+      "normalized_ceiling": 0.5720252282474345,
+      "normalized_linear": 0.529622486707065,
+      "gain": 1.0800622001607392,
+      "relative_gain_pct": 8.006220016073918,
+      "quadrature": 0.5720252284494984,
+      "travel": 0.31415926550938617
+    },
+    {
+      "lambda": 0.5,
+      "alpha": 1.202490936198235,
+      "normalized_ceiling": 0.7809002936842071,
+      "normalized_linear": 0.75,
+      "gain": 1.0412003915789427,
+      "relative_gain_pct": 4.120039157894273,
+      "quadrature": 0.7809002936449317,
+      "travel": 0.4999999999570872
+    },
+    {
+      "lambda": 0.75,
+      "alpha": 1.401813717848412,
+      "normalized_ceiling": 0.9474805523243426,
+      "normalized_linear": 0.9375,
+      "gain": 1.0106459224792987,
+      "relative_gain_pct": 1.0645922479298742,
+      "quadrature": 0.947480552498734,
+      "travel": 0.7500000004070417
+    },
+    {
+      "lambda": 0.9,
+      "alpha": 1.505742826121335,
+      "normalized_ceiling": 0.9917813066924879,
+      "normalized_linear": 0.99,
+      "gain": 1.0017992996893816,
+      "relative_gain_pct": 0.17992996893816393,
+      "quadrature": 0.9917813068203227,
+      "travel": 0.9000000007725832
+    },
+    {
+      "lambda": 1,
+      "alpha": 1.5707963267948966,
+      "normalized_ceiling": 1,
+      "normalized_linear": 1,
+      "gain": 1,
+      "relative_gain_pct": 0,
+      "quadrature": 1.0000000000000016,
+      "travel": 1.0000000010280858
+    },
+    {
+      "lambda": 2,
+      "alpha": 1.5707963267948966,
+      "normalized_ceiling": 1,
+      "normalized_linear": 1,
+      "gain": 1,
+      "relative_gain_pct": 0,
+      "quadrature": 1.0000000000000016,
+      "travel": 1.0000000010280858
+    }
+  ],
+  "example": {
+    "m": 1,
+    "acc": 1,
+    "f": 5,
+    "X": 0.01,
+    "b": 0.5,
+    "F": 1,
+    "lambda": 0.3141592653589793,
+    "linear_W": 0.13240562167676626,
+    "ceiling_W": 0.14300630706185863,
+    "lossless_W": 0.2,
+    "extra_over_linear_W": 0.010600685385092373,
+    "mass_min_101W_lossless": 505
+  },
+  "checks": 39
+}
