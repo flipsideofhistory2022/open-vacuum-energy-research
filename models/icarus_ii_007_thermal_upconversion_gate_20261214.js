@@ -1,0 +1,2 @@
+function run(){const incident=1,absorbed=.16*incident,eta=.014,output=absorbed*eta,heatFraction=1-850/914,minHeat=output*heatFraction;const rows=[.05,.1,.2,.5].map(e=>({heatReferenceEfficiency:e,maxHeat:output/e,marginAtMinHeat:output-e*minHeat}));if(!(minHeat>0&&output<absorbed&&rows.every(x=>x.maxHeat>minHeat)))throw Error("check");return {incident,absorbed,eta,output,incidentRatio:output/incident,heatFraction,minHeat,rows};}
+console.log(JSON.stringify(run(),null,2));

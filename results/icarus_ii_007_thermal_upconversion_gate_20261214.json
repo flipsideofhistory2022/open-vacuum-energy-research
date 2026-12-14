@@ -1,0 +1,33 @@
+{
+  "runtime": "ECMAScript tool isolate",
+  "assertions": 1,
+  "incident": 1,
+  "absorbed": 0.16,
+  "eta": 0.014,
+  "output": 0.0022400000000000002,
+  "incidentRatio": 0.0022400000000000002,
+  "heatFraction": 0.07002188183807445,
+  "minHeat": 0.00015684901531728677,
+  "rows": [
+    {
+      "heatReferenceEfficiency": 0.05,
+      "maxHeat": 0.0448,
+      "marginAtMinHeat": 0.002232157549234136
+    },
+    {
+      "heatReferenceEfficiency": 0.1,
+      "maxHeat": 0.0224,
+      "marginAtMinHeat": 0.0022243150984682714
+    },
+    {
+      "heatReferenceEfficiency": 0.2,
+      "maxHeat": 0.0112,
+      "marginAtMinHeat": 0.002208630196936543
+    },
+    {
+      "heatReferenceEfficiency": 0.5,
+      "maxHeat": 0.0044800000000000005,
+      "marginAtMinHeat": 0.0021615754923413567
+    }
+  ]
+}
