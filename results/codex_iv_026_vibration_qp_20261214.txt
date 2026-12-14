@@ -1,0 +1,17 @@
+numpy 2.3.5
+lambda=0.010000000 N=128 qp=0.024725729651 exact=0.024728061851 deficit=2.332e-06 discrete_gap_bound=2.046e-10 projected_grad=2.736e-11 iterations=13 success=True
+lambda=0.010000000 N=512 qp=0.024727906155 exact=0.024728061851 deficit=1.557e-07 discrete_gap_bound=1.008e-08 projected_grad=2.853e-10 iterations=66 success=True
+lambda=0.100000000 N=128 qp=0.220572890504 exact=0.220597963694 deficit=2.507e-05 discrete_gap_bound=1.488e-08 projected_grad=6.410e-10 iterations=33 success=True
+lambda=0.100000000 N=512 qp=0.220596448621 exact=0.220597963694 deficit=1.515e-06 discrete_gap_bound=5.864e-07 projected_grad=9.570e-09 iterations=211 success=True
+lambda=0.314159265 N=128 qp=0.571951003296 exact=0.572025228247 deficit=7.422e-05 discrete_gap_bound=1.081e-07 projected_grad=4.802e-09 iterations=55 success=True
+lambda=0.314159265 N=512 qp=0.572020669912 exact=0.572025228247 deficit=4.558e-06 discrete_gap_bound=1.410e-06 projected_grad=9.993e-09 iterations=289 success=True
+fixture_W 0.14300630706185866 linear_W 0.13240562167676626 max_extra_overhead_W 0.010600685385092401 equal_aux_efficiency_ratio 0.9258726023845439
+lambda=0.500000000 N=128 qp=0.780789507681 exact=0.780900293684 deficit=1.108e-04 discrete_gap_bound=7.175e-07 projected_grad=1.819e-08 iterations=64 success=True
+lambda=0.500000000 N=512 qp=0.780893367999 exact=0.780900293684 deficit=6.926e-06 discrete_gap_bound=1.607e-06 projected_grad=1.506e-08 iterations=309 success=True
+lambda=0.900000000 N=128 qp=0.991594773771 exact=0.991781306692 deficit=1.865e-04 discrete_gap_bound=7.029e-07 projected_grad=2.237e-08 iterations=76 success=True
+lambda=0.900000000 N=512 qp=0.991769757409 exact=0.991781306692 deficit=1.155e-05 discrete_gap_bound=3.469e-06 projected_grad=2.997e-08 iterations=348 success=True
+lambda=1.000000000 N=128 qp=0.999799218512 exact=1.000000000000 deficit=2.008e-04 discrete_gap_bound=2.852e-13 projected_grad=1.152e-14 iterations=0 success=True
+lambda=1.000000000 N=512 qp=0.999987450212 exact=1.000000000000 deficit=1.255e-05 discrete_gap_bound=5.065e-12 projected_grad=5.880e-14 iterations=0 success=True
+lambda=2.000000000 N=128 qp=0.999799218512 exact=1.000000000000 deficit=2.008e-04 discrete_gap_bound=5.652e-13 projected_grad=2.304e-14 iterations=0 success=True
+lambda=2.000000000 N=512 qp=0.999987450212 exact=1.000000000000 deficit=1.255e-05 discrete_gap_bound=1.015e-11 projected_grad=1.176e-13 iterations=0 success=True
+49 assertions passed (14*3 + 7)
