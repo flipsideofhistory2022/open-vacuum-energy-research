@@ -30,3 +30,7 @@ Tolman 1930 publisher abstract https://journals.aps.org/pr/abstract/10.1103/Phys
 
 ## Decision
 FAIL practical specified energy-only gravity-gradient route, not a general GR exclusion. No change in complete monopole at fixed energy; even in endpoint reversal, Delta F scales E L^2 R^-4 for small L/R, vanishes as L->0. Falsifier: calibrated differential measurement with actual complete stress-energy geometry and signed ports outside predicted uncertainty after centroid shifts, stress, leakage, thermal and vibration controls. Reopen with distinct covariant prediction consistent with existing tests, or real external resource plus matched conventional advantage. Actual comparator optimized conventional movable mass/actuator at matched geometry, mass, stroke, input and duty not established; mass-only benchmark strongly unfavorable. Close routine sweeps. Next genuinely distinct geometric phase or external plasma hypothesis. Theo/Janus challenge, Codex replay pending (handoff only). No physical work, promotion, contact, spending or schedule; G005/TGT100 unchanged. README/state unchanged: scoped exploratory result.
+
+
+## Source-provenance correction (2026-12-14)
+[Historical correction record](icarus/source_provenance_correction_20261214.md): historical fresh external retrieval claims are withdrawn where unsupported by direct receipts. Retain conditional mathematical and computational results, not authenticated observations or device validation.

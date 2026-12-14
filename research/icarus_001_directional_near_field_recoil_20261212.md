@@ -27,3 +27,7 @@ Reverse D at fixed P, measured Pm,k,gap: recoil reverses; D=0 cancels mode force
 
 ## Sources and limits
 Millis 2005 indexed abstract https://pubmed.ncbi.nlm.nih.gov/16510425/; Tajmar et al. publisher HTML https://doi.org/10.1007/s12567-021-00385-1 (EMDrive null, thermal/magnetic artifacts); Rodriguez-Fortuno et al. publisher HTML excerpt https://www.nature.com/articles/ncomms9799 (directional recoil theory); Giron-Sedas/Rodriguez-Fortuno indexed abstract https://arxiv.org/abs/2007.00485 (high-k thin-film enhancement theory); Wilson et al. abstract https://pubmed.ncbi.nlm.nih.gov/22094697/ (driven Casimir photons). Other portfolio sources in register. No raw datasets, independent validation, physical tests, hardware release, contact, spending, or promotion. G005/CAV-G0/TGT100 unchanged. README/state unchanged: exploratory result not project-level breakthrough.
+
+
+## Source-provenance correction (2026-12-14)
+[Historical correction record](icarus/source_provenance_correction_20261214.md): historical fresh external retrieval claims are withdrawn where unsupported by direct receipts. Retain conditional mathematical and computational results, not authenticated observations or device validation.
