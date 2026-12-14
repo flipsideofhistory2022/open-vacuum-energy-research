@@ -1,0 +1,96 @@
+{
+  "model": "resonant two-mode pair creation, Markov vacuum baths; synthetic",
+  "a": 1000000,
+  "b0": 1000000,
+  "fa": 1000000000,
+  "fb": 4000000000,
+  "v": 100,
+  "d": 1e-8,
+  "kx": 314159265.3589793,
+  "rows": [
+    {
+      "g_over_a": 0.05,
+      "optimal": {
+        "load_per_s": 1407124.7279470288,
+        "pair_rate_per_s": 2947.2700432983,
+        "mean_n_a": 0.0029472700432983,
+        "mean_n_b": 0.00122439440261658,
+        "anomalous_m": 0.029472700432983,
+        "exported_excitation_W": 4.566357941953309e-21,
+        "mechanical_input_W": 9.764409028944036e-21,
+        "local_energy_fraction": 0.46765328330854794,
+        "drag_N": 9.764409028944037e-23,
+        "stability_ratio": 0.0041543339586431515
+      }
+    },
+    {
+      "g_over_a": 0.2,
+      "optimal": {
+        "load_per_s": 1296148.139681572,
+        "pair_rate_per_s": 52177.32343621415,
+        "mean_n_a": 0.05217732343621415,
+        "mean_n_b": 0.022723848925291928,
+        "anomalous_m": 0.13044330859053538,
+        "exported_excitation_W": 7.806431530824305e-20,
+        "mechanical_input_W": 1.7286530266379698e-19,
+        "local_energy_fraction": 0.45159042390403303,
+        "drag_N": 1.72865302663797e-21,
+        "stability_ratio": 0.06968191521919342
+      }
+    },
+    {
+      "g_over_a": 0.4,
+      "optimal": {
+        "load_per_s": 848528.137423857,
+        "pair_rate_per_s": 343659.82101591263,
+        "mean_n_a": 0.34365982101591264,
+        "mean_n_b": 0.18590997564951503,
+        "anomalous_m": 0.42957477626989077,
+        "exported_excitation_W": 4.1810461661976114e-19,
+        "mechanical_input_W": 1.1385570408939406e-18,
+        "local_energy_fraction": 0.36722324978244864,
+        "drag_N": 1.1385570408939406e-20,
+        "stability_ratio": 0.34622140017404107
+      }
+    },
+    {
+      "g_over_a": 0.49,
+      "optimal": {
+        "load_per_s": 281424.9455894058,
+        "pair_rate_per_s": 1680352.3536116912,
+        "mean_n_a": 1.680352353611691,
+        "mean_n_b": 1.311315469076337,
+        "anomalous_m": 1.71464525878744,
+        "exported_excitation_W": 9.78105713947483e-19,
+        "mechanical_input_W": 5.567066285874335e-18,
+        "local_energy_fraction": 0.17569500051208153,
+        "drag_N": 5.567066285874335e-20,
+        "stability_ratio": 0.7494781518852462
+      }
+    }
+  ],
+  "geom": [
+    {
+      "speed_m_s": 10,
+      "minimum_kx_per_m": 3141592653.589793,
+      "kx_d": 31.41592653589793,
+      "amplitude_factor": 2.2711010683240965e-14,
+      "squared_factor": 5.157900062542853e-28
+    },
+    {
+      "speed_m_s": 100,
+      "minimum_kx_per_m": 314159265.3589793,
+      "kx_d": 3.141592653589793,
+      "amplitude_factor": 0.04321391826377226,
+      "squared_factor": 0.0018674427317079893
+    },
+    {
+      "speed_m_s": 1000,
+      "minimum_kx_per_m": 31415926.53589793,
+      "kx_d": 0.3141592653589793,
+      "amplitude_factor": 0.7304026910486456,
+      "squared_factor": 0.5334880910911033
+    }
+  ],
+  "checks": 4844
+}
