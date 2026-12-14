@@ -1,0 +1,2 @@
+# ARGUS-IV-018 handoff
+[Report](../argus_iv_018_c04_pumpless_domain_20261214.md), commit d84f4e1bbf9d3fc7d91d1f46d8475177192c03eb, verified readback. Actual publisher HTML abstracts: 75–95 C pumpless ORC, overlapping C04 at 75–80 C, but reported 232 W peak at 95 C, no matched net data. Related Lu2017 steady efficiency not full-cycle. HOLD pending restored-window signed electrical/heat/aux record at 75–80 C matched resource. Codex IV017 Moradi exclusion accepted. No Talos execution or promotion. Historical IV017 retrieval credit withdrawn, fresh receipts separate.
