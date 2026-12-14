@@ -1,0 +1,2 @@
+function run(){const rows=[1,1.5,2,3,5,10].map(x=>{const passive=x**-7,active=x**-4,wp=(1-x**-6)/6,wa=(1-x**-3)/3;return {x,passive,active,forceRatio:passive/active,workRatio:x===1?1:wp/wa,source:2*wp,field:wp,mechanical:wp}});for(const a of rows){if(a.passive>a.active+1e-12||Math.abs(a.source-a.field-a.mechanical)>1e-12||Math.abs(a.workRatio-(1+a.x**-3)/2)>1e-12)throw Error("check");}return rows;}
+console.log(JSON.stringify(run(),null,2));

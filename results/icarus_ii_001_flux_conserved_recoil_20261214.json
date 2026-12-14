@@ -1,0 +1,66 @@
+{
+  "runtime": "ECMAScript tool isolate",
+  "assertions": 18,
+  "rows": [
+    {
+      "x": 1,
+      "passive": 1,
+      "active": 1,
+      "forceRatio": 1,
+      "workRatio": 1,
+      "source": 0,
+      "field": 0,
+      "mechanical": 0
+    },
+    {
+      "x": 1.5,
+      "passive": 0.05852766346593507,
+      "active": 0.19753086419753085,
+      "forceRatio": 0.2962962962962963,
+      "workRatio": 0.648148148148148,
+      "source": 0.3040695016003658,
+      "field": 0.1520347508001829,
+      "mechanical": 0.1520347508001829
+    },
+    {
+      "x": 2,
+      "passive": 0.0078125,
+      "active": 0.0625,
+      "forceRatio": 0.125,
+      "workRatio": 0.5625,
+      "source": 0.328125,
+      "field": 0.1640625,
+      "mechanical": 0.1640625
+    },
+    {
+      "x": 3,
+      "passive": 0.0004572473708276177,
+      "active": 0.012345679012345678,
+      "forceRatio": 0.037037037037037035,
+      "workRatio": 0.5185185185185185,
+      "source": 0.33287608596250573,
+      "field": 0.16643804298125287,
+      "mechanical": 0.16643804298125287
+    },
+    {
+      "x": 5,
+      "passive": 0.0000128,
+      "active": 0.0016,
+      "forceRatio": 0.007999999999999998,
+      "workRatio": 0.504,
+      "source": 0.333312,
+      "field": 0.166656,
+      "mechanical": 0.166656
+    },
+    {
+      "x": 10,
+      "passive": 1e-7,
+      "active": 0.0001,
+      "forceRatio": 0.0009999999999999998,
+      "workRatio": 0.5005,
+      "source": 0.333333,
+      "field": 0.1666665,
+      "mechanical": 0.1666665
+    }
+  ]
+}
