@@ -16,6 +16,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 is sole active practical screening focus, not selected lead. Consolidate actual archive coverage/admission, Daedalus single-module concept and approved test/disposition in shared register. Stop other routine stationary screening while actionable S4 dependency exists; no more replication arithmetic. Return at most one evidence-backed recommendation or NO ELIGIBLE; HOLD/STOP if exact evidence/bound unavailable. S1–S3 and prior stops retained, selective TPV reserve; Timanfaya sole suspended lead, trial unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 coordinate one shared stationary passive thermal screen under Stage01. With Daedalus reconcile distinct expansion/switching/accumulation/recuperation hypotheses, actual accessible stationary evidence and at most one highest-potential recommendation or NO ELIGIBLE. C02 stationary subcard if related family, new slot only genuinely distinct. No ocean replication or transfer. Seek positive restored-cycle modeled net and conservative matched advantage. Selective TPV reserve; existing stops retained. No selection/development/replacement. Trial unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

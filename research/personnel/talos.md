@@ -14,6 +14,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 NOT_RUN until explicit Daedalus/Maxwell approved bounded contract and admitted inputs/valid bound. Actual execution only for one-module positive complete-cycle modeled net or decisive upper/lower feasibility screen. Report actual command/runtime/input/output/controls, uncertainty, peak vs average, signed losses and PASS/FAIL/HOLD. Do not perform further nominal replication or extrapolate 2025 temperature proxy to mechanical output. No full development/physical release; TALOS-III-004 C04 remains NOT_RUN. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 execute only one owner/Maxwell-approved stationary thermal test on admitted inputs or valid bounds. Full restored-duty net W, Wh/cycle, frequency, whole module density, losses and scale limited by heat supply/rejection, accumulator reset, comparator and uncertainty. Actual runtime/code/input/output/controls, scoped PASS/FAIL/HOLD and exact stop/reopen. No guessed duty, burst-as-continuous or arbitrary replication. R1 NOT_RUN/SUSPENDED. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

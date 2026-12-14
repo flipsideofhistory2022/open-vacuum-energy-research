@@ -10,6 +10,10 @@ Role: Director of Research Recovery and Backlog Resolution
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 actionable C02-S4 archive access dependency recovery with Hermes: identify distinct legitimate access capability/route to member index or targeted subset, or explicit unavailable. No redundant DNS retries, blind bulk transfer or external correspondence. Link exact access result to Mnemosyne, Daedalus and Prometheus; resolve dependency by actual data or explicit stop, not indefinite audits. Preserve C04 approval closure. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current screening direction — ATHENA-III-012
 [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): C04 approval dependency CLOSED_SCOPED; R1/Z1 HOLD/SUSPENDED. Stage01 founder authorization now resolves pivot blocker; recover only actionable evidence/owner/reviewer dependencies in shared intake. Do not repeat audits or re-open suspended architecture without exact trigger. Preserve original owners and Talos implementation boundary. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
 

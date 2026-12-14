@@ -14,6 +14,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 single-module bounded contract with Daedalus once Mnemosyne admits evidence or owner-approved decisive bound: integrate signed useful delivered/import/aux over full restored cycle; mechanical-to-electrical efficiency/load map, passive heat-transfer and switching frequency vs actual loaded work, pressure-flow/head and residual hydraulic service, heat/exergy, material/geometry/uncertainty. Positive lower net separate from positive matched margin; no 1W per-module permission or measured electricity inferred from 190mW mechanical. No arbitrary scaling or precursor frequency gain transfer. Explicit APPROVE/REVISE/REJECT and stop if inputs insufficient. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 approve one bounded stationary thermal screening contract with Daedalus: signed cyclic mechanical work, actual terminal electrical energy minus all imports/aux, complete restoration/heat/exergy ledger, full period including dwell/reset, complete mass/footprint/volume power density, heat-transfer and resource-constrained scale. Storage state restored; burst not mean. Matched optimized reference and joint uncertainty, zero-gradient/no-reset controls. Only admissible inputs or justified bounds, no extensive speculative model. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

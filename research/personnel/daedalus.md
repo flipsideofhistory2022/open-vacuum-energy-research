@@ -15,6 +15,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 technical owner. Specify ONE stationary passive-flow NiTi module hypothesis with actual source/sink, natural/gravity flow or convection, passive switching and mechanical reset/shared generator boundary. Prior art Neumann paired wires already reset each other; novelty requires changed coupling and defensible bottleneck reduction. First question positive complete-cycle modeled net at one module, then matched advantage. Define one bounded contract with Maxwell on admitted evidence or justified bound, no extensive simulation, detailed design or parallel variants. Include passive-flow head and residual hydraulic recovery opportunity cost per V008, heat-transfer rate/frequency and load dependence. If unavailable HOLD/STOP. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 technical owner: invent stationary thermal conversion architectures, not ocean float replicas. Explore PCM volume change, solid expansion, passive mechanical/thermal switching, accumulation and recuperation as distinct hypotheses or complementary components; check prior art and changed bottleneck. Specify real source/sink, full cycle, return work, losses, restored state, useful terminal and comparator. One evidence-supported bounded contract with Maxwell, no detailed design/physical release or reopening failed routes absent new evidence. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

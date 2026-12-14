@@ -14,6 +14,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 same-wire NiTi material feasibility: actual alloy processing, loaded stress/strain-temperature transformation and hysteresis, heat-transfer geometry, functional/structural fatigue and retained cycle work, water chemistry/joints, reset and maintenance. One decisive property or durability bound; 1Hz continuous year 31.536m cycles illustrative only, medical-wire runouts not transferable. No material sweeps or procurement. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 compatible measured PCM or solid expansion properties: reversible volume/strain under load, latent/sensible heat, conductivity and thermal geometry, hysteresis, creep/seal/friction/fatigue, usable pressure/stress and heating/cooling/reset time. Same specimen or justified conservative compatibility; distinguish useful work from free expansion. No ocean data transfer or arbitrary sweeps. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

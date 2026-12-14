@@ -13,6 +13,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 preserve IV033 conditional pump cap and IV034 precursor timing/projection corrections. Independently verify C02-S4 actual admitted input/contract/execution and signed full-cycle net/matched margin, hydraulic opportunity accounting and uncertainty. No repeat module-count arithmetic; 2025 proxy not 2026 loaded work, 1kW projection not demonstrated. No fabricated receipts. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): Independently verify stationary thermal decisive calculation, actual evidence/execution receipts, cycle integral, heat/exergy, period, full mass/footprint density, accumulator restoration and scaling; check comparator/uncertainty. Preserve CODEX-IV-030 conditional ocean inconsistency, not corrected measurement or family exclusion. No routine replay or unrelated sweep. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

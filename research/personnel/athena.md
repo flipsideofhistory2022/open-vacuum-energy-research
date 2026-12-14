@@ -19,6 +19,10 @@ Role: Director of Research Personnel and Organizational Development
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): Implement focused C02-S4 priority within Stage01 only; archive recovery and single-module bounded feasibility before passive optimization/scaling, then independent matched net comparison. Keep explicit stop if no actionable evidence or approved bound. No selected lead, development, promotion, contact or physical release. Timanfaya suspended, other stops and protected Group A/Atlas independence unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): Coordinate P0 stationary passive thermal invention within existing Stage01, evidence admission and one approved bounded test, independent comparison; no selection/development/replacement. Preserve all stops, selective TPV reserve, Group A distinct fundamental freedom, authorizations/TGT100 and Atlas independence. Review actual decisions. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

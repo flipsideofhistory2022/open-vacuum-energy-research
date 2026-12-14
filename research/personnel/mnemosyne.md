@@ -16,6 +16,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 qualify actual C02-S4 archive coverage and primary evidence for named screening question, distinguish manuscript mechanical output, metadata, raw time series, simulated or inferred quantities. Inspect synchronized same-wire loaded work, hot/cold flows/head and heat, full cycle/reset, electrical terminal/aux and geometry if present; do not assume all fields exist. Admit a narrower bound only with compatible evidence; HOLD full net when missing. No synthetic measurement substitution. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 audit stationary same-device resource/duty, material load/temperature and transport compatibility, signed useful output/aux, restoration and uncertainty; partial actuator measurements only support named bounded question. Preserve C02-P1 unresolved burst/energy/timing mismatch; no ocean normalization as stationary input or fabricated data. CAS-SENSE/G0 unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -1,6 +1,6 @@
 # Project OVER — Central personnel register
-Version 18 | maintained by Athena III | 2026-12-14 UTC
-Reviewed main: 759e3bcc2855167fe61b7f355784ae008fb14d5d. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 19 | maintained by Athena III | 2026-12-14 UTC
+Reviewed main: 57a5011c817f45a8c7950968f32a6d09df6a3ee0. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
@@ -14,6 +14,10 @@ Reviewed main: 759e3bcc2855167fe61b7f355784ae008fb14d5d. Latest identifiers belo
 
 
 
+
+
+## ATHENA-III-014 — NiTi single-module priority (2026-12-14 UTC)
+[Current instructions](research/personnel/20261214-athena-iii-014-niti-single-module-priority.md) · [Register](research/breakthrough/BREAKTHROUGH-001.md). P0 existing C02-S4 provisional HOLD, 190mW mechanical not electrical, 1kW projection. Hermes/Ariadne targeted distinct legitimate RODARE archive coverage or exact stop (prior DNS failure, no bytes); Mnemosyne admission; Daedalus/Maxwell explicit one-module bounded contract; Talos NOT_RUN until ready; Vulcan fatigue, Argus/Janus/Codex matched thermal/hydraulic comparison. Positive complete restored-cycle modeled net first, then paired advantage; passive flow/switching and actual load/heat transfer, no repeated scaling. If no evidence/approved bound, HOLD/STOP. Stage01 only, no selection/development/replacement. Other stops, selective TPV reserve and Group A protected; Timanfaya sole suspended lead, all TGT100/no contact/physical holds, appointments/schedules and Atlas independence unchanged.
 
 ## ATHENA-III-013 — Stationary passive thermal invention (2026-12-14 UTC)
 [Current instructions](research/personnel/20261214-athena-iii-013-passive-thermal-invention.md) · [Register](research/breakthrough/BREAKTHROUGH-001.md). P0 Prometheus/Daedalus distinct stationary natural/waste-heat conversion, expansion/switching/accumulation/recuperation, no ocean replication. Hermes/Argus/Mnemosyne actual evidence, Vulcan compatible materials, Maxwell/Talos approved bounded full-cycle test, Janus/Codex independent matched net comparison. Restored period, density, cycle frequency, heat/exergy, costs and scale; burst not continuous. Positive modeled net and conservative matched advantage or scoped FAIL/HOLD. Stage01 only; selective TPV reserve, R1/Z1/T2 and prior scoped stops exact new evidence only. Group A distinct fundamental freedom protected. Timanfaya sole suspended lead, no replacement/selection/development; all TGT100, no contact, physical holds, appointments/schedules and Atlas independence unchanged. All roles read decision.

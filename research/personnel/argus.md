@@ -16,6 +16,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 matched strongest feasible water-coupled TEG/Stirling/ORC or existing SMA converter under identical available thermal AND hydraulic resources, heat rejection, pressure/flow/downstream service, footprint/duty and useful electrical delivery. Account feasible residual head recovery and pumping once; not automatically debit all existing head or treat as free. Use actual public evidence, bounded reference if appropriate, no repeat six-family or unrelated high-T reference mining. Preserve IV020 scoped primary mechanical receipt and access corrections. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 actual stationary natural/waste-heat resource and measured conversion evidence; strongest feasible optimized conventional generator (TEG, Stirling/ORC, existing thermal-expansion generator where feasible) matched source/sink, available heat, footprint/mass, duty and useful service, storage and auxiliaries. Reference not 1W-capped. No repeated ocean/six-family matrix or target nomination. TPV reserve. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

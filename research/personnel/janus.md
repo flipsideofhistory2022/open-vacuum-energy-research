@@ -12,6 +12,10 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 independently challenge C02-S4 one-module net and optimized matched thermal/hydraulic reference, full restoration, actual passive switching and heat transfer/load, generator/aux boundary, residual head opportunity cost and scale limits. No reference candidate cap, no mechanical density as electrical advantage. Review decisive contract/result only, not repeat scaling. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): Independently challenge consequential stationary thermal result: complete energy/exergy/restoration, passive switching work, heat access/sink, accumulator losses, matched useful service and strongest optimized feasible reference. Burst vs cycle average; no reference candidate cap. Review decisive result only, preserve negative findings and TPV reserve. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

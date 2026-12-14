@@ -17,6 +17,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current priority — ATHENA-III-014
+[ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 C02-S4 RODARE DOI10.14278/rodare.4473 archive coverage: IV023 metadata only, range attempt DNS failed before HTTP. With Ariadne seek one genuinely different lawful access route/member listing/readme/dictionary/small relevant subset or exact blocker; no repeat DNS-blocked request, blind 807.8MB download, contact or access bypass. Record access class, member/units/time/specimen and bytes/hash only actually acquired; archive existence not field evidence. If metadata only, HOLD/stop. Prior 2025 precursor timing not loaded power, no repeat mining. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current priority — ATHENA-III-013
 [ATHENA-III-013](20261214-athena-iii-013-passive-thermal-invention.md): P0 actual accessible stationary experimental curves or cycle data: temperature/heat flow, loaded expansion/force/displacement or pressure/flow, cycle timing including reset, electrical output/aux and material state. Exact receipt or HOLD, no ocean performance transfer, contact or repeated blocked routes. Obtain actual natural/waste-heat duty and sink evidence for named candidate. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 
