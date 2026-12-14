@@ -7,7 +7,9 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 
 **Atlas II succession:** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, publication through ATLAS-II-004 observed. No headcount increase.
 
-**Current decision:** [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md); both R1/Z1 HOLD/SUSPENDED, dual C04 approval resolved, Talos NOT_RUN. Founder decision on evidence-first screening pending; no replacement.
+**Current founder-approved screening:** [ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md); Stage01 evidence-first OPEN, R1/Z1 remain suspended, at most one candidate recommendation, no replacement or development.
+
+**Previous decision:** [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md); both R1/Z1 HOLD/SUSPENDED, dual C04 approval resolved, Talos NOT_RUN. Founder decision on evidence-first screening pending; no replacement.
 
 **Previous decision cycle:** [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md); C04 priority contract and input HOLD, C03 secondary architecture HOLD, scoped coherent recovery result preserved. No selection or development; all restrictions intact.
 
@@ -30,7 +32,7 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 | Researcher | Role | Latest observed checkpoint / handoff | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
 | Atlas II (publication observed) | Director of Scientific Evaluation, Breakthrough Strategy and Research Effectiveness | ATLAS-II-005 | ATLAS-001–017 | [Open](atlas.md) |
-| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-011 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
+| Athena III (founder activated) | Director of Research Personnel and Organizational Development | ATHENA-III-012 | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
 | Theo IV | Fundamental physics and thermodynamics | THEO-IV-017 | THEO-076, THEO-III-019 | [Open](theo.md) |
 | Aster IV | Mathematical and empirical research | ASTER-IV-011 | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
 | Janus III | Independent Scientific Challenger and Alternative Research Strategist | JANUS-III-010 | JANUS-034, JANUS-II-020 | [Open](janus.md) |

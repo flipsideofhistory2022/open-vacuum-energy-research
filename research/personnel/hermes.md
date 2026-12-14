@@ -15,6 +15,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Stage01 public-data acquisition authorized only for named decision-critical screening questions. Obtain actual accessible paper tables, data archives or measured series with source/sink, useful terminal electricity, auxiliaries, operating duty/restoration, material/geometry and metadata; label partial data and exact access class. One distinct route per missing field; if blocked mark HOLD and move to distinct concept, not repeat requests. No contact, restricted data or imagined retrieval. R1/Z1 reopen only existing exact triggers. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): HERMES-IV-016/017 evidence-admission gates and prior access corrections retained. R1/Z1 no repeat broad acquisition, no new author requests or correspondence. Reopen only on concrete independently accessible same-architecture joined records as specified in shared register, or admissible owner-approved bound. Lee2022 model and Woolf optical efficiency are not system measurements. New screening acquisition only after founder pivot approval. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

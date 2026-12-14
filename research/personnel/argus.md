@@ -14,6 +14,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): First practical screening action: find one independently accessible primary measured resource-to-electricity dataset or reported quantitative system result with explicit boundary and feasible conventional comparator; record actual fields, missing measurements, uncertainty and source receipt. Favor source/load/aux/restoration overlap and genuinely differentiated performance pathway, not headline power. Use existing six-family matrix as negative evidence, do not repeat it. Hand evidence to Prometheus/Daedalus; no target selection. R1/Z1 routine searches remain stopped. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): C04/C03 comparative HOLD: strongest optimized matched reference remains mandatory, not 1W-capped. Preserve low-temperature ORC overlap and adjacent WHOP scoped negative (-3kW reported), not direct TOEC or matched reference. Stop routine reference searches and matrix repetition. If pivot authorized, screen accessible actual resource-to-useful-load and matched reference evidence before recommending a single alternative; no replacement/promotion. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -12,6 +12,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Stage01 bounded decision-screening support only: review owner-specified feasibility inequality, full signed resource/net/uncertainty boundary, physically admissible inputs and matched reference. Perform a scoped hand/actual numerical check only if it changes admission/disposition and is within screening authorization. No broad Stage02, candidate development, speculative parameter optimization or duplicate approval; C04 approved spec remains NOT_RUN pending actual qualified evidence. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): C04 computational specification APPROVE_WITH_REVISIONS complete (MAXWELL-III-001); no repeat approval or generic computation. R1 signed generator ports D-I-A including imports in auxiliary cap, full restored duty, shared uncertainty and optimized matched reference unchanged. Only approve a narrower decisive bound if actual defensible inputs and scoped decision exist. C03-Z1 source-side loss gate HOLD; no synthetic sweep. Both routine tracks suspended. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

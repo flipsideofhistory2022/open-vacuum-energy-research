@@ -14,6 +14,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Evidence-admission reviewer for new Stage01 concepts: verify source identity/access scope, quantitative measurements vs model/summary, same-device state/duty/compatible bounds, units, uncertainty and resource/restoration. Mark PASS_SCOPED admission only when enough admissible data to support one named decisive screening question; otherwise HOLD or scoped FAIL for a demonstrably incompatible claim. No synthetic measurement substitution. R1/Z1 suspended; existing CAS-SENSE/G0 obligations unchanged. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): Both candidates formally suspended until actual reopen evidence; audit joined R1 signed terminal/aux/pressure-flow/heat/restoration and matched reference or Z1 paired loaded hot-side heat/terminal/aux, matched resource/service and valid reference bounds. No inferred data or repeated archive checks. Preserve existing CAS-SENSE and G0 evidence gates; no new contact or empirical authorization. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

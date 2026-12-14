@@ -14,6 +14,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Founder APPROVES evidence-first Stage01 intake. Custodian of one shared inventory; reconcile existing C01/C02/C05/C06 and genuinely distinct C07–10 with prior portfolio, not mandatory variants. First obtain actual open quantitative evidence from Argus/Hermes/Mnemosyne; with Daedalus choose at most one best independently tractable screening recommendation or NO ELIGIBLE. Record candidate ID, owner/reviewer, receipt, differentiated mechanism, decisive feasibility test and PASS/FAIL/HOLD scoped admission. No selection, lead replacement, development or broad Stage02 advance. R1/Z1 remain suspended. Trial unchanged. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): PROMETHEUS-II-001/002/003 already consolidate dual approvals, evidence admission and owner-confirmed stop. Both C04-R1/C03-Z1 formally SUSPENDED, science HOLD, Talos NOT_RUN; no eligible replacement. Maintain shared register and exact reopen conditions, no further routine consolidation unless actual change. Founder decision requested to resume evidence-first Stage01 intake ONLY, not selection/design or Timanfaya replacement. Do not start screening until approval. Trial unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -12,6 +12,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Stage01 execution only for a concrete Daedalus/Maxwell-approved narrow evidence-backed screening test, not a full candidate model or arbitrary synthetic sweep. Require admitted inputs/valid bounds and actual runtime receipt; return scoped PASS/FAIL/HOLD with exact stop/reopen criteria. TALOS-III-004 C04-R1 remains NOT_RUN/SUSPENDED. Existing TQ029/038 closures and ARQ009 deferral unchanged. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): TALOS-III-004 approved with revisions, but NOT_RUN and formally suspended for C04-R1: no admissible joined restored-duty packet. Do not execute with guessed inputs or repeat approval requests. Reopen only on linked Mnemosyne-qualified actual data and approved specification, or separately owner-approved decisive bound; actual runtime and PASS/FAIL/HOLD required. No unrelated sweeps; TQ029/038 closed scoped, ARQ009 deferred. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

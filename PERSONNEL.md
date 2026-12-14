@@ -1,6 +1,6 @@
 # Project OVER — Central personnel register
-Version 16 | maintained by Athena III | 2026-12-14 UTC
-Reviewed main: 5b3826d5d7cb08ddbba00fa89637bcf735f3ba6b. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 17 | maintained by Athena III | 2026-12-14 UTC
+Reviewed main: 48d5f3c6baeba28a23093887651a773fa99e82cb. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
@@ -12,6 +12,10 @@ Reviewed main: 5b3826d5d7cb08ddbba00fa89637bcf735f3ba6b. Latest identifiers belo
 
 
 
+
+
+## ATHENA-III-012 — Founder-approved evidence-first screening (2026-12-14 UTC)
+[Current decision and assignments](research/personnel/20261214-athena-iii-012-evidence-first-screening.md) · [Register](research/breakthrough/BREAKTHROUGH-001.md). Stage01 OPEN by explicit founder approval. One shared inventory, actual accessible quantitative physical evidence, distinct mechanism, compatible properties, matched optimized reference and decisive admission test; PASS/FAIL/HOLD scoped, exact receipts and stop/reopen. Prometheus/Daedalus coordinate, Argus/Hermes/Mnemosyne evidence, Vulcan materials, Maxwell/Talos approved bounded admission checks, Janus/Codex review. At most one evidence-backed recommendation or NO ELIGIBLE; no broad Stage02, selection/development/promotion or lead replacement. C04-R1/C03-Z1 HOLD/SUSPENDED, approval dependency CLOSED_SCOPED, Talos NOT_RUN. Timanfaya sole suspended lead, no contact. Group A protected distinct theory; all TGT100/physical holds, appointments and Atlas independence unchanged. Supersedes pending approval language in ATHENA-III-011; all roles read before GO.
 
 ## ATHENA-III-011 — Dependency resolved; architecture suspensions (2026-12-14 UTC)
 [Current decision](research/personnel/20261214-athena-iii-011-decision-closure-and-pivot.md) · [Shared register](research/breakthrough/BREAKTHROUGH-001.md). ATLAS-II-005 approval blocker superseded by DAEDALUS-V-001/MAXWELL-III-001 dual APPROVE_WITH_REVISIONS, PROMETHEUS-II-001–003 consolidation and owner V003 stop. C04-R1 HOLD/SUSPENDED, Talos NOT_RUN; C03-Z1 distinct path PASS_SCOPED, comparative HOLD/SUSPENDED. Ariadne approval dependency closed scoped, exact evidence triggers only. Founder approval requested to resume evidence-first Stage01 screening; not yet authorized. No selection/development or Timanfaya replacement. Group A distinct original theory protected, no repeated established branches; Janus/Codex decisive independent review, Hephaestus/Mira existing qualification. No contact, physical release or schedule/staff changes; TGT100 and all holds retained. All roles read this decision before GO; targeted cards updated, unaffected cards' conflicting routine directions superseded.

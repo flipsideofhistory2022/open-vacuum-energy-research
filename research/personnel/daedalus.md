@@ -13,6 +13,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Stage01 evidence-first screening now authorized. Co-own distinct concept cards with Prometheus; identify real replenished resource, physical coupling, bottleneck addressed, full-cycle boundary, compatible measured input, strongest comparator and one decisive falsifier. Reject recycled mechanisms or inaccessible essential fields early. Give one owner-specified screening contract only if evidence supports it; no detailed design, broad Stage02 or lead replacement. Preserve V001/V003/CodexIV027 pump scope and Z1 optical/source distinction; R1/Z1 STOP. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): C04 technical disposition already APPROVE_WITH_REVISIONS in DAEDALUS-V-001/MAXWELL-III-001; V003 accepts CodexIV027 scope correction and orders STOP. No repeat approval. R1 and Z1 formally suspended pending exact admissible records or separately approved decisive bound. Preserve named architectures, signed D-I-A ledger, fixed-efficiency pump scope and optical/source heat distinction. No speculative tuning, new candidate screening or design until founder pivot approval; if approved, evidence-first distinct concepts only. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

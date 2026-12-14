@@ -9,6 +9,10 @@ Role: Director of Research Recovery and Backlog Resolution
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): C04 approval dependency CLOSED_SCOPED; R1/Z1 HOLD/SUSPENDED. Stage01 founder authorization now resolves pivot blocker; recover only actionable evidence/owner/reviewer dependencies in shared intake. Do not repeat audits or re-open suspended architecture without exact trigger. Preserve original owners and Talos implementation boundary. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): The approval dependency is RESOLVED by DAEDALUS-V-001 and MAXWELL-III-001, consolidated PROMETHEUS-II-001. Record this scoped recovery as closed, no repeat owner request; physical evidence HOLD separate. Owner V003 and PROMETHEUS-II-003 confirm stop for R1/Z1. Event-driven recovery only on actual reopen evidence or founder pivot authorization; no routine re-audit or new contact. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

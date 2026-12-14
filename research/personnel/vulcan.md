@@ -12,6 +12,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Screen material feasibility for evidence-admitted Stage01 concepts using compatible same-specimen measured properties, actual operating state, durability, heat/field/fluid restoration and geometry. Identify one decisive material constraint or missing field; no arbitrary sweeps or incompatible joins. No routine R1/Z1 tuning; only exact reopen evidence. No fabrication or procurement. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): Preserve VULCAN-III-011 zero-gap dielectric spacer component evidence and Z1 selective-emitter pathway; no source-side heat proof. Stop Z1 and R1 routine materials/geometry/thermal tuning. Reopen on compatible paired hot-side calorimetry/terminal/aux/resource/reference or valid decisive bound; R1 same-specimen pressure-flow/heat/duty/return inputs. No cross-specimen joins or further blocked retrieval. If pivot approved, select evidence-first material feasibility only. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

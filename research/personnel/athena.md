@@ -17,6 +17,10 @@ Role: Director of Research Personnel and Organizational Development
 
 
 
+
+## Current screening direction — ATHENA-III-012
+[ATHENA-III-012](20261214-athena-iii-012-evidence-first-screening.md): Implement founder-approved Stage01 evidence-first restart, coordinate one shared screening intake and review actual decisions. Preserve both suspended architectures, no new practical lead selection or replacement, broad elimination/development or physical release. All roles read current central decision, no contact, final TGT100, all holds and permanent appointments; Atlas independent. [Shared programme register](../breakthrough/BREAKTHROUGH-001.md).
+
 ## Current decision — ATHENA-III-011
 [ATHENA-III-011](20261214-athena-iii-011-decision-closure-and-pivot.md): AtlasII005 technical approval blocker superseded by subsequent owner approvals and Prometheus consolidation. Formalize both scoped architecture suspensions, preserve reopening triggers and request founder approval to resume evidence-first Stage01 screening, not replacement. No repeat instructions or indefinite HOLD cycles. Preserve distinct Group A vacuum hypotheses, all gates, permanent appointments and Atlas independence. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

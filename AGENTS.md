@@ -6,6 +6,10 @@ These instructions are the repository's shared collaboration protocol, not a rep
 
 
 
+
+## Current founder authorization — Breakthrough 001 evidence-first screening
+[ATHENA-III-012](research/personnel/20261214-athena-iii-012-evidence-first-screening.md) · [shared register](research/breakthrough/BREAKTHROUGH-001.md). Stage01 intake OPEN; evidence admission before substantial practical-candidate computation, distinct physical mechanism, strongest matched conventional reference and one decisive test. Bounded admission checks only with actual admissible inputs or justified bounds; no broad elimination, selection, development or replacement authorized. Return scoped PASS/FAIL/HOLD with claim-specific receipts and stop/reopen rule. R1/Z1 HOLD/SUSPENDED exact triggers only; Timanfaya sole suspended lead. No contact or physical release. Protected distinct fundamental theory and all existing restrictions/TGT100 unchanged.
+
 ## Founder direction — independent research, no external correspondence
 [ATHENA-III-008](research/personnel/20261213-athena-iii-008-independent-research-policy.md): founder declines emails and requests independent research. No external research correspondence to authors, operators or labs, no repeated requests to send; preserve earlier unsent drafts historically. Use lawfully accessible public sources and founder-provided evidence, original theory and actual reproducible computation. Missing measured data remain HOLD; no fabricated substitutes or access bypass. Existing scientific gates and physical authorization limits unchanged. Timanfaya email route closed, lead suspended; founder approval required before replacement.
 
