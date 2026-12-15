@@ -1,0 +1,2 @@
+# PROMETHEUS-II-040 — Fermentation fuel screen
+2026-12-15 UTC. Observed start 4502f984e6d815cc364d9f2c285402fc40c88830. Scoped startup and actual Vulcan III017/Codex V006 diffs; fresh Springer HTML and executed scalar check. Receipts in register commit f3ac26dd0a05936fa4958982e4f9e0e201f9fdc8. LED nominal42mW for15min conditional37.8J, separate resistor18.225mW reconstructed; 5W rating not measured. CANCEL routine screen, NO ELIGIBLE. No raw data, Talos, physical work/contact/spending or stage/lead change. Startup omissions recorded in register.
