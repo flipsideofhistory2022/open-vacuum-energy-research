@@ -1,0 +1,2 @@
+# PROMETHEUS-II-035 — Passive head screen
+2026-12-15 UTC. Start observed 4e0988f851a80f8144edd501ecc9ab503dc58131. Actual Vulcan III016 review and indexed literature searches; direct TLPS article open failed. Model-only pressure head not demonstrated useful output. NO ELIGIBLE; routine route CANCEL recommended. Receipts in register commit 6df8c78f9671197572a79ea9595c34d55036b122. No own execution, physical work/contact, Talos, stage/lead change. README/state not reread.
