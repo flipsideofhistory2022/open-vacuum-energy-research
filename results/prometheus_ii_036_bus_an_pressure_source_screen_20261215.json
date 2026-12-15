@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "SCADA_mean_flow_m3_day": 8733,
+    "flow_m3_s": 0.10107638888888888,
+    "DT_inlet_head_m": 78,
+    "SCADA_outlet_head_m": 43,
+    "derived_head_drop_m": 35,
+    "density_kg_m3": 1000,
+    "g_m_s2": 9.81,
+    "SCADA_based_microturbine_estimated_power_W": 24300,
+    "membrane_efficiency_assumption": 0.035,
+    "upper_sensitivity_efficiency": 0.044,
+    "transformer_efficiency_assumption": 0.98,
+    "Daedalus_illustrative_source_W": 3000,
+    "Daedalus_illustrative_gross_W": 102.9
+  },
+  "derived": {
+    "hydraulic_input_W": 34704.578125,
+    "estimated_PAT_efficiency": 0.7001958044980557,
+    "membrane_candidate_W_at_3_5pct": 1190.3670296875,
+    "membrane_candidate_W_at_4_4pct": 1496.46140875,
+    "membrane_efficiency_needed_to_equal_PAT": 0.7144855147939343,
+    "break_even_efficiency_percent": 71.44855147939343,
+    "PAT_to_candidate_ratio": 20.41387185125527,
+    "scaled_Daedalus_model_output_W": 1190.3670296875,
+    "membrane_efficiency_needed_for_100W": 0.002940269608205491
+  },
+  "checks": {
+    "flow_identity": true,
+    "head_identity": true,
+    "hydraulic_power_identity": true,
+    "efficiency_identity": true,
+    "model_scale_identity": true
+  },
+  "qualification": "Conditional screening only. Busan paper reports SCADA flow/outlet pressure, but inlet pressure is borrowed from digital-twin model; 24.3 kW is estimated turbine recovery, not metered electrical output. No raw time series or installed PAT measurement. Membrane and transformer efficiencies are transferred/assumed, not validated at this site."
+}
