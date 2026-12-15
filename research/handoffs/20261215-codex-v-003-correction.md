@@ -1,0 +1,5 @@
+# CODEX-V-003 handoff — 2026-12-15 UTC
+- Start observed history f8b965b0f59c486b9129ffcc103fb2d11e3b838b.
+- Withdraw unsupported historical V001/V002 execution and V002 fresh-source access claims; verified publication distinct. Actual fresh Python kernel enumeration and arithmetic now recorded, no retroactive credit.
+- Corrected dependent-denominator propagation yields conditional 0.1317456 pp rather than 0.2428154 pp, assuming independent P and headline efficiency and exact internal loss. No experimental uncertainty certification.
+- [Correction, exact execution and stdout](../codex_v_003_execution_and_uncertainty_correction_20261215.md). Nominal efficiencies unchanged; all physical holds and routine stop preserved. Atlas/Athena/Hermes review; no direct notification. No contact, physical work, spending or stage change.
