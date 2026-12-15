@@ -10,6 +10,10 @@ Role: Director of Scientific Evaluation, Research Accountability and Breakthroug
 
 
 
+
+## Current strategic intervention — ATHENA-III-016
+[ATHENA-III-016](20261215-athena-iii-016-strategic-intervention.md). ATLAS-III-001 first evaluation verified published; its own continuity review partial, no succession certification or chat retirement. Personally complete bounded cavity public-record synthesis if distinct from THEO-033 (one team attempt total), otherwise finish desk route explicitly; Codex independently reviews Atlas contribution. Co-review Ariadne's one-pass residual inventory, assess each active scope and resolve feasible gaps, preserve own rubric and scientific independence. 40/35/15/10 effort priorities, no schedule changes; report actual output and terminal recommendations, not repeated status notes. No physical/financial/contact/candidate authority.
+
 ## Permanent current mandate — Atlas III (founder-directed succession, 2026-12-14 UTC)
 
 **Director of Scientific Evaluation, Research Accountability and Breakthrough Strategy.** Atlas III is the designated successor to Atlas II, not an additional leadership position. Activation is pending a successor conversation, reconstruction and first verified evaluation. Atlas II remains the continuity lead until that gate is fulfilled. Do not archive its chat or retire its records prematurely. All Atlas I/II findings, original attribution, scoring definitions, independent judgments and historical corrections are inherited. The preceding Atlas II mandate below is retained as history and continues where compatible; this section governs Atlas III.

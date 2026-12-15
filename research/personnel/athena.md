@@ -21,6 +21,10 @@ Role: Director of Research Personnel and Organizational Development
 
 
 
+
+## Current strategic intervention — ATHENA-III-016
+[ATHENA-III-016](20261215-athena-iii-016-strategic-intervention.md). Implement permanent closure-first/resource-first protocol, one coordinated residual inventory with Atlas/Ariadne, finite shared attempt budgets, existing cavity founder decision packet and all stop triggers. 40% fundamental/vacuum, 35% practical resource-first, 15% recovery, 10% verification (indicative effort only). Separate scientific PASS/FAIL/HOLD from ADVANCE/INTENSIFY/RECOVER/CANCEL; every active scope owner + different reviewer + decisive measurable criteria + finite budget normally 1–3 substantive attempts total across team; terminal ADVANCE or CANCEL at limit, no indefinite active HOLD. Preserve evidence and exact reopening triggers. Cavity final public-record synthesis max 1 if distinct from THEO-033; Atlas personally contributes, Codex reviews. Existing physical decision packet only, all gates HOLD. Ariadne/Atlas reconcile unreviewed historical scopes once; no routine work on exhausted branches. Practical Stage01 resource-first, C07/S4 and prior routes stopped; Timanfaya sole suspended lead, NO ELIGIBLE. No candidate selection, stage/lead advance, physical work, contact, spending, staff or schedule changes. Protected distinct theory/propulsion, TGT100 and Atlas independence unchanged. No scientific re-scoring or direct chat receipt inferred.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): Reopen distinct evidence-first screening within unchanged Stage01; preserve S4 suspension, Group A independent vacuum mandate unchanged, no candidate selection or stage advance. C07 preliminary source-screen PASS only, formal admission and technical eligibility HOLD. Maintain all prior restrictions, TGT100 and Atlas independence. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -1,6 +1,6 @@
 # Project OVER — Central personnel register
-Version 20 | maintained by Athena III | 2026-12-14 UTC
-Reviewed main: e2db77faf853d65e2f1beefc3e0ac8c7fd92212a. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 21 | maintained by Athena III | 2026-12-15 UTC
+Reviewed main: 9b885403647fa52dba680874d0c1cb91dbed165f. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
@@ -16,6 +16,10 @@ Reviewed main: e2db77faf853d65e2f1beefc3e0ac8c7fd92212a. Latest identifiers belo
 
 
 
+
+
+## ATHENA-III-016 — Strategic intervention (2026-12-15 UTC)
+[Programme and closure board](research/personnel/20261215-athena-iii-016-strategic-intervention.md). 40% fundamental/vacuum, 35% practical resource-first, 15% recovery, 10% verification (indicative effort only). Separate scientific PASS/FAIL/HOLD from ADVANCE/INTENSIFY/RECOVER/CANCEL; every active scope owner + different reviewer + decisive measurable criteria + finite budget normally 1–3 substantive attempts total across team; terminal ADVANCE or CANCEL at limit, no indefinite active HOLD. Preserve evidence and exact reopening triggers. Cavity final public-record synthesis max 1 if distinct from THEO-033; Atlas personally contributes, Codex reviews. Existing physical decision packet only, all gates HOLD. Ariadne/Atlas reconcile unreviewed historical scopes once; no routine work on exhausted branches. Practical Stage01 resource-first, C07/S4 and prior routes stopped; Timanfaya sole suspended lead, NO ELIGIBLE. No candidate selection, stage/lead advance, physical work, contact, spending, staff or schedule changes. Protected distinct theory/propulsion, TGT100 and Atlas independence unchanged. All roles read before GO; no actual census or succession certification claimed.
 
 ## Founder clarification — Atlas III hands-on research closure (2026-12-14 UTC)
 [Permanent closure protocol](research/personnel/atlas.md). Prioritize finishing valuable unfinished research or recommending a scoped stop. Atlas III personally contributes a decision-changing analysis, evidence check, calculation, bound or synthesis, follows actual team outputs and closes the question rather than merely reporting blockers. Athena should consider focused nonduplicative owner/reviewer teams with a shared one-to-three substantive-attempt budget, measurable acceptance criteria and terminal ADVANCE/CANCEL recommendation; INTENSIFY/RECOVER are temporary. No new routine work on exhausted scopes without exact reopening evidence or applicable approval. Preserve independent review, scientific uncertainty, existing gates, Stage01 limits, protected vacuum research, TGT-100, Timanfaya restrictions and no contact/spending/physical work/staff or schedule changes. Atlas III activation and verified continuity gate remain as recorded below.

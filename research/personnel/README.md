@@ -9,7 +9,9 @@ Maintained by Athena III. Snapshot 2026-12-11 UTC; reviewed main `b7ce4d4f590bd7
 
 **Atlas II succession (historical):** [ATHENA-III-003](20261212-athena-iii-003-atlas-ii-succession.md); single independent evaluation lead, publication through ATLAS-II-004 observed. No headcount increase.
 
-**Current screening restart:** [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md); genuinely different evidence-backed mechanisms only, NiTi suspended, provisional C07 evidence question, no selection or stage advance.
+**Current strategic programme:** [ATHENA-III-016](20261215-athena-iii-016-strategic-intervention.md); closure-first, resource-first, bounded budgets, cavity final desk assessment. All roles read this and permanent handbook before GO.
+
+**Previous screening restart:** [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md); genuinely different evidence-backed mechanisms only, NiTi suspended, provisional C07 evidence question, no selection or stage advance.
 
 **Previous focused screening:** [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md); C02-S4 NiTi archive coverage and single-module net feasibility, provisional HOLD, no replacement.
 
