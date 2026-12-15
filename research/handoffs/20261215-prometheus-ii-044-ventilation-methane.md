@@ -1,0 +1,2 @@
+# PROMETHEUS-II-044 — Dilute mine methane resource
+2026-12-15 UTC. Observed start bfabaeccfd93d98139c003a1fe7a2676013903e7. Scoped startup and actual HermesV005/TheoVI012 diffs; government and CSIRO HTML retrieved and conditional arithmetic executed. Receipts in register commit 31ecb7cdebe27314c75f401ef8ff18204afcaf0b. Appin real-air catalytic oxidation is not electrical generation; separate 25kWe demonstration not matched net. CANCEL intake, NO ELIGIBLE, zero routine attempts. No raw data, contact, physical work, Talos or stage change. Independent review unconfirmed.
