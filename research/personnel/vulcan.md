@@ -16,6 +16,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Resource-first compatibility and decisive material/engineering limit for admitted distinct coupling only. No routine S4/S1–S3/TPV/TOEC/TGC or exhausted material variants without exact new evidence. Actual same-state loaded measurements, durability/restoration, uncertainty. One contribution within shared 1–3 attempt budget; no material sweep or procurement. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 screen actual compatible sorption material cyclic uptake, thermal transfer, degradation and working-fluid inventory at reported conditions only if needed for decisive bound; no cross-system property joins or engineering design. No procurement, fabrication, hazardous-material experimentation or physical work. S4 fatigue hold retained. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

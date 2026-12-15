@@ -11,6 +11,10 @@ Role: Fundamental physics and thermodynamics
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Protected distinct fundamental theory. Cavity published-evidence closure owner: with Atlas (personal synthesis) and Mnemosyne, Codex independent, max ONE total substantive synthesis only if genuinely distinct from THEO-033; same-device signed loaded work/duty/area, uncertainty/aggregation and joint conventional resource bounds or explicit nonidentifiability. If no decisive new result close desk route. No repeat raw-data search, no contact. Static Tolman, finite rotor, passive equilibrium and repetitive QET variants CANCEL routine; new branches require changed assumption/resource, falsifier, full energy/entropy/reset, 1–3 total attempts and distinct reviewer. No practical TGT gate on early theory. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Preserve JanusIII010/CodexIV011 scoped coherent-vs-weak recovery result (directly coupled ideal model, not remote QET, net extraction or complete matched-control ledger). Close routine recovery sweeps; pursue genuinely distinct falsifiable vacuum hypotheses with changed assumptions, full preparation/reset/energy/entropy and explicit nulls. Coordinate Aster/Icarus, no unrelated incremental work. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

@@ -18,6 +18,10 @@ Role: Unconventional Energy Claims and Emerging Energy Technologies
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Resource/service-first: identify real accessible replenished source, duty/flow/heat/head/downstream service, actual measured conventional weakness and strongest feasible optimized reference. Measured watt-scale useful electrical output is a search preference, not gate; no peak/proxy or unqualified resource transfer. No routine repeat stopped routes, no new candidate nomination. One targeted shared screening packet per opportunity or precise stop. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 compare actual feasible conventional electricity+cooling alternatives (optimized ORC/heat engine plus cooling, or existing adsorption cogeneration) under matched source/sink, useful cooling duty, available heat, footprint and signed net electricity. Distinguish fixture cooling loads from site service. No candidate cap on reference. Identify strongest actual public evidence, not theoretical headline or forced comparison. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

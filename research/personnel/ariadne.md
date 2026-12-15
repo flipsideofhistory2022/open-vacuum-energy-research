@@ -12,6 +12,10 @@ Role: Director of Research Recovery and Backlog Resolution
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). RECOVER max ONE coordinated residual portfolio inventory pass with Atlas independent review and Athena routing. Reconcile all unfinished IDs across original portfolios, gate registers, Talos backlog, propulsion, owner/reviewer handoffs; record scope/evidence/authorization/blocker/disposition/owner/reviewer/criteria/total attempts/exact reopen. Explicitly list unreviewed items; no blanket closure. ARQ011 routine stop accepted, ARQ004/005 exact gates, ARQ006–008/010 closed scoped; S4/C07 routine stop. No duplicate recovery queue or indefinite waiting. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): Close routine NiTi recovery: exact event-driven reopen triggers preserved, no repeated archive access or audits. Recover only actionable dependency for new distinct evidence screen; no further speculative routing, contact or procurement. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

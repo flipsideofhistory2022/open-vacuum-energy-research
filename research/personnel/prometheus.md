@@ -18,6 +18,10 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Resource-first Stage01 only. Coordinate one shared inventory of actual measurable accessible resources and documented conventional bottlenecks before proposing coupling, with Argus/Hermes and Mnemosyne. At most one evidence-supported closer-look recommendation or NO ELIGIBLE, 1–3 total attempts per admitted actionable scope, independent Janus review. C01 fixture, C02 P1/S1–S4, C03-Z1, C04-R1, C05-T1/T2/RS-TGC, C07, Busan/Comillas/LMMHD/DEG/ammonia/fermentation and Timanfaya routine routes CANCEL, exact prior triggers only; formal Timanfaya lead remains suspended. No candidate selection/stage change, trial unchanged. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): Stage01 reopened by founder authorization. NiTi C02-S4 HOLD/STOP exact prior trigger only. Coordinate genuinely distinct evidence-backed screening, not parallel designs. First provisional evidence question C07 chemisorption/expander cogeneration from Bao2014, overlap check and evidence admission pending; no selected candidate. Consolidate one recommendation or NO ELIGIBLE. Stop if no plausible differentiated matched-net pathway or accessible decisive evidence. Trial unchanged. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -19,6 +19,10 @@ Role: External Scientific Resources and Collaboration
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Find actual lawful accessible named resource/duty/measurement packet for one resource-first question; exact access receipts, stop blocked route, no metadata cycling or contact. S4/C07/Timanfaya and other stopped acquisition routes not routine; no new raw-data pursuit for cavity. Support final cavity desk synthesis only on available published evidence when distinct from THEO-033 and within single shared attempt. No spending. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 first verify accessible Bao2014 full-text PDF measurements and Fig9 interval meaning, actual heat/auxiliary/restoration and raw-data availability if public. Do not repeat Athena's identical retrieval unless independent review needs it; seek one distinct lawful evidence route if necessary. No contact or bulk access. NiTi archive stopped pending exact existing trigger; do not retry metadata/DNS. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

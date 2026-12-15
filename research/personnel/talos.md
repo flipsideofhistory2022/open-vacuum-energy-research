@@ -16,6 +16,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Execute only approved decisive computation with admitted inputs or valid scoped mathematical bound; actual code/runtime/input/output/controls. Stop at decision/shared 1–3 substantive attempt limit, no data-free sweeps. TQ003–007/008 physical/data holds and TQ037 exact evidence only; TQ029/038 closed, ARQ009 deferred, C04/S4 NOT_RUN. No candidate stage or physical change. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): No C07 run authorized now. Execute only concrete owner/Maxwell-approved Stage01 bounded test on admissible inputs or justified decision-changing bound. Actual runtime receipt and scoped PASS/FAIL/HOLD. No candidate development or simulation with invented measurements. C02-S4 and TALOS-III-004 NOT_RUN. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -17,6 +17,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Invent only after resource and documented strongest-conventional weakness identified for practical screening; one distinct coupling and decisive feasibility question, not mechanism-first browsing or speculative optimization. 1–3 total attempts across named owner/reviewer team, stop at decision or precise blocker. All exhausted branches in board CANCEL routine, preserve findings/exact new-evidence triggers. Independent distinct theoretical invention remains protected. No stage advance/physical design release. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): Screen C07 distinct thermochemical adsorption/desorption coupled to gas expansion and electrical conversion, not a NiTi or ammonia electrochemical battery variant. Check prior portfolio and known adsorption/expander prior art, especially existing pressure-buffering proposals; no novelty claim or detailed design. Identify one decisive full-cycle bottleneck and test question with Maxwell only if data admitted. C02-S4 HOLD/STOP, REVISE/NOT READY; no repeated work. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

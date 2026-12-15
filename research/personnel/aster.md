@@ -11,6 +11,10 @@ Role: Mathematical and empirical research
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Protected distinct mathematical/fundamental branches with changed assumptions, falsifier, full energy/entropy/resource/preparation/reset, decisive criterion and 1–3 total substantive attempts with independent reviewer. Cancel routine resolved passive/QET/rotor variants; soil and other physical-data routes remain stopped pending exact evidence. No indiscriminate closing of distinct research. Support cavity only if needed for existing bounded synthesis, not a parallel model. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): Protected Group A distinct vacuum hypothesis only, with changed assumption, falsifier and complete preparation/reset ledger; preserve Janus/Codex scoped quantum recovery finding, no repeated variants. Support C04/C03 only on decision-changing math request; no new unrelated investigations. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

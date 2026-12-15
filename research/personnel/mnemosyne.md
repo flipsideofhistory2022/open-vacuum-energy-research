@@ -18,6 +18,10 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Qualify actual resource/service and compatible signed data, uncertainty, reference planes, duty/restoration, no synthetic substitution. Cavity Theo owner/Atlas synthesis/Codex reviewer max ONE total distinct public-record assessment only; separate Fig4a inferred power, Fig6a short-circuit trace, Fig6b area series and aggregation, never join samples. If no new decisive bound, close desk route. No repeated inaccessible data searches. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 evidence admission: independently reconcile published peak ~490 W, reported average 120 W with unspecified/inadequately established averaging window and Fig9 intermittent trace. No use of 120 W as continuous/full-cycle net without exact coverage; distinguish measured load, inferred cooling and separate nitrogen tests. Actual joint heat, aux, inventory/restoration and comparator required for net. S4 remains stopped. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

@@ -16,6 +16,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Review one owner-specified decisive bounded test for actual admitted resource or justified bound; explicit approve/revise/reject, actual reproducible execution receipts, no extensive speculation or data substitution. Prior C04 approved spec NOT_RUN, S4 REVISE/NOT READY, closed TQ029/038 no repeats. ARQ009 only qualifying application trigger. Enforce full energy/entropy/restoration, matched comparator and uncertainty; stop at shared budget. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current screening — ATHENA-III-015
 [ATHENA-III-015](20261214-athena-iii-015-distinct-evidence-screening.md): C07 review one bounded evidence-admitted screening question with Daedalus, full restored-cycle signed electricity, heat and useful cooling matched, uncertainty and expander/sorption interaction. No extensive modeling, detailed design, or speculative peak-to-average extrapolation. If missing inputs HOLD/STOP. S4 contract REVISE/NOT READY, Talos NOT_RUN. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 
