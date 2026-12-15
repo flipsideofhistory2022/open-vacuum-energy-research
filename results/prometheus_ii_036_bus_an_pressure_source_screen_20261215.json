@@ -32,5 +32,9 @@
     "efficiency_identity": true,
     "model_scale_identity": true
   },
-  "qualification": "Conditional screening only. Busan paper reports SCADA flow/outlet pressure, but inlet pressure is borrowed from digital-twin model; 24.3 kW is estimated turbine recovery, not metered electrical output. No raw time series or installed PAT measurement. Membrane and transformer efficiencies are transferred/assumed, not validated at this site."
+  "qualification": "Conditional screening only. Busan paper reports SCADA flow/outlet pressure, but inlet pressure is borrowed from digital-twin model; 24.3 kW is estimated turbine recovery, not metered electrical output. No raw time series or installed PAT measurement. Membrane and transformer efficiencies are transferred/assumed, not validated at this site.",
+  "study": "Jung et al., Water 2026, 18(7), 847",
+  "site": "Busan water distribution system, Valve 2401",
+  "doi": "10.3390/w18070847",
+  "execution": "ECMAScript tool-isolate calculation; five assertions passed"
 }
