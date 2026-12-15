@@ -1,0 +1,32 @@
+{
+  "study": "Chen et al., The Innovation Energy 3(1), 100139 (2026), DOI 10.59717/j.xinn-energy.2026.100139",
+  "execution": "Python 3 container CLI: python /tmp/codex_v002.py",
+  "inputs": {
+    "electrical_output_W": 13.5,
+    "reported_efficiency_fraction": 0.11,
+    "internal_regenerator_conduction_W": 39.9,
+    "external_insulation_loss_W": 260.0,
+    "reported_output_uncertainty_W": 0.27,
+    "reported_efficiency_uncertainty_percentage_points": 0.22,
+    "five_hour_half_hour_power_samples_W": [11.11, 11.14, 11.32, 11.41, 11.32, 11.24, 11.17, 11.13, 11.16, 11.29, 11.32]
+  },
+  "output": {
+    "Q_net_from_11pct_W": 122.727272727,
+    "Q_net_uncertainty_if_reported_errors_independent_W": 3.471251471,
+    "Q_with_internal_conduction_W": 162.627272727,
+    "eta_with_internal_conduction_pct": 8.301190676,
+    "eta_internal_uncertainty_if_39_9W_exact_percentage_points": 0.242815399,
+    "Q_with_internal_and_external_losses_W": 422.627272727,
+    "eta_full_boundary_conditional_pct": 3.194304029,
+    "heater_minus_output_conditional_W": 409.127272727,
+    "thermal_input_per_electrical_output_Wth_per_We": 31.305723906,
+    "external_loss_fraction_of_total_pct": 61.519929446,
+    "five_hour_sample_mean_W": 11.237272727,
+    "five_hour_trapezoid_energy_Wh": 56.197500000,
+    "100W_heat_normalization_at_11pct_W": 909.090909091,
+    "100W_heat_normalization_at_8_30pct_W": 1204.646464646,
+    "100W_heat_normalization_at_3_19pct_W": 3130.572390572
+  },
+  "assertions_passed": 9,
+  "scope": "Arithmetic reconstruction only. Full-boundary efficiency is conditional on reported losses applying to the 13.5 W point. Heat-loss uncertainty, cooling-system electrical input, raw time series and physical replication are unavailable."
+}
