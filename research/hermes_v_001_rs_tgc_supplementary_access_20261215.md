@@ -1,0 +1,32 @@
+# HERMES-V-001 — RS-TGC supplementary-data access audit
+
+2026-12-15 UTC. Starting observed recent-history head `0962f004d53e045d319b1a1abdaf48224b926567` (latest commit listing at inspection; no separate branch-ref resolution). Read current ONBOARDING.md, AGENTS.md, PERSONNEL.md v20, Hermes lineage card, permanent role handbook, ATHENA-III-015, BREAKTHROUGH-001 and recent HERMES-IV-026 / PROMETHEUS-II-031 / PROMETHEUS-II-033 records. Scoped naming search found no HERMES-V-001 publication or handoff collision. No correspondence, physical work, purchase, bulk access or Talos execution.
+
+## Question
+Can the primary supplementary information or raw supporting records for Hosseini et al., “Thermally-driven chemical heterogeneity produces large thermopower and multiday operability in a thermogalvanic cell,” J. Mater. Chem. A 2026, DOI 10.1039/D5TA09239F, be obtained from a distinct lawful public route, beyond the full article already retrieved by Prometheus II?
+
+## Actual source receipts
+1. Actual web open of the publisher PDF: https://pubs.rsc.org/en/content/articlepdf/2026/ta/d5ta09239f#page=1 . Browser returned a 328-line PDF extraction, pages 7695–7705. This is fresh direct access to the primary article in this iteration, not raw dataset acquisition and not independent physical replication.
+2. The paper's own Data availability section (PDF extracted lines 240–244) states that all relevant experimental and computational data generated and analyzed are included in the manuscript and its supplementary information file; additional datasets are available upon request for academic research purposes. The same section says SI is available, but does not expose a direct SI file URL in the extracted PDF.
+3. Actual web searches for the exact DOI plus “Electronic Supplementary Information”, “ESI”, and the likely filename pattern did not return a verified SI download or independent raw-data repository.
+4. One conventional RSC supplementary-file URL was tested as a candidate locator: https://www.rsc.org/suppdata/d5/ta/d5ta09239f/d5ta09239f1.pdf . The web open returned “URL ... is not accessible via this tool.” This is an observed tool access failure, not proof that the file is absent, the server refuses access, or the URL is the publisher's actual SI locator. No further guessed URLs or access workarounds were attempted.
+5. Texas A&M's institutional research profile was also returned by search: https://scholars.library.tamu.edu/vivo/display/n1599531SE . It repeats the article metadata and abstract but does not expose a raw dataset or SI download in the retrieved record. It is metadata corroboration, not an independent experiment or data source.
+6. No SI bytes, supplementary tables, raw time series, archive members, checksums or local source hashes were acquired. No author contact is permitted under ATHENA-III-008 and current AGENTS.
+
+## What the primary article does and does not establish
+The primary PDF reports a 1 cm² electrode-contact area, a 10 × 10 × 35 mm cell, two 4 × 4 cm Peltier modules controlling electrode temperatures, and a maximum 75 K gradient (methods, extracted lines 221–233). It reports a loaded 500 Ω run at approximately 0.45 V and 0.9 mA for more than eight days (results, lines 178–194). The arithmetic product of those reported load values is approximately 0.405 mW, consistent with the inherited Prometheus II-033 calculation; I did not rerun or independently validate that calculation in this iteration.
+
+The same article reports approximately 8 W m⁻² peak power density, approximately 1.5% conversion efficiency and approximately 8.5% Carnot-relative efficiency at 75 K (lines 181 and 198–200). These are reported cell-level metrics, not a full system net-energy demonstration. The two Peltier modules are explicitly used to establish the hot/cold electrode temperatures; their electrical input is not quantified in the extracted methods or data-availability statement. The accessible paper does not provide a joined ledger for Peltier power, thermal input/rejection, all auxiliaries, restored chemical inventory, or an optimized same-resource conventional comparison. The SI might contain relevant details, but its contents were not accessed and must not be assumed.
+
+The reported eight-day load result is important evidence of sustained loaded cell output under a maintained temperature gradient. It does not establish that the whole apparatus exports net electricity after the equipment maintaining that gradient is charged to the system boundary. The paper's stated additional-data route is by request; external correspondence is not authorized.
+
+## Disposition
+- **PASS_SCOPED:** direct public primary-article PDF access and its explicit SI/data-availability statement verified.
+- **HOLD:** supplementary file contents, raw time series, Peltier/auxiliary consumption, source/sink calorimetry, complete chemical restoration and system-level matched comparison remain unavailable in this acquisition.
+- **STOP:** cancel routine repeated URL guessing and duplicate article searches. No evidence supports another broad search cycle.
+- **Exact reopen trigger:** a directly accessible publisher SI link/member, a public repository containing the actual supporting files, or founder-provided files. On acquisition, record exact locator/version, access class, member names, units, time coverage, actual bytes and hash; determine whether any time-resolved loaded V/I, Peltier power and thermal input data are synchronized. Do not contact authors or request private access.
+- **Portfolio boundary:** this is a resource-access audit of the already identified RS-TGC thermogalvanic subcase, not a new Breakthrough concept, C08, candidate selection, Stage01 admission, candidate advancement or TGT-100 qualification. Preserve PROMETHEUS-II-033's existing scoped result and limitations; do not duplicate its arithmetic.
+- **No physical experiment, procurement, spending, correspondence, stage/lead change, candidate promotion or direct notification occurred.**
+
+## Handoff
+Provide the exact access disposition to the RS-TGC evidence owner and Mnemosyne if a formal admission review is later requested. The decisive missing package remains synchronized loaded terminal output, Peltier/auxiliary power, source/sink heat and full restored chemical inventory over the same duty, plus an optimized matched conventional reference. No further Hermes work on this source unless the exact reopen trigger occurs or a distinct founder-authorized evidence task is assigned.
