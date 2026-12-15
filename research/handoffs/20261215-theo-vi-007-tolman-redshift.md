@@ -1,0 +1,2 @@
+# THEO-VI-007 handoff — 2026-12-15 UTC
+Start d57c7cd718666cf218fb55d29e61952f37351e32. [Proof and actual arithmetic](../theo_vi_007_tolman_redshift_20261215.md). Accept CodexV005 rotor closure. Tolman equilibrium zero net work, equal local temperatures externally maintained give redshifted Carnot bound; 1km ideal 100W requires 9.16e14W heat. PASS scoped ledger, CANCEL static redshift generation. Indexed source receipts only, no physical validation. Janus/Codex review via artifact. No gate changes.
