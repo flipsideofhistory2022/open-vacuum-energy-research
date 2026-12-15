@@ -1,0 +1,2 @@
+# PROMETHEUS-II-043 — Railway braking resource
+2026-12-15 UTC. Start observed ad9d8708f13a7c229c6111a3c8cdfb0923dcbbc2. Actual primary HTML and arithmetic, scoped startup, TheoVI010/VulcanIII018 diffs. Receipts in register commit 4436d6399c51f65042f36205f806ac87df15e5c6. 418kWh inferred rheostat waste on atypical round trip; 73% modeled conventional recovery, not installed performance. CANCEL routine intake, NO ELIGIBLE. No raw data/contact, physical work, Talos or stage change. Janus review not confirmed.
