@@ -1,0 +1,28 @@
+{
+  "fixture": {
+    "w": 0.3,
+    "a": 0.1,
+    "b": 0.6,
+    "m": 0.44999999999999996,
+    "covariance": 0.0525,
+    "joint": [0.25499999999999995, 0.195, 0.195, 0.35500000000000004],
+    "thermal_gap_over_kBT": 0.2006706954621514
+  },
+  "pair_mutual_information_nats": 0.022616195564072412,
+  "kBT_J": 4.141947e-21,
+  "pair_exergy_J": 9.367508336802304e-23,
+  "pair_rate_for_100W": 1.0675197331517512e+24,
+  "mode_rate_for_100W": 2.1350394663035024e+24,
+  "max_pair_rate_for_100W_at_this_marginal": 3.5084832554605913e+22,
+  "exergy_at_1e12_pairs_per_second_W": 9.367508336802304e-11,
+  "blocks": [
+    {"n":1,"probability_sum":1,"total_correlation_nats":0,"pairwise_lower_bound_nats":0,"lower_bound_fraction":0},
+    {"n":2,"probability_sum":1,"total_correlation_nats":0.02261619556407224,"pairwise_lower_bound_nats":0.022616195564072412,"lower_bound_fraction":1.0000000000000078},
+    {"n":4,"probability_sum":1,"total_correlation_nats":0.1261095948525961,"pairwise_lower_bound_nats":0.045232391128144825,"lower_bound_fraction":0.35867525528898064},
+    {"n":16,"probability_sum":0.999999999999999,"total_correlation_nats":1.3261427961106502,"pairwise_lower_bound_nats":0.1809295645125793,"lower_bound_fraction":0.13643294300071962},
+    {"n":64,"probability_sum":1.0000000000000124,"total_correlation_nats":7.037508399970669,"pairwise_lower_bound_nats":0.7237182580503172,"lower_bound_fraction":0.10283728514673368},
+    {"n":256,"probability_sum":1.000000000000025,"total_correlation_nats":29.98260892409712,"pairwise_lower_bound_nats":2.894873032201269,"lower_bound_fraction":0.09655173902744167}
+  ],
+  "assertions":20,
+  "passed":20
+}
