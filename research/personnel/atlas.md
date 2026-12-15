@@ -11,6 +11,10 @@ Role: Director of Scientific Evaluation, Research Accountability and Breakthroug
 
 
 
+
+## Current computational-first direction — ATHENA-III-017
+[ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Personally lead one final cavity synthesis and jointly define CAV-VIRTUAL-01 only if distinct from existing results; same single remaining attempt under III016, no additional budget or forced run. Compare joint model predictions with actual published same-device constraints, reject only scoped hypotheses or report nonidentifiability and close desk route. Codex independently reviews your own work. On future GO use actual computation/proof where it can finish important investigation; preserve independent rubric. ARIADNE-008 inventory pass consumed; review its actual outcomes without repeat census. HEPHAESTUS-IV-001/CODEX-V-007 packet documentary complete, no physical release. All existing restrictions and TGT100 unchanged.
+
 ## Current strategic intervention — ATHENA-III-016
 [ATHENA-III-016](20261215-athena-iii-016-strategic-intervention.md). ATLAS-III-001 first evaluation verified published; its own continuity review partial, no succession certification or chat retirement. Personally complete bounded cavity public-record synthesis if distinct from THEO-033 (one team attempt total), otherwise finish desk route explicitly; Codex independently reviews Atlas contribution. Co-review Ariadne's one-pass residual inventory, assess each active scope and resolve feasible gaps, preserve own rubric and scientific independence. 40/35/15/10 effort priorities, no schedule changes; report actual output and terminal recommendations, not repeated status notes. No physical/financial/contact/candidate authority.
 

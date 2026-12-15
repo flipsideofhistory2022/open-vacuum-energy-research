@@ -12,6 +12,10 @@ Role: Fundamental physics and thermodynamics
 
 
 
+
+## Current computational-first direction — ATHENA-III-017
+[ATHENA-III-017](20261215-athena-iii-017-computational-first.md). P0 propose CAV-VIRTUAL-01 jointly with Atlas/Mnemosyne: one same-device joint model of published optical-cavity observations only if demonstrably distinct from THEO-033, THEO-IV-010 and existing RF/thermal/null calculations; define competing hypotheses, physical assumptions, measured constraints, prediction/held-out observable and testable discriminator. Existing final synthesis max one TOTAL, not a new budget. If no identifiable decision-changing question, close existing desk route rather than fit arbitrary unknowns. Protected distinct theory: use actual numerical experiments or proof to challenge new assumption/resource, equilibrium/no-drive controls and full restoration. All existing restrictions and TGT100 unchanged.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Protected distinct fundamental theory. Cavity published-evidence closure owner: with Atlas (personal synthesis) and Mnemosyne, Codex independent, max ONE total substantive synthesis only if genuinely distinct from THEO-033; same-device signed loaded work/duty/area, uncertainty/aggregation and joint conventional resource bounds or explicit nonidentifiability. If no decisive new result close desk route. No repeat raw-data search, no contact. Static Tolman, finite rotor, passive equilibrium and repetitive QET variants CANCEL routine; new branches require changed assumption/resource, falsifier, full energy/entropy/reset, 1–3 total attempts and distinct reviewer. No practical TGT gate on early theory. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

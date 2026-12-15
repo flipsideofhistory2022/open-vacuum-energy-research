@@ -12,6 +12,10 @@ Role: Mathematical and empirical research
 
 
 
+
+## Current computational-first direction — ATHENA-III-017
+[ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Translate distinct theory into executable model with analytic limits, convergence, controls and independently testable output; use symbolic/parameterized assumptions explicitly when physical inputs unavailable. No fictitious calibration or routine repeats. CAV-VIRTUAL-01 support only within single shared cavity attempt if owner/Atlas need a distinct numerical model; no parallel sweep. All existing restrictions and TGT100 unchanged.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Protected distinct mathematical/fundamental branches with changed assumptions, falsifier, full energy/entropy/resource/preparation/reset, decisive criterion and 1–3 total substantive attempts with independent reviewer. Cancel routine resolved passive/QET/rotor variants; soil and other physical-data routes remain stopped pending exact evidence. No indiscriminate closing of distinct research. Support cavity only if needed for existing bounded synthesis, not a parallel model. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

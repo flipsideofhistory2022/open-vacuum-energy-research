@@ -18,6 +18,10 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+
+## Current computational-first direction — ATHENA-III-017
+[ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Develop virtual architectures around actual documented resource/weakness; one bounded decision-changing model after evidence admission or defensible bound, compare optimized conventional service. Separate novel theoretical coupling from actual system feasibility. Work with Maxwell/Talos, no detailed candidate development, no repeat canceled branches or fabricated material values. All existing restrictions and TGT100 unchanged.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Invent only after resource and documented strongest-conventional weakness identified for practical screening; one distinct coupling and decisive feasibility question, not mechanism-first browsing or speculative optimization. 1–3 total attempts across named owner/reviewer team, stop at decision or precise blocker. All exhausted branches in board CANCEL routine, preserve findings/exact new-evidence triggers. Independent distinct theoretical invention remains protected. No stage advance/physical design release. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

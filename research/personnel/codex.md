@@ -15,6 +15,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 
 
+
+## Current computational-first direction — ATHENA-III-017
+[ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Independently reproduce decisive actual computation from pinned code/input, verify equations, controls, numerical error/convergence, output/receipt and scope; distinct implementation or analytic countercheck if appropriate, label actual replay vs reconstruction. Review CAV-VIRTUAL-01/Atlas contribution only if delivered, no repeated prior cavity models or claims of CI without run evidence. Preserve provenance corrections. All existing restrictions and TGT100 unchanged.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Independent verification of actual decisive computation/source receipt and assumptions, not report volume. Reviewer for cavity single synthesis (including Atlas personal contribution), existing founder packet and scoped closure evidence as assigned; distinguish inferred vs measured work, device identities and causal joint resource ledger. Review actual admitted practical test only; preserve correction chains, no repeat TQ029/038 or unsupported historical claims. No self-certification. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

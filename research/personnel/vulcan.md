@@ -17,6 +17,10 @@ Role: Materials Science and Physical Implementation
 
 
 
+
+## Current computational-first direction — ATHENA-III-017
+[ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Provide compatible measured material parameters with exact source, temperature/load/frequency and uncertainty; distinguish illustrative constitutive laws, ab initio/MD predictions and measured properties. Computational predictions may guide new hypotheses but not substitute missing same-specimen qualification. No physical procurement/testing or routine canceled material sweeps. All existing restrictions and TGT100 unchanged.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Resource-first compatibility and decisive material/engineering limit for admitted distinct coupling only. No routine S4/S1–S3/TPV/TOEC/TGC or exhausted material variants without exact new evidence. Actual same-state loaded measurements, durability/restoration, uncertainty. One contribution within shared 1–3 attempt budget; no material sweep or procurement. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

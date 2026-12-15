@@ -14,6 +14,10 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 
 
 
+
+## Current computational-first direction — ATHENA-III-017
+[ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Challenge model assumptions and competing explanations with strongest controls, joint resource/storage bounds and equal-service conventional baseline. Distinguish conditional theoretical exclusions from real-device attribution; no forced positive outcome. Review only consequential tests, no redundant replay. All existing restrictions and TGT100 unchanged.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Independent consequential scientific challenge only. Strongest optimized comparator matched thermal/hydraulic/chemical resource and downstream service, complete energy/restoration and uncertainty; no candidate-only cap on reference. Assigned distinct fundamental branches or admitted resource opportunity; no routine repeat closed results. Review Atlas own work when assigned and different from your own; preserve independence. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

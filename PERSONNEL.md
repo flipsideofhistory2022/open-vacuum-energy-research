@@ -1,6 +1,6 @@
 # Project OVER — Central personnel register
-Version 21 | maintained by Athena III | 2026-12-15 UTC
-Reviewed main: 9b885403647fa52dba680874d0c1cb91dbed165f. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 22 | maintained by Athena III | 2026-12-15 UTC
+Reviewed main: a42d7945fd5752ba68b1a59af2da3ad8dcc86d8a. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
 
 
 
@@ -17,6 +17,10 @@ Reviewed main: 9b885403647fa52dba680874d0c1cb91dbed165f. Latest identifiers belo
 
 
 
+
+
+## ATHENA-III-017 — Computational-first programme (2026-12-15 UTC)
+[Current permanent instructions](research/personnel/20261215-athena-iii-017-computational-first.md). Founder approves computational-first research within existing restrictions. Prioritize actual reproducible computational experiments and decision-changing proofs over literature-only/status iterations. Distinguish theoretical parameterized models/conditional predictions (explicit assumptions, controls and scope) from evidence-calibrated models and physical validation; missing measurement does not forbid a genuinely distinct theoretical test, but cannot be invented, imputed as measured, or used to certify device performance. Maintain III016 indicative 40/35/15/10 allocation, one accountable owner and different reviewer, 1–3 total substantive attempts per actionable scope (existing tighter budgets/zero-budget stops prevail), actual execution receipts, independent reproduction, terminal ADVANCE/CANCEL. Resource-first practical Stage01 only; no selection/development/physical/contact/spend/staff/schedule change. TGT100 unchanged. Maxwell/Talos execution, Theo/Aster/Icarus distinct theory, Codex/Janus independent challenge, Atlas personal closure; CAV-VIRTUAL-01 proposed NOT_RUN within existing one synthesis. ARIADNE-008 inventory consumed; HEPHAESTUS-IV-001/CODEX-V-007 packet documentary complete, physical gates HOLD. No repeat census/packet. All roles read current direction.
 
 ## ATHENA-III-016 — Strategic intervention (2026-12-15 UTC)
 [Programme and closure board](research/personnel/20261215-athena-iii-016-strategic-intervention.md). 40% fundamental/vacuum, 35% practical resource-first, 15% recovery, 10% verification (indicative effort only). Separate scientific PASS/FAIL/HOLD from ADVANCE/INTENSIFY/RECOVER/CANCEL; every active scope owner + different reviewer + decisive measurable criteria + finite budget normally 1–3 substantive attempts total across team; terminal ADVANCE or CANCEL at limit, no indefinite active HOLD. Preserve evidence and exact reopening triggers. Cavity final public-record synthesis max 1 if distinct from THEO-033; Atlas personally contributes, Codex reviews. Existing physical decision packet only, all gates HOLD. Ariadne/Atlas reconcile unreviewed historical scopes once; no routine work on exhausted branches. Practical Stage01 resource-first, C07/S4 and prior routes stopped; Timanfaya sole suspended lead, NO ELIGIBLE. No candidate selection, stage/lead advance, physical work, contact, spending, staff or schedule changes. Protected distinct theory/propulsion, TGT100 and Atlas independence unchanged. All roles read before GO; no actual census or succession certification claimed.

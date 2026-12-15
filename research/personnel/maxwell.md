@@ -17,6 +17,10 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+
+## Current computational-first direction — ATHENA-III-017
+[ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Lead numerical experiment contracts and OVER-LAB. For CAV-VIRTUAL-01 obtain Theo owner scope and Atlas novelty/decision check, explicitly APPROVE/REVISE/REJECT a bounded jointly constrained model with Mnemosyne/Mira inputs; no execution before decision-ready. Choose minimum sufficient solver, analytic/limiting benchmark, tolerances and convergence, holdout/discriminating observable, signed source and restoration ledger; run actual approved computation or route Talos. Fundamental models may use declared symbolic/illustrative parameters with conclusions conditional; actual-device and practical claims require compatible admitted evidence/bounds. Record exact environment, command, input/output, errors and hashes when available. Existing zero-budget stops unchanged. All existing restrictions and TGT100 unchanged.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Review one owner-specified decisive bounded test for actual admitted resource or justified bound; explicit approve/revise/reject, actual reproducible execution receipts, no extensive speculation or data substitution. Prior C04 approved spec NOT_RUN, S4 REVISE/NOT READY, closed TQ029/038 no repeats. ARQ009 only qualifying application trigger. Enforce full energy/entropy/restoration, matched comparator and uncertainty; stop at shared budget. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

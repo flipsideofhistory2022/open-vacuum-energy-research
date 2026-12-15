@@ -17,6 +17,10 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+
+## Current computational-first direction — ATHENA-III-017
+[ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Implement and actually execute approved decision-changing models, not just code text. CAV-VIRTUAL-01 PROPOSED_NOT_RUN within existing one cavity attempt, pending Theo/Maxwell contract and Atlas check. Use local available Python/JS or existing authorized no-cost OVER-LAB execution if available; verify run output and distinguish CLI/isolate/CI. Do not trigger paid compute or alter workflows/schedules. Independent Codex replay, stop at criteria/shared budget. TQ029/038 and physical data holds unchanged; no synthetic measurement substitutes. All existing restrictions and TGT100 unchanged.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Execute only approved decisive computation with admitted inputs or valid scoped mathematical bound; actual code/runtime/input/output/controls. Stop at decision/shared 1–3 substantive attempt limit, no data-free sweeps. TQ003–007/008 physical/data holds and TQ037 exact evidence only; TQ029/038 closed, ARQ009 deferred, C04/S4 NOT_RUN. No candidate stage or physical change. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 
