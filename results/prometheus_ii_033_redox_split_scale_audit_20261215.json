@@ -1,0 +1,50 @@
+{
+  "inputs": {
+    "loaded_voltage_V": 0.45,
+    "loaded_current_A": 0.0009,
+    "load_ohm": 500,
+    "reported_load_duration_days": 8,
+    "active_area_m2": 0.0001,
+    "reported_peak_power_density_W_m2": 8,
+    "reported_cell_efficiency": 0.015,
+    "thermal_conductivity_W_mK": 0.23,
+    "assumed_thermal_path_m": 0.035,
+    "deltaT_K": 75,
+    "Seebeck_V_K": 0.00644,
+    "cold_temperature_K": 313,
+    "relative_Carnot_efficiency": 0.085
+  },
+  "derived": {
+    "loaded_power_W": 0.000405,
+    "conditional_8day_energy_J": 279.936,
+    "conditional_8day_energy_Wh": 0.07776,
+    "loaded_power_density_W_m2": 4.05,
+    "peak_power_per_1cm2_W": 0.0008,
+    "active_area_for_100W_at_peak_m2": 12.5,
+    "active_area_for_100W_at_500ohm_density_m2": 24.691358024691358,
+    "one_cm2_cells_for_100W_at_peak": 125000,
+    "one_cm2_cells_for_100W_at_500ohm_density": 246913.58024691357,
+    "heat_input_for_100W_at_1_5pct_W": 6666.666666666667,
+    "conditional_Fourier_heat_flow_per_cell_W": 0.04928571428571429,
+    "conditional_peak_efficiency": 0.016231884057971015,
+    "conditional_500ohm_efficiency": 0.008217391304347826,
+    "Seebeck_voltage_at_75K_V": 0.48300000000000004,
+    "Carnot_efficiency": 0.19329896907216496,
+    "absolute_efficiency_from_8_5pct_Carnot": 0.01643041237113402
+  },
+  "checks_passed": 11,
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "qualification": "Arithmetic and conditional Fourier sanity check only; no raw trace, calorimetry or system-level simulation."
+}
