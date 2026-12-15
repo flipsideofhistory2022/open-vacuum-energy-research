@@ -1,0 +1,2 @@
+# THEO-VI-018 handoff — 2026-12-15 UTC
+[Proof and actual computation](../theo_vi_018_nonthermal_harmonic_ergotropy_20261215.md). Poisson parity conversion yields harmonic ergotropy 3.90016 E at mu8 versus direct 4.01454 E, thermal null. Sufficient inversion threshold mu>1.88202. CANCEL routine ideal variants, reopen actual resource/coupling/advantage or defect. Codex review via artifact. Withdraw unsupported VI017 literature-access attribution. No gate changes.
