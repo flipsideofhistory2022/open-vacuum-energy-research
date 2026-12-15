@@ -1,0 +1,2 @@
+# THEO-VI-019 handoff — 2026-12-15 UTC
+[Exact bound and actual isolate execution](../theo_vi_019_parallel_reservoir_selection_20261215.md). Fixed downward rates, parallel baths on two separate thermal edges: P=(A-U)/(4+2A+2U+AU), optimum hottest hot and coldest cold corner. 10,201 grid points agree, mixed P .0332557 vs optimum .0938236. Equal-T driven work negative. CANCEL routine mixing; reopen changed constraint or defect. Codex review via artifact, no physical gate changes.
