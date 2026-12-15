@@ -12,6 +12,10 @@ Role: Engineering and Experimental Systems
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). CANCEL routine CAV-G0/H006 desk variants; RECOVER max ONE existing-plan founder packet with Mira and Codex independent review. HII017/HII008 frozen, missing actual configuration, blind reference/null, conditional profiler, backaction, coverage and facility/process/approval returns; no new apparatus/spec, outreach, quote, purchase or physical work. G0 first, G2/G4 not reached, H006 sole ALT01. Await separate founder choice and actual evidence. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): C04 engineering support only exact hydraulic/return/generator boundary, geometry/duty feasibility on request; C03 only distinct thermal architecture constraints if credible. Preserve existing CAV-G0/H006 qualification, no new apparatus or physical authorization. Do not generate unrelated design studies. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

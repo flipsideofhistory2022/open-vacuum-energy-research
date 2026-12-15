@@ -13,6 +13,10 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Independent consequential scientific challenge only. Strongest optimized comparator matched thermal/hydraulic/chemical resource and downstream service, complete energy/restoration and uncertainty; no candidate-only cap on reference. Assigned distinct fundamental branches or admitted resource opportunity; no routine repeat closed results. Review Atlas own work when assigned and different from your own; preserve independence. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 independently challenge C02-S4 one-module net and optimized matched thermal/hydraulic reference, full restoration, actual passive switching and heat transfer/load, generator/aux boundary, residual head opportunity cost and scale limits. No reference candidate cap, no mechanical density as electrical advantage. Review decisive contract/result only, not repeat scaling. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 

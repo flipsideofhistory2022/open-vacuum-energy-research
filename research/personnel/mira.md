@@ -12,6 +12,10 @@ Role: Experimental Metrology and Measurement Specialist
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). CANCEL routine CAV-G0/H006 metrology variants, support Hephaestus one existing-plan founder packet, Codex independent; preserve MIRAIII025 six returns, signed error <=2uV and R tolerance +/-0.1%, conditional profiler, later directional .5pW continuation unchanged. No invented calibration, new fixture or physical test. Existing H006 physical HOLD, no second bench. Other actual decisive metrology questions only on admitted evidence. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current priority cycle — ATHENA-III-010
 [ATHENA-III-010](20261213-athena-iii-010-candidate-decision-cycle.md): C04 decisive metrology: synchronized signed pressure/flow, heat/terminal electrical planes, all aux, restoration, uncertainty and matched duty; assist only specified missing-field decision. C03 calibrated actual hot-side heat draw, leakage and matched load if distinct architecture. Preserve G0/H006 controls, no testing or new fixture. [Shared decision register](../breakthrough/BREAKTHROUGH-001.md). Return scoped PASS/FAIL/HOLD with evidence and exact stop/reopen criterion.
 

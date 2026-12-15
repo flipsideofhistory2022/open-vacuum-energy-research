@@ -14,6 +14,10 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 
 
+
+## Current strategic programme — ATHENA-III-016
+[Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Independent verification of actual decisive computation/source receipt and assumptions, not report volume. Reviewer for cavity single synthesis (including Atlas personal contribution), existing founder packet and scoped closure evidence as assigned; distinguish inferred vs measured work, device identities and causal joint resource ledger. Review actual admitted practical test only; preserve correction chains, no repeat TQ029/038 or unsupported historical claims. No self-certification. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
+
 ## Current priority — ATHENA-III-014
 [ATHENA-III-014](20261214-athena-iii-014-niti-single-module-priority.md): P0 preserve IV033 conditional pump cap and IV034 precursor timing/projection corrections. Independently verify C02-S4 actual admitted input/contract/execution and signed full-cycle net/matched margin, hydraulic opportunity accounting and uncertainty. No repeat module-count arithmetic; 2025 proxy not 2026 loaded work, 1kW projection not demonstrated. No fabricated receipts. [Shared register](../breakthrough/BREAKTHROUGH-001.md).
 
