@@ -1,0 +1,73 @@
+{
+  "checks": 71,
+  "maxErr": 6.750155989720952e-14,
+  "r": 0.6931471805599453,
+  "total_log_variation": 1.3862943611198906,
+  "occupation_bound": 3.515625,
+  "rows": [
+    {
+      "ramp_kt": 0,
+      "hold_kt": 0,
+      "first_drive_work_over_hbar_k": 0.5625,
+      "second_drive_work_over_hbar_k": -0.5625,
+      "occupation": 0,
+      "exactOccupation": 0
+    },
+    {
+      "ramp_kt": 0,
+      "hold_kt": 0.7853981633974483,
+      "first_drive_work_over_hbar_k": 0.5625,
+      "second_drive_work_over_hbar_k": 1.1953124999999996,
+      "occupation": 1.7578124999999996,
+      "exactOccupation": 1.7578124999999996
+    },
+    {
+      "ramp_kt": 0,
+      "hold_kt": 1.5707963267948966,
+      "first_drive_work_over_hbar_k": 0.5625,
+      "second_drive_work_over_hbar_k": 2.953125,
+      "occupation": 3.515625,
+      "exactOccupation": 3.515625
+    },
+    {
+      "ramp_kt": 0,
+      "hold_kt": 3.141592653589793,
+      "first_drive_work_over_hbar_k": 0.5625,
+      "second_drive_work_over_hbar_k": -0.5625,
+      "occupation": 0,
+      "exactOccupation": 0
+    },
+    {
+      "ramp_kt": 1,
+      "hold_kt": 1.5707963267948966,
+      "first_drive_work_over_hbar_k": 0.4028019240397527,
+      "second_drive_work_over_hbar_k": 0.506599941943116,
+      "occupation": 0.9094018659828687,
+      "exactOccupation": 0.9094018659828849
+    },
+    {
+      "ramp_kt": 0.1,
+      "hold_kt": 1.5707963267948966,
+      "first_drive_work_over_hbar_k": 0.560684797660147,
+      "second_drive_work_over_hbar_k": 2.9133515765653293,
+      "occupation": 3.4740363742254763,
+      "exactOccupation": 3.4740363742255207
+    },
+    {
+      "ramp_kt": 0.01,
+      "hold_kt": 1.5707963267948966,
+      "first_drive_work_over_hbar_k": 0.5624818245815857,
+      "second_drive_work_over_hbar_k": 2.952725279444729,
+      "occupation": 3.515207104026315,
+      "exactOccupation": 3.5152071040262474
+    },
+    {
+      "ramp_kt": 0.001,
+      "hold_kt": 1.5707963267948966,
+      "first_drive_work_over_hbar_k": 0.5624998182434728,
+      "second_drive_work_over_hbar_k": 2.953121002595263,
+      "occupation": 3.515620820838736,
+      "exactOccupation": 3.51562082083875
+    }
+  ]
+}
