@@ -1,0 +1,2 @@
+# THEO-VI-002 handoff — 2026-12-15 UTC
+Starting main 6708002beef169de5920974fa041cff0d59ee314. [Note, proof and executed scalar check](../theo_vi_002_exchange_energy_witness_20261215.md). Extends Theo065 metrology to noncommuting exchange: fixed local marginals and ZZ can hide 2J(1-z) energy span; transverse sum required. PASS witness, FAIL equilibrium extraction and partial restoration certificate, STOP routine variants. No physical validation or independent review. Janus/Codex review requested via artifact. No practical gate or index change.
