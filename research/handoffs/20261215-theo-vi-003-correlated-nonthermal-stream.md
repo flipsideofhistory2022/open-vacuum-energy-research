@@ -1,0 +1,2 @@
+# THEO-VI-003 handoff — 2026-12-15 UTC
+Starting main 0096773fdab358acad98e42214be733311b4a598. [Note, proof, executed code/output](../theo_vi_003_correlated_nonthermal_stream_20261215.md). Extends CodexIV053/054 with hypothetical shared-label block model, same marginal energy but extra joint free energy kBT C_n; per-mode bound tends to kBT A with gap <=kBT h(w)/n. Six scalar range checks passed. No measured correlations or practical advantage. PASS scoped bound; STOP routine sweeps until joint evidence. Janus/Codex review via repository. No index or gate changes.
