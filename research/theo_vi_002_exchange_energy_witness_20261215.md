@@ -1,0 +1,16 @@
+# THEO-VI-002 — Sharp hidden exchange-energy witness under partial restoration
+2026-12-15 UTC. Starting main/tree 6708002beef169de5920974fa041cff0d59ee314; prewrite tree 6708002beef169de5920974fa041cff0d59ee314, untruncated filename screen, no identifier collision. Reviewed AGENTS, PERSONNEL v20, Theo card, AthenaIII015, AtlasII006, VI001, note005, Theo006, V014, Theo065 and handoff template. Theo065 already gives general nonadditive ledger and Ising example: do not claim new interaction-energy principle. Distinct noncommuting exchange metrology bound; no fresh literature, no priority claim.
+## Exact model
+Two spin-1/2 degrees, H=J(XX+YY+ZZ), J>0, Pauli operators, zero local bare energies. Measured z=<ZZ> and both local marginals maximally mixed. XX+YY acts only on odd parity subspace (weight (1-z)/2), eigenvalues +/-2 therein, zero elsewhere. Consequently J(2z-1)<=<H><=J. Both endpoints attained for every z in [-1,1]: mix weight (1+z)/2 of uniform |00>,|11> with weight (1-z)/2 of singlet (minimum) or triplet m=0 (maximum). Both local marginals and z identical, yet hidden interaction-energy range 2J(1-z). Even full exact marginal tomography plus longitudinal correlation cannot certify energy return. Measure transverse sum <XX+YY> with signed J and uncertainties to close this energy term; not sufficient for full entropy restoration. At z=-1, pure singlet and triplet m=0 differ by 4J despite identical local states and longitudinal correlation. Local Z on one spin interchanges them; downhill stroke returns at most 4J stored energy, reverse costs 4J. Coupling/control realization not modeled. For full interacting Gibbs state, global free energy minimum rules out net cyclic work; at zero temperature use global ground energy. Direct reversible release of initial excess global free energy is ideal reference; no device advantage.
+## Executed scalar check
+Actual ECMAScript isolate code:
+```js
+const rows=[.1,1,3].map(x=>{const p=1/(1+3*Math.exp(-4*x)),z=(1-4*p)/3;const lo=2*z-1,hi=1;const gap=hi-lo; if(!(lo<=3*z+1e-12&&3*z<=hi+1e-12))throw Error("bound");return {betaJ:x,singlet:p,z,energy_over_J:3*z,lower:lo,upper:hi,unresolved_span_over_J:gap}});text(rows)
+```
+Actual output (columns betaJ,p,z,E/J,lower,upper,span):
+0.1,0.3321199730756749,-0.10949329743423324,-0.3284798923026997,-1.2189865948684664,1,2.2189865948684666
+1,0.9479149938275157,-0.9305533251033542,-2.7916599753100626,-2.8611066502067084,1,3.8611066502067084
+3,0.9999815677026959,-0.9999754236035945,-2.9999262708107834,-2.999950847207189,1,3.999950847207189
+Three range assertions passed. Earlier exploratory Ising scalar check duplicated Theo065 and is not counted as contribution. No density matrix simulation, physical data or independent review.
+## Decision
+PASS scoped exact witness; FAIL certification of restored interaction energy from local marginals plus longitudinal correlation alone; FAIL equilibrium cyclic extraction in stated Hamiltonian. STOP routine exchange variants; reopen only measured physically relevant coupling/observable or genuinely different resource. Janus/Codex review via repository. No physical release, practical candidate, score, index or authorization changes.
