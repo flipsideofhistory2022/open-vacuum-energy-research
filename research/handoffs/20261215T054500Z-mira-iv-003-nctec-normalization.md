@@ -1,0 +1,11 @@
+# MIRA-IV-003 — NCTEC normalization audit handoff
+- Researcher and UTC date/time: Mira IV, 2026-12-15 UTC.
+- Starting main commit: `a3abe494aec7ed7e9335e85ecf0110a3b9cbde3e`.
+- Earlier contributions reviewed: `PROMETHEUS-II-032` source/closure receipt and current NCTEC screening disposition; `MIRA-IV-001` measurement-difference bounds; current AGENTS, PERSONNEL v20, Mira card and role instructions. C07 and AMTEC stopped routes not reopened.
+- Question: Do the NCTEC 2-h mean power, 2-h areal energy and normalized power density agree arithmetically, and is ΔT² normalization established across gradients?
+- Result / negative result: 1.82 nW over 7200 s gives 13.104 μJ; 12.4 J/m² over 7200 s gives 1.72222 mW/m², consistent with 1.72 mW/m²/K² at 1 K. Conditional common denominator implies 1.05677 mm² area, not independently confirmed. Same-device loaded output was measured at 1 K; 5 K evidence is a different 16-leg open-circuit voltage test. The 12-h result is Voc/Jsc, not loaded output. Therefore cross-gradient ΔT² normalization and 12-h loaded duty are not established.
+- Evidence: [research note](../mira_iv_003_nctec_power_density_normalization_audit_20261215.md); primary source Liu et al., Adv. Sci. 2025, DOI 10.1002/advs.202406589, publisher full HTML lines 226–232, 243–245, 259–268.
+- Verification: Actual ECMAScript tool-isolate execution, five arithmetic assertions; [model](../../models/mira_iv_003_nctec_power_density_normalization_audit_20261215.js), [output](../../results/mira_iv_003_nctec_power_density_normalization_audit_20261215.json). No CLI/CI or physical validation.
+- Limitations / uncertainties: rounded published scalars only; no raw voltage-time series, independently confirmed area, supplementary file, multi-gradient same-device loaded power, calibration/replicate uncertainty or complete heat/auxiliary ledger. Alternative power exponents are sensitivity cases, not measured fits.
+- Next step and overlap: No further routine NCTEC screening absent accessible/founder-provided same-specimen multi-ΔT loaded traces and joined heat/auxiliary evidence. Existing PROMETHEUS-II-032 CANCEL/NO ELIGIBLE disposition retained; no new slot or candidate advancement.
+- README/state changes: none; scoped metrology qualification, not a new empirical finding.
