@@ -1,0 +1,83 @@
+{
+  "passive_static_scattering": [
+    {
+      "theta": 0,
+      "unitarity_error": 0,
+      "beta_norm": 0,
+      "vacuum_photons_out": 0
+    },
+    {
+      "theta": 0.2,
+      "unitarity_error": 0,
+      "beta_norm": 0,
+      "vacuum_photons_out": 0
+    },
+    {
+      "theta": 0.7853981633974483,
+      "unitarity_error": 0,
+      "beta_norm": 0,
+      "vacuum_photons_out": 0
+    },
+    {
+      "theta": 1.2,
+      "unitarity_error": 0,
+      "beta_norm": 0,
+      "vacuum_photons_out": 0
+    }
+  ],
+  "driven_two_mode_squeezing": [
+    {
+      "r": 0,
+      "photons_per_mode": 0,
+      "pair_amplitude_M12": 0,
+      "pair_mutual_information_nats": 0,
+      "field_energy_over_hbaromega": 0,
+      "required_cyclic_pump_work_over_hbaromega": 0,
+      "canonical_error": 0,
+      "checks_passed": 5
+    },
+    {
+      "r": 0.01,
+      "photons_per_mode": 0.00010000333337777811,
+      "pair_amplitude_M12": 0.01000066668000013,
+      "pair_mutual_information_nats": 0.0020421394777053238,
+      "field_energy_over_hbaromega": 0.00020000666675555623,
+      "required_cyclic_pump_work_over_hbaromega": 0.00020000666675555623,
+      "canonical_error": 2.220446049250313e-16,
+      "checks_passed": 5
+    },
+    {
+      "r": 0.1,
+      "photons_per_mode": 0.010033377809537924,
+      "pair_amplitude_M12": 0.10066800127054698,
+      "pair_mutual_information_nats": 0.11251104708933633,
+      "field_energy_over_hbaromega": 0.020066755619075848,
+      "required_cyclic_pump_work_over_hbaromega": 0.020066755619075848,
+      "canonical_error": 1.1102230246251565e-16,
+      "checks_passed": 5
+    },
+    {
+      "r": 0.5,
+      "photons_per_mode": 0.2715403174076219,
+      "pair_amplitude_M12": 0.5876005968219007,
+      "pair_mutual_information_nats": 1.3189059183360734,
+      "field_energy_over_hbaromega": 0.5430806348152438,
+      "required_cyclic_pump_work_over_hbaromega": 0.5430806348152438,
+      "canonical_error": 2.220446049250313e-16,
+      "checks_passed": 5
+    },
+    {
+      "r": 1,
+      "photons_per_mode": 1.3810978455418155,
+      "pair_amplitude_M12": 1.8134302039235093,
+      "pair_mutual_information_nats": 3.2396441857954055,
+      "field_energy_over_hbaromega": 2.762195691083631,
+      "required_cyclic_pump_work_over_hbaromega": 2.762195691083631,
+      "canonical_error": 2.220446049250313e-16,
+      "checks_passed": 5
+    }
+  ],
+  "aggregate_assertions": 11,
+  "aggregate_passed": 11,
+  "execution_scope": "ECMAScript tool-isolate exact finite-dimensional algebraic evaluation; no CLI/CI or physical experiment"
+}
