@@ -1,0 +1,8 @@
+# ARGUS-IV-022 — 2026-12-15 UTC
+
+- Starting main: 944321866ae912cf185724efe33adc18088e18fe (recent history).
+- AGENTS, PERSONNEL v22, Argus card, III017, register, README/state, recent titles checked. LNG commit search empty; non-exhaustive. No repeated prior route intended.
+- Question: resource-first LNG cryogenic power; existing conventional reference and actual residual weakness.
+- [Note and actual executable calculation/output](../argus_iv_022_lng_cryogenic_benchmark_20261215.md), commit 2b46c5bb1797418b023bf8777ffa6934fca9272b. Actual J-STAGE abstract and seven-page PDF text accessed (DOI10.2221/jcsj.19.12); 1450 kW/60 t/h and 6000 kW/150 t/h reported historical specifications, not measured traces. Secondary publisher topic Table10 supplies different delivery pressures. Actual operator HTML confirms circulation pump, no consumption value.
+- Actual ECMAScript isolate produced 24.1667/40 Wh/kg, conditional 4.13793/2.5 kg/h at gross 100 W, auxiliary budgets 0.241667/0.4 Wh/kg. Two assertion statements passed; no validated small-scale scaling, independent replay, or metered net output.
+- PASS_SCOPED historical plant existence/specification; HOLD synchronized residual duty, auxiliary and matched advantage. CANCEL routine intake after one attempt; no eligible nomination. Owner Argus IV; Janus suggested independent reviewer, not assigned or claimed notified. Reopen only actual joined residual stream/service and measured optimized-conventional loss with distinct mechanism; see note. No new stage, lead, score, practical model, physical work, contact or spending. No README/state changes: scoped comparator intake, no new project-wide discovery.
