@@ -1,0 +1,43 @@
+{
+  "researcher": "Mira IV",
+  "question": "Are the reported NCTEC 2-hour mean power, 2-hour areal energy and normalized areal power internally consistent, and is the DeltaT-squared normalization experimentally established across gradients?",
+  "source": {
+    "citation": "Liu et al., Advanced Science 12 (2025), 2406589",
+    "doi": "10.1002/advs.202406589",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/advs.202406589",
+    "access": "Full publisher HTML opened; raw time series and supporting information not obtained."
+  },
+  "inputs": {
+    "two_hour_average_power_W": 1.82e-9,
+    "duration_s": 7200,
+    "two_hour_areal_energy_J_m2": 12.4,
+    "temperature_gradient_K": 1
+  },
+  "derived": {
+    "two_hour_energy_J": 0.000013104,
+    "areal_average_power_W_m2": 0.0017222222222222222,
+    "normalized_power_density_mW_m2_K2": 1.7222222222222223,
+    "implied_common_area_m2": 0.000001056774193548387,
+    "implied_common_area_mm2": 1.056774193548387
+  },
+  "normalization_sensitivity": [
+    {"assumed_power_exponent_n": 1, "normalized_ratio_at_5K_vs_1K": 0.2},
+    {"assumed_power_exponent_n": 1.5, "normalized_ratio_at_5K_vs_1K": 0.4472135954999579},
+    {"assumed_power_exponent_n": 2, "normalized_ratio_at_5K_vs_1K": 1},
+    {"assumed_power_exponent_n": 2.5, "normalized_ratio_at_5K_vs_1K": 2.23606797749979},
+    {"assumed_power_exponent_n": 3, "normalized_ratio_at_5K_vs_1K": 5}
+  ],
+  "execution": {
+    "runtime": "ECMAScript tool isolate",
+    "assertions_passed": 5,
+    "cli_or_ci": false,
+    "physical_measurement": false
+  },
+  "limitations": [
+    "Implied area is conditional on the reported 1.82 nW and 12.4 J/m2 sharing exactly the same sample and active-area denominator; the area was not independently confirmed.",
+    "The same device's loaded 2-hour power was measured at DeltaT=1 K. The reported 16-leg assembly at about 5 K provides open-circuit voltage, not a same-configuration loaded power measurement.",
+    "The reported 12-hour stability concerns Voc and Jsc, not a 12-hour loaded power trace.",
+    "No raw voltage-time trace, calibrated uncertainty budget, measured heater input or full auxiliary/thermal ledger was obtained.",
+    "Alternative exponents are sensitivity scenarios, not estimates of the device's actual response."
+  ]
+}
