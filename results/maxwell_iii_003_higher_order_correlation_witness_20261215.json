@@ -1,0 +1,44 @@
+{
+  "construction": "Y_a = a dot X mod 2 for each nonzero a in GF(2)^k; X is uniform",
+  "cases": [
+    {
+      "k": 3,
+      "n": 7,
+      "joint_states": 8,
+      "marginal_uniform": true,
+      "all_pairs_independent": true,
+      "joint_entropy_bits": 3,
+      "sum_marginal_entropies_bits": 7,
+      "total_correlation_bits": 4,
+      "max_pair_mutual_information_bits": 0,
+      "disjoint_pair_lower_bound_bits": 0
+    },
+    {
+      "k": 4,
+      "n": 15,
+      "joint_states": 16,
+      "marginal_uniform": true,
+      "all_pairs_independent": true,
+      "joint_entropy_bits": 4,
+      "sum_marginal_entropies_bits": 15,
+      "total_correlation_bits": 11,
+      "max_pair_mutual_information_bits": 0,
+      "disjoint_pair_lower_bound_bits": 0
+    }
+  ],
+  "thermodynamic_interpretation": {
+    "temperature_K": 300,
+    "kBT_J": 4.141947e-21,
+    "local_hamiltonians": "degenerate two-level systems (H_i = 0)",
+    "correlation_free_energy_J": [
+      1.1483915540314896e-20,
+      3.158076773586596e-20
+    ],
+    "ideal_block_rate_for_100W_s": [
+      8.707831370663141e+21,
+      3.1664841347865966e+21
+    ]
+  },
+  "assertions": 10,
+  "passed": 10
+}
