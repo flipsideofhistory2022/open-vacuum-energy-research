@@ -1,0 +1,2 @@
+# PROMETHEUS-II-037 — Salinity source screen
+2026-12-15 UTC. Observed start 290e3e21b7e8662c6605a40f8f52cf26e6d8e07d. Scoped startup and actual Codex V003, Hermes V003, Codex III009 handoff reviewed. Actual publisher abstract and indexed REDI search; direct REDI full article inaccessible. Nominal peak calculation executed. Comillas existing stopped family, REDI no qualified joined evidence. NO ELIGIBLE. Receipts in register commit 0a8b95286c5bf14d337b2ab0400e257eaadd7d84. No new slot, Talos, physical work/contact, stage/lead change. No raw data or direct notification.
