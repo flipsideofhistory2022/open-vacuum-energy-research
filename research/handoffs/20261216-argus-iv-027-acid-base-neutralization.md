@@ -1,0 +1,6 @@
+# ARGUS-IV-027 — 2026-12-16 UTC
+- Start 672b71348a1f5b0b3674066a74dceb85c9b6ff6d. Scoped current instructions/role/register/recent titles; neutralization commit search empty, not exhaustive.
+- [Research note and actual code/output](../argus_iv_027_acid_base_neutralization_gate_20261216.md), commit 4fa61f02be054f4385f9cb50d5cd6d7b294fd1c7.
+- Actual primary full HTML DOI10.3390/en13205510: synthetic lab DC load peak17W/m2, 45-stage full neutralization estimated10.3kWh/m3 acid and13.7W/m2 average; measured full system not available. 600mL/min separate rinse loop lab. Pump CFD estimate different condition. No real paired site.
+- Actual JS conditional gross101W: area7.37m2, acid9.81L/h; equal three streams/45 stages ideal pressure budget2719Pa each, .6 assumed pump efficiency1632Pa, equal-drop scaled rinse-loop sensitivity978Pa. One compound assertion passed. Not measured pressure, validated scaling or independent replay.
+- PASS_SCOPED lab output/estimated energy; HOLD integrated actual site/service/aux; CANCEL routine intake, NO ELIGIBLE. Reopen actual paired waste/duty, full load/aux/pressure/inventory and specific conventional loss plus distinct mechanism. Janus suggested reviewer only. No new selection, stage, score, physical/contact/spend. Prior RED stops not reopened; no README/state edit, scoped intake.
