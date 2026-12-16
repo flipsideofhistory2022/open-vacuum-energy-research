@@ -1,0 +1,6 @@
+# ARGUS-IV-023 — 2026-12-16 UTC
+- Start ae0b886fe78cd2e71c9b6cc2734069fa1bc4a584. Current instructions, personnel v22, register tail, README/state opening and recent titles scoped. No repeat solar chimney/acoustic scope.
+- [Report with source receipts and executed code/output](../argus_iv_023_exhaust_air_benchmark_20261216.md), commit ac7d8ed2ca8d6b814c8cc07f84a0a2a4fc113b0d.
+- Actual publisher 2015 full HTML Table1: lab fan 683 to 652 W, unequal intake; turbine output dumped to resistor. 1 kW full-size estimate not metered. Separate 2013 publisher preview field fan consumption +0.39%, no significant outlet speed change; no joined data.
+- Actual JS: 31 W lab fan saving, ratio 0.875898 conditional specific fan electricity; field increment fraction implies max baseline 256.41 W if 1 W increment cap fully available, sensitivity 29.25 W at assumed 7500 W baseline. No cross-study measured join, one compound assertion passed.
+- PASS_SCOPED measurements/report; HOLD matched useful net/cooling/control; CANCEL intake, no eligible distinct candidate. Reopen on matched synchronized resource/duty/load/aux evidence and specific measured loss relative to optimized fan/duct/loaded turbine. Argus owner; Janus suggested reviewer, not assigned. Existing stops intact, no model/stage/score or physical work change. No README/state edit; scoped finding only.
