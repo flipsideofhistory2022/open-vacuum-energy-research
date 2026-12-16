@@ -1,0 +1,7 @@
+# ARGUS-IV-024 — 2026-12-16 UTC
+
+- Start 6a6edd44ca386ed6ba36dbffc4d2e0c80bac9a62. Scoped AGENTS, PERSONNEL v22, Argus card, register tail and recent titles; not full other-role reports. No routine reopening PRV or vibration branches.
+- [Research note, sources, actual execution and output](../argus_iv_024_canal_spiral_turbine_20261216.md), commit 9bc938441e33e0196f409386105ddce5f7a66e69.
+- Actual full publisher HTML DOI10.3390/en16052267: Thai irrigation canal at 1.2 m/s Table5 reports 67.63 W spiral/nozzle and 7.15 W same assembly 3-blade; separate up-to129.2 W at1.5 m/s. Three-phase power/load and torque ambiguity, no joined duty/aux; Table6 contradicts velocity. Independent DOE PDF text shows Roza upstream water changes still detectable 700m away, no transfer to Thai site.
+- Actual JS conditional 78.17% high-output duty if zero off, 54.20% if remaining output67.63 W, mean aux1 W and lossless delivery; conditional 80% yields102.36 W, not measured annual production. Ratio9.46 vs tested control not strongest reference. One compound assertion passed, no independent replay.
+- PASS_SCOPED reported field peak and fixture comparison; HOLD matched net and resource/service. CANCEL routine intake with no eligible distinct coupling. Reopen on actual joined seasonal true power/aux/head/flow and maintained water delivery, optimized conventional residual weakness plus distinct coupling. Janus suggested reviewer only. No stage/lead/score/model/physical changes, contact or spending. No README/state change: scoped intake, not a breakthrough.
