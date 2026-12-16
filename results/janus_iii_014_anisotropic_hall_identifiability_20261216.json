@@ -1,0 +1,126 @@
+{
+  "checks": 282,
+  "maxOptError": 1.1102230246251565e-16,
+  "maxGridDeficit": 3.638886414414344e-11,
+  "maxLedgerResidual": 8.881784197001252e-16,
+  "t": 0.003,
+  "normalizedAxialOpenConductivity": 1,
+  "rows": [
+    {
+      "R": 1,
+      "angle": 0.003,
+      "normalized_a": 0.9999910000809994,
+      "normalized_b": 0.9999910000809994,
+      "normalized_h": 0.0029999730002429983,
+      "xOpen": 1.0000000000000002,
+      "yOpen": 1.0000000000000002,
+      "reciprocalOpenAngle": 0.003,
+      "z": 0.000009,
+      "optimalLoadFraction": 0.49999887500506246,
+      "maxExergyFraction": 0.000002249989875056953,
+      "bisectionExergyFraction": 0.000002249989875056953,
+      "gridMax": 0.0000022499898750455626,
+      "transverseAvailabilityPer100W": 0.00022499898750569531
+    },
+    {
+      "R": 100,
+      "angle": 0.003,
+      "normalized_a": 0.9991008092716556,
+      "normalized_b": 99.91008092716555,
+      "normalized_h": 0.2997302427814967,
+      "xOpen": 1,
+      "yOpen": 100,
+      "reciprocalOpenAngle": 0.3,
+      "z": 0.0009,
+      "optimalLoadFraction": 0.49988755059654133,
+      "maxExergyFraction": 0.00022489880691726875,
+      "bisectionExergyFraction": 0.00022489880691726875,
+      "gridMax": 0.0002248988067778426,
+      "transverseAvailabilityPer100W": 0.022489880691726874
+    },
+    {
+      "R": 10000,
+      "angle": 0.003,
+      "normalized_a": 0.9174311926605504,
+      "normalized_b": 9174.311926605504,
+      "normalized_h": 27.52293577981651,
+      "xOpen": 0.9999999999999999,
+      "yOpen": 9999.999999999998,
+      "reciprocalOpenAngle": 30,
+      "z": 0.09,
+      "optimalLoadFraction": 0.4892294543450557,
+      "maxExergyFraction": 0.021541091309888488,
+      "bisectionExergyFraction": 0.021541091309888488,
+      "gridMax": 0.021541091273499624,
+      "transverseAvailabilityPer100W": 2.1541091309888487
+    },
+    {
+      "R": 1000000,
+      "angle": 0.003,
+      "normalized_a": 0.1,
+      "normalized_b": 100000,
+      "normalized_h": 300,
+      "xOpen": 1,
+      "yOpen": 1000000,
+      "reciprocalOpenAngle": 3000,
+      "z": 9,
+      "optimalLoadFraction": 0.24025307335204216,
+      "maxExergyFraction": 0.5194938532959156,
+      "bisectionExergyFraction": 0.5194938532959157,
+      "gridMax": 0.5194938532690332,
+      "transverseAvailabilityPer100W": 51.94938532959156
+    }
+  ],
+  "reversed": {
+    "R": 10000,
+    "angle": -0.003,
+    "normalized_a": 0.9174311926605504,
+    "normalized_b": 9174.311926605504,
+    "normalized_h": -27.52293577981651,
+    "xOpen": 0.9999999999999999,
+    "yOpen": 9999.999999999998,
+    "reciprocalOpenAngle": -30,
+    "z": 0.09,
+    "optimalLoadFraction": 0.4892294543450557,
+    "maxExergyFraction": 0.021541091309888488,
+    "bisectionExergyFraction": 0.021541091309888488,
+    "gridMax": 0.021541091273499624,
+    "transverseAvailabilityPer100W": 2.1541091309888487
+  },
+  "nullCase": {
+    "R": 1,
+    "angle": 0,
+    "normalized_a": 1,
+    "normalized_b": 1,
+    "normalized_h": 0,
+    "xOpen": 1,
+    "yOpen": 1,
+    "reciprocalOpenAngle": 0,
+    "z": 0,
+    "optimalLoadFraction": 0.5,
+    "maxExergyFraction": 0,
+    "bisectionExergyFraction": 0,
+    "gridMax": 0,
+    "transverseAvailabilityPer100W": 0
+  },
+  "targets": [
+    {
+      "targetFraction": 0.01,
+      "z": 0.04081216202428324,
+      "minimumDiagonalRatio": 4534.684669364805,
+      "reciprocalOpenAngle": 13.604054008094414
+    },
+    {
+      "targetFraction": 0.1,
+      "z": 0.49382716049382713,
+      "minimumDiagonalRatio": 54869.68449931413,
+      "reciprocalOpenAngle": 164.60905349794237
+    },
+    {
+      "targetFraction": 0.5,
+      "z": 8,
+      "minimumDiagonalRatio": 888888.8888888889,
+      "reciprocalOpenAngle": 2666.6666666666665
+    }
+  ]
+}
