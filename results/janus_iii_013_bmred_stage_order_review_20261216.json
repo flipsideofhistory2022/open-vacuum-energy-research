@@ -1,0 +1,86 @@
+{
+  "checks": 32,
+  "maxIntegralError": 2.49999221324515e-9,
+  "nominalAcidFlow_L_h": 18.000000000000004,
+  "assumedPumpEfficiency": 0.6,
+  "rows": [
+    {
+      "name": "29_salted",
+      "j": 29,
+      "delta": 0.02,
+      "b": [
+        -1.01,
+        1.76,
+        1.11
+      ],
+      "proseStages": 59,
+      "paperGED": 4.6,
+      "nExact": 50,
+      "n": 50,
+      "stagePower_W": 1.6533333333333333,
+      "modelGED_rounded_kWh_m3": 4.592592592592592,
+      "modelGED_fractional_kWh_m3": 4.592592592592592,
+      "proseStageGED_kWh_m3": 5.419259259259258,
+      "meanGPD_W_m2": 5.51111111111111,
+      "nominalTotalGross_W": 82.66666666666667,
+      "scaledMembrane_m2": 18.326612903225808,
+      "scaledAcid_L_h": 21.991935483870968,
+      "processOnlyPressureDropCap_Pa": 654.7854785478547,
+      "scaledAcid_m3_s": 0.000006108870967741936
+    },
+    {
+      "name": "29_clean",
+      "j": 29,
+      "delta": 0.017,
+      "b": [
+        0,
+        0.5,
+        1.51
+      ],
+      "proseStages": 50,
+      "paperGED": 5.8,
+      "nExact": 58.8235294117647,
+      "n": 59,
+      "stagePower_W": 1.76,
+      "modelGED_rounded_kWh_m3": 5.768888888888888,
+      "modelGED_fractional_kWh_m3": 5.751633986928104,
+      "proseStageGED_kWh_m3": 4.8888888888888875,
+      "meanGPD_W_m2": 5.866666666666666,
+      "nominalTotalGross_W": 103.84,
+      "scaledMembrane_m2": 17.215909090909093,
+      "scaledAcid_L_h": 17.507704160246533,
+      "processOnlyPressureDropCap_Pa": 697.0297029702969,
+      "scaledAcid_m3_s": 0.000004863251155624038
+    },
+    {
+      "name": "100_clean",
+      "j": 100,
+      "delta": 0.022,
+      "b": [
+        -3,
+        6.25,
+        1.96
+      ],
+      "proseStages": 45,
+      "paperGED": 10.3,
+      "nExact": 45.45454545454546,
+      "n": 45,
+      "stagePower_W": 4.085,
+      "modelGED_rounded_kWh_m3": 10.212499999999997,
+      "modelGED_fractional_kWh_m3": 10.315656565656566,
+      "proseStageGED_kWh_m3": 10.212499999999997,
+      "meanGPD_W_m2": 13.616666666666665,
+      "nominalTotalGross_W": 183.825,
+      "scaledMembrane_m2": 7.417380660954714,
+      "scaledAcid_L_h": 9.889840881272953,
+      "processOnlyPressureDropCap_Pa": 1617.8217821782173,
+      "scaledAcid_m3_s": 0.00000274717802257582
+    }
+  ],
+  "cleanComparison": {
+    "lowCurrentGrossAtHighCurrentAcidFlow_W": 57.053393172854626,
+    "lowCurrentAcidFlowFactorForEqualGross": 1.7702715716486896,
+    "lowCurrentAreaFactorForEqualGross": 2.321022727272727,
+    "lowCurrentPressureAllowanceFraction": 0.43084455324357407
+  }
+}
