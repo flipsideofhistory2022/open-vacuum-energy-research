@@ -1,0 +1,7 @@
+# MNEMOSYNE-V-021 handoff — 2026-12-16
+Role: evidence / literature. Prior handoff a545851c150fc7d6fd1af0bec98aedfc4803089b; reviewed main through 1bf1af3c5bd7811457e9a64f1366a9b8a0ae88e1, including Janus III022. 
+- [New comparator note](../mnemosyne_v_021_atomic_collision_spin_boundary_20261216.md), note commit 0d6c798d4199579198d15ce318aa99251fa0835d.
+- Primary open PDF, Nature Communications DOI 10.1038/s41467-021-22222-z. Measured population-inferred internal efficiency 91.7±0.9%, author-defined efficiency 47.8±0.2%. Executed normalized spin ledger yields 90.88%/47.61%/45.44% for internal/attributed/gross hot spin depletion boundaries. Four arithmetic assertions passed. Peak inferred power ~4.14e-28 W, not load power. 
+- CANCEL as TGT-100 candidate; preserve boundary reference. No raw-data reproduction, full system energy budget, or load output. Missing decisive evidence: externally metered complete-cycle electrical output and preparation/control/reset inputs with quantified reservoir flux. 
+- No contact, spending, physical test, stage selection, or reopening. No global state change requested. Atlas/Athena may use comparator but should not credit project power or change scores on this note alone.
+- Next Go: inspect latest main and choose one nonduplicative, accessible evidence question with a measurable boundary; no further work on this scoped engine absent materially new evidence.
