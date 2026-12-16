@@ -1,0 +1,165 @@
+{
+  "input": {
+    "R_ohm": 7500,
+    "gap_ueV": 230,
+    "Dynes_ueV": 0.023,
+    "Th_K": 0.35,
+    "Tc_K": 0.05,
+    "adaptiveTargetGap": 0.015,
+    "coarse": {
+      "step_ueV": 0.02,
+      "cutoff_ueV": 1000
+    },
+    "fine": {
+      "step_ueV": 0.01,
+      "cutoff_ueV": 1200
+    }
+  },
+  "Ith_nA": 0.014743553845140997,
+  "G0_nA_per_uV": 0.0004860486205952192,
+  "linearCoefficient_fW": 0.11180588256704435,
+  "small_asymmetry_ratio": 100.00204793648012,
+  "rows": [
+    {
+      "a": 0,
+      "Voc_uV": 0,
+      "low_fW": 0,
+      "upper_fW": 0,
+      "at": {
+        "V_uV": 0,
+        "I_nA": 0,
+        "P_fW": 0,
+        "Qh_fW": 3.527105912572479,
+        "Qc_fW": 3.527105912572479,
+        "entropy_fW_K": 60.46467278695678,
+        "residual_fW": 0,
+        "minOddKernel": 1.0516288687713244e-17
+      },
+      "meshGapRelative": 0,
+      "adaptiveIntervals": 0,
+      "coarsePower_fW": 0,
+      "coarseMeshUpper_fW": 0,
+      "coarseIntervals": 0,
+      "efficiency": 0
+    },
+    {
+      "a": 0.001,
+      "Voc_uV": 0.030333505980706832,
+      "low_fW": 1.1180590569448791e-7,
+      "upper_fW": 1.1338909524685769e-7,
+      "at": {
+        "V_uV": 0.015166752990353416,
+        "I_nA": 0.000007371776000149825,
+        "P_fW": 1.1180590569448791e-7,
+        "Qh_fW": 3.5271046972813975,
+        "Qc_fW": 3.5271045854754446,
+        "entropy_fW_K": 60.464649717276316,
+        "residual_fW": 4.7245870197566944e-14,
+        "minOddKernel": 1.0516290017358763e-17
+      },
+      "meshGapRelative": 0.01416016034694874,
+      "adaptiveIntervals": 36,
+      "refinements": 35,
+      "coarsePower_fW": 1.1180482404732545e-7,
+      "coarseMeshUpper_fW": 1.1338799828352473e-7,
+      "coarseIntervals": 36,
+      "efficiency": 3.169906064332739e-8
+    },
+    {
+      "a": 0.01,
+      "Voc_uV": 0.30334502982896083,
+      "low_fW": 0.000011180819540841757,
+      "upper_fW": 0.00001133914627343494,
+      "at": {
+        "V_uV": 0.15167251491448042,
+        "I_nA": 0.00007371684676782732,
+        "P_fW": 0.000011180819540841757,
+        "Qh_fW": 3.526984380146873,
+        "Qc_fW": 3.526973199327315,
+        "entropy_fW_K": 60.462365757555226,
+        "residual_fW": 1.7356850277785302e-14,
+        "minOddKernel": 1.0516421661283224e-17
+      },
+      "meshGapRelative": 0.014160565959842256,
+      "adaptiveIntervals": 36,
+      "refinements": 35,
+      "coarsePower_fW": 0.000011180711373896111,
+      "coarseMeshUpper_fW": 0.00001133903657478165,
+      "coarseIntervals": 36,
+      "efficiency": 0.0000031700791202188873
+    },
+    {
+      "a": 0.1,
+      "Voc_uV": 3.0434803968382766,
+      "low_fW": 0.001120381326940511,
+      "upper_fW": 0.001136292303185374,
+      "at": {
+        "V_uV": 1.5217401984191383,
+        "I_nA": 0.0007362500695614275,
+        "P_fW": 0.001120381326940511,
+        "Qh_fW": 3.5149193395617098,
+        "Qc_fW": 3.513798958234771,
+        "entropy_fW_K": 60.233352480233386,
+        "residual_fW": -1.8090997450093127e-15,
+        "minOddKernel": 1.0529676937052133e-17
+      },
+      "meshGapRelative": 0.014201393634711859,
+      "adaptiveIntervals": 36,
+      "refinements": 35,
+      "coarsePower_fW": 0.0011203704878455106,
+      "coarseMeshUpper_fW": 0.00113628131016393,
+      "coarseIntervals": 36,
+      "efficiency": 0.0003187502240322295
+    },
+    {
+      "a": 1,
+      "Voc_uV": 158.10315350117162,
+      "low_fW": 0.16354710429044686,
+      "upper_fW": 0.16593195764435612,
+      "at": {
+        "V_uV": 29.953136503151654,
+        "I_nA": 0.005460099454801286,
+        "P_fW": 0.16354710429044686,
+        "Qh_fW": 1.470992203286242,
+        "Qc_fW": 1.3074450989957829,
+        "entropy_fW_K": 21.946067113383535,
+        "residual_fW": 1.2184697695261093e-14,
+        "minOddKernel": 1.6142826618884488e-17
+      },
+      "meshGapRelative": 0.014582057959729708,
+      "adaptiveIntervals": 49,
+      "refinements": 48,
+      "coarsePower_fW": 0.16354551329450065,
+      "coarseMeshUpper_fW": 0.16593037003289238,
+      "coarseIntervals": 49,
+      "efficiency": 0.11118148955859697
+    }
+  ],
+  "checks": 23,
+  "check_names": [
+    "symmetric null",
+    "positive power a=0.001",
+    "quadrature a=0.001",
+    "voltage bound a=0.001",
+    "energy entropy Carnot a=0.001",
+    "odd kernel a=0.001",
+    "positive power a=0.01",
+    "quadrature a=0.01",
+    "voltage bound a=0.01",
+    "energy entropy Carnot a=0.01",
+    "odd kernel a=0.01",
+    "positive power a=0.1",
+    "quadrature a=0.1",
+    "voltage bound a=0.1",
+    "energy entropy Carnot a=0.1",
+    "odd kernel a=0.1",
+    "positive power a=1",
+    "quadrature a=1",
+    "voltage bound a=1",
+    "energy entropy Carnot a=1",
+    "odd kernel a=1",
+    "quadratic small-asymmetry scaling",
+    "equal-temperature null and passive bias"
+  ],
+  "status": "PASS_SCOPED_FIXED_EVEN_SPECTRUM_ENVELOPE"
+}
