@@ -1,0 +1,194 @@
+{
+  "hypothetical_scale": {
+    "Pstar_mW": 4.97,
+    "force_per_reported_Oe": 2,
+    "load_R": 1,
+    "model_B_R": 1.5
+  },
+  "reported_points": {
+    "H": [
+      0.5,
+      1,
+      2
+    ],
+    "P": [
+      1.87,
+      4.97,
+      13.3
+    ]
+  },
+  "knots": [
+    {
+      "a": 0.6133983577347023,
+      "r": 1.630261945423246
+    },
+    {
+      "a": 1,
+      "r": 2
+    },
+    {
+      "a": 1.6358656234630549,
+      "r": 2.445188616123724
+    }
+  ],
+  "rows": [
+    {
+      "H_reported_Oe": 0.5,
+      "reported_mW": 1.87,
+      "A": {
+        "a": 0.6133983577347022,
+        "r": 1.630261945423246,
+        "x": 0,
+        "phi_deg": 0,
+        "force": 1,
+        "load_mW": 1.8699999999999994,
+        "input_port_mW": 3.0485898379414698,
+        "internal_loss_mW": 1.1785898379414699,
+        "reactive_mvar_equiv": 0,
+        "residual_mW": 4.440892098500626e-16,
+        "force_residual": 1.1102230246251565e-16
+      },
+      "B": {
+        "a": 0.6133983577347022,
+        "r": 1.5,
+        "x": 0.6385561922769109,
+        "phi_deg": 23.059654714798384,
+        "force": 1,
+        "load_mW": 1.8699999999999994,
+        "input_port_mW": 2.8049999999999997,
+        "internal_loss_mW": 0.9349999999999997,
+        "reactive_mvar_equiv": 1.194100079557823,
+        "residual_mW": 5.551115123125783e-16,
+        "force_residual": 0
+      }
+    },
+    {
+      "H_reported_Oe": 1,
+      "reported_mW": 4.97,
+      "A": {
+        "a": 1,
+        "r": 2,
+        "x": 0,
+        "phi_deg": 0,
+        "force": 2,
+        "load_mW": 4.97,
+        "input_port_mW": 9.94,
+        "internal_loss_mW": 4.97,
+        "reactive_mvar_equiv": 0,
+        "residual_mW": 0,
+        "force_residual": 0
+      },
+      "B": {
+        "a": 1,
+        "r": 1.5,
+        "x": 1.3228756555322954,
+        "phi_deg": 41.40962210927086,
+        "force": 2,
+        "load_mW": 4.97,
+        "input_port_mW": 7.455,
+        "internal_loss_mW": 2.485,
+        "reactive_mvar_equiv": 6.574692007995508,
+        "residual_mW": 4.440892098500626e-16,
+        "force_residual": 0
+      }
+    },
+    {
+      "H_reported_Oe": 2,
+      "reported_mW": 13.3,
+      "A": {
+        "a": 1.6358656234630549,
+        "r": 2.445188616123724,
+        "x": 0,
+        "phi_deg": 0,
+        "force": 4,
+        "load_mW": 13.299999999999999,
+        "input_port_mW": 32.521008594445526,
+        "internal_loss_mW": 19.22100859444553,
+        "reactive_mvar_equiv": 0,
+        "residual_mW": 0,
+        "force_residual": 0
+      },
+      "B": {
+        "a": 1.6358656234630549,
+        "r": 1.5,
+        "x": 1.9310482563677824,
+        "phi_deg": 52.160647714881904,
+        "force": 4,
+        "load_mW": 13.299999999999999,
+        "input_port_mW": 19.949999999999996,
+        "internal_loss_mW": 6.6499999999999995,
+        "reactive_mvar_equiv": 25.682941809691503,
+        "residual_mW": -2.6645352591003757e-15,
+        "force_residual": 0
+      }
+    }
+  ],
+  "grid": {
+    "n": 101,
+    "max_agreement_mW": 5.329070518200751e-15,
+    "max_energy_residual_mW": 7.105427357601002e-15,
+    "max_force_residual": 1.3322676295501878e-15,
+    "min_internal_loss_mW": 0
+  },
+  "control_1Oe": {
+    "original": {
+      "a": 1,
+      "r": 1.5,
+      "x": 1.3228756555322954,
+      "phi_deg": 41.40962210927086,
+      "force": 2,
+      "load_mW": 4.97,
+      "input_port_mW": 7.455,
+      "internal_loss_mW": 2.485,
+      "reactive_mvar_equiv": 6.574692007995508,
+      "residual_mW": 4.440892098500626e-16,
+      "force_residual": 0
+    },
+    "idealRetunedSameForce": {
+      "a": 1.333333333333333,
+      "r": 1.5,
+      "x": 0,
+      "phi_deg": 0,
+      "force": 2,
+      "load_mW": 8.835555555555551,
+      "input_port_mW": 13.25333333333333,
+      "internal_loss_mW": 4.417777777777776,
+      "reactive_mvar_equiv": 0,
+      "residual_mW": 3.552713678800501e-15,
+      "force_residual": 4.440892098500626e-16
+    },
+    "idealRetunedSameRealPower": {
+      "a": 1,
+      "r": 1.5,
+      "x": 0,
+      "phi_deg": 0,
+      "force": 1.5000000000000002,
+      "load_mW": 4.97,
+      "input_port_mW": 7.455000000000001,
+      "internal_loss_mW": 2.485,
+      "reactive_mvar_equiv": 0,
+      "residual_mW": 1.3322676295501878e-15,
+      "force_residual": 2.220446049250313e-16
+    },
+    "fixed_force_output_gain": 0.777777777777777,
+    "fixed_force_input_gain": 0.7777777777777775
+  },
+  "checks": 14,
+  "check_names": [
+    "monotone positive impedance modulus",
+    "both fit nominal point 0.5 Oe",
+    "both fit nominal point 1 Oe",
+    "both fit nominal point 2 Oe",
+    "101-grid same amplitude response",
+    "101-grid active power closure",
+    "101-grid force closure",
+    "101-grid passivity",
+    "zero-drive null",
+    "distinct phase predictions",
+    "positive control within observed amplitude interval",
+    "same force retuning grows output AND source real draw",
+    "retuned ledger closure",
+    "equal real source budget gives no load gain"
+  ],
+  "status": "PASS_SCOPED_NONIDENTIFIABILITY"
+}
