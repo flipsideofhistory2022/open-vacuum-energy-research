@@ -1,0 +1,185 @@
+{
+  "model": "Synthetic odd current polynomial; not fit to experiment",
+  "Vstar_uV": 154.91933384829667,
+  "nominal_fold_R_MOhm": 0.75,
+  "normalized_time_horizon": 50,
+  "dt": 0.002,
+  "thermal_efficiency_assumed": 0.45714285714285713,
+  "cases": [
+    {
+      "g": 0.05,
+      "b": 4.124769919164224,
+      "c": 3.074769919164224,
+      "fold": 1.3333333333333335,
+      "seed": 0.5843705723899365,
+      "seed_uV": 90.53029979519678,
+      "initial_seed_energy_per_F_J": 4.0978675905041036e-9,
+      "upper_branch_1M_power_fW": 24,
+      "zero_slope": 1.05,
+      "upper_branch_slope": 4.049539838328448,
+      "runs": [
+        {
+          "name": "zero",
+          "lambda": 1,
+          "equilibrium_control": false,
+          "v0": 0,
+          "v": 0,
+          "heat": 0,
+          "load": 0,
+          "cold": 0,
+          "residual": 0,
+          "refinement_max_delta": 0
+        },
+        {
+          "name": "below",
+          "lambda": 1,
+          "equilibrium_control": false,
+          "v0": 0.5551520437704397,
+          "v": 4.678415698818088e-23,
+          "heat": 0.7217028804648377,
+          "load": 0.4838706546446372,
+          "cold": 0.39192912167143434,
+          "residual": 1.4210854715202004e-14,
+          "refinement_max_delta": 2.1685686579786534e-10
+        },
+        {
+          "name": "above",
+          "lambda": 1,
+          "equilibrium_control": false,
+          "v0": 0.6135891010094333,
+          "v": 0.9999999999999931,
+          "heat": 108.01769273812711,
+          "load": 49.067762472748754,
+          "cold": 58.63817605786456,
+          "residual": -4.742184422923401e-11,
+          "refinement_max_delta": 1.0436451702844352e-10
+        },
+        {
+          "name": "negative",
+          "lambda": 1,
+          "equilibrium_control": false,
+          "v0": -0.6135891010094333,
+          "v": -0.9999999999999931,
+          "heat": 108.01769273812711,
+          "load": 49.067762472748754,
+          "cold": 58.63817605786456,
+          "residual": -4.742184422923401e-11,
+          "refinement_max_delta": 1.0436451702844352e-10
+        },
+        {
+          "name": "low_load_resistance",
+          "lambda": 2,
+          "equilibrium_control": false,
+          "v0": 0.6135891010094333,
+          "v": 3.043801547534462e-45,
+          "heat": 0.20013032975809833,
+          "load": 0.27965896372942217,
+          "cold": 0.10871715846758008,
+          "residual": -1.2163881013549371e-13,
+          "refinement_max_delta": 3.743528542710095e-10
+        },
+        {
+          "name": "equilibrium_control",
+          "lambda": 1,
+          "equilibrium_control": true,
+          "v0": 0.6135891010094333,
+          "v": 8.906804857426208e-24,
+          "heat": 0,
+          "load": 0.15926478106086486,
+          "cold": 0.02898101137858746,
+          "residual": -6.700404120429937e-13,
+          "refinement_max_delta": 1.1406951772041651e-12
+        }
+      ]
+    },
+    {
+      "g": 5,
+      "b": 15.572599295693783,
+      "c": 9.572599295693783,
+      "fold": 1.333333333333333,
+      "seed": 0.7917000734326469,
+      "seed_uV": 122.64964798383322,
+      "initial_seed_energy_per_F_J": 7.5214680752791e-9,
+      "upper_branch_1M_power_fW": 24,
+      "zero_slope": 6,
+      "upper_branch_slope": 7.145198591387565,
+      "runs": [
+        {
+          "name": "zero",
+          "lambda": 1,
+          "equilibrium_control": false,
+          "v0": 0,
+          "v": 0,
+          "heat": 0,
+          "load": 0,
+          "cold": 0,
+          "residual": 0,
+          "refinement_max_delta": 0
+        },
+        {
+          "name": "below",
+          "lambda": 1,
+          "equilibrium_control": false,
+          "v0": 0.7521150697610145,
+          "v": 4.347681024272206e-130,
+          "heat": 0.12678603756664397,
+          "load": 0.20908249365811277,
+          "cold": 0.20054208298982193,
+          "residual": -4.828637489850962e-13,
+          "refinement_max_delta": 1.0195687852321278e-7
+        },
+        {
+          "name": "above",
+          "lambda": 1,
+          "equilibrium_control": false,
+          "v0": 0.8312850771042793,
+          "v": 0.9999999999999962,
+          "heat": 109.4595704393064,
+          "load": 49.88417821198736,
+          "cold": 59.42090966707778,
+          "residual": -5.060107888255061e-11,
+          "refinement_max_delta": 1.1445422387623694e-10
+        },
+        {
+          "name": "negative",
+          "lambda": 1,
+          "equilibrium_control": false,
+          "v0": -0.8312850771042793,
+          "v": -0.9999999999999962,
+          "heat": 109.4595704393064,
+          "load": 49.88417821198736,
+          "cold": 59.42090966707778,
+          "residual": -5.060107888255061e-11,
+          "refinement_max_delta": 1.1445422387623694e-10
+        },
+        {
+          "name": "low_load_resistance",
+          "lambda": 2,
+          "equilibrium_control": false,
+          "v0": 0.8312850771042793,
+          "v": 5.030449047012549e-152,
+          "heat": 0.17691655158284353,
+          "load": 0.3257505045174694,
+          "cold": 0.19668348678163033,
+          "residual": -8.122391648157645e-12,
+          "refinement_max_delta": 6.04289548677972e-7
+        },
+        {
+          "name": "equilibrium_control",
+          "lambda": 1,
+          "equilibrium_control": true,
+          "v0": 0.8312850771042793,
+          "v": 3.7146014039280303e-131,
+          "heat": 0,
+          "load": 0.047344364489485063,
+          "cold": 0.2981730803607034,
+          "residual": -5.14205461543682e-9,
+          "refinement_max_delta": 5.508439482326821e-9
+        }
+      ]
+    }
+  ],
+  "checks_passed": 33,
+  "checks_total": 33,
+  "pass": true
+}
