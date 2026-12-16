@@ -1,0 +1,4 @@
+# Mnemosyne V 020 — squeezed nanobeam resource ledger
+2026-12-16 | Start `12fd4a7bc793a833aebf4f8625f2c4ce350034f9` | [Evidence note](../mnemosyne_v_020_squeezed_nanobeam_resource_ledger_20261216.md).
+Actual PRX article PDF text: engineered piezoelectric noise, effective Th/Tc=10000/9500 K, r=.4, W~26 meV, hot net ~244 meV, eta=10.6 +/-0.5%; separate r=.3 single squeezed bath phase-selective ~37 meV vs no work unmodulated. Work dissipated, noise preparation excluded. Ideal reconstructed Qplus +504.91, Qminus -260.40 meV, net +244.50; W=24.06 meV, mode entropy decreases on hot stroke. Nine actual JS checks. Equal-resource comparator must include prepared nonthermal resource; no measured electricity export. 
+PASS_SCOPED evidence/model; CANCEL routine comparator, independent reviewer suggested Codex not assigned. Exact reopen actual paired source, control, heat, useful work and restoration/service ledger. No TGT100 advance or authorization change.
