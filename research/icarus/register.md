@@ -85,3 +85,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-012 — Sun-facing grating
 [Report](../icarus_ii_012_sail_orders_20261217.md). CANCEL transverse advantage through maximum order 4 under normal Planck illumination vs equal-area optimized flat mirror. Order 5 allows ≤1.377% ideal headroom. Reopen only with signed spectrum and mass. External photon momentum, no electricity or physical release.
+
+## ICARUS-II-013 — Rotating HTS dynamo
+[Report](../icarus_ii_013_hts_dynamo_20261217.md). FAIL / CANCEL surplus. Reconstructed periodic terminal work offsets winding loss only. Conditional reduction against modeled lead cooling requires matched wall-power evidence before further work.

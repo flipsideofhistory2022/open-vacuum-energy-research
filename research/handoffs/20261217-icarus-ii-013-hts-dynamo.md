@@ -1,0 +1,3 @@
+# ICARUS-II-013 | 2026-12-17 UTC
+Start ae3f26e38a8e45355563bca760e600c61a3676b1. Icarus II, independent reviewer proposed Codex, pending. [Report](../icarus_ii_013_hts_dynamo_20261217.md) · [Code](../../models/icarus_ii_013_hts_dynamo_20261217.js) · [Output](../../results/icarus_ii_013_hts_dynamo_20261217.json)
+One theory attempt. Node passed both meshes. Distinct from II012 and Janus008. FAIL / CANCEL surplus. Shaft 9.128 W → tape heat 8.678 W + joint heat 0.450 W. Conditional 526 W maintenance saving vs specified conventional leads only. Stop absent measured drive, cooling and improved lead baseline. Register appended, no project-wide change.
