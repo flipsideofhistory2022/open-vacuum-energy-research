@@ -1,0 +1,3 @@
+# ICARUS-II-014 | 2026-12-17 UTC
+Start 8f9fbd0cd469ddb4602ca486d20379274b0018ab. Icarus II, proposed independent reviewer Codex, pending. [Report](../icarus_ii_014_ocean_induction_20261217.md) · [Code](../../models/icarus_ii_014_ocean_induction_20261217.js) · [Output](../../results/icarus_ii_014_ocean_induction_20261217.json)
+Distinct from II013 and Argus006/007. One theoretical attempt. Node checks passed. FAIL / CANCEL 100 W for hypothetical 120 km 100 mm² copper pickup, ideal reference 16.8 mW, equal-gradient splitting unchanged. No loaded data. Reopen only with changed conductor or sufficient local gradient and impedance evidence. Scoped result recorded in register, no README or state change.

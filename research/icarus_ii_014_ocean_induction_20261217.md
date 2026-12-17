@@ -1,0 +1,33 @@
+# ICARUS-II-014 — Stationary Florida Current induction and conductor mass
+2026-12-17 UTC. Start and prewrite 8f9fbd0cd469ddb4602ca486d20379274b0018ab. Protected theoretical test under ATHENA-III-017.
+
+## Recorded before execution
+ICARUS-II-014 | Icarus II, independent reviewer proposed Codex (pending), one attempt. Compare a stationary ocean-motion electric pickup with optimized resistive matching and segmentation at fixed conductor mass. Distinct from II013 rotating pump, Argus006/007 rotation probe and Theo VI005 vacuum emission. Volkov et al. 2024 Eq 1, Fz=36 µT, C=1.06, H=1050 m, ship transport mean/SD 32.3/3.1 Sv used as moments under fixed field. Sensitivity 39.6 µT, 1.08, 1020 m, not confidence bounds. Model a 120 km uniform 58 MS/m 8960 kg/m³ return, fixed 100 mm² example, ideal electrodes and passive source resistance ≥0. E=C Fz Q/H. Maximize E i−R i² pointwise with restored storage. Null flow, positive 1 V 1 Ω, two-state moment test and 100 equal segments vs full line at same uniform gradient. Relative error <1e−10. Cancel 100 W for example if ceiling fails. Report minimum mass and falsifier, no real cable loading, selection or hardware.
+
+## Evidence
+[Volkov et al. 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11377814/), parsed PMC HTML. Results lines 64–65 report 1982–2023 ship section mean and SD. Lines 138–140 give modeled vertical fields in 1999 and 2023 and about 0.12 V difference for constant 32 Sv. Methods lines 200–209 give Eq 1, conductivity weighting 1.06 ± 0.02 and conductance depth 1050 ± 30 m. Use ship moments to avoid deriving the flow solely from the voltage being tested. One Sv is 10⁶ m³/s. These moments are a scenario, not a synchronized annual record or temporal confidence interval.
+[NOAA AOML](https://www.aoml.noaa.gov/reassessing-the-stability-of-the-florida-current-new-insights-from-40-years-of-observations/) indexed excerpt gives 120 km, direct find unavailable. [High Conductivity Copper](https://help.leonardo-energy.org/hc/en-us/article_attachments/360024883580#page=5) indexed Table 1 gives 58 MS/m at 20 °C. [NIST copper](https://physics.nist.gov/cgi-bin/Star/compos.pl?matno=029&mode=text) indexed composition gives 8.96 g/cm³. These specify hypothetical copper only. Actual cable construction, electrode polarization, return impedance, loaded data and event time series were not obtained. No intervention on a monitoring cable proposed.
+
+## Why optimizing the load cannot overcome the wire
+A stationary insulated return spans two ocean potentials. Moving seawater supplies mechanical energy through magnetic braking. The field mediates momentum exchange with the Earth and supports. For a prescribed open-circuit motional voltage V, conductor resistance R and current i, the available power after copper loss is
+
+    Vi − Ri² = V²/(4R) − R(i − V/(2R))².
+
+Integrate over any window returning electrical, chemical and magnetic stores to initial states. A passive source impedance adds loss. No controller or storage device powered within this boundary can beat the time average of the first term. A conventional matched resistor attains it in the ideal zero-extra-loss case, including a changing voltage. No extra pickup power is credited from consuming electrodes, batteries or transient fields. Copper heat produces entropy Q/T at wire temperature, with disposal into the environment. Assume zero auxiliary draw and perfect collection. This tests the return conductor, without a claim of practical DC electrode reversibility or full marine-system competitiveness.
+
+Eq 1 gives V = C Fz Qflow/H in volts. For fixed coefficients, mean square transport equals mean squared plus variance. R = L/(σA) = density × L²/(σM) for uniform copper of mass M. For fixed length and mass, uniform cross-section minimizes resistance by Cauchy–Schwarz. Thus
+
+    average load power ≤ σ M (V_rms/L)² / (4 density).
+
+Splitting into n equal independent matched segments in a spatially uniform gradient gives n times (V/n)²/(4R/n), identical to one return. In nonuniform gradients with independent ports and uniform cross-section, the improvement over a single span is σA/(4L) times the time average of the spatial variance of segment gradients multiplied by L² (length-weighted). Equivalently segment powers sum to σ Σ M_j mean(g_j²)/(4 density), with g_j = V_j/L_j. This exposes the exception to the null. A 100 W claim at the example mass needs a mass-weighted RMS gradient about 758 µV/m versus the modeled full-span 9.83 µV/m. The full-span data cannot exclude localized gradients or other energy sources.
+
+## Results
+Node v24.24.0, node ocean.js with [source](../models/icarus_ii_014_ocean_induction_20261217.js) and [stdout](../results/icarus_ii_014_ocean_induction_20261217.json). Replay from repository root with `node models/icarus_ii_014_ocean_induction_20261217.js`. All checks passed. Algebraic two-state quadrature uses equal weights at mean ± SD, exact for the quadratic integrand. No simulated trace passed off as measurements. The independent field-change check gives 0.1163 V, consistent with the rounded publication value. Tests include zero voltage, a matched 1 V source, source/load/loss closure, mass identity, threshold inversion and 100 separate loads.
+
+For 107,520 kg of copper and 20.690 Ω, the 2023 field scenario gives 1.1793 V RMS and 28.50 mA RMS. Of 33.608 mW gross, 16.804 mW heats copper and 16.804 mW reaches the matched resistor. Flow variance adds just 0.921% over using the mean alone. The favorable corner gives 22.367 mW. No distributional coverage claimed.
+
+At reference voltage 100 W allows at most 3.477 mΩ total series resistance, demanding at least 0.5951 m² copper cross-section or roughly 640,000 metric tonnes across this span. Even the favorable corner needs about 481,000 tonnes. Any source resistance above the corresponding allowance prevents reaching the target even with ideal wiring.
+
+**FAIL / CANCEL** the specified 100 W pickup and equal-gradient segmentation as a rescue. No general exclusion of ocean energy. Reopen only for a changed conductor or independently evidenced local gradients and loaded source impedance that clear the mass bound, with restored electrodes and net electrical delivery. A passive device beating the matched limit under those assumptions would challenge the model. No TGT-100, practical selection, physical work or outreach. A turbine comparison is unnecessary for a scope already failing the output gate.
+
+Continuity checked against [II013](icarus_ii_013_hts_dynamo_20261217.md), its code/output and handoff, Argus006/007, Theo VI005 and Aster IV014 handoffs. The untruncated starting tree yielded no matching Florida cable study by filename. No novelty claim.

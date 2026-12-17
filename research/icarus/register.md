@@ -88,3 +88,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-013 — Rotating HTS dynamo
 [Report](../icarus_ii_013_hts_dynamo_20261217.md). FAIL / CANCEL surplus. Reconstructed periodic terminal work offsets winding loss only. Conditional reduction against modeled lead cooling requires matched wall-power evidence before further work.
+
+## ICARUS-II-014 — Motion-induced ocean voltage
+[Report](../icarus_ii_014_ocean_induction_20261217.md). FAIL / CANCEL 100 W for the specified 120 km copper return. Conditional 16.8 mW ideal reference, no equal-gradient segmentation gain. Reopen only with changed conductor or local gradient and impedance evidence.
