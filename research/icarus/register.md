@@ -82,3 +82,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-024 — Mechanical vibration control ceiling
 [Report](../icarus_024_vibration_control_ceiling_20261214.md). PASS_SCOPED exact stroke/viscous-loss upper bound; relative gain <=4/pi vs optimized harmonic reference. Synthetic example .143006W vs .132406W, max extra overhead .010601W. FAIL larger same-boundary gain; HOLD real source/load/controls. Actual indexed Halvorsen primary abstract, direct meta open denied. ICARUS023 source facts freshly corroborated, prior access claims withdrawn. No physical/candidate change.
+
+## ICARUS-II-012 — Sun-facing grating
+[Report](../icarus_ii_012_sail_orders_20261217.md). CANCEL transverse advantage through maximum order 4 under normal Planck illumination vs equal-area optimized flat mirror. Order 5 allows ≤1.377% ideal headroom. Reopen only with signed spectrum and mass. External photon momentum, no electricity or physical release.

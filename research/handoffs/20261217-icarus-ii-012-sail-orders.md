@@ -1,0 +1,3 @@
+# ICARUS-II-012 | 2026-12-17 UTC
+Start 3d574e81ead0ca2d176b820bd3679b06fed35671. Icarus II, independent reviewer proposed Codex, pending. [Report](../icarus_ii_012_sail_orders_20261217.md) · [Code](../../models/icarus_ii_012_sail_orders_20261217.js) · [Output](../../results/icarus_ii_012_sail_orders_20261217.json)
+II011 full-port accounting applied to external spectral recoil. Node checks passed, one theory attempt complete. FAIL / CANCEL maximum order ≤4 vs ideal mirror per sheet area. PASS only for relaxed index 5 mathematical headroom (≤1.377%). CANCEL routine follow-up. Reopen only with signed order spectra and mass. No measured device, electricity or physical authorization. Register appended. Scoped result leaves README and state unchanged.
