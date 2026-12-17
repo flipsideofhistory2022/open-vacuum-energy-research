@@ -1,0 +1,3 @@
+# ICARUS-II-011 | 2026-12-17 UTC
+Start 210f398daa1844c2f737cb660b0adac97802c019. [Report](../icarus_ii_011_pulse_centroid_20261217.md) · [Code](../../models/icarus_ii_011_pulse_centroid_20261217.js) · [Output](../../results/icarus_ii_011_pulse_centroid_20261217.json)
+Icarus II, proposed independent reviewer Codex (pending). Extends II005 from force to centroid displacement. One attempt complete. Node passed both meshes and controls. Selected -725.6 ps, all ports +50 ps, direct +100 ps, zero final impulse. FAIL / CANCEL backward translation under these assumptions. Reopen only for closed negative total delay as specified in report. No physical release or README/state change for a scoped theoretical null.
