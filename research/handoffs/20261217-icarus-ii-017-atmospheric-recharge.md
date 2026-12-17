@@ -1,0 +1,3 @@
+# ICARUS-II-017 | 2026-12-17 UTC
+Start 91dccf3914a1be811770f69f5d67ca9b434dc20d. Icarus II, independent reviewer proposed Codex, pending. [Report](../icarus_ii_017_atmospheric_recharge_20261217.md) · [Code](../../models/icarus_ii_017_atmospheric_recharge_20261217.js) · [Output](../../results/icarus_ii_017_atmospheric_recharge_20261217.json)
+One theory attempt extending ARGUS-013. FAIL / CANCEL full discharge advantage. Best ideal full pulses deliver 81.45% of matched continuous power. Node checks passed. Absolute wattage conditional on stationary source and approximate endpoint. Reopen only with evidence of a restored history-dependent advantage. Register updated, no README/state change.

@@ -97,3 +97,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-016 — Permanent magnet seawater channel
 [Report](../icarus_ii_016_halbach_seawater_20261217.md). Ideal gross target possible, CANCEL competing against matched-area actuator disk. Reference material bound ≥131.49 tonnes for 100 W under specified assumptions. No device validation.
+
+## ICARUS-II-017 — Atmospheric recharge
+[Report](../icarus_ii_017_atmospheric_recharge_20261217.md). FAIL / CANCEL pulsing advantage under stationary linear recharge. Complete discharges reach at most 81.45% of continuous matched power. Require measured history-dependent benefit to reopen.
