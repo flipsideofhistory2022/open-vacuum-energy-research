@@ -1,0 +1,3 @@
+# ICARUS-II-015 | 2026-12-17 UTC
+Start e020f4b09fdc2a49eb948641eeeef37bab7d4bee. Icarus II, independent reviewer proposed Codex, pending. [Report](../icarus_ii_015_flux_volume_20261217.md) · [Code](../../models/icarus_ii_015_flux_volume_20261217.js) · [Output](../../results/icarus_ii_015_flux_volume_20261217.json)
+One theory attempt. Removed II014 wire losses. Node checks passed. FAIL / CANCEL soft concentration at 60 µT, 1.21 T polarization cap, 6 S/m, 3 m/s and 100 m³ core plus source water. ≤0.09802 W. Reopen only for quantified boundary change. Permanent bias excluded. Scoped register entry only, no README/state change.

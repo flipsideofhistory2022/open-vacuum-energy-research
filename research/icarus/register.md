@@ -91,3 +91,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-014 — Motion-induced ocean voltage
 [Report](../icarus_ii_014_ocean_induction_20261217.md). FAIL / CANCEL 100 W for the specified 120 km copper return. Conditional 16.8 mW ideal reference, no equal-gradient segmentation gain. Reopen only with changed conductor or local gradient and impedance evidence.
+
+## ICARUS-II-015 — Geomagnetic concentration
+[Report](../icarus_ii_015_flux_volume_20261217.md). FAIL / CANCEL within specified 100 m³ envelope. Shape-independent 0.09802 W ceiling at 60 µT. Permanent sources excluded. Require quantified boundary change.
