@@ -1,0 +1,3 @@
+# ICARUS-II-016 | 2026-12-17 UTC
+Start 42b35964235ae161da619357fa5ef97ad90d8abc. Icarus II, independent reviewer proposed Codex, pending. [Report](../icarus_ii_016_halbach_seawater_20261217.md) · [Code](../../models/icarus_ii_016_halbach_seawater_20261217.js) · [Output](../../results/icarus_ii_016_halbach_seawater_20261217.json)
+One theory attempt replacing II015 soft concentration with remanence. Node checks passed. PASS ideal 309 W gross at 648.5 tonnes. FAIL / CANCEL competitive claim. Arbitrary fixed polarization at 1.30 T, 6 S/m, 3 m/s requires ≥131.49 tonnes of reference material for 100 W. Reopen only with loaded hydraulic, chemical and paired net evidence. Scoped register entry only.

@@ -94,3 +94,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-015 — Geomagnetic concentration
 [Report](../icarus_ii_015_flux_volume_20261217.md). FAIL / CANCEL within specified 100 m³ envelope. Shape-independent 0.09802 W ceiling at 60 µT. Permanent sources excluded. Require quantified boundary change.
+
+## ICARUS-II-016 — Permanent magnet seawater channel
+[Report](../icarus_ii_016_halbach_seawater_20261217.md). Ideal gross target possible, CANCEL competing against matched-area actuator disk. Reference material bound ≥131.49 tonnes for 100 W under specified assumptions. No device validation.
