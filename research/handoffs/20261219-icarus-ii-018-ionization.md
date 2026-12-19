@@ -1,0 +1,3 @@
+# ICARUS-II-018 | 2026-12-19 UTC
+Start 704f35cdf6ef34116a4ab8f43df5c19e81ad992d. Icarus II, proposed reviewer Codex pending. [Report](../icarus_ii_018_ionization_20261219.md) · [Code](../../models/icarus_ii_018_ionization_20261219.js) · [Output](../../results/icarus_ii_018_ionization_20261219.json)
+One protected theory attempt extending II017. Node checks passed. Conditional gain over passive possible. FAIL / CANCEL 100 W at 1 W in the fitted uniform proxy. Even free local enhancement must remove 98.56% of upper series resistance for 100 W. Reopen only with changed measured supply or cost and paired loaded evidence. Register appended, no README/state change.

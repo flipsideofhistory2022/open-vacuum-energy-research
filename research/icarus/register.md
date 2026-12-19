@@ -100,3 +100,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-017 — Atmospheric recharge
 [Report](../icarus_ii_017_atmospheric_recharge_20261217.md). FAIL / CANCEL pulsing advantage under stationary linear recharge. Complete discharges reach at most 81.45% of continuous matched power. Require measured history-dependent benefit to reopen.
+
+## ICARUS-II-018 — Atmospheric ionization
+[Report](../icarus_ii_018_ionization_20261219.md). Conditional repayment possible, FAIL / CANCEL 100 W at 1 W in the stated atmospheric proxy. Reopen only on measured supply or cost changes with paired load evidence.
