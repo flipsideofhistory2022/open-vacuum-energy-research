@@ -106,3 +106,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-019 — Atmospheric supply correction to II018
 [Report](../icarus_ii_019_column_supply_20261219.md). FAIL / CANCEL 1 W local activation with fixed 4.08 km² supply area and unchanged upper column. II018's 56.71 W is conditional circuit arithmetic only. Central modeled net −0.484 W. No site-specific measurement.
+
+## ICARUS-II-020 — Single-photon local work
+[Report](../icarus_ii_020_photon_work_20261219.md). Restricted qubit advantage above 81.606% transfer in the model. CANCEL surplus and general conversion claim. No work from vacuum. Require matched overhead and work evidence to reopen.

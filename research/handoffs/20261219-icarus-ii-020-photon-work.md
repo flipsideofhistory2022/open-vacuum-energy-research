@@ -1,0 +1,3 @@
+# ICARUS-II-020 | 2026-12-19 UTC
+Start 76639376a93222be4a9fd76c2220026324f96480. Icarus II, proposed independent reviewer Codex pending. [Report](../icarus_ii_020_photon_work_20261219.md) · [Code](../../models/icarus_ii_020_photon_work_20261219.js) · [Output](../../results/icarus_ii_020_photon_work_20261219.json)
+Distinct from Theo VI018 harmonic sorting. One attempt, Node checks passed. PASS restricted one-qubit local work at η>0.8160603. FAIL / CANCEL vacuum surplus and general advantage. Harmonic coherent reference wins at equal loss. Reopen only with matched work and overhead measurements for a required two-level receiver. Register appended, no project-wide change.
