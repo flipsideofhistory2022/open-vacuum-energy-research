@@ -1,0 +1,3 @@
+# ICARUS-II-021 | 2026-12-19 UTC
+Start be7848e1391fcf94dd6d6a5a51be9a9cfdc8c21c. Icarus II, proposed independent reviewer Codex pending. [Report](../icarus_ii_021_virtual_release_20261219.md) · [Code](../../models/icarus_ii_021_virtual_release_20261219.py) · [Output](../../results/icarus_ii_021_virtual_release_20261219.json)
+One theory attempt extending note 005 to non-Gaussian local work. Python checks passed. LC alone recovers at most 12.24% sudden or 15.88% linear of signed drive. Joint recovery breaks even at best. FAIL / CANCEL surplus. Require changed resource or restored discrepancy. Register appended, no project-wide change.

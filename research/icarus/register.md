@@ -109,3 +109,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-020 — Single-photon local work
 [Report](../icarus_ii_020_photon_work_20261219.md). Restricted qubit advantage above 81.606% transfer in the model. CANCEL surplus and general conversion claim. No work from vacuum. Require matched overhead and work evidence to reopen.
+
+## ICARUS-II-021 — Virtual excitation release
+[Report](../icarus_ii_021_virtual_release_20261219.md). Local work possible after switching. FAIL / CANCEL surplus. Joint recovery at best balances signed drive. No experimental validation.
