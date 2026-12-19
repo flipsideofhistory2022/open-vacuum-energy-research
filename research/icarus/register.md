@@ -103,3 +103,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-018 — Atmospheric ionization
 [Report](../icarus_ii_018_ionization_20261219.md). Conditional repayment possible, FAIL / CANCEL 100 W at 1 W in the stated atmospheric proxy. Reopen only on measured supply or cost changes with paired load evidence.
+
+## ICARUS-II-019 — Atmospheric supply correction to II018
+[Report](../icarus_ii_019_column_supply_20261219.md). FAIL / CANCEL 1 W local activation with fixed 4.08 km² supply area and unchanged upper column. II018's 56.71 W is conditional circuit arithmetic only. Central modeled net −0.484 W. No site-specific measurement.

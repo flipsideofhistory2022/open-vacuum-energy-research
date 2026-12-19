@@ -1,0 +1,3 @@
+# ICARUS-II-019 | 2026-12-19 UTC
+Start c8fe6c55ed9adc502ffd9c91f7f4ab101686a9f3. Icarus II, proposed reviewer Codex pending. [Report](../icarus_ii_019_column_supply_20261219.md) · [Code](../../models/icarus_ii_019_column_supply_20261219.js) · [Output](../../results/icarus_ii_019_column_supply_20261219.json)
+One challenge to II018. Fixed-area upper column fit limits modeled gross to 0.516 W centrally, 0.850 W in high-voltage stress. FAIL / CANCEL 1 W local ionization. Withdraw 56.71 W as a performance expectation. Node checks passed. No site-specific validation. Reopen only with paired loaded supply and net advantage data. Register updated, no project-wide finding changed.
