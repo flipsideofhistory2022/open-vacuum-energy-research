@@ -196,3 +196,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-049 — Variable rotor matching
 [Report](../icarus_ii_049_rotor_matching_20261220.md). Central 129.52 W minimum, adverse 95.22 W. FAIL robustness. Close component series 3/3.
+
+## ICARUS-II-050 — Gyroscopic wave conversion
+[Report](../icarus_ii_050_gyroscopic_wave_20261220.md). Reported 1250 W net. CANCEL vacuum alone for nominal spin maintenance at 110.91 W per modeled wheel.

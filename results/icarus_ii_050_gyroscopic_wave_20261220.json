@@ -1,0 +1,14 @@
+{
+  "field_net_W": 1250,
+  "field_capture_width_m": 0.2717391304347826,
+  "allowable_fraction_of_reported_losses": 0.0005128205128205128,
+  "nominal_torque_Nm": 7.0607880000000005,
+  "spin_maintenance_W": 110.91059854677485,
+  "max_torque_Nm": 0.06366197723675814,
+  "max_mu_full_axial_load": 1.6229287584638517e-05,
+  "max_fraction_axial_load_at_nominal_mu": 0.009016270880354733,
+  "stored_Wh": 279.7758692031025,
+  "coast_one_hour_rpm": 120.26800447550582,
+  "ideal_restore_Wh": 99.91862048140258,
+  "one_W_startup_days": 11.657327883462605
+}
