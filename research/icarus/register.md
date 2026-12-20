@@ -178,3 +178,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-043 — MISSE oxygen area
 [Report](../icarus_ii_043_misse_oxygen_20261220.md). CANCEL dedicated collection for 100 W in one iROSA footprint. Eight exposures give 4.88–41.37 W ideal chemical power.
+
+## ICARUS-II-044 — Dynamic soaring
+[Report](../icarus_ii_044_dynamic_soaring_20261220.md). CANCEL fixed 200 mph case at 10 g and 25 mph shear. ADVANCE variable-speed calculation only.

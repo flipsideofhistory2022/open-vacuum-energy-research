@@ -1,0 +1,42 @@
+{
+  "min_load_factor": 12.404841410227693,
+  "longest_period_s": 4.632976607879397,
+  "cases": [
+    {
+      "gross_W": 0,
+      "cap_g": null,
+      "period_s": 2.896308350565091,
+      "load_factor": 19.80364671231624,
+      "required_mph": 20.97077237774451,
+      "passes": true,
+      "signed_surplus_electric_equivalent_W": 388.2223860841858
+    },
+    {
+      "gross_W": 101.0,
+      "cap_g": null,
+      "period_s": 2.7618793440304557,
+      "load_factor": 20.76514910857049,
+      "required_mph": 21.99148318580256,
+      "passes": true,
+      "signed_surplus_electric_equivalent_W": 404.76742495046096
+    },
+    {
+      "gross_W": 0,
+      "cap_g": 10,
+      "period_s": 5.7572882734671245,
+      "load_factor": 10.0,
+      "required_mph": 26.117738135309047,
+      "passes": false,
+      "signed_surplus_electric_equivalent_W": -55.317890784816235
+    },
+    {
+      "gross_W": 101.0,
+      "cap_g": 10,
+      "period_s": 5.7572882734671245,
+      "load_factor": 10.0,
+      "required_mph": 28.196087460643504,
+      "passes": false,
+      "signed_surplus_electric_equivalent_W": -55.317890784816235
+    }
+  ]
+}
