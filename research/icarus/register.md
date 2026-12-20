@@ -142,3 +142,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-031 — Thermal buoy controller
 [Report](../icarus_ii_031_controller_20261220.md). Conditional endpoint recovery below 96 mW across rounding cases. Different vehicle reference, unverified workload. Close model series.
+
+## ICARUS-II-032 — Sailing generator drag
+[Report](../icarus_ii_032_sailing_drag_20261220.md). Conditional 100 W net at 10 knots beam wind. The reported 63 W shaft point fails. No field qualification.
