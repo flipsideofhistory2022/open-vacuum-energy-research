@@ -1,0 +1,71 @@
+{
+  "speed_cap": 4.593039964097734,
+  "support_N": 1.1692123792499969,
+  "null": {
+    "mm": 134,
+    "worst_loss": 0.09974089002594211,
+    "min_net": 124.35293787260315,
+    "eta_needed": 0.6042937747257677,
+    "joint_pass": 13
+  },
+  "rotor": {
+    "allowed_support_N_at_cap": 0.2668047693511397,
+    "candidate": {
+      "mm": 134,
+      "worst_loss": 0.10087531859136745,
+      "min_net": 123.87933377914729,
+      "eta_needed": 0.6065855550924548,
+      "joint_pass": 10
+    },
+    "max_size": {
+      "mm": 133.3128240882595,
+      "worst_loss": 0.09999999999999987,
+      "min_net": 122.9616515988445,
+      "eta_needed": 0.6110760789565512,
+      "joint_pass": 13
+    },
+    "integer": {
+      "mm": 133,
+      "worst_loss": 0.09960219550187088,
+      "min_net": 122.54356947235348,
+      "eta_needed": 0.6131440132701629,
+      "joint_pass": 13
+    }
+  },
+  "whole": {
+    "allowed_support_N_at_cap": 0.4462700385798887,
+    "candidate": {
+      "mm": 134,
+      "worst_loss": 0.10041955116940093,
+      "min_net": 124.07680938979087,
+      "eta_needed": 0.6056278567510608,
+      "joint_pass": 11
+    },
+    "max_size": {
+      "mm": 133.66954933179852,
+      "worst_loss": 0.09999999999999987,
+      "min_net": 123.6341443908617,
+      "eta_needed": 0.6077788744827621,
+      "joint_pass": 13
+    },
+    "integer": {
+      "mm": 133,
+      "worst_loss": 0.09915134671153414,
+      "min_net": 122.73654764533572,
+      "eta_needed": 0.6121877605404115,
+      "joint_pass": 13
+    }
+  },
+  "housing_133": {
+    "mm": 133,
+    "housing_N": 0.40926753434588803,
+    "minimum_net": 122.37974391842951,
+    "floor_W": 122.20416255431289
+  },
+  "best_integer_at_speed_limit": {
+    "mm": 121,
+    "housing_N": 15.382997270892718,
+    "minimum_net": 101.09505600513862,
+    "floor_W": 100.97479472879725
+  }
+}

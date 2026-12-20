@@ -148,3 +148,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-033 — River coefficient audit
 [Report](../icarus_ii_033_rotor_drag_20261220.md). Tested 240 mm settings miss 3% speed claim. 134 mm passes 10% screen only under coefficient transfer.
+
+## ICARUS-II-034 — Support drag
+[Report](../icarus_ii_034_support_drag_20261220.md). 134 mm fails all-case robustness with modeled support. Smaller examples depend on unmeasured housing and conversion losses. Close series.
