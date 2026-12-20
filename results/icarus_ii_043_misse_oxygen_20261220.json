@@ -1,0 +1,65 @@
+{
+  "area_m2": 111.483648,
+  "solar_reference_W_m2": 179.39850694516204,
+  "solar_10pct_area_for_100W": 5.574182399999999,
+  "best_case_area_ratio": 48.34750608494188,
+  "annual_atoms_cm2_for_100W_in_array": 6.841172111019275e+21,
+  "cases": [
+    {
+      "misse": 2,
+      "chemical_W_m2": 0.27927876509473076,
+      "ideal_W_per_array": 31.13501554169565,
+      "min_area_m2": 358.0651753672722,
+      "solar_parity_fraction": 0.0015567507770847826
+    },
+    {
+      "misse": 4,
+      "chemical_W_m2": 0.27141175762727354,
+      "ideal_W_per_array": 30.25797285038028,
+      "min_area_m2": 368.4438761025555,
+      "solar_parity_fraction": 0.0015128986425190138
+    },
+    {
+      "misse": 6,
+      "chemical_W_m2": 0.17831883592903,
+      "ideal_W_per_array": 19.879634336481733,
+      "min_area_m2": 560.7932525972718,
+      "solar_parity_fraction": 0.0009939817168240868
+    },
+    {
+      "misse": 7,
+      "chemical_W_m2": 0.3710605188817315,
+      "ideal_W_per_array": 41.367180273708314,
+      "min_area_m2": 269.4978175025759,
+      "solar_parity_fraction": 0.0020683590136854157
+    },
+    {
+      "misse": 8,
+      "chemical_W_m2": 0.3028797874971024,
+      "ideal_W_per_array": 33.76614361564177,
+      "min_area_m2": 330.1639928711211,
+      "solar_parity_fraction": 0.0016883071807820883
+    },
+    {
+      "misse": 9,
+      "chemical_W_m2": 0.058478088841431894,
+      "ideal_W_per_array": 6.519350672110921,
+      "min_area_m2": 1710.0422052293493,
+      "solar_parity_fraction": 0.00032596753360554607
+    },
+    {
+      "misse": 10,
+      "chemical_W_m2": 0.044055241817760354,
+      "ideal_W_per_array": 4.911439071366075,
+      "min_area_m2": 2269.8774509889577,
+      "solar_parity_fraction": 0.0002455719535683038
+    },
+    {
+      "misse": 12,
+      "chemical_W_m2": 0.04379300823551178,
+      "ideal_W_per_array": 4.882204314988896,
+      "min_area_m2": 2283.4695315338017,
+      "solar_parity_fraction": 0.0002441102157494448
+    }
+  ]
+}

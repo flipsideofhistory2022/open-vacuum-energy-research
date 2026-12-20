@@ -175,3 +175,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-042 — Atomic oxygen recombination
 [Report](../icarus_ii_042_atomic_oxygen_20261220.md). CANCEL 100 W at reference throughput. Even all incident mass as atomic oxygen gives only 28.69 W maximum standard chemical power.
+
+## ICARUS-II-043 — MISSE oxygen area
+[Report](../icarus_ii_043_misse_oxygen_20261220.md). CANCEL dedicated collection for 100 W in one iROSA footprint. Eight exposures give 4.88–41.37 W ideal chemical power.
