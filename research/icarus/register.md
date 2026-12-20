@@ -181,3 +181,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-044 — Dynamic soaring
 [Report](../icarus_ii_044_dynamic_soaring_20261220.md). CANCEL fixed 200 mph case at 10 g and 25 mph shear. ADVANCE variable-speed calculation only.
+
+## ICARUS-II-045 — Soaring speed optimization
+[Report](../icarus_ii_045_soaring_speed_20261220.md). PASS conditional 100 W at 97.47 mph with 14.96 mph effective shear. ADVANCE one final trajectory check.
