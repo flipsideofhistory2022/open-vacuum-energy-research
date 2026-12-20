@@ -1,0 +1,67 @@
+{
+  "EAD_W": 143.0379746835443,
+  "EAD_N": 1.13,
+  "30": {
+    "reported": {
+      "force_N": 1.833647417,
+      "power_W": 12.48,
+      "force_ratio": 1.62269682920354,
+      "power_margin_W": 130.5579746835443,
+      "force_retention_to_tie": 0.6162580600412123,
+      "minimum_feed_efficiency": 0.0872495575221239,
+      "beats": true
+    },
+    "adverse": {
+      "force_N": 0.9168237085,
+      "power_W": 24.96,
+      "force_ratio": 0.81134841460177,
+      "power_margin_W": 118.07797468354428,
+      "force_retention_to_tie": 1.2325161200824246,
+      "minimum_feed_efficiency": 0.1744991150442478,
+      "beats": false
+    },
+    "extra_supported_kg": 0.07175206793349412
+  },
+  "55": {
+    "reported": {
+      "force_N": 5.804458068499999,
+      "power_W": 63.44,
+      "force_ratio": 5.13668855619469,
+      "power_margin_W": 79.5979746835443,
+      "force_retention_to_tie": 0.19467795040718022,
+      "minimum_feed_efficiency": 0.4435185840707965,
+      "beats": true
+    },
+    "adverse": {
+      "force_N": 2.9022290342499995,
+      "power_W": 126.88,
+      "force_ratio": 2.568344278097345,
+      "power_margin_W": 16.157974683544296,
+      "force_retention_to_tie": 0.38935590081436044,
+      "minimum_feed_efficiency": 0.887037168141593,
+      "beats": true
+    },
+    "extra_supported_kg": 0.476662067933494
+  },
+  "75": {
+    "reported": {
+      "force_N": 9.4287997755,
+      "power_W": 132.37,
+      "force_ratio": 8.344070597787612,
+      "power_margin_W": 10.667974683544287,
+      "force_retention_to_tie": 0.11984558235462976,
+      "minimum_feed_efficiency": 0.9254185840707966,
+      "beats": true
+    },
+    "adverse": {
+      "force_N": 4.71439988775,
+      "power_W": 264.74,
+      "force_ratio": 4.172035298893806,
+      "power_margin_W": -121.70202531645572,
+      "force_retention_to_tie": 0.23969116470925952,
+      "minimum_feed_efficiency": 1.8508371681415932,
+      "beats": false
+    },
+    "extra_supported_kg": 0.8462420679334942
+  }
+}

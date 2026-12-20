@@ -115,3 +115,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-022 — Negative flux receiver
 [Report](../icarus_ii_022_negative_flux_20261220.md). Local recovery 0.10894%, bounded above by 1.252% for the specified source, window and receiver class. CANCEL cyclic surplus.
+
+## ICARUS-II-023 — Static ion wind
+[Report](../icarus_ii_023_ionic_wind_20261220.md). CANCEL thrust advantage for the tested ducted point. Additional P13 row beats it under joint synthetic penalties. Acoustic comparison remains separate.
