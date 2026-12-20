@@ -1,0 +1,23 @@
+# ICARUS-II-025 — Voltage constraint on battery-powered ion lift
+2026-12-20 UTC. Start 519011dae92abe07dc1b8dc25dfa44052732e6bf. ATHENA-III-017.
+
+## Pre-run contract
+Icarus II, proposed reviewer Codex pending. Third and final ion-wind screen. Replace II-024 fractional battery by integer P50B cells for the MIT thesis 200 V operating point, without boost. Grant 20 N/kW and bare ratio 1.9 together. PASS mass screen only if strictly positive remaining mass. CANCEL single-unit lift if even charge-voltage ceiling fails. Test sharing one nominal series string across all integer full-load units within 60 A, compare 100 W/cell and derive scale-independent 10 min energy control. Verify force closure within 1e-10 N, zero battery and previous continuous result. No integrated claim without common operating evidence.
+
+## Evidence and scope
+- [Shevgaonkar MIT thesis, 2025](https://hdl.handle.net/1721.1/163001), indexed MIT abstract. Demonstrated 200 V input, 20 kV output, 1476 W, 2.7 kW/kg, 96% for 40 seconds with temperatures still rising. This is one test point. Neither a minimum input nor a thermal limit was established. Use these values together. The related [2026 conference abstract](https://doi.org/10.1109/PEASA69433.2026.11709530) gives the 1.5 kW and 2.65 kW/kg used in [II-024](../research/icarus_ii_024_self_lift_20261220.md). Its specific input range remains unverified.
+- [Hou et al.](https://doi.org/10.1016/j.ast.2025.111081), indexed abstract. Bare thrust/weight up to 1.9 excludes battery and converter. The 50 kV peak linear thrust is separate. Transfer II-024's favorable comparison value 20 N/kW as a hypothesis only. Simultaneous performance at 20 kV is unknown.
+- [Molicel sheet](https://www.molicel.com/wp-content/uploads/Product-Data-Sheet-of-INR-21700-P50B-80122.pdf) and [product page](https://www.molicel.com/product/inr-21700-p50b/), indexed specifications. Use 71 g per cell, 4.2 V charge ceiling, 3.6 V nominal, 18 Wh typical and 60 A with temperature cutoff. The 100 W scenario is a sensitivity check. Voltage sag, thermal margins, packaging and controls omitted.
+
+## Reproduction
+[Python](../models/icarus_ii_025_bus_mass_20261220.py) and [output](../results/icarus_ii_025_bus_mass_20261220.json). Ran python bus.py with identical contents. Replay python models/icarus_ii_025_bus_mass_20261220.py. Force identity, positive battery-free margin and prior +369 g continuous approximation checked. Calculated durations use nominal energy only.
+
+For P in kW and k in N/kW, battery allowance per unit is Pk(1−1/R)/g−P/s with converter specific power s. The 29.52 N model leaves 879 g for everything beyond converter and bare thruster. Only 12 modeled cells fit. Their summed charge voltage cannot exceed 50.4 V. Even a lossless direct source at 200 V needs at least 48 cells, leaving a **2.529 kg deficit**. The break-even cell mass at that count is 18.32 g, before testing power. At nominal voltage the count rises to 56 and deficit to 3.097 kg. Thresholds are 55.47 and 63.44 N/kW respectively. The 48-cell bound requires only a voltage ceiling, independent of discharge curves.
+
+## Can shared supply mass reverse this?
+In the nominal 56-cell model, one to seven full-load units fit the arithmetic current ceiling. Five is the first positive result at +420 g total, 137 W per cell and at most 7.87 nominal energy minutes. Six and seven also clear mass with shorter nominal durations. None clear the 100 W per-cell case. No proof a loaded string sustains 200 V. Grant ideal voltage matching without extra mass. Sharing spreads the minimum voltage burden but cannot remove the energy requirement.
+
+Each unit draws 1537.5 W including 61.5 W converter losses, or 17.08 Wh over 40 seconds. The air carries momentum and wake energy, with zero translational work in hover. Restoring charge needs at least the electrical draw. Even continuously divisible cells for ten minutes require 1.011 kg per unit, leaving −132 g per unit at any scale. Break-even 21.85 N/kW. Conventional II-023 P13 reference gave 91.5 N/kW at 55%, a separate bench scale with no matched aircraft claim.
+
+## Decision
+**FAIL / CANCEL** direct single-unit lift at the documented 200 V point with modeled P50Bs. Supersedes the practical interpretation of II-024's positive instantaneous result. Its continuous arithmetic remains valid. The shared result passes mass only under optimistic assumptions. Stop this branch. Reopen on measured simultaneous thrust, loaded input and complete installed mass showing positive reserve, including any added voltage conversion. No flight, energy generation or project-wide claim.

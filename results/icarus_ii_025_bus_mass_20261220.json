@@ -1,0 +1,57 @@
+{
+  "available_kg": 0.8792186147226808,
+  "max_cells": 12,
+  "max_direct_V": 50.400000000000006,
+  "limit_cell_g": 18.317054473389184,
+  "best_voltage": {
+    "units": 1,
+    "cells": 48,
+    "margin_kg": -2.528781385277319,
+    "current_A": 7.6875,
+    "cell_W": 32.03125,
+    "threshold_N_kW": 55.46963305229348,
+    "ideal_minutes": 33.71707317073171
+  },
+  "nominal_single": {
+    "units": 1,
+    "cells": 56,
+    "margin_kg": -3.0967813852773185,
+    "current_A": 7.6875,
+    "cell_W": 27.455357142857142,
+    "threshold_N_kW": 63.43661338954129,
+    "ideal_minutes": 39.33658536585366
+  },
+  "shared_positive": [
+    {
+      "units": 5,
+      "cells": 56,
+      "margin_kg": 0.4200930736134043,
+      "current_A": 38.4375,
+      "cell_W": 137.27678571428572,
+      "threshold_N_kW": 18.82152350095352,
+      "ideal_minutes": 7.867317073170732
+    },
+    {
+      "units": 6,
+      "cells": 56,
+      "margin_kg": 1.2993116883360858,
+      "current_A": 46.12500000000001,
+      "cell_W": 164.7321428571429,
+      "threshold_N_kW": 16.962561422262365,
+      "ideal_minutes": 6.5560975609756085
+    },
+    {
+      "units": 7,
+      "cells": 56,
+      "margin_kg": 2.1785303030587664,
+      "current_A": 53.81250000000001,
+      "cell_W": 192.18750000000003,
+      "threshold_N_kW": 15.6347313660544,
+      "ideal_minutes": 5.61951219512195
+    }
+  ],
+  "shared_positive_100W": [],
+  "ten_min_kg_margin_per_unit": -0.13154527416620798,
+  "ten_min_threshold": 21.845103191443755,
+  "single_40s_Wh": 17.083333333333332
+}
