@@ -202,3 +202,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-051 — Mechanical replenishment
 [Report](../icarus_ii_051_mechanical_replenishment_20261220.md). Conditional spin closure. CANCEL advantage claim. Mechanical efficiency must exceed generator times motor efficiency before capture penalties.
+
+## ICARUS-II-052 — Hybrid gyro drive
+[Report](../icarus_ii_052_hybrid_gyro_20261220.md). CANCEL comparative claim. Even ideal switching and 1 W assistance miss both electrical benchmarks. Close series 3/3.
