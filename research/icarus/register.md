@@ -133,3 +133,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-028 — Radiative closure
 [Report](../icarus_ii_028_radiative_closure_20261220.md). Both δ=100 cases fail top cooling at 3 cm radius. Conditional Ar 50 result only. CANCEL general solar gain.
+
+## ICARUS-II-029 — Thermal buoy scheduling
+[Report](../icarus_ii_029_thermal_profiles_20261220.md). Model only. Fully buffered deep recharge requires >97.28% downstream efficiency for the Fig. 8 case. CANCEL at 90%.
