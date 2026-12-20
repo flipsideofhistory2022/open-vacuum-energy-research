@@ -145,3 +145,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-032 — Sailing generator drag
 [Report](../icarus_ii_032_sailing_drag_20261220.md). Conditional 100 W net at 10 knots beam wind. The reported 63 W shaft point fails. No field qualification.
+
+## ICARUS-II-033 — River coefficient audit
+[Report](../icarus_ii_033_rotor_drag_20261220.md). Tested 240 mm settings miss 3% speed claim. 134 mm passes 10% screen only under coefficient transfer.
