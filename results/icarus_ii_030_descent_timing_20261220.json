@@ -1,0 +1,30 @@
+{
+  "W": 0.41600000000000004,
+  "nominal": {
+    "descent_s": 4000.0,
+    "off_J": 1664.0000000000002,
+    "deep_upper_J": 112.59999999999991,
+    "eight_upper_J": -918.4000000000005,
+    "min_deep": 15,
+    "minimum_eta": 0.9775413711583925
+  },
+  "optimistic": {
+    "descent_s": 3521.1267605633807,
+    "off_J": 1464.7887323943664,
+    "deep_upper_J": 132.52112676056345,
+    "eight_upper_J": -798.8732394366193,
+    "min_deep": 13,
+    "minimum_eta": 0.9750205010184377
+  },
+  "computer_only": {
+    "descent_s": 3521.1267605633807,
+    "off_J": 985.9154929577467,
+    "deep_upper_J": 180.4084507042253,
+    "eight_upper_J": -511.5492957746483,
+    "min_deep": 9,
+    "minimum_eta": 0.9657899503677138
+  },
+  "allowed_off_J": 133.33333333333314,
+  "alternative_supply_fraction": 0.9198717948717949,
+  "favorable_rounding_J": -793.6286467486823
+}

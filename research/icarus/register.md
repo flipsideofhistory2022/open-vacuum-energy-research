@@ -136,3 +136,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-029 — Thermal buoy scheduling
 [Report](../icarus_ii_029_thermal_profiles_20261220.md). Model only. Fully buffered deep recharge requires >97.28% downstream efficiency for the Fig. 8 case. CANCEL at 90%.
+
+## ICARUS-II-030 — Descent timing
+[Report](../icarus_ii_030_descent_timing_20261220.md). CANCEL II-029 eight-profile recovery at 90% with the published generation schedule. Continuous descent loads preclude sufficient direct use.
