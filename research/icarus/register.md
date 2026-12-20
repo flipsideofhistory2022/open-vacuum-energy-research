@@ -130,3 +130,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-027 — One-pass optical capture
 [Report](../icarus_ii_027_optical_capture_20261220.md). No helium gas-only win under geometric light loss. Conditional advantage depends on extra heat losses and optical capture.
+
+## ICARUS-II-028 — Radiative closure
+[Report](../icarus_ii_028_radiative_closure_20261220.md). Both δ=100 cases fail top cooling at 3 cm radius. Conditional Ar 50 result only. CANCEL general solar gain.
