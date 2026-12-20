@@ -127,3 +127,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-026 — Photophoretic lift
 [Report](../icarus_ii_026_photophoresis_20261220.md). Four joint simulation wins for force and force per bottom gas heat. Optical advantage fails at half capture. No integrated flight claim.
+
+## ICARUS-II-027 — One-pass optical capture
+[Report](../icarus_ii_027_optical_capture_20261220.md). No helium gas-only win under geometric light loss. Conditional advantage depends on extra heat losses and optical capture.
