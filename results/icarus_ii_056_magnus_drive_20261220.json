@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "drive_W": 20000.0,
+      "savings_already_net": true,
+      "full_net_ideal_W": 110000.0,
+      "allowed_seconds_per_hour": 0.18000000000000002,
+      "ideal_net_at_1W": 5.5,
+      "required_drive_for_100W": 18.181818181818183,
+      "net_at_1W_80pct": 4.2,
+      "lost_service_at_80pct_W": 26000.0
+    },
+    {
+      "drive_W": 20000.0,
+      "savings_already_net": false,
+      "full_net_ideal_W": 90000.0,
+      "allowed_seconds_per_hour": 0.18000000000000002,
+      "ideal_net_at_1W": 4.5,
+      "required_drive_for_100W": 22.22222222222222,
+      "net_at_1W_80pct": 3.4000000000000004,
+      "lost_service_at_80pct_W": 22000.0
+    },
+    {
+      "drive_W": 30000.0,
+      "savings_already_net": true,
+      "full_net_ideal_W": 110000.0,
+      "allowed_seconds_per_hour": 0.12000000000000001,
+      "ideal_net_at_1W": 3.666666666666667,
+      "required_drive_for_100W": 27.272727272727273,
+      "net_at_1W_80pct": 2.7333333333333334,
+      "lost_service_at_80pct_W": 28000.0
+    },
+    {
+      "drive_W": 30000.0,
+      "savings_already_net": false,
+      "full_net_ideal_W": 80000.0,
+      "allowed_seconds_per_hour": 0.12000000000000001,
+      "ideal_net_at_1W": 2.666666666666667,
+      "required_drive_for_100W": 37.5,
+      "net_at_1W_80pct": 1.9333333333333333,
+      "lost_service_at_80pct_W": 22000.0
+    }
+  ],
+  "required_gross_ratio": 101,
+  "illustrative_speed_ms": 6,
+  "peak_thrust_N": 70000,
+  "max_concurrent_drive_W_at_peak": 4158.415841584158
+}

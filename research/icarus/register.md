@@ -214,3 +214,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-055 — Vortex stroke constraint
 [Report](../icarus_ii_055_vortex_stroke_20261220.md). CANCEL compact 109 W claim. Full projection needs ≥1.926 Hz in the harmonic model. Close series 3/3.
+
+## ICARUS-II-056 — Magnus rotor drive
+[Report](../icarus_ii_056_magnus_drive_20261220.md). CANCEL fixed-ratio electrical generation. Optimistic net 5.50 W per 1 W drive.
