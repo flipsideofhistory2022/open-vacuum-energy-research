@@ -160,3 +160,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-037 — Driving-cycle fan cost
 [Report](../icarus_ii_037_cycle_fan_20261220.md). CANCEL 11% fan regime. Even ideal conversion requires ≤0.9901% fan share. Close exhaust series.
+
+## ICARUS-II-038 — Oscillating foils
+[Report](../icarus_ii_038_oscillating_foil_20261220.md). CANCEL advancement. 1290 W measured shaft versus 1338 W modeled shallow array. Electrical imports unresolved.
