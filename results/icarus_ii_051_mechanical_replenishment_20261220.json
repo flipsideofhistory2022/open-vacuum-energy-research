@@ -1,0 +1,46 @@
+{
+  "spin_W": 221.82119709354967,
+  "peak_to_peak_rpm": 0.015773313906381613,
+  "no_drive_end_rpm": 149.95044667412586,
+  "cases": [
+    {
+      "generator": 0.9,
+      "motor": 0.9,
+      "mechanical_efficiency": 0.9,
+      "electric_spin_W": 246.46799677061074,
+      "mechanical_shaft_diversion_W": 246.46799677061074,
+      "forgone_electric_W": 221.82119709354967,
+      "delta_W": 24.646799677061068,
+      "break_even_efficiency": 0.81,
+      "allowable_gross_penalty_fraction": 0.007702124899081584,
+      "residual_loss_W": 1702.5320032293894,
+      "conditional_mean_net_W": 1274.646799677061
+    },
+    {
+      "generator": 0.95,
+      "motor": 0.95,
+      "mechanical_efficiency": 0.9,
+      "electric_spin_W": 233.4959969405786,
+      "mechanical_shaft_diversion_W": 246.46799677061074,
+      "forgone_electric_W": 234.1445969320802,
+      "delta_W": -0.6485999915015839,
+      "break_even_efficiency": 0.9025,
+      "allowable_gross_penalty_fraction": -0.00020268749734424495,
+      "residual_loss_W": 1715.5040030594214,
+      "conditional_mean_net_W": 1249.3514000084983
+    },
+    {
+      "generator": 0.9,
+      "motor": 0.9,
+      "mechanical_efficiency": 0.8,
+      "electric_spin_W": 246.46799677061074,
+      "mechanical_shaft_diversion_W": 277.27649636693707,
+      "forgone_electric_W": 249.54884673024338,
+      "delta_W": -3.080849959632644,
+      "break_even_efficiency": 0.81,
+      "allowable_gross_penalty_fraction": -0.0009627656123852013,
+      "residual_loss_W": 1702.5320032293894,
+      "conditional_mean_net_W": 1246.9191500403672
+    }
+  ]
+}

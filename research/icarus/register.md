@@ -199,3 +199,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-050 — Gyroscopic wave conversion
 [Report](../icarus_ii_050_gyroscopic_wave_20261220.md). Reported 1250 W net. CANCEL vacuum alone for nominal spin maintenance at 110.91 W per modeled wheel.
+
+## ICARUS-II-051 — Mechanical replenishment
+[Report](../icarus_ii_051_mechanical_replenishment_20261220.md). Conditional spin closure. CANCEL advantage claim. Mechanical efficiency must exceed generator times motor efficiency before capture penalties.
