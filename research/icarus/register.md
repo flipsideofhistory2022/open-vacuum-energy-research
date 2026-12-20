@@ -151,3 +151,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-034 — Support drag
 [Report](../icarus_ii_034_support_drag_20261220.md). 134 mm fails all-case robustness with modeled support. Smaller examples depend on unmeasured housing and conversion losses. Close series.
+
+## ICARUS-II-035 — Exhaust heat recovery
+[Report](../icarus_ii_035_exhaust_heat_20261220.md). CANCEL dedicated electric cooling at published flow and pressure drop. 40 W measured versus 228 W projected.

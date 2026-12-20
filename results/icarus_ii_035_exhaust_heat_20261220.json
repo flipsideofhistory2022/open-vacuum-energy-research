@@ -1,0 +1,67 @@
+{
+  "hydraulic_W": 1.1366666666666667,
+  "maximum_per_sink_Pa": 2727.272727272727,
+  "gas_m3_s": 0.1030701761658031,
+  "measured_gross_case": {
+    "bus_W": 23.6,
+    "paper_bus_W": 25.2,
+    "avoided_shaft_W": -6.396491606217616,
+    "equivalent_electric_W": -3.198245803108808,
+    "parity_Pa": 457.9404223009385
+  },
+  "enhanced": {
+    "small": {
+      "bus_W": 105.92,
+      "paper_bus_W": 107.52,
+      "avoided_shaft_W": 158.24350839378238,
+      "equivalent_electric_W": 79.12175419689119,
+      "parity_Pa": 2055.2987089031953
+    },
+    "large": {
+      "bus_W": 181.51999999999998,
+      "paper_bus_W": 183.12,
+      "avoided_shaft_W": 203.28122694300515,
+      "equivalent_electric_W": 101.64061347150258,
+      "parity_Pa": 3522.2604006807774
+    },
+    "incremental_limit_Pa": 1466.9616917775825,
+    "extra_shaft_saved_W": 45.037718549222774
+  },
+  "strong_alt": {
+    "small": {
+      "bus_W": 105.92,
+      "paper_bus_W": 107.52,
+      "avoided_shaft_W": 97.71779410806809,
+      "equivalent_electric_W": 68.40245587564766,
+      "parity_Pa": 1468.070506359425
+    },
+    "large": {
+      "bus_W": 181.51999999999998,
+      "paper_bus_W": 183.12,
+      "avoided_shaft_W": 99.55551265729088,
+      "equivalent_electric_W": 69.68885886010361,
+      "parity_Pa": 2515.9002862005555
+    },
+    "incremental_limit_Pa": 1047.8297798411304,
+    "extra_shaft_saved_W": 1.8377185492227852
+  },
+  "stressed": {
+    "small": {
+      "bus_W": 90.8,
+      "paper_bus_W": 92.39999999999999,
+      "avoided_shaft_W": 76.1177941080681,
+      "equivalent_electric_W": 53.28245587564766,
+      "parity_Pa": 1258.504550391199
+    },
+    "large": {
+      "bus_W": 156.53913043478258,
+      "paper_bus_W": 158.1391304347826,
+      "avoided_shaft_W": 63.86855613555173,
+      "equivalent_electric_W": 44.707989294886204,
+      "parity_Pa": 2169.660880687834
+    },
+    "incremental_limit_Pa": 911.1563302966352,
+    "extra_shaft_saved_W": -12.249237972516369
+  },
+  "incremental_alt_parity": 0.7121173261056226
+}
