@@ -1,0 +1,24 @@
+{
+  "J_kg": 15574334.037526406,
+  "ideal_mg_s_for_100W": 6.4208202905530145,
+  "cases": [
+    {
+      "main_mg_s": 0.197,
+      "feed_chemical_W": 3.3079885495706085,
+      "all_incident_chemical_W": 18.902791711832048,
+      "ideal_transparent_surplus_W": 2.802899193225431,
+      "min_effective_fraction": 0.15268775836927867,
+      "max_fractional_slowdown": 0.11081297197811524,
+      "stopped_net_W": -187.2417569637413
+    },
+    {
+      "main_mg_s": 0.307,
+      "feed_chemical_W": 5.021165293698513,
+      "all_incident_chemical_W": 28.69237310684865,
+      "ideal_transparent_surplus_W": 4.529197595978644,
+      "min_effective_fraction": 0.09797878957246871,
+      "max_fractional_slowdown": 0.12015063725430655,
+      "stopped_net_W": -275.24264850939943
+    }
+  ]
+}

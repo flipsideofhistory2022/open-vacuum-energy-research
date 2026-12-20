@@ -172,3 +172,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-041 — Atmospheric bypass
 [Report](../icarus_ii_041_ram_bypass_20261220.md). CANCEL ram-only generation. Fixed momentum precludes surplus even with optimal redistribution. Close branch.
+
+## ICARUS-II-042 — Atomic oxygen recombination
+[Report](../icarus_ii_042_atomic_oxygen_20261220.md). CANCEL 100 W at reference throughput. Even all incident mass as atomic oxygen gives only 28.69 W maximum standard chemical power.
