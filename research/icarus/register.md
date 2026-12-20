@@ -193,3 +193,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-048 — Regenerative propeller
 [Report](../icarus_ii_048_regenerative_propeller_20261220.md). Fixed-J central floors 93.0 and 53.9 W. ADVANCE 10 m matching evidence only. No hardware pass.
+
+## ICARUS-II-049 — Variable rotor matching
+[Report](../icarus_ii_049_rotor_matching_20261220.md). Central 129.52 W minimum, adverse 95.22 W. FAIL robustness. Close component series 3/3.
