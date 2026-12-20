@@ -190,3 +190,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-047 — Ram turbine evidence
 [Report](../icarus_ii_047_ram_turbine_20261220.md). CANCEL tested braking designs for 046. Six ratios fall below both required efficiencies. Flight series remains closed.
+
+## ICARUS-II-048 — Regenerative propeller
+[Report](../icarus_ii_048_regenerative_propeller_20261220.md). Fixed-J central floors 93.0 and 53.9 W. ADVANCE 10 m matching evidence only. No hardware pass.

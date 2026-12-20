@@ -1,0 +1,95 @@
+{
+  "disk_power_coefficient": 0.10949860084722399,
+  "tests": [
+    {
+      "width_m": 10,
+      "results": {
+        "low": {
+          "shaft_ratio": 0.4545454545454544,
+          "required_electrical_efficiency": 0.623296373821239,
+          "ideal_matching_net_W": 136.7354395208173,
+          "min_diameter_m": 0.1935195258163599,
+          "max_diameter_m": 0.17695516236282297,
+          "fixed_floor_net_W": 83.44972998033822,
+          "required_fixed_efficiency": 1.016581107127137,
+          "fixed_pass": false
+        },
+        "central": {
+          "shaft_ratio": 0.5058823529411763,
+          "required_electrical_efficiency": 0.5600443105159124,
+          "ideal_matching_net_W": 152.29144210199198,
+          "min_diameter_m": 0.18664680454952262,
+          "max_diameter_m": 0.18005082272197376,
+          "fixed_floor_net_W": 92.98758183694115,
+          "required_fixed_efficiency": 0.9134185423446789,
+          "fixed_pass": false
+        },
+        "high": {
+          "shaft_ratio": 0.5609756097560975,
+          "required_electrical_efficiency": 0.5050425163373675,
+          "ideal_matching_net_W": 168.98568877447212,
+          "min_diameter_m": 0.1804578883121411,
+          "max_diameter_m": 0.18331484959885833,
+          "fixed_floor_net_W": 103.22332529280769,
+          "required_fixed_efficiency": 0.8237119642729763,
+          "fixed_pass": true
+        },
+        "lossless": {
+          "shaft_ratio": 0.5058823529411763,
+          "required_electrical_efficiency": 0.5600443105159124,
+          "ideal_matching_net_W": 179.34287306116704,
+          "min_diameter_m": 0.172079851235598,
+          "max_diameter_m": 0.18005082272197376,
+          "fixed_floor_net_W": 109.573625690519,
+          "required_fixed_efficiency": 0.9134185423446789,
+          "fixed_pass": true
+        }
+      }
+    },
+    {
+      "width_m": 20,
+      "results": {
+        "low": {
+          "shaft_ratio": 0.4545454545454544,
+          "required_electrical_efficiency": 1.2078315048005532,
+          "ideal_matching_net_W": 70.07779492320515,
+          "min_diameter_m": 0.18745031663374787,
+          "max_diameter_m": 0.1310236738531553,
+          "fixed_floor_net_W": 48.34561460316355,
+          "required_fixed_efficiency": 1.7397695963542859,
+          "fixed_pass": false
+        },
+        "central": {
+          "shaft_ratio": 0.5058823529411763,
+          "required_electrical_efficiency": 1.0852608658355922,
+          "ideal_matching_net_W": 78.10540470276715,
+          "min_diameter_m": 0.18079313942039182,
+          "max_diameter_m": 0.1333158070005674,
+          "fixed_floor_net_W": 53.91876637010908,
+          "required_fixed_efficiency": 1.5632179248426457,
+          "fixed_pass": false
+        },
+        "high": {
+          "shaft_ratio": 0.5609756097560975,
+          "required_electrical_efficiency": 0.9786777015182346,
+          "ideal_matching_net_W": 86.72040056376052,
+          "min_diameter_m": 0.17479832156713912,
+          "max_diameter_m": 0.1357326044946579,
+          "fixed_floor_net_W": 59.89970972975796,
+          "required_fixed_efficiency": 1.409694732223828,
+          "fixed_pass": false
+        },
+        "lossless": {
+          "shaft_ratio": 0.5058823529411763,
+          "required_electrical_efficiency": 1.0852608658355922,
+          "ideal_matching_net_W": 92.06518200325547,
+          "min_diameter_m": 0.16668303864598535,
+          "max_diameter_m": 0.1333158070005674,
+          "fixed_floor_net_W": 63.610313376598924,
+          "required_fixed_efficiency": 1.5632179248426457,
+          "fixed_pass": false
+        }
+      }
+    }
+  ]
+}
