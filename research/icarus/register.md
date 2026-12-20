@@ -205,3 +205,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-052 — Hybrid gyro drive
 [Report](../icarus_ii_052_hybrid_gyro_20261220.md). CANCEL comparative claim. Even ideal switching and 1 W assistance miss both electrical benchmarks. Close series 3/3.
+
+## ICARUS-II-053 — Vortex cylinder
+[Report](../icarus_ii_053_vortex_cylinder_20261220.md). CANCEL peak sizing. Mean requires 1.549 m² projected cylinder area under ideal replication at 0.84 m/s.

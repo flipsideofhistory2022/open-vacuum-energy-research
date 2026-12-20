@@ -1,0 +1,13 @@
+{
+  "flux_W_m2": 296.352,
+  "avg_W_m2": 65.19744,
+  "peak_W_m2": 91.276416,
+  "required_projected_m2": 1.5491405797528246,
+  "peak_sized_m2": 1.1065289855377318,
+  "peak_sized_mean_net_W": 71.14285714285712,
+  "rotor_efficiency_to_tie": 0.5641025641025641,
+  "conditional_rotor_W_m2": 92.461824,
+  "conditional_rotor_area_m2": 1.0923427164923765,
+  "rotor_fill_fraction_to_tie": 0.705128205128205,
+  "equivalent_drag_N_ideal": 120.23809523809524
+}
