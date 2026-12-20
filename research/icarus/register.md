@@ -112,3 +112,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-021 — Virtual excitation release
 [Report](../icarus_ii_021_virtual_release_20261219.md). Local work possible after switching. FAIL / CANCEL surplus. Joint recovery at best balances signed drive. No experimental validation.
+
+## ICARUS-II-022 — Negative flux receiver
+[Report](../icarus_ii_022_negative_flux_20261220.md). Local recovery 0.10894%, bounded above by 1.252% for the specified source, window and receiver class. CANCEL cyclic surplus.
