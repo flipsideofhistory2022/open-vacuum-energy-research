@@ -184,3 +184,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-045 — Soaring speed optimization
 [Report](../icarus_ii_045_soaring_speed_20261220.md). PASS conditional 100 W at 97.47 mph with 14.96 mph effective shear. ADVANCE one final trajectory check.
+
+## ICARUS-II-046 — Finite shear trajectory
+[Report](../icarus_ii_046_soaring_loop_20261220.md). Conditional PASS, 127.78 W at 20 m. ADVANCE to independent review only. Close modeling series 3/3.
