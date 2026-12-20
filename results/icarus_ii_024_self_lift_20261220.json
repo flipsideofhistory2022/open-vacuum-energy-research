@@ -1,0 +1,33 @@
+{
+  "converter_only": {
+    "supply_kg": 0.5660377358490566,
+    "cells": 0,
+    "needed_N_per_kW": 7.8124255765199155,
+    "kg_left_at_10": 0.15849746810894505,
+    "kg_left_at_20": 0.8830326720669467
+  },
+  "nominal_current": {
+    "supply_kg": 1.0796372728860937,
+    "cells": 7.233796296296297,
+    "needed_N_per_kW": 14.901101657838502,
+    "kg_left_at_10": -0.35510206892809204,
+    "kg_left_at_20": 0.3694331350299096
+  },
+  "hundred_W": {
+    "supply_kg": 1.6754127358490565,
+    "cells": 15.625,
+    "needed_N_per_kW": 23.123965912168064,
+    "kg_left_at_10": -0.9508775318910548,
+    "kg_left_at_20": -0.2263423279330532
+  },
+  "ten_minutes": {
+    "supply_kg": 1.5932368099231309,
+    "cells": 14.467592592592595,
+    "needed_N_per_kW": 21.98977773915709,
+    "kg_left_at_10": -0.8687016059651292,
+    "kg_left_at_20": -0.1441664020071276
+  },
+  "P13_N_per_kW": 91.49524067622951,
+  "P13_remaining_kg_after_motor_and_four_cells": 0.26289,
+  "min_battery_kW_kg_at_20": 1.7694702013036494
+}

@@ -118,3 +118,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-023 — Static ion wind
 [Report](../icarus_ii_023_ionic_wind_20261220.md). CANCEL thrust advantage for the tested ducted point. Additional P13 row beats it under joint synthetic penalties. Acoustic comparison remains separate.
+
+## ICARUS-II-024 — Sawtooth self-lift
+[Report](../icarus_ii_024_self_lift_20261220.md). Conditional instantaneous lift only. CANCEL ten-minute hover at transferred benchmarks under modeled supply constraints.
