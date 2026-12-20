@@ -1,0 +1,79 @@
+{
+  "rows": [
+    {
+      "rpm": 1300,
+      "Nm": 50,
+      "cold_lower": 53.6,
+      "warm_lower": 20.0,
+      "warm_upper": 20.84,
+      "pass_power": false,
+      "shaft_parity_W": 28.571428571428573,
+      "conversion_required": 4.04
+    },
+    {
+      "rpm": 1750,
+      "Nm": 60,
+      "cold_lower": 86.36,
+      "warm_lower": 45.199999999999996,
+      "warm_upper": 48.559999999999995,
+      "pass_power": false,
+      "shaft_parity_W": 64.57142857142857,
+      "conversion_required": 1.8363636363636364
+    },
+    {
+      "rpm": 2000,
+      "Nm": 65,
+      "cold_lower": 125.0,
+      "warm_lower": 74.6,
+      "warm_upper": 79.64,
+      "pass_power": false,
+      "shaft_parity_W": 106.57142857142857,
+      "conversion_required": 1.1222222222222222
+    },
+    {
+      "rpm": 2250,
+      "Nm": 75,
+      "cold_lower": 183.79999999999998,
+      "warm_lower": 119.96,
+      "warm_upper": 129.2,
+      "pass_power": true,
+      "shaft_parity_W": 171.37142857142857,
+      "conversion_required": 0.7013888888888888
+    },
+    {
+      "rpm": 2500,
+      "Nm": 80,
+      "cold_lower": 253.51999999999998,
+      "warm_lower": 179.6,
+      "warm_upper": 189.68,
+      "pass_power": true,
+      "shaft_parity_W": 256.57142857142856,
+      "conversion_required": 0.4697674418604651
+    },
+    {
+      "rpm": 2750,
+      "Nm": 80,
+      "cold_lower": 295.52,
+      "warm_lower": 209.0,
+      "warm_upper": 222.44,
+      "pass_power": true,
+      "shaft_parity_W": 298.5714285714286,
+      "conversion_required": 0.404
+    },
+    {
+      "rpm": 3000,
+      "Nm": 105,
+      "cold_lower": 412.28,
+      "warm_lower": 293.0,
+      "warm_upper": 320.71999999999997,
+      "pass_power": true,
+      "shaft_parity_W": 418.5714285714286,
+      "conversion_required": 0.2885714285714286
+    }
+  ],
+  "high_fraction": 0.5599647266313934,
+  "dp10_Pa": 3000.0,
+  "dp20_Pa": 1500.0,
+  "dp10_for_both_Pa": 375.0,
+  "warm_pass_count": 4
+}

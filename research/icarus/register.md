@@ -154,3 +154,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-035 — Exhaust heat recovery
 [Report](../icarus_ii_035_exhaust_heat_20261220.md). CANCEL dedicated electric cooling at published flow and pressure drop. 40 W measured versus 228 W projected.
+
+## ICARUS-II-036 — Warm coolant
+[Report](../icarus_ii_036_warm_coolant_20261220.md). Four modeled electrical passes at 80°C. No measured 1 W auxiliary qualification. Prioritize 10 L/min.
