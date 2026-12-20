@@ -157,3 +157,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-036 — Warm coolant
 [Report](../icarus_ii_036_warm_coolant_20261220.md). Four modeled electrical passes at 80°C. No measured 1 W auxiliary qualification. Prioritize 10 L/min.
+
+## ICARUS-II-037 — Driving-cycle fan cost
+[Report](../icarus_ii_037_cycle_fan_20261220.md). CANCEL 11% fan regime. Even ideal conversion requires ≤0.9901% fan share. Close exhaust series.

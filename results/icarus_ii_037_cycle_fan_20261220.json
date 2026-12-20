@@ -1,0 +1,21 @@
+{
+  "ideal": {
+    "gross_needed": 112.35955056179775,
+    "fan_W": 12.359550561797752,
+    "max_fan_fraction": 0.009900990099009901,
+    "max_net_at_1W": 8.090909090909092,
+    "required_fraction_cut": 0.90999099909991
+  },
+  "conditioned": {
+    "gross_needed": 136.986301369863,
+    "fan_W": 15.068493150684931,
+    "max_fan_fraction": 0.008316831683168317,
+    "max_net_at_1W": 6.636363636363636,
+    "required_fraction_cut": 0.9243924392439244
+  },
+  "single_bypass_gain_limit": 1.1666666666666667,
+  "bus_ceiling_no_fan": 98.0,
+  "bus_ceiling_full_budget": 97.0,
+  "weak_R_ratio_at_100W_zero_fan": 1.1428571428571428,
+  "two_zero_modules_required_baseline": 85.8843537414966
+}
