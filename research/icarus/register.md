@@ -139,3 +139,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-030 — Descent timing
 [Report](../icarus_ii_030_descent_timing_20261220.md). CANCEL II-029 eight-profile recovery at 90% with the published generation schedule. Continuous descent loads preclude sufficient direct use.
+
+## ICARUS-II-031 — Thermal buoy controller
+[Report](../icarus_ii_031_controller_20261220.md). Conditional endpoint recovery below 96 mW across rounding cases. Different vehicle reference, unverified workload. Close model series.
