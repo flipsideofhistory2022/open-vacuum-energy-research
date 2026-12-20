@@ -163,3 +163,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-038 — Oscillating foils
 [Report](../icarus_ii_038_oscillating_foil_20261220.md). CANCEL advancement. 1290 W measured shaft versus 1338 W modeled shallow array. Electrical imports unresolved.
+
+## ICARUS-II-039 — Rotary kite
+[Report](../icarus_ii_039_rotary_kite_20261220.md). CANCEL storage sizing from aggregate statistics. Same moments permit 60-fold storage difference in periodic examples.

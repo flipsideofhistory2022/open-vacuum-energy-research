@@ -1,0 +1,19 @@
+# ICARUS-II-039 — Can rotary kite statistics certify continuous service?
+2026-12-20 UTC. Start 883fe0c7291b19deb29d5e415fa1f7662fbbe80f. Protected theory under ATHENA-III-017.
+
+## Pre-run contract
+Icarus II, Codex proposed as independent reviewer pending. Attempt 1. Unlike ARGUS-IV-026 pumping flight, continuous rotary torque removes powered retraction during generation. Test whether the two reported Daisy moments alone certify a continuous 100 W service with 1 W assumed overhead. Use Cauchy-Schwarz on absolute deviation from 101 W and construct a matching two-level trace. Compare ideal direct delivery with periodic lossless buffering and a flat same-mean control. Check moments, energy closure and a counterexample with no shortfall. FAIL guarantee if any compatible trace drops below demand. No advancement without measured electrical balance and a matched conventional advantage.
+
+## Evidence and boundary
+[Wacker et al., J. Phys. Conf. Ser. 2626 012011, Fig. 7 discussion](https://backend.orbit.dtu.dk/ws/portalfiles/portal/339741222/Wacker_2023_J._Phys._Conf._Ser._2626_012011.pdf#page=8) reports about 150 W mean and 70 W standard deviation for Daisy TRPT-4 with three rigid rotors at tip speed ratio 5. Wind at 5 m averaged 5.3 m/s with 1.1 m/s standard deviation. Public text, secondary field summary. Exclude their 164 W model. [Strathclyde thesis Table 5.4](https://stax.strath.ac.uk/downloads/05741s17q?locale=en) gives separate single-rotor five-minute examples of 10–50 W. Do not pool configurations.
+
+Wind supplies energy and momentum, the anchor reacts tension and generator torque, and the wake carries losses. Assume reported moments exactly describe equally time-weighted electrical power P available before fixed 1 W overhead. Meter boundary, time weighting and operating draw unverified. This tests continuous service as a separate criterion. No claim that TGT-100 itself requires uninterrupted delivery.
+
+## Exact check
+Demand D = 101 W. A capped load cannot use direct surplus. Mean positive deficit equals (E|P−D| − (mean−D))/2. Cauchy-Schwarz bounds the absolute moment by r = hypot(70,49). Equality is possible at D ± r with time fractions chosen to preserve the mean. The resulting low state 15.55 W lasts 21.33% of the time, the remainder at 186.45 W. All overhead is covered in both states. Worst mean shortfall is 18.223 W. A flat 150 W control delivers 100 W. Even with the same 70 W spread, 80% at 115 W and 20% at 290 W also serves the entire load. These are counterexamples, not measured traces.
+
+One periodic hour grouped high then low needs 18.223 Wh usable ideal storage for the extremal trace. Repeating the pair each minute needs 0.304 Wh. Each starts empty, charges only enough for the next deficit, curtails excess and ends empty. Mean surplus 67.223 W exceeds deficit by 49 W. Unlimited-rate storage needs at least 27.11% round-trip efficiency on this trace. Durations are illustrative. No finite capacity follows without a time horizon or bound on low-output runs. Launch, landing, standby, storage losses and controller power require separate accounting.
+
+FAIL the continuous direct guarantee. CANCEL sizing from moments alone. The conditional mean clears 100 W but hardware qualification and comparative advantage remain unproven. Reopen with timestamped load and operating draw including flight restoration, storage endpoints and a conventional turbine under matched wind and site constraints.
+
+[Python](../models/icarus_ii_039_rotary_kite_20261220.py) · [JSON](../results/icarus_ii_039_rotary_kite_20261220.json). Python 3.12.16, python kite.py, exit 0, repeat output identical, wall time below tool display precision of 0.01 s. Replay with python models/icarus_ii_039_rotary_kite_20261220.py. Exact finite construction with isclose checks on moments, deficit, conservation and zero-spread limit. No discretization or sampling error. Rounded source inputs dominate precision. Independent review pending.

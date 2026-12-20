@@ -1,0 +1,16 @@
+{
+  "low_W": 15.554110689864075,
+  "high_W": 186.44588931013593,
+  "low_fraction": 0.21326882781833587,
+  "worst_mean_unserved_W": 18.222944655067963,
+  "direct_mean_delivered_W": 81.77705534493204,
+  "other_trace_W": [
+    115.0,
+    290.0
+  ],
+  "flat_control_delivered_W": 100.0,
+  "ideal_storage_Wh_per_grouped_hour": 18.222944655067963,
+  "ideal_storage_Wh_60_repeats_per_hour": 0.30371574425113274,
+  "minimum_roundtrip_efficiency_unlimited_rate": 0.2710822137972816,
+  "mean_margin_W": 49.0
+}
