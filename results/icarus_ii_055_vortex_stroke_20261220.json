@@ -1,0 +1,50 @@
+{
+  "damping_Ns_m": 54.116673955445556,
+  "window_m2": 1.549140579752825,
+  "cases": [
+    {
+      "trios": 10,
+      "stroke_amplitude_limit_mm": 42.09416646663827,
+      "full_power_min_Hz": 1.5656931704365888,
+      "target_after_damper_loss_Hz": 1.5717427951365934,
+      "target_before_damper_loss_Hz": 1.4910861385773166,
+      "net_without_area_test_W": 99.224,
+      "scenarios": [
+        {
+          "hz": 1.4116605308560815,
+          "min_amplitude_mm": 46.68725058996183,
+          "min_area_m2": 1.6313567855603166,
+          "area_limited_net_W": 80.47398559191898
+        },
+        {
+          "hz": 1.8645565010826048,
+          "min_amplitude_mm": 35.347037707771015,
+          "min_area_m2": 1.4283669749691013,
+          "area_limited_net_W": 141.13777530316807
+        }
+      ]
+    },
+    {
+      "trios": 11,
+      "stroke_amplitude_limit_mm": 34.22651496967115,
+      "full_power_min_Hz": 1.9255991739280973,
+      "target_after_damper_loss_Hz": 1.843080776513746,
+      "target_before_damper_loss_Hz": 1.7484999496365627,
+      "net_without_area_test_W": 109.24640000000001,
+      "scenarios": [
+        {
+          "hz": 1.4116605308560815,
+          "min_amplitude_mm": 46.68725058996183,
+          "min_area_m2": 1.7944924641163487,
+          "area_limited_net_W": 58.250658246515094
+        },
+        {
+          "hz": 1.8645565010826048,
+          "min_amplitude_mm": 35.347037707771015,
+          "min_area_m2": 1.5712036724660114,
+          "area_limited_net_W": 102.36743301831646
+        }
+      ]
+    }
+  ]
+}

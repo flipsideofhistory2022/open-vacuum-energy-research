@@ -211,3 +211,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-054 — Tandem vortex cylinders
 [Report](../icarus_ii_054_tandem_vortex_20261220.md). Ten tight trios fail 10% loss stress. Prior swept footprint unverified.
+
+## ICARUS-II-055 — Vortex stroke constraint
+[Report](../icarus_ii_055_vortex_stroke_20261220.md). CANCEL compact 109 W claim. Full projection needs ≥1.926 Hz in the harmonic model. Close series 3/3.
