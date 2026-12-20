@@ -1,0 +1,50 @@
+[
+  {
+    "feed_mg_s": 0.197,
+    "stopped": {
+      "bypass_speed_ratio": 0,
+      "required_mN": 9.466971428571428,
+      "available_W": 36.921188571428566,
+      "jet_W": 227.47093408474046,
+      "external_min_W": 190.5497455133119
+    },
+    "transparent": {
+      "bypass_speed_ratio": 1,
+      "required_mN": 1.65672,
+      "available_W": 6.461208000000003,
+      "jet_W": 6.966297356345177,
+      "external_min_W": 0.5050893563451776
+    },
+    "ideal_redistribution": {
+      "bypass_speed_ratio": 1.0128513864714719,
+      "required_mN": 1.5563474404520632,
+      "available_W": 5.673271321965961,
+      "jet_W": 6.147759785283474,
+      "external_min_W": 0.4744884633175175
+    }
+  },
+  {
+    "feed_mg_s": 0.307,
+    "stopped": {
+      "bypass_speed_ratio": 0,
+      "required_mN": 14.369828571428572,
+      "available_W": 56.04233142857143,
+      "jet_W": 336.3061452316693,
+      "external_min_W": 280.26381380309783
+    },
+    "transparent": {
+      "bypass_speed_ratio": 1,
+      "required_mN": 2.51472,
+      "available_W": 9.807408000000002,
+      "jet_W": 10.299375697719872,
+      "external_min_W": 0.49196769771986987
+    },
+    "ideal_redistribution": {
+      "bypass_speed_ratio": 1.00842964607998,
+      "required_mN": 2.41478563050312,
+      "available_W": 9.024634513596613,
+      "jet_W": 9.497051533036402,
+      "external_min_W": 0.4724170194397961
+    }
+  }
+]

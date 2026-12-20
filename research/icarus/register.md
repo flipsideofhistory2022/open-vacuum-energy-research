@@ -169,3 +169,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-040 — Air-breathing propulsion
 [Report](../icarus_ii_040_air_breathing_20261220.md). CANCEL ram-only self-power. Ideal jet needs 6.00–6.16 times incoming kinetic power under stated capture and drag assumptions.
+
+## ICARUS-II-041 — Atmospheric bypass
+[Report](../icarus_ii_041_ram_bypass_20261220.md). CANCEL ram-only generation. Fixed momentum precludes surplus even with optimal redistribution. Close branch.
