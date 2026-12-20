@@ -166,3 +166,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-039 — Rotary kite
 [Report](../icarus_ii_039_rotary_kite_20261220.md). CANCEL storage sizing from aggregate statistics. Same moments permit 60-fold storage difference in periodic examples.
+
+## ICARUS-II-040 — Air-breathing propulsion
+[Report](../icarus_ii_040_air_breathing_20261220.md). CANCEL ram-only self-power. Ideal jet needs 6.00–6.16 times incoming kinetic power under stated capture and drag assumptions.
