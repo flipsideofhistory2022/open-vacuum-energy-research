@@ -124,3 +124,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-025 — Voltage and battery mass
 [Report](../icarus_ii_025_bus_mass_20261220.md). Supersedes II-024 for direct P50B supply at the MIT 200 V test point. CANCEL single-unit lift. Sharing does not close ten-minute energy.
+
+## ICARUS-II-026 — Photophoretic lift
+[Report](../icarus_ii_026_photophoresis_20261220.md). Four joint simulation wins for force and force per bottom gas heat. Optical advantage fails at half capture. No integrated flight claim.

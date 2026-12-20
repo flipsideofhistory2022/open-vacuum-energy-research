@@ -1,0 +1,180 @@
+{
+  "He": {
+    "0.1": {
+      "force": 0.5018775110068535,
+      "heat": 0.5030072324479303,
+      "force_per_heat": 0.9977540652137766,
+      "matched_heat_cost": 1.0022509903637848,
+      "half_capture_gain": 0.4988770326068883,
+      "win": false
+    },
+    "0.2": {
+      "force": 0.5061007697316197,
+      "heat": 0.5063912683313154,
+      "force_per_heat": 0.9994263356857377,
+      "matched_heat_cost": 1.000573993593904,
+      "half_capture_gain": 0.49971316784286884,
+      "win": false
+    },
+    "0.5": {
+      "force": 0.5280252145252577,
+      "heat": 0.517081455477015,
+      "force_per_heat": 1.0211644779218527,
+      "matched_heat_cost": 0.9792741733780987,
+      "half_capture_gain": 0.5105822389609264,
+      "win": false
+    },
+    "1": {
+      "force": 0.5591821720535189,
+      "heat": 0.5351431313781075,
+      "force_per_heat": 1.0449207684185458,
+      "matched_heat_cost": 0.9570103592767786,
+      "half_capture_gain": 0.5224603842092729,
+      "win": false
+    },
+    "2": {
+      "force": 0.6384308021925605,
+      "heat": 0.5714919163873077,
+      "force_per_heat": 1.1171300658606125,
+      "matched_heat_cost": 0.8951509144368269,
+      "half_capture_gain": 0.5585650329303062,
+      "win": false
+    },
+    "5": {
+      "force": 0.8237114091714888,
+      "heat": 0.6648562461081724,
+      "force_per_heat": 1.2389315946013846,
+      "matched_heat_cost": 0.8071470647431032,
+      "half_capture_gain": 0.6194657973006923,
+      "win": false
+    },
+    "10": {
+      "force": 1.0502950997334584,
+      "heat": 0.7963620745385069,
+      "force_per_heat": 1.3188662962661877,
+      "matched_heat_cost": 0.7582269732959871,
+      "half_capture_gain": 0.6594331481330938,
+      "win": true
+    },
+    "20": {
+      "force": 1.4283281803109737,
+      "heat": 1.0183872043325823,
+      "force_per_heat": 1.402539401746562,
+      "matched_heat_cost": 0.7129924469535148,
+      "half_capture_gain": 0.701269700873281,
+      "win": true
+    },
+    "50": {
+      "force": 2.1214617343118167,
+      "heat": 1.5984629110571904,
+      "force_per_heat": 1.327188588259909,
+      "matched_heat_cost": 0.7534724219646212,
+      "half_capture_gain": 0.6635942941299545,
+      "win": true
+    },
+    "100": {
+      "force": 3.210562890896456,
+      "heat": 2.329564715381344,
+      "force_per_heat": 1.3781814558308565,
+      "matched_heat_cost": 0.7255938583189944,
+      "half_capture_gain": 0.6890907279154282,
+      "win": true
+    },
+    "200": {
+      "force": 4.812096500169895,
+      "heat": 3.6517582792762036,
+      "force_per_heat": 1.3177478168471972,
+      "matched_heat_cost": 0.7588705420074754,
+      "half_capture_gain": 0.6588739084235986,
+      "win": true
+    }
+  },
+  "Ar": {
+    "0.1": {
+      "force": 0.5026983435047951,
+      "heat": 0.5031272278018902,
+      "force_per_heat": 0.9991475629355844,
+      "matched_heat_cost": 1.0008531643333154,
+      "half_capture_gain": 0.4995737814677922,
+      "win": false
+    },
+    "0.2": {
+      "force": 0.5063798889607112,
+      "heat": 0.50671238089689,
+      "force_per_heat": 0.9993438251191135,
+      "matched_heat_cost": 1.0006566057290727,
+      "half_capture_gain": 0.49967191255955673,
+      "win": false
+    },
+    "0.5": {
+      "force": 0.5205076018345698,
+      "heat": 0.517499534586846,
+      "force_per_heat": 1.005812695561408,
+      "matched_heat_cost": 0.994220896607232,
+      "half_capture_gain": 0.502906347780704,
+      "win": false
+    },
+    "1": {
+      "force": 0.5496491714474611,
+      "heat": 0.5352815308679104,
+      "force_per_heat": 1.0268412783759882,
+      "matched_heat_cost": 0.9738603434228519,
+      "half_capture_gain": 0.5134206391879941,
+      "win": false
+    },
+    "2": {
+      "force": 0.6269186608653613,
+      "heat": 0.5719300776088292,
+      "force_per_heat": 1.0961456398419065,
+      "matched_heat_cost": 0.9122875315585133,
+      "half_capture_gain": 0.5480728199209532,
+      "win": false
+    },
+    "5": {
+      "force": 0.8040789620669295,
+      "heat": 0.6643815810152445,
+      "force_per_heat": 1.2102667880078988,
+      "matched_heat_cost": 0.8262641013606608,
+      "half_capture_gain": 0.6051333940039494,
+      "win": false
+    },
+    "10": {
+      "force": 1.02382776052474,
+      "heat": 0.7940774046966979,
+      "force_per_heat": 1.2893299248525985,
+      "matched_heat_cost": 0.7755966729107944,
+      "half_capture_gain": 0.6446649624262992,
+      "win": true
+    },
+    "20": {
+      "force": 1.36782590412111,
+      "heat": 1.0130692790944416,
+      "force_per_heat": 1.3501800245524933,
+      "matched_heat_cost": 0.740641975007327,
+      "half_capture_gain": 0.6750900122762467,
+      "win": true
+    },
+    "50": {
+      "force": 2.122379687038677,
+      "heat": 1.5845839853572241,
+      "force_per_heat": 1.3393923620654375,
+      "matched_heat_cost": 0.7466072140787255,
+      "half_capture_gain": 0.6696961810327188,
+      "win": true
+    },
+    "100": {
+      "force": 3.1993947545393406,
+      "heat": 2.3057595984841557,
+      "force_per_heat": 1.38756649073159,
+      "matched_heat_cost": 0.7206861845393463,
+      "half_capture_gain": 0.693783245365795,
+      "win": true
+    }
+  },
+  "both": [
+    "10",
+    "20",
+    "50",
+    "100"
+  ]
+}
