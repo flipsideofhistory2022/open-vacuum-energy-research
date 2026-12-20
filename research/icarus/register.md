@@ -208,3 +208,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-053 — Vortex cylinder
 [Report](../icarus_ii_053_vortex_cylinder_20261220.md). CANCEL peak sizing. Mean requires 1.549 m² projected cylinder area under ideal replication at 0.84 m/s.
+
+## ICARUS-II-054 — Tandem vortex cylinders
+[Report](../icarus_ii_054_tandem_vortex_20261220.md). Ten tight trios fail 10% loss stress. Prior swept footprint unverified.

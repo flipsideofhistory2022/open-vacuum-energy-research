@@ -1,0 +1,62 @@
+{
+  "speed_ms": 0.8031917932099306,
+  "flux_W_m2": 259.0061530981573,
+  "area_053_m2": 1.549140579752825,
+  "tight_gain": 0.24064171122994638,
+  "rows": [
+    {
+      "spacing": 2.01,
+      "depth_m": 0.446278,
+      "mechanical_W": 13.92,
+      "cp_ceiling": 0.4416,
+      "min_swept_m2": 0.12170266518142824,
+      "min_amplitude_over_D": 0.2647954526863291,
+      "max_amplitude_over_D_for_053": 0.47350018522652726,
+      "tolerable_loss": 0.09303160919540232,
+      "triplets": 10,
+      "net_W": 110.36,
+      "min_array_swept_m2": 1.2170266518142823,
+      "net_10pct_loss_W": 99.224,
+      "triplets_10pct_loss": 11,
+      "min_efficiency_at_n": 0.7255747126436782,
+      "old_area_net_ceiling_W": 140.74898692982762,
+      "max_electrical_cp": 0.35328000000000004
+    },
+    {
+      "spacing": 2.57,
+      "depth_m": 0.545846,
+      "mechanical_W": 12.38,
+      "cp_ceiling": 0.3579851851851852,
+      "min_swept_m2": 0.133519749507891,
+      "min_amplitude_over_D": 0.33905555490690675,
+      "max_amplitude_over_D_for_053": 0.385000168387752,
+      "tolerable_loss": 0.07291819650462639,
+      "triplets": 11,
+      "net_W": 107.94400000000002,
+      "min_array_swept_m2": 1.468717244586801,
+      "net_10pct_loss_W": 97.04960000000001,
+      "triplets_10pct_loss": 12,
+      "min_efficiency_at_n": 0.741665442796299,
+      "old_area_net_ceiling_W": 113.90950483670004,
+      "max_electrical_cp": 0.28638814814814817
+    },
+    {
+      "spacing": 4.01,
+      "depth_m": 0.801878,
+      "mechanical_W": 11.22,
+      "cp_ceiling": 0.37351111111111107,
+      "min_swept_m2": 0.11597897060122207,
+      "min_amplitude_over_D": 0.2288270079445367,
+      "max_amplitude_over_D_for_053": 0.3112501543554391,
+      "tolerable_loss": 0.062314319667260976,
+      "triplets": 12,
+      "net_W": 106.71200000000002,
+      "min_array_swept_m2": 1.3917476472146648,
+      "net_10pct_loss_W": 95.94080000000002,
+      "triplets_10pct_loss": 13,
+      "min_efficiency_at_n": 0.7501485442661913,
+      "old_area_net_ceiling_W": 118.89316487100155,
+      "max_electrical_cp": 0.29880888888888885
+    }
+  ]
+}
