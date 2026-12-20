@@ -187,3 +187,6 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-046 — Finite shear trajectory
 [Report](../icarus_ii_046_soaring_loop_20261220.md). Conditional PASS, 127.78 W at 20 m. ADVANCE to independent review only. Close modeling series 3/3.
+
+## ICARUS-II-047 — Ram turbine evidence
+[Report](../icarus_ii_047_ram_turbine_20261220.md). CANCEL tested braking designs for 046. Six ratios fall below both required efficiencies. Flight series remains closed.

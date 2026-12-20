@@ -1,0 +1,70 @@
+{
+  "points": [
+    {
+      "model": "A",
+      "speed": 40,
+      "drag_W": 6804.0,
+      "ratio": 0.1340241034685479,
+      "implied_ohms": 28.003114376576384,
+      "favorable_ratio": 0.1501236919459142
+    },
+    {
+      "model": "A",
+      "speed": 45,
+      "drag_W": 9733.5,
+      "ratio": 0.12375815482611598,
+      "implied_ohms": 25.598007637390005,
+      "favorable_ratio": 0.12671848769712846
+    },
+    {
+      "model": "B",
+      "speed": 40,
+      "drag_W": 7576.0,
+      "ratio": 0.0955953009503696,
+      "implied_ohms": 29.999806691244498,
+      "favorable_ratio": 0.0955953009503696
+    },
+    {
+      "model": "B",
+      "speed": 45,
+      "drag_W": 10552.5,
+      "ratio": 0.08228666192845298,
+      "implied_ohms": 30.00006909815393,
+      "favorable_ratio": 0.08228685145700072
+    },
+    {
+      "model": "C",
+      "speed": 40,
+      "drag_W": 5788.0,
+      "ratio": 0.10110746371803732,
+      "implied_ohms": 29.999914560585086,
+      "favorable_ratio": 0.10110746371803732
+    },
+    {
+      "model": "C",
+      "speed": 45,
+      "drag_W": 8401.5,
+      "ratio": 0.09094328393739212,
+      "implied_ohms": 30.00020940763815,
+      "favorable_ratio": 0.09094391874466863
+    }
+  ],
+  "tests": [
+    {
+      "width_m": 10,
+      "required_ratio": 0.28331653355510855,
+      "assumed_net_W": 248.54420807301022,
+      "best_transferred_net_W": 46.77848394679139,
+      "favorable_net_W": 52.517854028056725,
+      "max_drag_at_45_N": 7.922038351524135
+    },
+    {
+      "width_m": 20,
+      "required_ratio": 0.5490143203638876,
+      "assumed_net_W": 127.776240213807,
+      "best_transferred_net_W": 23.655885918151217,
+      "favorable_net_W": 26.617663736872306,
+      "max_drag_at_45_N": 4.088134609962127
+    }
+  ]
+}
