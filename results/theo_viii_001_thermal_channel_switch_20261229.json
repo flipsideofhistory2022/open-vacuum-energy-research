@@ -1,0 +1,564 @@
+{
+  "scope": "normalized illustrative finite model, no measured parameters",
+  "cases": 28,
+  "assertions": 587,
+  "maxEqualityResidual": 4.996003610813204e-16,
+  "rows": [
+    {
+      "betaE": [
+        0,
+        0
+      ],
+      "visibility": 0,
+      "p": [
+        0.5,
+        0.5
+      ],
+      "flag_minus": 0.5,
+      "mean_betaE": 0,
+      "plus_betaE": 0,
+      "minus_betaE": 0,
+      "conditional_work_over_kBT": 0,
+      "reset_cost_over_kBT": 0,
+      "net_over_kBT": 0,
+      "conditional_entropy": 0.6931471805599453
+    },
+    {
+      "betaE": [
+        0,
+        0
+      ],
+      "visibility": 0.25,
+      "p": [
+        0.5,
+        0.5
+      ],
+      "flag_minus": 0.46875,
+      "mean_betaE": 0,
+      "plus_betaE": 0,
+      "minus_betaE": 0,
+      "conditional_work_over_kBT": -2.220446049250313e-16,
+      "reset_cost_over_kBT": 0.029629543845218653,
+      "net_over_kBT": -0.029629543845218875,
+      "conditional_entropy": 0.691192782003201
+    },
+    {
+      "betaE": [
+        0,
+        0
+      ],
+      "visibility": 0.75,
+      "p": [
+        0.5,
+        0.5
+      ],
+      "flag_minus": 0.40625,
+      "mean_betaE": 0,
+      "plus_betaE": 0,
+      "minus_betaE": 0,
+      "conditional_work_over_kBT": -1.1102230246251565e-16,
+      "reset_cost_over_kBT": 0.2986944211944664,
+      "net_over_kBT": -0.2986944211944665,
+      "conditional_entropy": 0.6754645824509032
+    },
+    {
+      "betaE": [
+        0,
+        0
+      ],
+      "visibility": 1,
+      "p": [
+        0.5,
+        0.5
+      ],
+      "flag_minus": 0.375,
+      "mean_betaE": 0,
+      "plus_betaE": 0,
+      "minus_betaE": 0,
+      "conditional_work_over_kBT": -1.1102230246251565e-16,
+      "reset_cost_over_kBT": 0.6615632381579821,
+      "net_over_kBT": -0.6615632381579822,
+      "conditional_entropy": 0.6615632381579822
+    },
+    {
+      "betaE": [
+        0,
+        1
+      ],
+      "visibility": 0,
+      "p": [
+        0.7310585786300049,
+        0.2689414213699951
+      ],
+      "flag_minus": 0.5000000000000001,
+      "mean_betaE": 0.2689414213699951,
+      "plus_betaE": 0.2689414213699951,
+      "minus_betaE": 0.2689414213699951,
+      "conditional_work_over_kBT": -1.1102230246251565e-16,
+      "reset_cost_over_kBT": -1.1102230246251565e-16,
+      "net_over_kBT": 0,
+      "conditional_entropy": 0.6931471805599453
+    },
+    {
+      "betaE": [
+        0,
+        1
+      ],
+      "visibility": 0.25,
+      "p": [
+        0.7310585786300049,
+        0.2689414213699951
+      ],
+      "flag_minus": 0.4487294749655558,
+      "mean_betaE": 0.2689414213699951,
+      "plus_betaE": 0.24833952458182756,
+      "minus_betaE": 0.29425114380351775,
+      "conditional_work_over_kBT": 0.0013223970943495589,
+      "reset_cost_over_kBT": 0.026317356773122746,
+      "net_over_kBT": -0.024994959678773188,
+      "conditional_entropy": 0.6865581978367553
+    },
+    {
+      "betaE": [
+        0,
+        1
+      ],
+      "visibility": 0.75,
+      "p": [
+        0.7310585786300049,
+        0.2689414213699951
+      ],
+      "flag_minus": 0.3461884248966671,
+      "mean_betaE": 0.2689414213699951,
+      "plus_betaE": 0.21682907482432448,
+      "minus_betaE": 0.36736081649427066,
+      "conditional_work_over_kBT": 0.012716380513493108,
+      "reset_cost_over_kBT": 0.2682849794701823,
+      "net_over_kBT": -0.2555685989566892,
+      "conditional_entropy": 0.632338760213126
+    },
+    {
+      "betaE": [
+        0,
+        1
+      ],
+      "visibility": 1,
+      "p": [
+        0.7310585786300049,
+        0.2689414213699951
+      ],
+      "flag_minus": 0.29491789986222283,
+      "mean_betaE": 0.2689414213699951,
+      "plus_betaE": 0.2045108056621263,
+      "minus_betaE": 0.42298047378999837,
+      "conditional_work_over_kBT": 0.02410517703963888,
+      "reset_cost_over_kBT": 0.6064965541905656,
+      "net_over_kBT": -0.5823913771509267,
+      "conditional_entropy": 0.5823913771509267
+    },
+    {
+      "betaE": [
+        0,
+        2
+      ],
+      "visibility": 0,
+      "p": [
+        0.8807970779778823,
+        0.11920292202211755
+      ],
+      "flag_minus": 0.4999999999999998,
+      "mean_betaE": 0.2384058440442351,
+      "plus_betaE": 0.23840584404423515,
+      "minus_betaE": 0.23840584404423515,
+      "conditional_work_over_kBT": 1.1102230246251565e-16,
+      "reset_cost_over_kBT": 1.1102230246251565e-16,
+      "net_over_kBT": 0,
+      "conditional_entropy": 0.6931471805599453
+    },
+    {
+      "betaE": [
+        0,
+        2
+      ],
+      "visibility": 0.25,
+      "p": [
+        0.8807970779778823,
+        0.11920292202211755
+      ],
+      "flag_minus": 0.41437259452631475,
+      "mean_betaE": 0.2384058440442351,
+      "plus_betaE": 0.20427044485152004,
+      "minus_betaE": 0.2866489603316197,
+      "conditional_work_over_kBT": 0.0019360181498502271,
+      "reset_cost_over_kBT": 0.016847304265531604,
+      "net_over_kBT": -0.014911286115681377,
+      "conditional_entropy": 0.6764745242736635
+    },
+    {
+      "betaE": [
+        0,
+        2
+      ],
+      "visibility": 0.75,
+      "p": [
+        0.8807970779778823,
+        0.11920292202211755
+      ],
+      "flag_minus": 0.24311778357894476,
+      "mean_betaE": 0.2384058440442351,
+      "plus_betaE": 0.15917043001152875,
+      "minus_betaE": 0.4850841203482835,
+      "conditional_work_over_kBT": 0.02042050637663162,
+      "reset_cost_over_kBT": 0.177877004131555,
+      "net_over_kBT": -0.15745649775492337,
+      "conditional_entropy": 0.5342266590113601
+    },
+    {
+      "betaE": [
+        0,
+        2
+      ],
+      "visibility": 1,
+      "p": [
+        0.8807970779778823,
+        0.11920292202211755
+      ],
+      "flag_minus": 0.15749037810525973,
+      "mean_betaE": 0.2384058440442351,
+      "plus_betaE": 0.1434959474945394,
+      "minus_betaE": 0.7461352813480784,
+      "conditional_work_over_kBT": 0.04381771436741355,
+      "reset_cost_over_kBT": 0.4354848231114904,
+      "net_over_kBT": -0.39166710874407684,
+      "conditional_entropy": 0.39166710874407684
+    },
+    {
+      "betaE": [
+        0,
+        8
+      ],
+      "visibility": 0,
+      "p": [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      "flag_minus": 0.5,
+      "mean_betaE": 0.0026828010437318253,
+      "plus_betaE": 0.0026828010437318266,
+      "minus_betaE": 0.0026828010437318266,
+      "conditional_work_over_kBT": 0,
+      "reset_cost_over_kBT": 0,
+      "net_over_kBT": 0,
+      "conditional_entropy": 0.6931471805599453
+    },
+    {
+      "betaE": [
+        0,
+        8
+      ],
+      "visibility": 0.25,
+      "p": [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      "flag_minus": 0.3751257141265337,
+      "mean_betaE": 0.0026828010437318253,
+      "plus_betaE": 0.002146672682656873,
+      "minus_betaE": 0.0035758691916813433,
+      "conditional_work_over_kBT": 0.000010802768678042085,
+      "reset_cost_over_kBT": 0.00006418428332044535,
+      "net_over_kBT": -0.00005338151464240326,
+      "conditional_entropy": 0.6616166196726245
+    },
+    {
+      "betaE": [
+        0,
+        8
+      ],
+      "visibility": 0.75,
+      "p": [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      "flag_minus": 0.12537714237960096,
+      "mean_betaE": 0.0026828010437318253,
+      "plus_betaE": 0.0015336903481525963,
+      "minus_betaE": 0.010698923131175351,
+      "conditional_work_over_kBT": 0.00013825251465449107,
+      "reset_cost_over_kBT": 0.0007332355203323315,
+      "net_over_kBT": -0.0005949830056778405,
+      "conditional_entropy": 0.3773651442621146
+    },
+    {
+      "betaE": [
+        0,
+        8
+      ],
+      "visibility": 1,
+      "p": [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      "flag_minus": 0.0005028565061346326,
+      "mean_betaE": 0.0026828010437318253,
+      "plus_betaE": 0.0013420755441385212,
+      "minus_betaE": 2.6675609336816635,
+      "conditional_work_over_kBT": 0.0010728360915035762,
+      "reset_cost_over_kBT": 0.004322028656611909,
+      "net_over_kBT": -0.003249192565108333,
+      "conditional_entropy": 0.003249192565108333
+    },
+    {
+      "betaE": [
+        0,
+        12
+      ],
+      "visibility": 0,
+      "p": [
+        0.9999938558253978,
+        0.000006144174602214718
+      ],
+      "flag_minus": 0.49999999999999994,
+      "mean_betaE": 0.00007373009522657661,
+      "plus_betaE": 0.00007373009522657662,
+      "minus_betaE": 0.00007373009522657662,
+      "conditional_work_over_kBT": -1.1102230246251565e-16,
+      "reset_cost_over_kBT": 0,
+      "net_over_kBT": -1.1102230246251565e-16,
+      "conditional_entropy": 0.6931471805599454
+    },
+    {
+      "betaE": [
+        0,
+        12
+      ],
+      "visibility": 0.25,
+      "p": [
+        0.9999938558253978,
+        0.000006144174602214718
+      ],
+      "flag_minus": 0.37500230405131924,
+      "mean_betaE": 0.00007373009522657661,
+      "plus_betaE": 0.000058984293626361245,
+      "minus_betaE": 0.00009830618962782529,
+      "conditional_work_over_kBT": 1.9826167940717454e-7,
+      "reset_cost_over_kBT": 0.0000011769571272024493,
+      "net_over_kBT": -9.786954477952747e-7,
+      "conditional_entropy": 0.6615642168534299
+    },
+    {
+      "betaE": [
+        0,
+        12
+      ],
+      "visibility": 0.75,
+      "p": [
+        0.9999938558253978,
+        0.000006144174602214718
+      ],
+      "flag_minus": 0.12500691215395768,
+      "mean_betaE": 0.00007373009522657661,
+      "plus_betaE": 0.000042131815812490845,
+      "minus_betaE": 0.00029490407351908505,
+      "conditional_work_over_kBT": 0.000002539507408472197,
+      "reset_cost_over_kBT": 0.0000134502121285629,
+      "net_over_kBT": -0.000010910704720090703,
+      "conditional_entropy": 0.37678107196115684
+    },
+    {
+      "betaE": [
+        0,
+        12
+      ],
+      "visibility": 1,
+      "p": [
+        0.9999938558253978,
+        0.000006144174602214718
+      ],
+      "flag_minus": 0.000009216205276939433,
+      "mean_betaE": 0.00007373009522657661,
+      "plus_betaE": 0.000036865387373657653,
+      "minus_betaE": 4.000024576724594,
+      "conditional_work_over_kBT": 0.00003194150097378326,
+      "reset_cost_over_kBT": 0.00011607388971437032,
+      "net_over_kBT": -0.00008413238874058706,
+      "conditional_entropy": 0.00008413238874058706
+    },
+    {
+      "betaE": [
+        0,
+        0.4,
+        1.3
+      ],
+      "visibility": 0,
+      "p": [
+        0.5147072874475375,
+        0.34501861261671235,
+        0.1402740999357503
+      ],
+      "flag_minus": 0.5000000000000002,
+      "mean_betaE": 0.3203637749631603,
+      "plus_betaE": 0.3203637749631602,
+      "minus_betaE": 0.3203637749631602,
+      "conditional_work_over_kBT": -2.220446049250313e-16,
+      "reset_cost_over_kBT": -1.1102230246251565e-16,
+      "net_over_kBT": -1.1102230246251565e-16,
+      "conditional_entropy": 0.6931471805599454
+    },
+    {
+      "betaE": [
+        0,
+        0.4,
+        1.3
+      ],
+      "visibility": 0.25,
+      "p": [
+        0.5147072874475375,
+        0.34501861261671235,
+        0.1402740999357503
+      ],
+      "flag_minus": 0.4774764345747827,
+      "mean_betaE": 0.3203637749631603,
+      "plus_betaE": 0.3113427527006047,
+      "minus_betaE": 0.33023587832802814,
+      "conditional_work_over_kBT": 0.00026924971705488687,
+      "reset_cost_over_kBT": 0.03056897697159533,
+      "net_over_kBT": -0.030299727254540443,
+      "conditional_entropy": 0.6918629654125226
+    },
+    {
+      "betaE": [
+        0,
+        0.4,
+        1.3
+      ],
+      "visibility": 0.75,
+      "p": [
+        0.5147072874475375,
+        0.34501861261671235,
+        0.1402740999357503
+      ],
+      "flag_minus": 0.4324293037243476,
+      "mean_betaE": 0.3203637749631603,
+      "plus_betaE": 0.295448658234927,
+      "minus_betaE": 0.3530652825331625,
+      "conditional_work_over_kBT": 0.0024604562820345066,
+      "reset_cost_over_kBT": 0.3072174208901887,
+      "net_over_kBT": -0.3047569646081542,
+      "conditional_entropy": 0.681527125864591
+    },
+    {
+      "betaE": [
+        0,
+        0.4,
+        1.3
+      ],
+      "visibility": 1,
+      "p": [
+        0.5147072874475375,
+        0.34501861261671235,
+        0.1402740999357503
+      ],
+      "flag_minus": 0.4099057382991301,
+      "mean_betaE": 0.3203637749631603,
+      "plus_betaE": 0.2884116139451953,
+      "minus_betaE": 0.36636163521239645,
+      "conditional_work_over_kBT": 0.004434146814675466,
+      "reset_cost_over_kBT": 0.6768242203734268,
+      "net_over_kBT": -0.6723900735587514,
+      "conditional_entropy": 0.6723900735587514
+    },
+    {
+      "betaE": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "visibility": 0,
+      "p": [
+        0.6572330228318554,
+        0.24178251715880075,
+        0.0889468172974043,
+        0.01203764271193945
+      ],
+      "flag_minus": 0.4999999999999999,
+      "mean_betaE": 0.46782672260136715,
+      "plus_betaE": 0.46782672260136715,
+      "minus_betaE": 0.46782672260136715,
+      "conditional_work_over_kBT": 4.440892098500626e-16,
+      "reset_cost_over_kBT": 1.1102230246251565e-16,
+      "net_over_kBT": 3.3306690738754696e-16,
+      "conditional_entropy": 0.693147180559945
+    },
+    {
+      "betaE": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "visibility": 0.25,
+      "p": [
+        0.6572330228318554,
+        0.24178251715880075,
+        0.0889468172974043,
+        0.01203764271193945
+      ],
+      "flag_minus": 0.4626581231406538,
+      "mean_betaE": 0.46782672260136715,
+      "plus_betaE": 0.43893275240496243,
+      "minus_betaE": 0.5013848498635876,
+      "conditional_work_over_kBT": 0.0010742381869652817,
+      "reset_cost_over_kBT": 0.02879251253865589,
+      "net_over_kBT": -0.02771827435169061,
+      "conditional_entropy": 0.6892815125096727
+    },
+    {
+      "betaE": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "visibility": 0.75,
+      "p": [
+        0.6572330228318554,
+        0.24178251715880075,
+        0.0889468172974043,
+        0.01203764271193945
+      ],
+      "flag_minus": 0.3879743694219615,
+      "mean_betaE": 0.46782672260136715,
+      "plus_betaE": 0.3917223599756205,
+      "minus_betaE": 0.5878805823322512,
+      "conditional_work_over_kBT": 0.010040076664014852,
+      "reset_cost_over_kBT": 0.2910632071260822,
+      "net_over_kBT": -0.28102313046206734,
+      "conditional_entropy": 0.6577932917185041
+    },
+    {
+      "betaE": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "visibility": 1,
+      "p": [
+        0.6572330228318554,
+        0.24178251715880075,
+        0.0889468172974043,
+        0.01203764271193945
+      ],
+      "flag_minus": 0.35063249256261536,
+      "mean_betaE": 0.46782672260136715,
+      "plus_betaE": 0.3721894140053489,
+      "minus_betaE": 0.644945962883772,
+      "conditional_work_over_kBT": 0.018486470924348963,
+      "reset_cost_over_kBT": 0.6478372977501702,
+      "net_over_kBT": -0.6293508268258212,
+      "conditional_entropy": 0.6293508268258212
+    }
+  ]
+}
