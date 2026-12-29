@@ -1,0 +1,19 @@
+{
+  "source": "Lu et al. 2021 Table 1 Scattering row; fitted summary",
+  "r_kHz": 229,
+  "n_kHz": 49,
+  "loss_branch_fraction": 0.17625899280575538,
+  "loss_branch_fraction_corner_min": 0.17204301075268819,
+  "loss_branch_fraction_corner_max": 0.18050541516245489,
+  "loss_to_visible": 0.21397379912663755,
+  "loss_to_visible_corner_min": 0.2077922077922078,
+  "loss_to_visible_corner_max": 0.22026431718061673,
+  "radiative_branch": 0.8237410071942446,
+  "saturation_equivalent_visible_s": 719424.7176720626,
+  "saturation_equivalent_hidden_s": 153938.04002589986,
+  "saturation_illustrative_f_Hz": 5503000000,
+  "saturation_illustrative_visible_W": 2.6232573434105488e-18,
+  "saturation_illustrative_hidden_W": 5.613083398564057e-19,
+  "saturation_illustrative_total_transition_W": 3.1845656832669544e-18,
+  "assertions": 7
+}
