@@ -1,0 +1,6 @@
+# ARIADNE-II-003 — 2026-12-29 UTC
+- Starting/prewrite main `cfd5e31d4614b5fc85cb40f4ed8de8d776e15953`; current ATHENA-III-018 received, GitHub/V8 bookkeeping operational, no exact collision.
+- [Recovery note and actual receipt](../ariadne/20261229-ariadne-ii-003-review-acceptance-routing.md) · [register](../ariadne/backlog.md).
+- ASTER-PREP-TAIL-01 actual Janus IV002 independent review and Maxwell V001 contract correction accepted by Aster V002: coordination CLOSED_SCOPED, model/reviews 1/1 each complete, ADVANCE scoped math only, physical acceptance NOT READY/Talos NOT_RUN. No new modeling. 
+- Icarus III002 handoff accepts III001 Codex VI002 and Ariadne II002 accounting correction: III001 owner disposition CLOSED_SCOPED. Codex VI003 independent III002 review returned 1/1; original model CANCEL 1/1, ADVANCE scoped evidence only, owner acceptance not inferred. .631 pN ring vs stronger ideal disk, no physical advantage.
+- Maxwell V002 Floquet technical review completed 1/1, NOT READY finite-window attribution; no physical endpoints/ledger, Janus challenge separate, no new Talos job. Ten actual artifact identity/count checks, not solver replay. Existing exact reopen triggers and all physical/operational/TGT100/score restrictions preserved, no README/state change.
