@@ -1,0 +1,108 @@
+{
+  "scope": "theoretical uncertainty controls only; no measured calibration",
+  "g": 1,
+  "k": 1.2,
+  "J": 0.55,
+  "critical": 0.5477225575051661,
+  "thresholdRelative": 0.004140804536061763,
+  "nominal": {
+    "stable": true,
+    "s": 0.19999999999999996,
+    "margin": 0.010000000000000366,
+    "driftDecay": 0.04999999999999999,
+    "A": 724.9999999999737,
+    "B": 604.9999999999781,
+    "F": 725.9999999999736,
+    "pump": 725.9999999999737
+  },
+  "stableBand": {
+    "slo": 0.19999999999999996,
+    "marginLo": 0.0027508900000001724,
+    "robustStable": true,
+    "inputs": {
+      "g": [
+        1,
+        1
+      ],
+      "k": [
+        1.2,
+        1.2
+      ],
+      "J": [
+        0.54835,
+        0.55165
+      ]
+    },
+    "lowerFlux": 422.8864488164755,
+    "upperFlux": 2623.3347534796035,
+    "lowerJ": {
+      "stable": true,
+      "s": 0.19999999999999996,
+      "margin": 0.002750890000000189,
+      "driftDecay": 0.007429147295362315,
+      "A": 2622.3347534796035,
+      "B": 2186.1122945663365,
+      "F": 2623.3347534796035,
+      "pump": 2623.3347534796035
+    },
+    "upperJ": {
+      "stable": true,
+      "s": 0.19999999999999996,
+      "margin": 0.017270890000000056,
+      "driftDecay": 0.04999999999999999,
+      "A": 421.8864488164755,
+      "B": 352.40537401372956,
+      "F": 422.8864488164755,
+      "pump": 422.8864488164755
+    }
+  },
+  "crossBand": {
+    "slo": 0.19999999999999996,
+    "marginLo": -0.0020697499999999813,
+    "robustStable": false,
+    "inputs": {
+      "g": [
+        1,
+        1
+      ],
+      "k": [
+        1.2,
+        1.2
+      ],
+      "J": [
+        0.54725,
+        0.55275
+      ]
+    },
+    "unstableCorner": {
+      "stable": false,
+      "s": 0.19999999999999996,
+      "margin": -0.0020697499999997667
+    },
+    "finiteUniformStationaryBound": false
+  },
+  "nullCase": {
+    "stable": true,
+    "s": 2,
+    "margin": 1,
+    "driftDecay": 0.5,
+    "A": 0,
+    "B": 0,
+    "F": 0,
+    "pump": 0
+  },
+  "matchedReference": {
+    "gain": 1.198019801980198,
+    "pump": 725.9999999999736,
+    "load": 725.9999999999736
+  },
+  "checks": 19,
+  "maxResidual": 2.637534635141492e-11,
+  "receipt": {
+    "runtime": "functions.exec ECMAScript V8 isolate",
+    "invocation": "Function(src + '\\nreturn review()')()",
+    "elapsed_ms": 1,
+    "normal_return": true,
+    "CLI_CI_executed": false
+  }
+}
