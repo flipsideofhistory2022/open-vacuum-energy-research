@@ -1,0 +1,69 @@
+{
+  "assertions": 19,
+  "matches": [
+    {
+      "path": "research/evaluations/20261228-atlas-iii-002-athena-decisions.md",
+      "sha": "98172b2f5130346ff455410167826e3add6f83a4",
+      "match": true
+    },
+    {
+      "path": "research/theo_033_data_gate_20261209.md",
+      "sha": "5ac5837a1dbfa297fefac6798fdaa2200da0e229",
+      "match": true
+    },
+    {
+      "path": "research/theo_iv_010_cavity_claim_tree_20261211.md",
+      "sha": "df7de6f0b05d2f4fb17e682c0c61c54f05a1f57a",
+      "match": true
+    },
+    {
+      "path": "research/mnemosyne_002_moddel_supplement_20261209.md",
+      "sha": "91ca583f9c2f29f372635b454bf8eef61712d30f",
+      "match": true
+    },
+    {
+      "path": "research/icarus_ii_046_soaring_loop_20261220.md",
+      "sha": "4a27454a40db949f0fa7ae73f6964c717331e872",
+      "match": true
+    },
+    {
+      "path": "models/icarus_ii_046_soaring_loop_20261220.py",
+      "sha": "b486a53227d5f89e36c080e9eff46f11e3c02ffd",
+      "match": true
+    },
+    {
+      "path": "results/icarus_ii_046_soaring_loop_20261220.json",
+      "sha": "b2eb69b221bdb8b987828b9872cd6b062682607b",
+      "match": true
+    }
+  ],
+  "rows": [
+    {
+      "width_m": 10,
+      "Q_W": 356.4917258185861,
+      "all_Q_exact": true,
+      "source_parameter_count": 4,
+      "source_record": "modeled",
+      "review_rows": 3,
+      "physical_trace_present": false
+    },
+    {
+      "width_m": 20,
+      "Q_W": 183.96605744829574,
+      "all_Q_exact": true,
+      "source_parameter_count": 4,
+      "source_record": "modeled",
+      "review_rows": 3,
+      "physical_trace_present": false
+    },
+    {
+      "width_m": 0,
+      "Q_W": -340.6017179955748,
+      "all_Q_exact": true,
+      "source_parameter_count": 4,
+      "source_record": "modeled",
+      "review_rows": 3,
+      "physical_trace_present": false
+    }
+  ]
+}
