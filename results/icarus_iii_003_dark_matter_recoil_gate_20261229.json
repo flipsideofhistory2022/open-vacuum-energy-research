@@ -1,0 +1,152 @@
+{
+  "constants": {
+    "c": 299792458,
+    "gevkg": 1.7826619216279e-27,
+    "u": 1.6605390666e-27,
+    "mp": 1.67262192369e-27,
+    "mChi_kg": 7.1306476865116e-26,
+    "density_kg_m3": 5.3479857648837e-22,
+    "number_m3": 7500,
+    "sigmaN_m2": 2.2e-52
+  },
+  "rows": [
+    {
+      "A": 131,
+      "v_m_s": 220000,
+      "mu_kg": 5.37027350391644e-26,
+      "sigma_nucleus_m2": 4.076632335378791e-45,
+      "interaction_area_per_kg_m2": 1.874049905259739e-20,
+      "rate_per_kg_s": 3.092182343678569e-11,
+      "event_max_J": 1.2833578554900668e-15,
+      "event_max_keV": 8.010089700821757,
+      "force_N_per_kg_upper": 7.306580560195514e-31,
+      "power_W_per_kg_upper": 3.968376501367577e-26,
+      "photon_counterforce_fraction": 0.00018116653969375566,
+      "one_tonne_power_upper_W": 3.9683765013675773e-23,
+      "one_tonne_force_upper_N": 7.306580560195514e-28,
+      "mass_for_100W_optimistic_kg": 2.5199221889742093e+27,
+      "one_tonne_required_sigmamultiple": 2.5199221889742093e+24,
+      "incident_kinetic_flux_W_m2": 0.000002847267621224082,
+      "perfect_kinetic_capture_100W_area_m2": 35121391.20839246,
+      "perfect_reflection_pressure_Pa": 5.176850220407422e-11,
+      "perfect_reflection_one_m2_force_N": 5.176850220407422e-11
+    },
+    {
+      "A": 131,
+      "v_m_s": 800000,
+      "mu_kg": 5.37027350391644e-26,
+      "sigma_nucleus_m2": 4.076632335378791e-45,
+      "interaction_area_per_kg_m2": 1.874049905259739e-20,
+      "rate_per_kg_s": 1.1244299431558434e-10,
+      "event_max_J": 1.6970021229620716e-14,
+      "event_max_keV": 105.9185414984695,
+      "force_N_per_kg_upper": 9.661594129184152e-30,
+      "power_W_per_kg_upper": 1.908160000657588e-24,
+      "photon_counterforce_fraction": 0.0006587874170682024,
+      "one_tonne_power_upper_W": 1.908160000657588e-21,
+      "one_tonne_force_upper_N": 9.661594129184152e-27,
+      "mass_for_100W_optimistic_kg": 5.240650677382301e+25,
+      "one_tonne_required_sigmamultiple": 5.240650677382301e+22,
+      "incident_kinetic_flux_W_m2": 0.00013690843558102273,
+      "perfect_kinetic_capture_100W_area_m2": 730415.182787037,
+      "perfect_reflection_pressure_Pa": 6.845421779051136e-10,
+      "perfect_reflection_one_m2_force_N": 6.845421779051136e-10
+    },
+    {
+      "A": 238,
+      "v_m_s": 220000,
+      "mu_kg": 6.040732871699659e-26,
+      "sigma_nucleus_m2": 1.7025478278223184e-44,
+      "interaction_area_per_kg_m2": 4.307975913160276e-20,
+      "rate_per_kg_s": 7.108160256714456e-11,
+      "event_max_J": 8.937757456827614e-16,
+      "event_max_keV": 5.57850942721189,
+      "force_N_per_kg_upper": 1.8892938820819406e-30,
+      "power_W_per_kg_upper": 6.353101233877531e-26,
+      "photon_counterforce_fraction": 0.00011216711623738334,
+      "one_tonne_power_upper_W": 6.353101233877531e-23,
+      "one_tonne_force_upper_N": 1.8892938820819407e-27,
+      "mass_for_100W_optimistic_kg": 1.5740344175023688e+27,
+      "one_tonne_required_sigmamultiple": 1.574034417502369e+24,
+      "incident_kinetic_flux_W_m2": 0.000002847267621224082,
+      "perfect_kinetic_capture_100W_area_m2": 35121391.20839246,
+      "perfect_reflection_pressure_Pa": 5.176850220407422e-11,
+      "perfect_reflection_one_m2_force_N": 5.176850220407422e-11
+    },
+    {
+      "A": 238,
+      "v_m_s": 800000,
+      "mu_kg": 6.040732871699659e-26,
+      "sigma_nucleus_m2": 1.7025478278223184e-44,
+      "interaction_area_per_kg_m2": 4.307975913160276e-20,
+      "rate_per_kg_s": 2.5847855478961653e-10,
+      "event_max_J": 1.1818522256962134e-14,
+      "event_max_keV": 73.76541391354566,
+      "force_N_per_kg_upper": 2.4982398440752926e-29,
+      "power_W_per_kg_upper": 3.0548345527284893e-24,
+      "photon_counterforce_fraction": 0.00040788042268139396,
+      "one_tonne_power_upper_W": 3.0548345527284895e-21,
+      "one_tonne_force_upper_N": 2.4982398440752926e-26,
+      "mass_for_100W_optimistic_kg": 3.2734997026494582e+25,
+      "one_tonne_required_sigmamultiple": 3.273499702649458e+22,
+      "incident_kinetic_flux_W_m2": 0.00013690843558102273,
+      "perfect_kinetic_capture_100W_area_m2": 730415.182787037,
+      "perfect_reflection_pressure_Pa": 6.845421779051136e-10,
+      "perfect_reflection_one_m2_force_N": 6.845421779051136e-10
+    },
+    {
+      "A": 1,
+      "v_m_s": 800000,
+      "mu_kg": 1.6227495262646078e-27,
+      "sigma_nucleus_m2": 2.169047818732579e-52,
+      "interaction_area_per_kg_m2": 1.306231128409261e-25,
+      "rate_per_kg_s": 7.837386770455566e-16,
+      "event_max_J": 2.0298495710138635e-15,
+      "event_max_keV": 12.669324517273315,
+      "force_N_per_kg_upper": 2.034898507025484e-36,
+      "power_W_per_kg_upper": 1.590871617387896e-30,
+      "photon_counterforce_fraction": 0.002607784367614992,
+      "one_tonne_power_upper_W": 1.5908716173878958e-27,
+      "one_tonne_force_upper_N": 2.034898507025484e-33,
+      "mass_for_100W_optimistic_kg": 6.285862347848864e+31,
+      "one_tonne_required_sigmamultiple": 6.285862347848865e+28,
+      "incident_kinetic_flux_W_m2": 0.00013690843558102273,
+      "perfect_kinetic_capture_100W_area_m2": 730415.182787037,
+      "perfect_reflection_pressure_Pa": 6.845421779051136e-10,
+      "perfect_reflection_one_m2_force_N": 6.845421779051136e-10
+    }
+  ],
+  "angular": [
+    {
+      "theta": 0,
+      "dpz": 0,
+      "E": 0,
+      "photon_counterimpulse": 0
+    },
+    {
+      "theta": 0.5235987755982988,
+      "dpz": 5.75584179403466e-21,
+      "E": 1.1367758710039695e-15,
+      "photon_counterimpulse": 3.791876148545303e-24
+    },
+    {
+      "theta": 1.5707963267948966,
+      "dpz": 4.2962188031331513e-20,
+      "E": 8.485010614810358e-15,
+      "photon_counterimpulse": 2.830294888475933e-23
+    },
+    {
+      "theta": 3.141592653589793,
+      "dpz": 8.592437606266304e-20,
+      "E": 1.6970021229620716e-14,
+      "photon_counterimpulse": 5.660589776951866e-23
+    }
+  ],
+  "zero": {
+    "numberDensity": 0,
+    "rate": 0,
+    "force": 0,
+    "power": 0
+  },
+  "checks": 277
+}
