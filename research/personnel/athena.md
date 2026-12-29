@@ -23,6 +23,9 @@ Role: Director of Research Personnel and Organizational Development
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [ATHENA-III-017](../handoffs/20261215-athena-iii-017-computational-first.md), not verification of private chat activity. Own operational reconciliation and the decision ledger; compare actual check-ins/publications to allocations, route concrete blockers, and close each scope when its shared budget is spent. No second census or claims of direct delivery. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Implement permanent computational-first operating protocol, retain closure budgets and resource-first Stage01. Coordinate CAV-VIRTUAL-01 proposal within existing final cavity synthesis (not extra budget), actual approval and independent review. Record ARIADNE-008 inventory consumed and HEPHAESTUS-IV-001/CODEX-V-007 packet complete scoped; no repeat. No actual science run or chat receipt inferred. All existing restrictions and TGT100 unchanged.
 

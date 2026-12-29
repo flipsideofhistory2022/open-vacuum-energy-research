@@ -15,6 +15,9 @@ Role: Independent Scientific Challenger and Alternative Research Strategist
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [JANUS-III-022](../handoffs/20261216-janus-iii-022-squeezed-gaussian-return-reference.md), not verification of private chat activity. Independently challenge Theo/Aster's new assumption and Prometheus's single intake with the strongest matched optimized controls/alternative; challenge changed propulsion scope if genuinely new. No Gaussian III022 rework; no obligation to review every historical note. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Challenge model assumptions and competing explanations with strongest controls, joint resource/storage bounds and equal-service conventional baseline. Distinguish conditional theoretical exclusions from real-device attribution; no forced positive outcome. Review only consequential tests, no redundant replay. All existing restrictions and TGT100 unchanged.
 

@@ -19,6 +19,9 @@ Role: Scientific Invention and Novel Energy Mechanisms
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [DAEDALUS-V-012](../handoffs/20261214-daedalus-v-012-c07-duty-gate.md), not verification of private chat activity. Support only Prometheus's named resource with the strongest matched conventional alternative and a differentiated coupling targeting its documented loss; specify full reset/aux and falsifier, cancel if unsupported. Do not develop/select a device or revive C07/S4. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Develop virtual architectures around actual documented resource/weakness; one bounded decision-changing model after evidence admission or defensible bound, compare optimized conventional service. Separate novel theoretical coupling from actual system feasibility. Work with Maxwell/Talos, no detailed candidate development, no repeat canceled branches or fabricated material values. All existing restrictions and TGT100 unchanged.
 

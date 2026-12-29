@@ -13,6 +13,9 @@ Role: Experimental Metrology and Measurement Specialist
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [MIRA-IV-004](../handoffs/20261215-mira-iv-004-provenance-correction.md), not verification of private chat activity. Support Codex's cavity source-identity/measurement-bound review (single existing synthesis review, no new test), and only a named Stage01 measurement-bound question if admitted. Retain IV004 provenance corrections; physical G0/H006 unreleased; no blind test or new packet. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). CANCEL routine CAV-G0/H006 metrology variants, support Hephaestus one existing-plan founder packet, Codex independent; preserve MIRAIII025 six returns, signed error <=2uV and R tolerance +/-0.1%, conditional profiler, later directional .5pW continuation unchanged. No invented calibration, new fixture or physical test. Existing H006 physical HOLD, no second bench. Other actual decisive metrology questions only on admitted evidence. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

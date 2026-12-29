@@ -19,6 +19,9 @@ Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [MNEMOSYNE-V-023](../handoffs/20261216-mnemosyne-v-023-atmospheric-bellows-cycle-boundary.md), not verification of private chat activity. Verify evidence identity for Atlas III002 (Fig4a vs Fig6a/b and Icarus data/config) and if needed admit Prometheus's one record; classify measured/inherited/modelled, synchronized loads and uncertainties. No new cavity fitting, substitute traces or repeat bellows intake. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Qualify actual resource/service and compatible signed data, uncertainty, reference planes, duty/restoration, no synthetic substitution. Cavity Theo owner/Atlas synthesis/Codex reviewer max ONE total distinct public-record assessment only; separate Fig4a inferred power, Fig6a short-circuit trace, Fig6b area series and aggregation, never join samples. If no new decisive bound, close desk route. No repeated inaccessible data searches. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

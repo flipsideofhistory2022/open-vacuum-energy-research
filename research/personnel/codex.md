@@ -16,6 +16,9 @@ Role: Independent Scientific Verification and Reproducibility Specialist
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [CODEX-V-007](../handoffs/20261215-codex-v-007-founder-packet.md), not verification of private chat activity. P0 independent review of ATLAS-III-002: pin assessment, THEO-033/IV010, Mnemosyne002, Icarus II046 Python/JSON and Atlas actual JS receipt; independently derive identifiability and numerical trajectory at given params (signed closure, 20 m/10 m/uniform controls, instantaneous lift and all aux). One consolidated decision review, agreement or quantified defect/counterexample, reproducible code/actual output where useful. No new cavity fit or optimizer, no hardware validation. Then return to Atlas/Athena. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Independently reproduce decisive actual computation from pinned code/input, verify equations, controls, numerical error/convergence, output/receipt and scope; distinct implementation or analytic countercheck if appropriate, label actual replay vs reconstruction. Review CAV-VIRTUAL-01/Atlas contribution only if delivered, no repeated prior cavity models or claims of CI without run evidence. Preserve provenance corrections. All existing restrictions and TGT100 unchanged.
 

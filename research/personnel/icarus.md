@@ -8,6 +8,9 @@ Role: Director of Advanced Propulsion and Unconventional Field Physics
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [ICARUS-II-056](../handoffs/20261220-icarus-ii-056-magnus-drive.md), not verification of private chat activity. Close II044–046 at 3/3; support Codex review with pinned inputs only, no more optimizer, tuning or hardware extrapolation. Close II047–049, II050–052, II053–055 and II056 generation scope. Next distinct frontier mechanism only after overlap check, with Theo/Janus challenge and Codex review as consequential; preserve theory-only mandate and shared attempt cap. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Protected distinct unconventional propulsion/fundamental work. One accountable hypothesis per branch, changed physical assumption, energy/momentum/environment/restoration, falsifiable quantitative comparison, different reviewer and 1–3 total substantive attempts. Cancel routine resolved branches, not entire propulsion programme. No physical work or schedule change. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

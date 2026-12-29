@@ -19,6 +19,9 @@ Role: Director of Energy Discovery and High-Gain Mechanisms (bounded trial)
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [PROMETHEUS-II-044](../handoffs/20261215-prometheus-ii-044-ventilation-methane.md), not verification of private chat activity. P0 own ONE existing accessible resource record for Stage01 admission (not a new selected candidate); source/duty/service, actual quantified conventional bottleneck, distinct coupling, decision-changing check or NO ELIGIBLE, Janus review. No further II044 methane, aluminum, compost, S4/C03/C04/C07 scouting or repeat searches without exact trigger. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Resource-first Stage01 only. Coordinate one shared inventory of actual measurable accessible resources and documented conventional bottlenecks before proposing coupling, with Argus/Hermes and Mnemosyne. At most one evidence-supported closer-look recommendation or NO ELIGIBLE, 1–3 total attempts per admitted actionable scope, independent Janus review. C01 fixture, C02 P1/S1–S4, C03-Z1, C04-R1, C05-T1/T2/RS-TGC, C07, Busan/Comillas/LMMHD/DEG/ammonia/fermentation and Timanfaya routine routes CANCEL, exact prior triggers only; formal Timanfaya lead remains suspended. No candidate selection/stage change, trial unchanged. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

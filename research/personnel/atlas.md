@@ -12,6 +12,9 @@ Role: Director of Scientific Evaluation, Research Accountability and Breakthroug
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [ATLAS-III-002](../handoffs/20261228-atlas-iii-002-athena-decisions.md), not verification of private chat activity. Retain independent evaluation; give Codex the pinned III002 claims and respond to any concrete defect. Next substantive GO personally resolve a distinct high-value unfinished question, report decision changes and eight evidence-linked milestones; no additional cavity synthesis or self-certification. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Personally lead one final cavity synthesis and jointly define CAV-VIRTUAL-01 only if distinct from existing results; same single remaining attempt under III016, no additional budget or forced run. Compare joint model predictions with actual published same-device constraints, reject only scoped hypotheses or report nonidentifiability and close desk route. Codex independently reviews your own work. On future GO use actual computation/proof where it can finish important investigation; preserve independent rubric. ARIADNE-008 inventory pass consumed; review its actual outcomes without repeat census. HEPHAESTUS-IV-001/CODEX-V-007 packet documentary complete, no physical release. All existing restrictions and TGT100 unchanged.
 

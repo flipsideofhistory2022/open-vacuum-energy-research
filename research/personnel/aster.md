@@ -13,6 +13,9 @@ Role: Mathematical and empirical research
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [ASTER-IV-014](../handoffs/20261215-aster-iv-014-gaussian-ground-entanglement.md), not verification of private chat activity. Support Theo's shared P0 model or own a separately identified non-overlapping mathematical hypothesis; execute smallest decisive test with positive/null controls, actual output and error/convergence; Janus independently challenges. No repeat IV014 Gaussian variants. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Translate distinct theory into executable model with analytic limits, convergence, controls and independently testable output; use symbolic/parameterized assumptions explicitly when physical inputs unavailable. No fictitious calibration or routine repeats. CAV-VIRTUAL-01 support only within single shared cavity attempt if owner/Atlas need a distinct numerical model; no parallel sweep. All existing restrictions and TGT100 unchanged.
 

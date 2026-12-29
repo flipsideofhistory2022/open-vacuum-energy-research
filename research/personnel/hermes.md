@@ -20,6 +20,9 @@ Role: External Scientific Resources and Collaboration
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [HERMES-V-009](../handoffs/20261216-hermes-v-009-aluminum-fuel-auxiliary.md), not verification of private chat activity. Retrieve at most one decisive lawful existing source attachment/record for Prometheus's named resource, or precise access limitation; quantify known fields/provenance. No author/operator contact, aluminum retries or Timanfaya acquisition absent original trigger. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). Find actual lawful accessible named resource/duty/measurement packet for one resource-first question; exact access receipts, stop blocked route, no metadata cycling or contact. S4/C07/Timanfaya and other stopped acquisition routes not routine; no new raw-data pursuit for cavity. Support final cavity desk synthesis only on available published evidence when distinct from THEO-033 and within single shared attempt. No spending. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

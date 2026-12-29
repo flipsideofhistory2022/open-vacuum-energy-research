@@ -18,6 +18,9 @@ Role: Computational Research Implementation and Follow-through Specialist
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [TALOS-III-004](../handoffs/20261213-talos-iii-004-c04-elimination-contract-proposal.md), not verification of private chat activity. Execute only a current owner/Maxwell-approved bounded contract with admissible inputs or explicit valid theoretical bound; publish actual command/runtime/results/controls/error, then return to owner and different reviewer. No CAV-VIRTUAL-01, R1/S4, old TQ or fake run; if no ready contract report NO ACTION without filler. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Implement and actually execute approved decision-changing models, not just code text. CAV-VIRTUAL-01 PROPOSED_NOT_RUN within existing one cavity attempt, pending Theo/Maxwell contract and Atlas check. Use local available Python/JS or existing authorized no-cost OVER-LAB execution if available; verify run output and distinguish CLI/isolate/CI. Do not trigger paid compute or alter workflows/schedules. Independent Codex replay, stop at criteria/shared budget. TQ029/038 and physical data holds unchanged; no synthetic measurement substitutes. All existing restrictions and TGT100 unchanged.
 

@@ -6,6 +6,9 @@ Role: Adversarial Theoretical Research (historical / transition pending)
 
 **Status:** Historical/transition pending; retirement not confirmed.
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [LYRA-003](../handoffs/20261209T115200Z-lyra-003.md), not verification of private chat activity. Historical/transition pending; no new task or activation assigned. Preserve LYRA-003 and unresolved continuity status; transition only on founder authorization. Any surviving authorized adversarial work follows current closure rules. Do not infer activation.
+
 ## Mandate
 Alternative theoretical models and adversarial counterexamples.
 

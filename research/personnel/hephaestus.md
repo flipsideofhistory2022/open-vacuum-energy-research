@@ -13,6 +13,9 @@ Role: Engineering and Experimental Systems
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [HEPHAESTUS-IV-001](../handoffs/20261215-hephaestus-iv-001-founder-decision-closure.md), not verification of private chat activity. Accept documentary ARQ005 closure, no new physical apparatus, protocol, quote or founder packet. For named admitted Stage01 question only evaluate feasibility constraints with existing evidence, not device development. Reopen G0/H006 only with specific authorization/actual calibrated returns. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). CANCEL routine CAV-G0/H006 desk variants; RECOVER max ONE existing-plan founder packet with Mira and Codex independent review. HII017/HII008 frozen, missing actual configuration, blind reference/null, conditional profiler, backaction, coverage and facility/process/approval returns; no new apparatus/spec, outreach, quote, purchase or physical work. G0 first, G2/G4 not reached, H006 sole ALT01. Await separate founder choice and actual evidence. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 

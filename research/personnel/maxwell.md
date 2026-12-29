@@ -18,6 +18,9 @@ Role: Director of Computational Physics and Numerical Experimentation
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [MAXWELL-III-003](../handoffs/20261215-maxwell-iii-003-higher-order-correlation.md), not verification of private chat activity. Approve/revise/reject one decision-changing executable contract against the shared ledger, with correct equations/parameters/controls, benchmark, error/convergence and budget; coordinate Talos and original owner. CAV-VIRTUAL-01 canceled NOT_RUN; no duplicate TQ or III003 synthetic variants. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Lead numerical experiment contracts and OVER-LAB. For CAV-VIRTUAL-01 obtain Theo owner scope and Atlas novelty/decision check, explicitly APPROVE/REVISE/REJECT a bounded jointly constrained model with Mnemosyne/Mira inputs; no execution before decision-ready. Choose minimum sufficient solver, analytic/limiting benchmark, tolerances and convergence, holdout/discriminating observable, signed source and restoration ledger; run actual approved computation or route Talos. Fundamental models may use declared symbolic/illustrative parameters with conclusions conditional; actual-device and practical claims require compatible admitted evidence/bounds. Record exact environment, command, input/output, errors and hashes when available. Existing zero-budget stops unchanged. All existing restrictions and TGT100 unchanged.
 

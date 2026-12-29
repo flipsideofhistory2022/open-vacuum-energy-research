@@ -18,6 +18,9 @@ Role: Materials Science and Physical Implementation
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [VULCAN-III-027](../handoffs/20261216-vulcan-iii-027-cryogenic-diode-heat-leak-crossover.md), not verification of private chat activity. For the named Theo or Prometheus contract, test compatible material/geometry/loss limits and provenance; report one decisive bound or exact incompatibility to owner. No cryogenic-diode III027 model repeats; no unqualified material transfer. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). Provide compatible measured material parameters with exact source, temperature/load/frequency and uncertainty; distinguish illustrative constitutive laws, ab initio/MD predictions and measured properties. Computational predictions may guide new hypotheses but not substitute missing same-specimen qualification. No physical procurement/testing or routine canceled material sweeps. All existing restrictions and TGT100 unchanged.
 

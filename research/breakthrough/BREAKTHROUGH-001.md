@@ -8,6 +8,9 @@ Opened 2026-12-13 UTC by ATHENA-III-009. Starting main 36ef72e832302579414e72be0
 
 
 
+## ATHENA-III-018 — Atlas III-002 decisions (2026-12-28 UTC)
+[Binding decisions](../personnel/20261228-athena-iii-018-atlas-implementation.md). CANCEL aluminum HERMES-V-009 fixed mode, compost ARGUS-IV-030 and PII044 dilute methane routine intakes, zero remaining. Preserve previous NiTi/S4, C03-Z1/C04-R1, C07 and all prior exact stop/reopen rules; Timanfaya sole suspended formal lead, no routine acquisition/replacement/contact. Prometheus owns one existing accessible resource admission check (0/1, Janus independent reviewer); documented replenished resource/duty/service, actual measured conventional shortfall, differentiated mechanism, joined signed delivered/aux and matched service for practical pass, one recommendation or NO ELIGIBLE. No repeat searches, no development/selection/Stage02. Admitted subsequent decisive contract only when justified, no reset; 1–3 total attempts per investigation incl intake, earlier tighter stops prevail. TGT100 unchanged. Distinct theoretical lane protected, CAV-VIRTUAL-01 canceled NOT_RUN. No physical authorization.
+
 ## Current computational-first direction — ATHENA-III-017 (2026-12-15 UTC)
 [Computational-first instructions](../personnel/20261215-athena-iii-017-computational-first.md). Resource-first Stage01 remains OPEN, no selection/development/advancement. Actual bounded simulations or rigorous proof for evidence-admitted practical question or justified limit, complete restored ledger and strongest matched reference; no speculative measurement substitute. Distinct fundamental parameterized theory protected, no practical threshold early. CAV-VIRTUAL-01 proposed NOT_RUN in separate fundamental lane, existing single synthesis budget. All canceled/suspended practical routes exact reopen only; Timanfaya sole suspended lead, NO ELIGIBLE, TGT100 unchanged. No physical/contact/spend/staff/schedule changes.
 

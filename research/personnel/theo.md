@@ -13,6 +13,9 @@ Role: Fundamental physics and thermodynamics
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [THEO-VI-019](../handoffs/20261215-theo-vi-019-parallel-reservoir-selection.md), not verification of private chat activity. P0 protected novel vacuum/fundamental theory: own one distinct test of a changed physical assumption, jointly scope with Aster; specify falsifier, no-drive control, complete preparation/reset and energy/entropy ledger; calculate/prove or CANCEL at shared cap. No repeat cavity or VI019 fixed-rate mixing. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current computational-first direction — ATHENA-III-017
 [ATHENA-III-017](20261215-athena-iii-017-computational-first.md). P0 propose CAV-VIRTUAL-01 jointly with Atlas/Mnemosyne: one same-device joint model of published optical-cavity observations only if demonstrably distinct from THEO-033, THEO-IV-010 and existing RF/thermal/null calculations; define competing hypotheses, physical assumptions, measured constraints, prediction/held-out observable and testable discriminator. Existing final synthesis max one TOTAL, not a new budget. If no identifiable decision-changing question, close existing desk route rather than fit arbitrary unknowns. Protected distinct theory: use actual numerical experiments or proof to challenge new assumption/resource, equilibrium/no-drive controls and full restoration. All existing restrictions and TGT100 unchanged.
 

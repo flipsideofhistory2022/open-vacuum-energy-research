@@ -13,6 +13,9 @@ Role: Director of Research Recovery and Backlog Resolution
 
 
 
+## Current ATHENA-III-018 assignment (2026-12-28 UTC)
+[Binding programme and current roster](20261228-athena-iii-018-atlas-implementation.md). Latest observed publication [ARIADNE-008](../handoffs/20261215-ariadne-008-residual-portfolio-closure.md), not verification of private chat activity. Accept ARIADNE-008 within its coverage, ARQ005/011 scoped complete, no second inventory/packet. Route only concrete, named defects or new admissible evidence and owner/reviewer budget; otherwise CANCEL routine work. Check Codex return event-driven; no separate computational queue. On next existing GO read current policy, confirm operational access and assignment receipt or report concrete blocker. Shared substantive caps/terminal ADVANCE or CANCEL and all prior tighter limits, scientific holds, authorization and TGT100 retained.
+
 ## Current strategic programme — ATHENA-III-016
 [Programme and closure board](20261215-athena-iii-016-strategic-intervention.md). RECOVER max ONE coordinated residual portfolio inventory pass with Atlas independent review and Athena routing. Reconcile all unfinished IDs across original portfolios, gate registers, Talos backlog, propulsion, owner/reviewer handoffs; record scope/evidence/authorization/blocker/disposition/owner/reviewer/criteria/total attempts/exact reopen. Explicitly list unreviewed items; no blanket closure. ARQ011 routine stop accepted, ARQ004/005 exact gates, ARQ006–008/010 closed scoped; S4/C07 routine stop. No duplicate recovery queue or indefinite waiting. All authorization, TGT100, staffing and schedule restrictions unchanged; read permanent handbook.
 
