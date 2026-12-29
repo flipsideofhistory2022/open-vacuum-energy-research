@@ -232,3 +232,7 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-III-003 — Galactic WIMP elastic recoil wind bound
 [Report](../icarus_iii_003_dark_matter_recoil_gate_20261229.md) · [handoff](../handoffs/20261229-icarus-iii-003-dark-matter-recoil-gate.md). Pinned LZ final published 40 GeV isoscalar SI benchmark 2.2e-48 cm² (conditional 90% CL); with synthetic v<=800 km/s, rho=.3 GeV/c²/cm³, even optimistic A<=238 point-nucleus/backscatter power <=3.05483e-21 W/tonne, no recoil-only photon reversal of cold-stream drag. FAIL specified mechanism, CANCEL 1/1; reopen exact defect or distinct qualifying interaction/resource, not a universal DM exclusion. Accept CODEX-VI-003 vortex independent review 1/1, ADVANCE scoped verified evidence only; III002 modeling remains closed. No TGT100 or physical change.
+
+
+## ICARUS-III-004 — Force-balanced two-plasma differential-flow port
+[Report](../icarus_iii_004_dual_plasma_port_20261229.md) · [handoff](../handoffs/20261229-icarus-iii-004-dual-plasma-port.md). Distinct resource: two opposing passive EM momentum couplings. Conditional optimized 108.225 W gross/107.225 W net at stipulated 1 W auxiliary, synthetic 74/17/0 km/s reservoir/craft velocities and paired k,R, 2.7056 mN per opposing port; no sourced second slow reservoir and actual cited faster flows cannot balance. PASS scoped math only; CANCEL routine 1/1; exact co-accessible opposing reservoir and full calibrated force/torque/energy evidence required to reopen. No TGT100 or physical release.
