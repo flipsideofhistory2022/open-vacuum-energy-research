@@ -1,0 +1,50 @@
+{
+  "python": "3.12.16",
+  "input_W": {
+    "off": 61700.0,
+    "on": 53900.0,
+    "mt_off": 22800.0,
+    "mt_on": 17600.0,
+    "gross_assumed": 100.0,
+    "aux_assumed": 1.0
+  },
+  "reported_period_gap_W": 7800.0,
+  "relative_gap_pct": 12.641815235008103,
+  "mt_gap_W": 5200.0,
+  "other_component_gap_W": 2600.0,
+  "conditional_equal_service_break_even_gross_W": 7801.0,
+  "loss_fraction_threshold": 0.012692307692307692,
+  "rows": [
+    {
+      "lost_saving_fraction": 0.0,
+      "plant_W": 53900.0,
+      "advantage_W": 99.0,
+      "break_even_gross_W": 1.0
+    },
+    {
+      "lost_saving_fraction": 0.01,
+      "plant_W": 53978.0,
+      "advantage_W": 21.0,
+      "break_even_gross_W": 79.0
+    },
+    {
+      "lost_saving_fraction": 0.012692307692307692,
+      "plant_W": 53999.0,
+      "advantage_W": 0.0,
+      "break_even_gross_W": 100.0
+    },
+    {
+      "lost_saving_fraction": 0.05,
+      "plant_W": 54290.0,
+      "advantage_W": -291.0,
+      "break_even_gross_W": 391.0
+    },
+    {
+      "lost_saving_fraction": 1.0,
+      "plant_W": 61700.0,
+      "advantage_W": -7701.0,
+      "break_even_gross_W": 7801.0
+    }
+  ],
+  "checks_passed": 6
+}
