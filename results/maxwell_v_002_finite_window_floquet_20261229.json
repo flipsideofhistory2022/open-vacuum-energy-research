@@ -1,0 +1,268 @@
+{
+  "scope": "analytic conditional count ledger only, no calibrated state or device",
+  "units": "energy/hbar carrier frequency",
+  "static": {
+    "deltaOverCarrier": 0.15,
+    "OmegaOverCarrier": 0,
+    "windowOverLifetime": 1,
+    "initialExcitedProbability": 1,
+    "decayedProbability": 0.6321205588285577,
+    "expected": [
+      {
+        "gauge": [
+          0,
+          0
+        ],
+        "downCount": 0.6321205588285577,
+        "upCount": 0,
+        "deltaUpperPopulation": -0.6321205588285577,
+        "downHarmonic": 1,
+        "upHarmonic": 1,
+        "photonEnergy": 0.7269386426528412,
+        "harmonicEnergy": 0.6321205588285577,
+        "deltaQuasienergy": -0.09481808382428365,
+        "deltaPhysicalEnergy": -0.7269386426528412,
+        "physicalDriveWork": 0
+      },
+      {
+        "gauge": [
+          1,
+          0
+        ],
+        "downCount": 0.6321205588285577,
+        "upCount": 0,
+        "deltaUpperPopulation": -0.6321205588285577,
+        "downHarmonic": 0,
+        "upHarmonic": 2,
+        "photonEnergy": 0.7269386426528412,
+        "harmonicEnergy": 0,
+        "deltaQuasienergy": -0.7269386426528412,
+        "deltaPhysicalEnergy": -0.7269386426528412,
+        "physicalDriveWork": 0
+      },
+      {
+        "gauge": [
+          3,
+          -2
+        ],
+        "downCount": 0.6321205588285577,
+        "upCount": 0,
+        "deltaUpperPopulation": -0.6321205588285577,
+        "downHarmonic": -4,
+        "upHarmonic": 6,
+        "photonEnergy": 0.7269386426528416,
+        "harmonicEnergy": -2.5284822353142307,
+        "deltaQuasienergy": -3.2554208779670724,
+        "deltaPhysicalEnergy": -0.7269386426528412,
+        "physicalDriveWork": 3.3306690738754696e-16
+      },
+      {
+        "gauge": [
+          -1,
+          0
+        ],
+        "downCount": 0.6321205588285577,
+        "upCount": 0,
+        "deltaUpperPopulation": -0.6321205588285577,
+        "downHarmonic": 2,
+        "upHarmonic": 0,
+        "photonEnergy": 0.7269386426528412,
+        "harmonicEnergy": 1.2642411176571153,
+        "deltaQuasienergy": 0.5373024750042741,
+        "deltaPhysicalEnergy": -0.7269386426528412,
+        "physicalDriveWork": 0
+      }
+    ],
+    "singleEvent": [
+      {
+        "gauge": [
+          0,
+          0
+        ],
+        "downCount": 1,
+        "upCount": 0,
+        "deltaUpperPopulation": -1,
+        "downHarmonic": 1,
+        "upHarmonic": 1,
+        "photonEnergy": 1.15,
+        "harmonicEnergy": 1,
+        "deltaQuasienergy": -0.15,
+        "deltaPhysicalEnergy": -1.15,
+        "physicalDriveWork": 0
+      },
+      {
+        "gauge": [
+          1,
+          0
+        ],
+        "downCount": 1,
+        "upCount": 0,
+        "deltaUpperPopulation": -1,
+        "downHarmonic": 0,
+        "upHarmonic": 2,
+        "photonEnergy": 1.15,
+        "harmonicEnergy": 0,
+        "deltaQuasienergy": -1.15,
+        "deltaPhysicalEnergy": -1.15,
+        "physicalDriveWork": 0
+      },
+      {
+        "gauge": [
+          3,
+          -2
+        ],
+        "downCount": 1,
+        "upCount": 0,
+        "deltaUpperPopulation": -1,
+        "downHarmonic": -4,
+        "upHarmonic": 6,
+        "photonEnergy": 1.1500000000000004,
+        "harmonicEnergy": -4,
+        "deltaQuasienergy": -5.15,
+        "deltaPhysicalEnergy": -1.15,
+        "physicalDriveWork": 4.440892098500626e-16
+      },
+      {
+        "gauge": [
+          -1,
+          0
+        ],
+        "downCount": 1,
+        "upCount": 0,
+        "deltaUpperPopulation": -1,
+        "downHarmonic": 2,
+        "upHarmonic": 0,
+        "photonEnergy": 1.15,
+        "harmonicEnergy": 2,
+        "deltaQuasienergy": 0.8500000000000001,
+        "deltaPhysicalEnergy": -1.15,
+        "physicalDriveWork": 0
+      }
+    ],
+    "null": [
+      {
+        "gauge": [
+          0,
+          0
+        ],
+        "downCount": 0,
+        "upCount": 0,
+        "deltaUpperPopulation": 0,
+        "downHarmonic": 1,
+        "upHarmonic": 1,
+        "photonEnergy": 0,
+        "harmonicEnergy": 0,
+        "deltaQuasienergy": 0
+      },
+      {
+        "gauge": [
+          1,
+          0
+        ],
+        "downCount": 0,
+        "upCount": 0,
+        "deltaUpperPopulation": 0,
+        "downHarmonic": 0,
+        "upHarmonic": 2,
+        "photonEnergy": 0,
+        "harmonicEnergy": 0,
+        "deltaQuasienergy": 0
+      },
+      {
+        "gauge": [
+          3,
+          -2
+        ],
+        "downCount": 0,
+        "upCount": 0,
+        "deltaUpperPopulation": 0,
+        "downHarmonic": -4,
+        "upHarmonic": 6,
+        "photonEnergy": 0,
+        "harmonicEnergy": 0,
+        "deltaQuasienergy": 0
+      },
+      {
+        "gauge": [
+          -1,
+          0
+        ],
+        "downCount": 0,
+        "upCount": 0,
+        "deltaUpperPopulation": 0,
+        "downHarmonic": 2,
+        "upHarmonic": 0,
+        "photonEnergy": 0,
+        "harmonicEnergy": 0,
+        "deltaQuasienergy": 0
+      }
+    ]
+  },
+  "closedBranch": [
+    {
+      "gauge": [
+        0,
+        0
+      ],
+      "downCount": 1,
+      "upCount": 1,
+      "deltaUpperPopulation": 0,
+      "downHarmonic": 1,
+      "upHarmonic": 1,
+      "photonEnergy": 2,
+      "harmonicEnergy": 2,
+      "deltaQuasienergy": 0
+    },
+    {
+      "gauge": [
+        1,
+        0
+      ],
+      "downCount": 1,
+      "upCount": 1,
+      "deltaUpperPopulation": 0,
+      "downHarmonic": 0,
+      "upHarmonic": 2,
+      "photonEnergy": 2,
+      "harmonicEnergy": 2,
+      "deltaQuasienergy": 0
+    },
+    {
+      "gauge": [
+        3,
+        -2
+      ],
+      "downCount": 1,
+      "upCount": 1,
+      "deltaUpperPopulation": 0,
+      "downHarmonic": -4,
+      "upHarmonic": 6,
+      "photonEnergy": 2,
+      "harmonicEnergy": 2,
+      "deltaQuasienergy": 0
+    },
+    {
+      "gauge": [
+        -1,
+        0
+      ],
+      "downCount": 1,
+      "upCount": 1,
+      "deltaUpperPopulation": 0,
+      "downHarmonic": 2,
+      "upHarmonic": 0,
+      "photonEnergy": 2,
+      "harmonicEnergy": 2,
+      "deltaQuasienergy": 0
+    }
+  ],
+  "checks": 97,
+  "maxResidual": 4.440892098500626e-16,
+  "receipt": {
+    "environment": "functions.exec ECMAScript V8 isolate",
+    "invocation": "Function(src + '\\nreturn review()')()",
+    "elapsed_ms": 1,
+    "normal_return": true,
+    "cli_ci_run": false
+  }
+}
