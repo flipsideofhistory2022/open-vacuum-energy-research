@@ -220,3 +220,7 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-II-056 — Magnus rotor drive
 [Report](../icarus_ii_056_magnus_drive_20261220.md). CANCEL fixed-ratio electrical generation. Optimistic net 5.50 W per 1 W drive.
+
+
+## ICARUS-III-001 — Free-body photon exchange (distinct external momentum port)
+[Report](../icarus_iii_001_free_body_photon_exchange_20261229.md) · [handoff](../handoffs/20261229-icarus-iii-001-free-body-photon-exchange.md). Exact two-body finite-time packet model: 4183.70x single-pass impulse in ideal equal-mass case, but payload only 35.01% of supplied source rest-energy loss, opposing source recoil and remaining radiation accounted. CANCEL routine modeling, 1/1; no pair net thrust or resource-free restored work. Reopen specific defect or genuinely new matched all-port evidence. CODEX-VI-001 now independently confirms II046 conditional trajectory; II044–046 series remains closed 3/3. No TGT100 or physical change.
