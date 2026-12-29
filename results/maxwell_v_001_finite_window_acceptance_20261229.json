@@ -1,0 +1,28 @@
+{
+  "scope": "inherited hypothetical diagonal fixture; finite-window statistical contract review only",
+  "q": 0.000001,
+  "n": 1000000,
+  "N": 100000,
+  "alpha": 0.05,
+  "energyGapUnit": 1,
+  "secondMomentGapSquared": 1000000,
+  "meanInitialEnergyGap": 1,
+  "meanWorkGap": 0.999999,
+  "pZero": 0.9048373727940596,
+  "pAny": 0.09516262720594036,
+  "pOne": 0.09048382776323372,
+  "pTwoOrMore": 0.00467879944270666,
+  "oneEventMeanWorkGap": 9.99999,
+  "exact95UpperMeanWorkGap": 9.99999,
+  "cantelli95UpperAverageInitialEnergyGap": 14.784048752090222,
+  "markov95UpperAverageInitialEnergyGap": 20,
+  "checks": 8,
+  "passed": 8,
+  "receipt": {
+    "runtime": "functions.exec ECMAScript V8 isolate",
+    "invocation": "Function(source + '\\nreturn review()')()",
+    "elapsed_ms": 0,
+    "normal_return": true,
+    "cli_ci_run": false
+  }
+}
