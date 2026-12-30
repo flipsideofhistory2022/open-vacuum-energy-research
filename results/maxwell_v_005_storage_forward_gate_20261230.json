@@ -1,0 +1,392 @@
+{
+  "checks": 52,
+  "cases": [
+    {
+      "name": "direct_service_1h",
+      "owner": {
+        "conditional_service_gate": true,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": 0,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 1,
+        "phase_count": 1,
+        "capacity_Wh": 0,
+        "mean_aux_W": 1,
+        "q_Wh": 0,
+        "u_Wh": 0,
+        "one_minus_R": 0.6321205588285577,
+        "greatest_start_Wh": 0,
+        "minimum_reserve_Wh": 0,
+        "maximum_state_Wh": 0,
+        "closure_error_Wh": 0,
+        "numericOK": true,
+        "storageOK": true,
+        "auxOK": true,
+        "conditional_service_gate": true,
+        "violation": null
+      }
+    },
+    {
+      "name": "direct_service_720h",
+      "owner": {
+        "conditional_service_gate": false,
+        "cycleOK": false,
+        "min_usable_capacity_Wh": null,
+        "nonfinite_map_count": 1
+      },
+      "forward": {
+        "period_h": 720,
+        "phase_count": 1,
+        "capacity_Wh": 0,
+        "mean_aux_W": 1,
+        "q_Wh": 0,
+        "u_Wh": 0,
+        "one_minus_R": 1,
+        "greatest_start_Wh": 0,
+        "minimum_reserve_Wh": 0,
+        "maximum_state_Wh": 0,
+        "closure_error_Wh": 0,
+        "numericOK": true,
+        "storageOK": true,
+        "auxOK": true,
+        "conditional_service_gate": true,
+        "violation": null
+      }
+    },
+    {
+      "name": "loaded_1h",
+      "owner": {
+        "conditional_service_gate": true,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": 68.63071527869248,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 1,
+        "phase_count": 2,
+        "capacity_Wh": 100,
+        "mean_aux_W": 0.5,
+        "q_Wh": 3.726957850079984,
+        "u_Wh": 19.13169611462282,
+        "one_minus_R": 0.6321205588285577,
+        "greatest_start_Wh": 5.895960506310318,
+        "minimum_reserve_Wh": 5.790697348415581,
+        "maximum_state_Wh": 78.1779611692121,
+        "closure_error_Wh": 6.217248937900877e-15,
+        "numericOK": true,
+        "storageOK": true,
+        "auxOK": true,
+        "conditional_service_gate": true,
+        "violation": null
+      }
+    },
+    {
+      "name": "identical_loaded_700h",
+      "owner": {
+        "conditional_service_gate": true,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": 68.63071527869248,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 700,
+        "phase_count": 1400,
+        "capacity_Wh": 100,
+        "mean_aux_W": 0.5,
+        "q_Wh": 5.895960506310317,
+        "u_Wh": 5.895960506310324,
+        "one_minus_R": 1,
+        "greatest_start_Wh": 5.895960506310317,
+        "minimum_reserve_Wh": 5.79069734841558,
+        "maximum_state_Wh": 78.1779611692121,
+        "closure_error_Wh": 7.105427357601002e-15,
+        "numericOK": true,
+        "storageOK": true,
+        "auxOK": true,
+        "conditional_service_gate": true,
+        "violation": null
+      }
+    },
+    {
+      "name": "identical_loaded_720h",
+      "owner": {
+        "conditional_service_gate": false,
+        "cycleOK": false,
+        "min_usable_capacity_Wh": null,
+        "nonfinite_map_count": 1440
+      },
+      "forward": {
+        "period_h": 720,
+        "phase_count": 1440,
+        "capacity_Wh": 100,
+        "mean_aux_W": 0.5,
+        "q_Wh": 5.895960506310317,
+        "u_Wh": 5.895960506310324,
+        "one_minus_R": 1,
+        "greatest_start_Wh": 5.895960506310317,
+        "minimum_reserve_Wh": 5.79069734841558,
+        "maximum_state_Wh": 78.1779611692121,
+        "closure_error_Wh": 7.105427357601002e-15,
+        "numericOK": true,
+        "storageOK": true,
+        "auxOK": true,
+        "conditional_service_gate": true,
+        "violation": null
+      }
+    },
+    {
+      "name": "loaded_short_capacity_60Wh",
+      "owner": {
+        "conditional_service_gate": false,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": 68.63071527869248,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 1,
+        "phase_count": 2,
+        "capacity_Wh": 60,
+        "mean_aux_W": 0.5,
+        "q_Wh": 3.726957850079984,
+        "u_Wh": -5.129530273882523,
+        "one_minus_R": 0.6321205588285577,
+        "greatest_start_Wh": -5.129530273882523,
+        "minimum_reserve_Wh": null,
+        "maximum_state_Wh": null,
+        "closure_error_Wh": null,
+        "numericOK": true,
+        "storageOK": false,
+        "auxOK": true,
+        "conditional_service_gate": false,
+        "violation": "initial state outside capacity"
+      }
+    },
+    {
+      "name": "loaded_long_capacity_60Wh",
+      "owner": {
+        "conditional_service_gate": false,
+        "cycleOK": false,
+        "min_usable_capacity_Wh": null,
+        "nonfinite_map_count": 1440
+      },
+      "forward": {
+        "period_h": 720,
+        "phase_count": 1440,
+        "capacity_Wh": 60,
+        "mean_aux_W": 0.5,
+        "q_Wh": 5.895960506310317,
+        "u_Wh": -5.129530273882523,
+        "one_minus_R": 1,
+        "greatest_start_Wh": -5.129530273882523,
+        "minimum_reserve_Wh": null,
+        "maximum_state_Wh": null,
+        "closure_error_Wh": null,
+        "numericOK": true,
+        "storageOK": false,
+        "auxOK": true,
+        "conditional_service_gate": false,
+        "violation": "initial state outside capacity"
+      }
+    },
+    {
+      "name": "owner_230W_long_outage_1500Wh",
+      "owner": {
+        "conditional_service_gate": true,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": 1346.3767732257945,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 24,
+        "phase_count": 2,
+        "capacity_Wh": 1500,
+        "mean_aux_W": 0.4333333333333334,
+        "q_Wh": 42.28196671920682,
+        "u_Wh": 137.09368464363524,
+        "one_minus_R": 0.2133721389334466,
+        "greatest_start_Wh": 137.09368464363524,
+        "minimum_reserve_Wh": 136.25157938047735,
+        "maximum_state_Wh": 1500,
+        "closure_error_Wh": 0,
+        "numericOK": true,
+        "storageOK": true,
+        "auxOK": true,
+        "conditional_service_gate": true,
+        "violation": null
+      }
+    },
+    {
+      "name": "owner_220W_long_outage",
+      "owner": {
+        "conditional_service_gate": false,
+        "cycleOK": false,
+        "min_usable_capacity_Wh": null,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 24,
+        "phase_count": 2,
+        "capacity_Wh": 1500,
+        "mean_aux_W": 0.4333333333333334,
+        "q_Wh": -52.99598014886715,
+        "u_Wh": 137.09368464363524,
+        "one_minus_R": 0.2133721389334466,
+        "greatest_start_Wh": -248.3734775016585,
+        "minimum_reserve_Wh": null,
+        "maximum_state_Wh": null,
+        "closure_error_Wh": null,
+        "numericOK": true,
+        "storageOK": false,
+        "auxOK": true,
+        "conditional_service_gate": false,
+        "violation": "initial state outside capacity"
+      }
+    },
+    {
+      "name": "owner_220W_short_outage_220Wh",
+      "owner": {
+        "conditional_service_gate": true,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": 214.03641562131415,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 24,
+        "phase_count": 12,
+        "capacity_Wh": 220,
+        "mean_aux_W": 0.6000000000000001,
+        "q_Wh": 60.071526999164405,
+        "u_Wh": 6.68760275929867,
+        "one_minus_R": 0.2133721389334466,
+        "greatest_start_Wh": 6.68760275929867,
+        "minimum_reserve_Wh": 5.8454974961407755,
+        "maximum_state_Wh": 220,
+        "closure_error_Wh": 0,
+        "numericOK": true,
+        "storageOK": true,
+        "auxOK": true,
+        "conditional_service_gate": true,
+        "violation": null
+      }
+    },
+    {
+      "name": "owner_220W_short_outage_200Wh",
+      "owner": {
+        "conditional_service_gate": false,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": 214.03641562131415,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 24,
+        "phase_count": 12,
+        "capacity_Wh": 200,
+        "mean_aux_W": 0.6000000000000001,
+        "q_Wh": 60.071526999164405,
+        "u_Wh": -12.916370706836432,
+        "one_minus_R": 0.2133721389334466,
+        "greatest_start_Wh": -12.916370706836432,
+        "minimum_reserve_Wh": null,
+        "maximum_state_Wh": null,
+        "closure_error_Wh": null,
+        "numericOK": true,
+        "storageOK": false,
+        "auxOK": true,
+        "conditional_service_gate": false,
+        "violation": "initial state outside capacity"
+      }
+    },
+    {
+      "name": "owner_230W_restart_aux_cap",
+      "owner": {
+        "conditional_service_gate": false,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": 216.39898714558663,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 24,
+        "phase_count": 12,
+        "capacity_Wh": 300,
+        "mean_aux_W": 1.1500000000000001,
+        "q_Wh": 148.30210071960187,
+        "u_Wh": 85.10349662383908,
+        "one_minus_R": 0.2133721389334466,
+        "greatest_start_Wh": 85.10349662383908,
+        "minimum_reserve_Wh": 81.94560188699697,
+        "maximum_state_Wh": 300,
+        "closure_error_Wh": 0,
+        "numericOK": true,
+        "storageOK": true,
+        "auxOK": false,
+        "conditional_service_gate": false,
+        "violation": null
+      }
+    },
+    {
+      "name": "owner_230W_discharge_cap",
+      "owner": {
+        "conditional_service_gate": false,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": null,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 24,
+        "phase_count": 12,
+        "capacity_Wh": 300,
+        "mean_aux_W": 0.6000000000000001,
+        "q_Wh": 160.40980911518824,
+        "u_Wh": 85.10349662383908,
+        "one_minus_R": 0.2133721389334466,
+        "greatest_start_Wh": 85.10349662383908,
+        "minimum_reserve_Wh": null,
+        "maximum_state_Wh": null,
+        "closure_error_Wh": null,
+        "numericOK": true,
+        "storageOK": false,
+        "auxOK": true,
+        "conditional_service_gate": false,
+        "violation": "discharge power"
+      }
+    },
+    {
+      "name": "owner_lossless_ideal_capacity",
+      "owner": {
+        "conditional_service_gate": true,
+        "cycleOK": true,
+        "min_usable_capacity_Wh": 1200,
+        "nonfinite_map_count": 0
+      },
+      "forward": {
+        "period_h": 24,
+        "phase_count": 2,
+        "capacity_Wh": 1200,
+        "mean_aux_W": 0,
+        "q_Wh": 0,
+        "u_Wh": 0,
+        "one_minus_R": 0,
+        "greatest_start_Wh": 0,
+        "minimum_reserve_Wh": 0,
+        "maximum_state_Wh": 1200,
+        "closure_error_Wh": 0,
+        "numericOK": true,
+        "storageOK": true,
+        "auxOK": true,
+        "conditional_service_gate": true,
+        "violation": null
+      }
+    }
+  ],
+  "scope": "fixed-capacity regression and alternative forward certificate; not a minimum-capacity solver or certified floating-point interval test",
+  "owner_solver_extraction": "unchanged function study prefix before const defaults, return solve injected",
+  "receipt": {
+    "runtime": "functions.exec ECMAScript V8 isolate",
+    "invocation": "Function('ownerSource', source + return review(ownerSource))(ownerSource)",
+    "elapsed_ms": 699,
+    "normal_return": true,
+    "cli_ci_executed": false
+  }
+}
