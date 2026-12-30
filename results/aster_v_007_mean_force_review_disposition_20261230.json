@@ -1,0 +1,78 @@
+{
+  "checks": 67,
+  "max_absolute_residual": 7.105427357601002e-15,
+  "rows": [
+    {
+      "J": 0,
+      "conditional_alt": 0,
+      "marginal_alt": 0.46211715726000974,
+      "deficit_alt": 0.46211715726000974,
+      "review_deficit": 0.4621171572600098,
+      "rare_block": 0.7310585786300049,
+      "owner_error": null
+    },
+    {
+      "J": 2,
+      "conditional_alt": 0.4621171572600098,
+      "marginal_alt": 1.5407439555097887e-33,
+      "deficit_alt": 0.4621171572600098,
+      "review_deficit": 0.4621171572600096,
+      "rare_block": 0.5,
+      "owner_error": null
+    },
+    {
+      "J": 3,
+      "conditional_alt": 0.8834264279891734,
+      "marginal_alt": 0.31389656020677315,
+      "deficit_alt": 1.1973229881959466,
+      "review_deficit": 1.1973229881959464,
+      "rare_block": 0.3071097751428414,
+      "owner_error": null
+    },
+    {
+      "J": 35,
+      "conditional_alt": 1.3132616875183076,
+      "marginal_alt": 32.68673831248136,
+      "deficit_alt": 33.999999999999666,
+      "review_deficit": 33.999999999999666,
+      "rare_block": 6.372794576645352e-15,
+      "owner_error": null
+    },
+    {
+      "J": 40,
+      "conditional_alt": 1.3132616875182235,
+      "marginal_alt": 37.68673831248177,
+      "deficit_alt": 38.99999999999999,
+      "review_deficit": 39,
+      "rare_block": 4.2939552093495996e-17,
+      "owner_error": "Error: chain 39 NaN"
+    },
+    {
+      "J": 45,
+      "conditional_alt": 1.3132616875182228,
+      "marginal_alt": 42.68673831248178,
+      "deficit_alt": 44,
+      "review_deficit": 44,
+      "rare_block": 2.8932442617044543e-19,
+      "owner_error": "Error: chain 44 NaN"
+    }
+  ],
+  "originalCases": [
+    {
+      "J": 0,
+      "owner_net": -0.4621171572600097,
+      "review_net": -0.4621171572600098
+    },
+    {
+      "J": 2,
+      "owner_net": -0.4621171572600098,
+      "review_net": -0.4621171572600096
+    },
+    {
+      "J": 3,
+      "owner_net": -1.1973229881959464,
+      "review_net": -1.1973229881959464
+    }
+  ],
+  "scope": "owner receipt check of saved review fixtures with alternate Bernoulli KL identity; no original or reviewer model executed; not independent scientific review"
+}
