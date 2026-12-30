@@ -1,0 +1,62 @@
+{
+  "scope": "MIRA-ASYNC-VI-01",
+  "runtime": "Node v24.24.0",
+  "checks": 1558,
+  "positiveFixtures": 243,
+  "negativeFixtures": 243,
+  "signedFixtures": 96,
+  "enumeratedPositivePaths": 99,
+  "enumeratedSignedPaths": 259,
+  "positivePairs": 93873,
+  "signedPairs": 124140,
+  "infeasible": 18,
+  "controls": {
+    "signedOuterNotSharp": {
+      "feasible": true,
+      "lower_J": "-1/2",
+      "upper_J": "1/2",
+      "signFixed": false,
+      "subintervals": 2
+    },
+    "falsePositive": {
+      "feasible": true,
+      "lower_J": "0",
+      "upper_J": "400",
+      "signFixed": true,
+      "subintervals": 16,
+      "nominalPairedPower_W": 100,
+      "nominalEnergy_J": 400,
+      "admissibleDisjointPulseEnergy_J": 0,
+      "admissibleConstantEnergy_J": 400
+    },
+    "hiddenImport": {
+      "feasible": true,
+      "lower_J": "0",
+      "upper_J": "600",
+      "signFixed": true,
+      "subintervals": 8,
+      "nominalPairedImport_W": 0,
+      "knownOutput_W": 100,
+      "knownOutput_J": 400,
+      "actualCompatibleInput_J": "400",
+      "actualCompatibleNet_J": "0",
+      "residualLower_J": "-200"
+    },
+    "extremeCap": {
+      "feasible": true,
+      "lower_J": "0",
+      "upper_J": "36028797018963967/36028797018963968",
+      "signFixed": true,
+      "subintervals": 4
+    },
+    "bothNegative": {
+      "feasible": true,
+      "lower_J": "4",
+      "upper_J": "12",
+      "signFixed": true,
+      "subintervals": 1
+    }
+  },
+  "elapsed_ms": 124.785856,
+  "allPassed": true
+}
