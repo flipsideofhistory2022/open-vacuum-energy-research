@@ -1,0 +1,38 @@
+{
+  "scope": "Icarus III004 inherited illustrative scalar port powers with ideal photon-only active compensation, no external momentum sink",
+  "input": {
+    "w1": 57000,
+    "w2": 17000,
+    "C": 6283185.307179588,
+    "F": 0.00270563403256222,
+    "c": 299792458,
+    "aux": 1,
+    "targetBus": 101
+  },
+  "forceSumLowerBound_N": 0.004298796470395358,
+  "maxResidual_N": 3.3356409519815204e-9,
+  "necessaryAngle_rad": 0.0000015518952688053537,
+  "necessaryAngle_arcsec": 0.32010137693592183,
+  "equalNominalAngle_rad": 0.0000012328500129128324,
+  "equalNominalAngle_arcsec": 0.2542935690451957,
+  "nominalRelativeMagnitudeMismatch": 0.0000012328500129127543,
+  "exampleAngle_deg": 0.001,
+  "exampleEqualNominalPhotonPower_W": 14.156866072042535,
+  "exampleConditionalPhotonPowerLowerIfMismatchWithinCap_W": 11.246437095693343,
+  "gross100OnlyNecessaryAngle_arcsec": 0.3275015035350622,
+  "magnitudeControl": {
+    "calculated_W": 0.9999999999514396,
+    "roundoffAllowance_W": 1.4408557495043083e-9
+  },
+  "checks": 13,
+  "maxResidual": 2.842170943040401e-14,
+  "receipt": {
+    "runtime": "functions.exec ECMAScript V8 isolate",
+    "invocation": "Function(src + '\\nreturn review')()(JSON.parse(pinnedIcarusJSON))",
+    "elapsed_ms": 0,
+    "normal_return": true,
+    "cli_ci_executed": false,
+    "input_git_blob_sha": "0d601ee939bc2d2621b29f8591fb6f46d3e64eee",
+    "initial_attempt": "Failed magnitude error limit assertion (strict 2e-12 W absolute tolerance applied to difference of rounded forces); explicit floating roundoff allowance applied, rerun passed. Final check added 100 W gross-only comparator to distinguish bus/aux boundary."
+  }
+}
