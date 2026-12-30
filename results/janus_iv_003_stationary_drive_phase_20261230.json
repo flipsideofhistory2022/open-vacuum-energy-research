@@ -1,0 +1,286 @@
+{
+  "units": "omega=hbar=1; normalized power P/(hbar omega gamma); all model inputs hypothetical",
+  "rows": [
+    {
+      "label": "inherited_flat_negative_detuning",
+      "delta": -0.15,
+      "Omega": 0.1,
+      "gamma": 0.0001,
+      "R": 0.18027756377319945,
+      "steadyBloch": [
+        0.5454544958677731,
+        0.00018181816528925772,
+        -0.8181818347107422
+      ],
+      "independentSolution": [
+        0.5454544958677731,
+        0.00018181816528925772,
+        -0.8181818347107421
+      ],
+      "excitedPopulation": 0.09090908264462888,
+      "directDrivePowerOverHbarOmegaGamma": 0.09090908264462887,
+      "heatOutOverHbarOmegaGamma": 0.09090908264462888,
+      "bareGapWeightedCountOverHbarOmegaGamma": 0.07727272024793455,
+      "secularTheoPowerOverHbarOmegaGamma": 0.09090909090909095,
+      "absoluteNormalizedPowerDifference": 8.264462095767698e-9,
+      "phase_cancel_deg": -0.01909859246367219,
+      "phaseRows": [
+        {
+          "phase_deg": -0.01909859246367219,
+          "y_meas": -2.710505431213761e-20,
+          "apparent_power_over_hbar_omega_gamma": -1.3552527156068805e-17,
+          "relative_power_error": -1.0000000000000002
+        },
+        {
+          "phase_deg": -0.01,
+          "y_meas": 0.0000866183942763494,
+          "apparent_power_over_hbar_omega_gamma": 0.04330919713817471,
+          "relative_power_error": -0.5235987881708811
+        },
+        {
+          "phase_deg": -0.001,
+          "y_meas": 0.00017229818838935008,
+          "apparent_power_over_hbar_omega_gamma": 0.08614909419467504,
+          "relative_power_error": -0.052359877709480473
+        },
+        {
+          "phase_deg": 0,
+          "y_meas": 0.00018181816528925772,
+          "apparent_power_over_hbar_omega_gamma": 0.09090908264462887,
+          "relative_power_error": 0
+        },
+        {
+          "phase_deg": 0.001,
+          "y_meas": 0.00019133814213378035,
+          "apparent_power_over_hbar_omega_gamma": 0.09566907106689018,
+          "relative_power_error": 0.052359877404862885
+        },
+        {
+          "phase_deg": 0.01,
+          "y_meas": 0.000277017930763668,
+          "apparent_power_over_hbar_omega_gamma": 0.13850896538183402,
+          "relative_power_error": 0.5235987577091393
+        },
+        {
+          "phase_deg": 0.01909859246367219,
+          "y_meas": 0.0003636363103764988,
+          "apparent_power_over_hbar_omega_gamma": 0.1818181551882494,
+          "relative_power_error": 0.9999998888888982
+        }
+      ]
+    },
+    {
+      "label": "same_case_smaller_linewidth",
+      "delta": -0.15,
+      "Omega": 0.1,
+      "gamma": 0.00001,
+      "R": 0.18027756377319945,
+      "steadyBloch": [
+        0.5454545449586777,
+        0.00001818181816528926,
+        -0.8181818183471073
+      ],
+      "independentSolution": [
+        0.5454545449586778,
+        0.00001818181816528926,
+        -0.8181818183471075
+      ],
+      "excitedPopulation": 0.09090909082644633,
+      "directDrivePowerOverHbarOmegaGamma": 0.0909090908264463,
+      "heatOutOverHbarOmegaGamma": 0.09090909082644633,
+      "bareGapWeightedCountOverHbarOmegaGamma": 0.07727272720247937,
+      "secularTheoPowerOverHbarOmegaGamma": 0.09090909090909095,
+      "absoluteNormalizedPowerDifference": 8.264465526251133e-11,
+      "phase_cancel_deg": -0.0019098593163953887,
+      "phaseRows": [
+        {
+          "phase_deg": -0.0019098593163953887,
+          "y_meas": 0,
+          "apparent_power_over_hbar_omega_gamma": 0,
+          "relative_power_error": -1
+        },
+        {
+          "phase_deg": -0.01,
+          "y_meas": -0.00007701795892327414,
+          "apparent_power_over_hbar_omega_gamma": -0.3850897946163707,
+          "relative_power_error": -5.235987744630975
+        },
+        {
+          "phase_deg": -0.001,
+          "y_meas": 0.00000866184043350697,
+          "apparent_power_over_hbar_omega_gamma": 0.04330920216753485,
+          "relative_power_error": -0.5235987757240247
+        },
+        {
+          "phase_deg": 0,
+          "y_meas": 0.00001818181816528926,
+          "apparent_power_over_hbar_omega_gamma": 0.0909090908264463,
+          "relative_power_error": 0
+        },
+        {
+          "phase_deg": 0.001,
+          "y_meas": 0.00002770179589153305,
+          "apparent_power_over_hbar_omega_gamma": 0.13850897945766524,
+          "relative_power_error": 0.5235987754194072
+        },
+        {
+          "phase_deg": 0.01,
+          "y_meas": 0.0001133815947000028,
+          "apparent_power_over_hbar_omega_gamma": 0.566907973500014,
+          "relative_power_error": 5.235987714169232
+        },
+        {
+          "phase_deg": 0.0019098593163953887,
+          "y_meas": 0.0000363636363103765,
+          "apparent_power_over_hbar_omega_gamma": 0.18181818155188248,
+          "relative_power_error": 0.9999999988888889
+        }
+      ]
+    },
+    {
+      "label": "positive_detuning_control",
+      "delta": 0.15,
+      "Omega": 0.1,
+      "gamma": 0.0001,
+      "R": 0.18027756377319945,
+      "steadyBloch": [
+        -0.5454544958677731,
+        0.00018181816528925772,
+        -0.8181818347107422
+      ],
+      "independentSolution": [
+        -0.5454544958677731,
+        0.00018181816528925772,
+        -0.8181818347107421
+      ],
+      "excitedPopulation": 0.09090908264462888,
+      "directDrivePowerOverHbarOmegaGamma": 0.09090908264462887,
+      "heatOutOverHbarOmegaGamma": 0.09090908264462888,
+      "bareGapWeightedCountOverHbarOmegaGamma": 0.10454544504132321,
+      "secularTheoPowerOverHbarOmegaGamma": 0.09090909090909095,
+      "absoluteNormalizedPowerDifference": 8.264462095767698e-9,
+      "phase_cancel_deg": 0.01909859246367219,
+      "phaseRows": [
+        {
+          "phase_deg": -0.01909859246367219,
+          "y_meas": 0.0003636363103764988,
+          "apparent_power_over_hbar_omega_gamma": 0.1818181551882494,
+          "relative_power_error": 0.9999998888888982
+        },
+        {
+          "phase_deg": -0.01,
+          "y_meas": 0.000277017930763668,
+          "apparent_power_over_hbar_omega_gamma": 0.13850896538183402,
+          "relative_power_error": 0.5235987577091393
+        },
+        {
+          "phase_deg": -0.001,
+          "y_meas": 0.00019133814213378035,
+          "apparent_power_over_hbar_omega_gamma": 0.09566907106689018,
+          "relative_power_error": 0.052359877404862885
+        },
+        {
+          "phase_deg": 0,
+          "y_meas": 0.00018181816528925772,
+          "apparent_power_over_hbar_omega_gamma": 0.09090908264462887,
+          "relative_power_error": 0
+        },
+        {
+          "phase_deg": 0.001,
+          "y_meas": 0.00017229818838935008,
+          "apparent_power_over_hbar_omega_gamma": 0.08614909419467504,
+          "relative_power_error": -0.052359877709480473
+        },
+        {
+          "phase_deg": 0.01,
+          "y_meas": 0.0000866183942763494,
+          "apparent_power_over_hbar_omega_gamma": 0.04330919713817471,
+          "relative_power_error": -0.5235987881708811
+        },
+        {
+          "phase_deg": 0.01909859246367219,
+          "y_meas": -2.710505431213761e-20,
+          "apparent_power_over_hbar_omega_gamma": -1.3552527156068805e-17,
+          "relative_power_error": -1.0000000000000002
+        }
+      ]
+    },
+    {
+      "label": "resonance_control",
+      "delta": 0,
+      "Omega": 0.2,
+      "gamma": 0.0001,
+      "R": 0.2,
+      "steadyBloch": [
+        0,
+        0.0004999999375000077,
+        -1.2499998437500194e-7
+      ],
+      "independentSolution": [
+        0,
+        0.0004999999375000078,
+        -1.2499998437500196e-7
+      ],
+      "excitedPopulation": 0.4999999375000078,
+      "directDrivePowerOverHbarOmegaGamma": 0.49999993750000776,
+      "heatOutOverHbarOmegaGamma": 0.4999999375000078,
+      "bareGapWeightedCountOverHbarOmegaGamma": 0.4999999375000078,
+      "secularTheoPowerOverHbarOmegaGamma": 0.5,
+      "absoluteNormalizedPowerDifference": 6.249999222860975e-8,
+      "phase_cancel_deg": null,
+      "phaseRows": []
+    },
+    {
+      "label": "no_drive_negative_detuning",
+      "delta": -0.15,
+      "Omega": 0,
+      "gamma": 0.0001,
+      "R": 0.15,
+      "steadyBloch": [
+        0,
+        0,
+        -1
+      ],
+      "independentSolution": [
+        0,
+        0,
+        -1
+      ],
+      "excitedPopulation": 0,
+      "directDrivePowerOverHbarOmegaGamma": 0,
+      "heatOutOverHbarOmegaGamma": 0,
+      "bareGapWeightedCountOverHbarOmegaGamma": 0,
+      "secularTheoPowerOverHbarOmegaGamma": 0,
+      "absoluteNormalizedPowerDifference": 0,
+      "phase_cancel_deg": null,
+      "phaseRows": []
+    },
+    {
+      "label": "no_drive_positive_detuning",
+      "delta": 0.15,
+      "Omega": 0,
+      "gamma": 0.0001,
+      "R": 0.15,
+      "steadyBloch": [
+        0,
+        0,
+        -1
+      ],
+      "independentSolution": [
+        0,
+        0,
+        -1
+      ],
+      "excitedPopulation": 0,
+      "directDrivePowerOverHbarOmegaGamma": 0,
+      "heatOutOverHbarOmegaGamma": 0,
+      "bareGapWeightedCountOverHbarOmegaGamma": 0,
+      "secularTheoPowerOverHbarOmegaGamma": 0,
+      "absoluteNormalizedPowerDifference": 0,
+      "phase_cancel_deg": null,
+      "phaseRows": []
+    }
+  ],
+  "checks": 93,
+  "maxResidual": 1.1102230246251565e-16
+}
