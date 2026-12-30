@@ -1,0 +1,167 @@
+{
+  "checks": 47,
+  "rawNumeric": "[[1800000000000000000,1000000000],[1800000000000000129,1000000000]]",
+  "rawString": "[[\"1800000000000000000\",\"1000000000\"],[\"1800000000000000129\",\"1000000000\"]]",
+  "actualParsedIntegerNumerators": [
+    "1800000000000000000",
+    "1800000000000000256"
+  ],
+  "intendedNanoseconds": "129",
+  "legacyNanoseconds": "256",
+  "oldNumeric": {
+    "feasible": true,
+    "lower_J": "2/78125",
+    "upper_J": "2/78125",
+    "signFixed": true,
+    "subintervals": 1
+  },
+  "oldString": {
+    "feasible": true,
+    "lower_J": "129/10000000",
+    "upper_J": "129/10000000",
+    "signFixed": true,
+    "subintervals": 1
+  },
+  "strictString": {
+    "feasible": true,
+    "lower_J": "129/10000000",
+    "upper_J": "129/10000000",
+    "signFixed": true,
+    "subintervals": 1
+  },
+  "strictUnsafeInput": {
+    "value": null,
+    "error": "Error: invalid exact integer: use a safe integer, bigint or decimal integer string"
+  },
+  "actualInput_J": "129/10000000",
+  "legacyFalseResidual_J": "127/10000000",
+  "strictResidual_J": "0",
+  "invalidRows": [
+    {
+      "label": "unsafe numerator",
+      "input_as_runtime": "[9007199254740992,1]",
+      "legacy": {
+        "value": "9007199254740992",
+        "error": null
+      },
+      "strict": {
+        "value": null,
+        "error": "Error: invalid exact integer: use a safe integer, bigint or decimal integer string"
+      }
+    },
+    {
+      "label": "unsafe denominator",
+      "input_as_runtime": "[1,9007199254740992]",
+      "legacy": {
+        "value": "1/9007199254740992",
+        "error": null
+      },
+      "strict": {
+        "value": null,
+        "error": "Error: invalid exact integer: use a safe integer, bigint or decimal integer string"
+      }
+    },
+    {
+      "label": "one-item pair",
+      "input_as_runtime": "[1]",
+      "legacy": {
+        "value": "1",
+        "error": null
+      },
+      "strict": {
+        "value": null,
+        "error": "Error: rational pair must contain exactly two integers"
+      }
+    },
+    {
+      "label": "three-item pair",
+      "input_as_runtime": "[1,2,3]",
+      "legacy": {
+        "value": "1/2",
+        "error": null
+      },
+      "strict": {
+        "value": null,
+        "error": "Error: rational pair must contain exactly two integers"
+      }
+    },
+    {
+      "label": "undefined denominator",
+      "input_as_runtime": "[1,null]",
+      "legacy": {
+        "value": "1",
+        "error": null
+      },
+      "strict": {
+        "value": null,
+        "error": "Error: invalid exact integer: use a safe integer, bigint or decimal integer string"
+      }
+    },
+    {
+      "label": "boolean numerator",
+      "input_as_runtime": "[true,2]",
+      "legacy": {
+        "value": "1/2",
+        "error": null
+      },
+      "strict": {
+        "value": null,
+        "error": "Error: invalid exact integer: use a safe integer, bigint or decimal integer string"
+      }
+    },
+    {
+      "label": "blank integer string",
+      "input_as_runtime": "[\"\",2]",
+      "legacy": {
+        "value": "0",
+        "error": null
+      },
+      "strict": {
+        "value": null,
+        "error": "Error: invalid exact integer: use a safe integer, bigint or decimal integer string"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "label": "disjoint pulses",
+      "feasible": true,
+      "lower_J": "0",
+      "upper_J": "400",
+      "signFixed": true,
+      "subintervals": 16
+    },
+    {
+      "label": "hidden input",
+      "feasible": true,
+      "lower_J": "0",
+      "upper_J": "600",
+      "signFixed": true,
+      "subintervals": 8
+    },
+    {
+      "label": "signed outer enclosure",
+      "feasible": true,
+      "lower_J": "-1/2",
+      "upper_J": "1/2",
+      "signFixed": false,
+      "subintervals": 2
+    },
+    {
+      "label": "exact high-slew cap",
+      "feasible": true,
+      "lower_J": "0",
+      "upper_J": "36028797018963967/36028797018963968",
+      "signFixed": true,
+      "subintervals": 4
+    }
+  ],
+  "scope": "input decoding only, original exact envelope solver retained; invalid numeric token cannot be recovered after JSON.parse; no empirical data, no new calibration or arbitrary external data validation",
+  "receipt": {
+    "runtime": "functions.exec ECMAScript V8 isolate",
+    "invocation": "Function('ownerSource', source + return review(ownerSource))(ownerSource)",
+    "elapsed_ms": 15,
+    "normal_return": true,
+    "cli_ci_executed": false
+  }
+}
