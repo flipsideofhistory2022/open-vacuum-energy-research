@@ -1,0 +1,112 @@
+{
+  "scope": "MIRA-INTERSAMPLE-01",
+  "runtime": "Node v24.24.0",
+  "assertions": 1685150,
+  "fixtures": 3000,
+  "feasibleFixtures": 2586,
+  "infeasibleFixtures": 414,
+  "enumeratedPaths": 7195,
+  "meshCases": 240,
+  "meshPoints": 558144,
+  "meshSubintervalsPerGap": 512,
+  "maxExactError": 0,
+  "maxMeshError": 0.00002761320634903086,
+  "controls": {
+    "exactRamp": {
+      "feasible": true,
+      "lower": 2,
+      "upper": 2,
+      "L": [
+        0,
+        2
+      ],
+      "U": [
+        0,
+        2
+      ]
+    },
+    "zeroSlew": {
+      "feasible": true,
+      "lower": 5,
+      "upper": 10,
+      "L": [
+        1,
+        1,
+        1
+      ],
+      "U": [
+        2,
+        2,
+        2
+      ]
+    },
+    "nonlocalConflict": {
+      "feasible": false
+    },
+    "clipped": {
+      "feasible": true,
+      "lower": -0.875,
+      "upper": 1.5,
+      "L": [
+        0,
+        0
+      ],
+      "U": [
+        0,
+        0
+      ]
+    },
+    "signed": {
+      "feasible": true,
+      "lower": -2,
+      "upper": 0,
+      "L": [
+        -1,
+        -1
+      ],
+      "U": [
+        -1,
+        -1
+      ]
+    },
+    "globalTightening": {
+      "feasible": true,
+      "lower": -1,
+      "upper": 1,
+      "L": [
+        0,
+        -1,
+        0
+      ],
+      "U": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "hidden": {
+    "seconds": 10,
+    "samplePeriod_s": 1,
+    "observedInput_W": 1,
+    "certifiedHypotheticalSlew_W_per_s": 396,
+    "inputBounds_J": [
+      0.025252525252454916,
+      1000
+    ],
+    "knownOutput_J": 1000,
+    "naiveInput_J": 10,
+    "naiveApparentGain": 100,
+    "naiveResidual_J": 990,
+    "correctedNetInterval_J": [
+      0,
+      999.9747474747476
+    ],
+    "admissibleTentPeak_W": 199,
+    "idealBufferCapacity_J": 24.75,
+    "idealBufferStartEnd_J": 12.375,
+    "exampleActualNet_J": 0
+  },
+  "elapsed_ms": 811.20433,
+  "allPassed": true
+}
