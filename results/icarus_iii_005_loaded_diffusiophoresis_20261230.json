@@ -1,0 +1,249 @@
+{
+  "scope": "ICARUS-III-005",
+  "execution": "JavaScript V8 executed; no chemistry or physical experiment",
+  "reference_fixture": {
+    "a_m": 5e-7,
+    "mu_Pa_s": 0.001,
+    "U0_m_s": 0.000001,
+    "B1_m_s": 0.0000015,
+    "zeta_N_s_m": 9.424777960769378e-9,
+    "stall_force_N": 9.424777960769378e-15,
+    "reference_drag_power_W": 9.424777960769377e-21,
+    "source": "Williams et al. Phys Rev Fluids 9,014201 (2024), 1 µm diameter and order 1 µm/s; viscosity and exact speed stipulated, not fitted"
+  },
+  "max_power": {
+    "x": 0.5,
+    "U_m_s": 5e-7,
+    "F_N": 4.712388980384689e-15,
+    "Pload_W": 2.3561944901923444e-21,
+    "Pslip_W": 2.3561944901923444e-20,
+    "D_W": 2.12057504117311e-20,
+    "eta": 0.09999999999999999,
+    "Pdirect_W": 4.712388980384689e-21
+  },
+  "max_efficiency": {
+    "x": 0.5505102572168221,
+    "U_m_s": 5.505102572168221e-7,
+    "F_N": 4.236341021374791e-15,
+    "Pload_W": 2.332149185335211e-21,
+    "Pslip_W": 2.3085896942913545e-20,
+    "D_W": 2.0753747757578333e-20,
+    "eta": 0.10102051443364381,
+    "Pdirect_W": 5.188436939394586e-21
+  },
+  "ideal_100W_independent_particles": 4.244131815783876e+22,
+  "rows": [
+    {
+      "x": 0,
+      "U_m_s": 0,
+      "F_N": 9.424777960769378e-15,
+      "Pload_W": 0,
+      "Pslip_W": 2.827433388230813e-20,
+      "D_W": 2.827433388230813e-20,
+      "eta": 0,
+      "Pdirect_W": 0
+    },
+    {
+      "x": 0.25,
+      "U_m_s": 2.5e-7,
+      "F_N": 7.068583470577034e-15,
+      "Pload_W": 1.7671458676442585e-21,
+      "Pslip_W": 2.591813939211579e-20,
+      "D_W": 2.4150993524471532e-20,
+      "eta": 0.06818181818181819,
+      "Pdirect_W": 2.3561944901923447e-21
+    },
+    {
+      "x": 0.5,
+      "U_m_s": 5e-7,
+      "F_N": 4.712388980384689e-15,
+      "Pload_W": 2.3561944901923444e-21,
+      "Pslip_W": 2.3561944901923444e-20,
+      "D_W": 2.12057504117311e-20,
+      "eta": 0.09999999999999999,
+      "Pdirect_W": 4.712388980384689e-21
+    },
+    {
+      "x": 0.5505102572168221,
+      "U_m_s": 5.505102572168221e-7,
+      "F_N": 4.236341021374791e-15,
+      "Pload_W": 2.332149185335211e-21,
+      "Pslip_W": 2.3085896942913545e-20,
+      "D_W": 2.0753747757578333e-20,
+      "eta": 0.10102051443364381,
+      "Pdirect_W": 5.188436939394586e-21
+    },
+    {
+      "x": 0.75,
+      "U_m_s": 7.5e-7,
+      "F_N": 2.356194490192344e-15,
+      "Pload_W": 1.767145867644258e-21,
+      "Pslip_W": 2.12057504117311e-20,
+      "D_W": 1.9438604544086842e-20,
+      "eta": 0.08333333333333333,
+      "Pdirect_W": 7.068583470577034e-21
+    },
+    {
+      "x": 1,
+      "U_m_s": 0.000001,
+      "F_N": 0,
+      "Pload_W": 0,
+      "Pslip_W": 1.8849555921538755e-20,
+      "D_W": 1.8849555921538755e-20,
+      "eta": 0,
+      "Pdirect_W": 9.424777960769377e-21
+    }
+  ],
+  "quadrature": [
+    {
+      "x": 0,
+      "n": 8192,
+      "F_N": 9.424778241649652e-15,
+      "Pslip_W": 2.8274334092968364e-20,
+      "D_W": 2.8274334092968364e-20
+    },
+    {
+      "x": 0.25,
+      "n": 8192,
+      "F_N": 7.06858375145733e-15,
+      "Pslip_W": 2.5918139585221054e-20,
+      "D_W": 2.4150993647356666e-20
+    },
+    {
+      "x": 0.5,
+      "n": 8192,
+      "F_N": 4.71238926126496e-15,
+      "Pslip_W": 2.356194507747367e-20,
+      "D_W": 2.120575044684114e-20
+    },
+    {
+      "x": 0.5505102572168221,
+      "n": 8192,
+      "F_N": 4.236341302255042e-15,
+      "Pslip_W": 2.3085897114916835e-20,
+      "D_W": 2.0753747774954145e-20
+    },
+    {
+      "x": 0.75,
+      "n": 8192,
+      "F_N": 2.3561947710726012e-15,
+      "Pslip_W": 2.1205750569726354e-20,
+      "D_W": 1.943860449142181e-20
+    },
+    {
+      "x": 1,
+      "n": 8192,
+      "F_N": 2.80880253720227e-22,
+      "Pslip_W": 1.8849556061978887e-20,
+      "D_W": 1.8849555781098664e-20
+    }
+  ],
+  "checks": [
+    {
+      "name": "surface force x=0",
+      "pass": true
+    },
+    {
+      "name": "surface slip work x=0",
+      "pass": true
+    },
+    {
+      "name": "surface dissipation x=0",
+      "pass": true
+    },
+    {
+      "name": "surface force x=0.25",
+      "pass": true
+    },
+    {
+      "name": "surface slip work x=0.25",
+      "pass": true
+    },
+    {
+      "name": "surface dissipation x=0.25",
+      "pass": true
+    },
+    {
+      "name": "surface force x=0.5",
+      "pass": true
+    },
+    {
+      "name": "surface slip work x=0.5",
+      "pass": true
+    },
+    {
+      "name": "surface dissipation x=0.5",
+      "pass": true
+    },
+    {
+      "name": "surface force x=0.5505102572168221",
+      "pass": true
+    },
+    {
+      "name": "surface slip work x=0.5505102572168221",
+      "pass": true
+    },
+    {
+      "name": "surface dissipation x=0.5505102572168221",
+      "pass": true
+    },
+    {
+      "name": "surface force x=0.75",
+      "pass": true
+    },
+    {
+      "name": "surface slip work x=0.75",
+      "pass": true
+    },
+    {
+      "name": "surface dissipation x=0.75",
+      "pass": true
+    },
+    {
+      "name": "surface force x=1",
+      "pass": true
+    },
+    {
+      "name": "surface slip work x=1",
+      "pass": true
+    },
+    {
+      "name": "surface dissipation x=1",
+      "pass": true
+    },
+    {
+      "name": "grid maximum power",
+      "pass": true
+    },
+    {
+      "name": "grid maximum efficiency",
+      "pass": true
+    },
+    {
+      "name": "efficiency stationary expression",
+      "pass": true
+    },
+    {
+      "name": "stall and unloaded zero useful work",
+      "pass": true
+    },
+    {
+      "name": "Lighthill proxy one half",
+      "pass": true
+    },
+    {
+      "name": "load operating-point efficiency one tenth",
+      "pass": true
+    },
+    {
+      "name": "direct-force comparison at max power",
+      "pass": true
+    },
+    {
+      "name": "all energy ledgers positive",
+      "pass": true
+    }
+  ],
+  "total": 26,
+  "passed": 26
+}
