@@ -1,0 +1,786 @@
+{
+  "checks": 85,
+  "maxControlResidual": 1.4901161193847656e-8,
+  "rows": [
+    {
+      "label": "long gap clipped input",
+      "t": [
+        0,
+        1000000
+      ],
+      "l": [
+        0,
+        0
+      ],
+      "u": [
+        0,
+        0
+      ],
+      "k": 1000000000,
+      "floor": 0,
+      "cap": 100,
+      "old": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 99975168,
+        "L": [
+          0,
+          0
+        ],
+        "U": [
+          0,
+          0
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 99999999.99999002,
+        "L": [
+          0,
+          0
+        ],
+        "U": [
+          0,
+          0
+        ]
+      },
+      "reference": [
+        0,
+        99999999.99999
+      ]
+    },
+    {
+      "label": "loose slew 1 W cap",
+      "t": [
+        0,
+        1
+      ],
+      "l": [
+        0,
+        0
+      ],
+      "u": [
+        0,
+        0
+      ],
+      "k": 36028797018963970,
+      "floor": 0,
+      "cap": 1,
+      "old": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 0,
+        "L": [
+          0,
+          0
+        ],
+        "U": [
+          0,
+          0
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 1,
+        "L": [
+          0,
+          0
+        ],
+        "U": [
+          0,
+          0
+        ]
+      },
+      "reference": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "signed reflected lower",
+      "t": [
+        0,
+        1000000
+      ],
+      "l": [
+        0,
+        0
+      ],
+      "u": [
+        0,
+        0
+      ],
+      "k": 1000000000,
+      "floor": -100,
+      "cap": 0,
+      "old": {
+        "feasible": true,
+        "lower": -99975168,
+        "upper": 0,
+        "L": [
+          0,
+          0
+        ],
+        "U": [
+          0,
+          0
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": -99999999.99999002,
+        "upper": 0,
+        "L": [
+          0,
+          0
+        ],
+        "U": [
+          0,
+          0
+        ]
+      },
+      "reference": [
+        -99999999.99999,
+        0
+      ]
+    },
+    {
+      "label": "exact ramp",
+      "t": [
+        0,
+        2
+      ],
+      "l": [
+        0,
+        2
+      ],
+      "u": [
+        0,
+        2
+      ],
+      "k": 1,
+      "floor": null,
+      "cap": null,
+      "old": {
+        "feasible": true,
+        "lower": 2,
+        "upper": 2,
+        "L": [
+          0,
+          2
+        ],
+        "U": [
+          0,
+          2
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": 2,
+        "upper": 2,
+        "L": [
+          0,
+          2
+        ],
+        "U": [
+          0,
+          2
+        ]
+      },
+      "reference": [
+        2,
+        2
+      ]
+    },
+    {
+      "label": "zero slew",
+      "t": [
+        0,
+        2,
+        5
+      ],
+      "l": [
+        -3,
+        1,
+        0
+      ],
+      "u": [
+        2,
+        3,
+        4
+      ],
+      "k": 0,
+      "floor": -5,
+      "cap": 5,
+      "old": {
+        "feasible": true,
+        "lower": 5,
+        "upper": 10,
+        "L": [
+          1,
+          1,
+          1
+        ],
+        "U": [
+          2,
+          2,
+          2
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": 5,
+        "upper": 10,
+        "L": [
+          1,
+          1,
+          1
+        ],
+        "U": [
+          2,
+          2,
+          2
+        ]
+      },
+      "reference": [
+        5,
+        10
+      ]
+    },
+    {
+      "label": "nonlocal conflict",
+      "t": [
+        0,
+        1,
+        2
+      ],
+      "l": [
+        0,
+        0,
+        3
+      ],
+      "u": [
+        0,
+        3,
+        3
+      ],
+      "k": 1,
+      "floor": null,
+      "cap": null,
+      "old": {
+        "feasible": false
+      },
+      "stable": {
+        "feasible": false
+      },
+      "reference": null
+    },
+    {
+      "label": "clipped",
+      "t": [
+        0,
+        2
+      ],
+      "l": [
+        0,
+        0
+      ],
+      "u": [
+        0,
+        0
+      ],
+      "k": 2,
+      "floor": -0.5,
+      "cap": 1,
+      "old": {
+        "feasible": true,
+        "lower": -0.875,
+        "upper": 1.5,
+        "L": [
+          0,
+          0
+        ],
+        "U": [
+          0,
+          0
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": -0.875,
+        "upper": 1.5,
+        "L": [
+          0,
+          0
+        ],
+        "U": [
+          0,
+          0
+        ]
+      },
+      "reference": [
+        -0.875,
+        1.5
+      ]
+    },
+    {
+      "label": "signed",
+      "t": [
+        0,
+        1
+      ],
+      "l": [
+        -1,
+        -1
+      ],
+      "u": [
+        -1,
+        -1
+      ],
+      "k": 4,
+      "floor": null,
+      "cap": null,
+      "old": {
+        "feasible": true,
+        "lower": -2,
+        "upper": 0,
+        "L": [
+          -1,
+          -1
+        ],
+        "U": [
+          -1,
+          -1
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": -2,
+        "upper": 0,
+        "L": [
+          -1,
+          -1
+        ],
+        "U": [
+          -1,
+          -1
+        ]
+      },
+      "reference": [
+        -2,
+        0
+      ]
+    },
+    {
+      "label": "global tightening",
+      "t": [
+        0,
+        1,
+        2
+      ],
+      "l": [
+        0,
+        -5,
+        0
+      ],
+      "u": [
+        0,
+        5,
+        0
+      ],
+      "k": 1,
+      "floor": null,
+      "cap": null,
+      "old": {
+        "feasible": true,
+        "lower": -1,
+        "upper": 1,
+        "L": [
+          0,
+          -1,
+          0
+        ],
+        "U": [
+          0,
+          1,
+          0
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": -1,
+        "upper": 1,
+        "L": [
+          0,
+          -1,
+          0
+        ],
+        "U": [
+          0,
+          1,
+          0
+        ]
+      },
+      "reference": [
+        -1,
+        1
+      ]
+    },
+    {
+      "label": "hidden input",
+      "t": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "l": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "u": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "k": 396,
+      "floor": 0,
+      "cap": null,
+      "old": {
+        "feasible": true,
+        "lower": 0.025252525252454916,
+        "upper": 1000,
+        "L": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": 0.025252525252525252,
+        "upper": 1000,
+        "L": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reference": [
+        0.025252525252525252,
+        1000
+      ]
+    },
+    {
+      "label": "asymmetric capped upper",
+      "t": [
+        0,
+        4
+      ],
+      "l": [
+        1,
+        3
+      ],
+      "u": [
+        1,
+        3
+      ],
+      "k": 4,
+      "floor": 0,
+      "cap": 5,
+      "old": {
+        "feasible": true,
+        "lower": 1.25,
+        "upper": 17.5,
+        "L": [
+          1,
+          3
+        ],
+        "U": [
+          1,
+          3
+        ]
+      },
+      "stable": {
+        "feasible": true,
+        "lower": 1.25,
+        "upper": 17.5,
+        "L": [
+          1,
+          3
+        ],
+        "U": [
+          1,
+          3
+        ]
+      },
+      "reference": [
+        1.25,
+        17.5
+      ]
+    }
+  ],
+  "longGap": {
+    "exactUpperNumerator": "99999999999990000",
+    "exactUpperDenominator": "1000000000",
+    "expectedUpper_J": 99999999.99999,
+    "output_W": 99.99,
+    "output_J": 99990000,
+    "oldResidual_J": 14832,
+    "stableResidual_J": -9999.999990016222,
+    "actualInput_J": 99990000,
+    "actualNet_J": 0,
+    "ramp_s": 100,
+    "plateau_s": 999800,
+    "actualSlew_W_per_s": 1,
+    "idealBufferMinRelative_J": -4999.00005,
+    "idealBufferMaxRelative_J": 4999.00005,
+    "idealBufferCapacity_J": 9998.0001
+  },
+  "scope": "clipped branch technical regression; floating point not outward-rounded or interval-certified; unclipped formula and knot solver not revalidated",
+  "receipt": {
+    "runtime": "functions.exec ECMAScript V8 isolate",
+    "invocation": "Function('ownerSource', source + return review(ownerSource))(ownerSource)",
+    "elapsed_ms": 1,
+    "normal_return": true,
+    "cli_ci_executed": false
+  },
+  "preliminary_cases": [
+    {
+      "h": 1,
+      "k": 72057594037927940,
+      "cap": 1,
+      "p": 0,
+      "a": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 0,
+        "L": [
+          0,
+          0
+        ],
+        "U": [
+          0,
+          0
+        ]
+      },
+      "exact": 1,
+      "ratio": 0,
+      "output90J": 0.9,
+      "oldResidual": 0.9,
+      "newResidual": -0.09999999999999998
+    },
+    {
+      "h": 1,
+      "k": 1152921504606847000,
+      "cap": 100,
+      "p": 1,
+      "a": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 128,
+        "L": [
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1
+        ]
+      },
+      "exact": 99.99999999999999,
+      "ratio": 1.2800000000000002,
+      "output90J": 90,
+      "oldResidual": -38,
+      "newResidual": -9.999999999999986
+    },
+    {
+      "h": 4096,
+      "k": 281474976710656,
+      "cap": 100,
+      "p": 1,
+      "a": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 524288,
+        "L": [
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1
+        ]
+      },
+      "exact": 409599.99999999994,
+      "ratio": 1.2800000000000002,
+      "output90J": 368640,
+      "oldResidual": -155648,
+      "newResidual": -40959.99999999994
+    },
+    {
+      "h": 1000000,
+      "k": 1000000000000,
+      "cap": 100,
+      "p": 1,
+      "a": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 134217728,
+        "L": [
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1
+        ]
+      },
+      "exact": 99999999.99999999,
+      "ratio": 1.3421772800000003,
+      "output90J": 90000000,
+      "oldResidual": -44217728,
+      "newResidual": -9999999.999999985
+    },
+    {
+      "h": 1000000,
+      "k": 1000000000,
+      "cap": 100,
+      "p": 1,
+      "a": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 100007936,
+        "L": [
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1
+        ]
+      },
+      "exact": 99999999.9999902,
+      "ratio": 1.0000793600000981,
+      "output90J": 90000000,
+      "oldResidual": -10007936,
+      "newResidual": -9999999.999990195
+    },
+    {
+      "h": 3600,
+      "k": 1000000000000,
+      "cap": 100,
+      "p": 1,
+      "a": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 360448,
+        "L": [
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1
+        ]
+      },
+      "exact": 359999.9999999902,
+      "ratio": 1.0012444444444717,
+      "output90J": 324000,
+      "oldResidual": -36448,
+      "newResidual": -35999.99999999022
+    },
+    {
+      "h": 1000000,
+      "k": 10000000000,
+      "cap": 100,
+      "p": 1,
+      "a": {
+        "feasible": true,
+        "lower": 0,
+        "upper": 100139008,
+        "L": [
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1
+        ]
+      },
+      "exact": 99999999.99999902,
+      "ratio": 1.00139008000001,
+      "output90J": 90000000,
+      "oldResidual": -10139008,
+      "newResidual": -9999999.999999017
+    }
+  ]
+}
