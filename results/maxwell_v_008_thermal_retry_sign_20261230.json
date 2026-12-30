@@ -1,0 +1,331 @@
+{
+  "checks": 64,
+  "maxRelativeResidual": 1.1335961188015462e-15,
+  "rows": [
+    {
+      "label": "owner example",
+      "x": 2,
+      "N": 100,
+      "old": {
+        "P": 0.999999516079784,
+        "H": 2.9290533224348265,
+        "HB": 0.00000752077129313262,
+        "conditional": 2.9290458016635332,
+        "energy": 1.999999032159568,
+        "batteryF": 1.999991511388275,
+        "net": -0.9290542902752585
+      },
+      "stable": {
+        "x": 2,
+        "N": 100,
+        "p": 0.1353352832366127,
+        "f": 0.8646647167633873,
+        "lnF": -0.14541345786885906,
+        "noSuccess": 4.839202159550811e-7,
+        "lnNoSuccess": -14.541345786885906,
+        "P": 0.999999516079784,
+        "H": 2.9290533224348265,
+        "HB": 0.000007520771292333011,
+        "conditional": 2.929045801663534,
+        "energy": 1.999999032159568,
+        "batteryF": 1.9999915113882756,
+        "net": -0.9290542902752587,
+        "coeff": -0.9290547398636291
+      },
+      "old_to_stable_net_ratio": 0.9999999999999999
+    },
+    {
+      "label": "owner one-attempt",
+      "x": 2,
+      "N": 1,
+      "old": {
+        "P": 0.1353352832366127,
+        "H": 0.39640445283498715,
+        "HB": 0.39640445283498715,
+        "conditional": 0,
+        "energy": 0.2706705664732254,
+        "batteryF": -0.12573388636176175,
+        "net": -0.12573388636176175
+      },
+      "stable": {
+        "x": 2,
+        "N": 1,
+        "p": 0.1353352832366127,
+        "f": 0.8646647167633873,
+        "lnF": -0.14541345786885906,
+        "noSuccess": 0.8646647167633873,
+        "lnNoSuccess": -0.14541345786885906,
+        "P": 0.1353352832366127,
+        "H": 0.39640445283498715,
+        "HB": 0.39640445283498715,
+        "conditional": 0,
+        "energy": 0.2706705664732254,
+        "batteryF": -0.12573388636176175,
+        "net": -0.12573388636176178,
+        "coeff": -0.9290547398636291
+      },
+      "old_to_stable_net_ratio": 0.9999999999999998
+    },
+    {
+      "label": "owner high-gap control",
+      "x": 10,
+      "N": 1000,
+      "old": {
+        "P": 0.04438575843418843,
+        "H": 0.4882423352056671,
+        "HB": 0.18164018995421705,
+        "conditional": 0.3066021452514501,
+        "energy": 0.4438575843418843,
+        "batteryF": 0.2622173943876673,
+        "net": -0.044384750863782796
+      },
+      "stable": {
+        "x": 10,
+        "N": 1000,
+        "p": 0.000045399929762484854,
+        "f": 0.9999546000702375,
+        "lnF": -0.000045400960370489214,
+        "noSuccess": 0.9556142415658115,
+        "lnNoSuccess": -0.04540096037048921,
+        "P": 0.04438575843418843,
+        "H": 0.48824233520566707,
+        "HB": 0.18164018995421705,
+        "conditional": 0.30660214525145,
+        "energy": 0.4438575843418843,
+        "batteryF": 0.2622173943876673,
+        "net": -0.04438475086378276,
+        "coeff": -0.9999772996915854
+      },
+      "old_to_stable_net_ratio": 1.0000000000000009
+    },
+    {
+      "label": "near-degenerate relative error",
+      "x": 1e-16,
+      "N": 100,
+      "old": {
+        "P": 1,
+        "H": 4.189626486814325e-15,
+        "HB": 0,
+        "conditional": 4.189626486814325e-15,
+        "energy": 1e-16,
+        "batteryF": 1e-16,
+        "net": -4.089626486814325e-15
+      },
+      "stable": {
+        "x": 1e-16,
+        "N": 100,
+        "p": 0.9999999999999999,
+        "f": 1e-16,
+        "lnF": -36.841361487904734,
+        "noSuccess": 0,
+        "lnNoSuccess": -3684.1361487904733,
+        "P": 1,
+        "H": 3.784136148790474e-15,
+        "HB": 0,
+        "conditional": 3.784136148790474e-15,
+        "energy": 1e-16,
+        "batteryF": 1e-16,
+        "net": -3.684136148790474e-15,
+        "coeff": -3.684136148790474e-15
+      },
+      "old_to_stable_net_ratio": 1.1100638851680267
+    },
+    {
+      "label": "rounded success",
+      "x": 5e-17,
+      "N": 100,
+      "old": {
+        "P": 1,
+        "H": 0,
+        "HB": 0,
+        "conditional": 0,
+        "energy": 5e-17,
+        "batteryF": 5e-17,
+        "net": 5e-17
+      },
+      "stable": {
+        "x": 5e-17,
+        "N": 100,
+        "p": 1,
+        "f": 5e-17,
+        "lnF": -37.534508668464674,
+        "noSuccess": 0,
+        "lnNoSuccess": -3753.4508668464673,
+        "P": 1,
+        "H": 1.9267254334232336e-15,
+        "HB": 0,
+        "conditional": 1.9267254334232336e-15,
+        "energy": 5e-17,
+        "batteryF": 5e-17,
+        "net": -1.8767254334232336e-15,
+        "coeff": -1.8767254334232336e-15
+      },
+      "old_to_stable_net_ratio": -0.02664214973034052
+    },
+    {
+      "label": "rounded success 1 slot",
+      "x": 1e-17,
+      "N": 1,
+      "old": {
+        "P": 1,
+        "H": 0,
+        "HB": 0,
+        "conditional": 0,
+        "energy": 1e-17,
+        "batteryF": 1e-17,
+        "net": 1e-17
+      },
+      "stable": {
+        "x": 1e-17,
+        "N": 1,
+        "p": 1,
+        "f": 1e-17,
+        "lnF": -39.14394658089878,
+        "noSuccess": 9.99999999999999e-18,
+        "lnNoSuccess": -39.14394658089878,
+        "P": 1,
+        "H": 4.014394658089878e-16,
+        "HB": 4.014394658089874e-16,
+        "conditional": 0,
+        "energy": 1e-17,
+        "batteryF": -3.9143946580898736e-16,
+        "net": -3.914394658089878e-16,
+        "coeff": -3.914394658089878e-16
+      },
+      "old_to_stable_net_ratio": -0.025546734229603046
+    },
+    {
+      "label": "rounded success 100 slots",
+      "x": 1e-17,
+      "N": 100,
+      "old": {
+        "P": 1,
+        "H": 0,
+        "HB": 0,
+        "conditional": 0,
+        "energy": 1e-17,
+        "batteryF": 1e-17,
+        "net": 1e-17
+      },
+      "stable": {
+        "x": 1e-17,
+        "N": 100,
+        "p": 1,
+        "f": 1e-17,
+        "lnF": -39.14394658089878,
+        "noSuccess": 0,
+        "lnNoSuccess": -3914.394658089878,
+        "P": 1,
+        "H": 4.014394658089878e-16,
+        "HB": 0,
+        "conditional": 4.014394658089878e-16,
+        "energy": 1e-17,
+        "batteryF": 1e-17,
+        "net": -3.914394658089878e-16,
+        "coeff": -3.914394658089878e-16
+      },
+      "old_to_stable_net_ratio": -0.025546734229603046
+    }
+  ],
+  "underflow_control": "Error: numerical indeterminacy: success probability subnormal/underflow",
+  "scope": "infinite oscillator p=exp(-x), specific technical sign regression. Tiny x theoretical only; no arbitrary precision or interval/finite oscillator extension; owner exact theorem retained",
+  "receipt": {
+    "runtime": "functions.exec ECMAScript V8 isolate",
+    "invocation": "Function('ownerSource', source + return review(ownerSource))(ownerSource)",
+    "elapsed_ms": 1,
+    "normal_return": true,
+    "cli_ci_executed": false
+  },
+  "preliminary_cases": [
+    {
+      "x": 0.0001,
+      "p": 0.9999000049998333,
+      "f": 0.00009999500016666251,
+      "old": {
+        "P": 1,
+        "H": 0.0010210850906429252,
+        "HB": 0,
+        "conditional": 0.0010210850906429252,
+        "energy": 0.0001,
+        "batteryF": 0.0001,
+        "net": -0.0009210850906429251
+      },
+      "stableNet": -0.0009210850906429129
+    },
+    {
+      "x": 1e-12,
+      "p": 0.999999999999,
+      "f": 9.999999999995e-13,
+      "old": {
+        "P": 1,
+        "H": 2.863040986999619e-11,
+        "HB": 0,
+        "conditional": 2.863040986999619e-11,
+        "energy": 1e-12,
+        "batteryF": 1e-12,
+        "net": -2.763040986999619e-11
+      },
+      "stableNet": -2.7631021115942863e-11
+    },
+    {
+      "x": 1e-16,
+      "p": 0.9999999999999999,
+      "f": 1e-16,
+      "old": {
+        "P": 1,
+        "H": 4.189626486814325e-15,
+        "HB": 0,
+        "conditional": 4.189626486814325e-15,
+        "energy": 1e-16,
+        "batteryF": 1e-16,
+        "net": -4.089626486814325e-15
+      },
+      "stableNet": -3.684136148790473e-15
+    },
+    {
+      "x": 5e-17,
+      "p": 1,
+      "f": 5e-17,
+      "old": {
+        "P": 1,
+        "H": 0,
+        "HB": 0,
+        "conditional": 0,
+        "energy": 5e-17,
+        "batteryF": 5e-17,
+        "net": 5e-17
+      },
+      "stableNet": -1.8767254334232336e-15
+    },
+    {
+      "x": 1e-17,
+      "p": 1,
+      "f": 1e-17,
+      "old": {
+        "P": 1,
+        "H": 0,
+        "HB": 0,
+        "conditional": 0,
+        "energy": 1e-17,
+        "batteryF": 1e-17,
+        "net": 1e-17
+      },
+      "stableNet": -3.914394658089878e-16
+    },
+    {
+      "x": 1e-20,
+      "p": 1,
+      "f": 1e-20,
+      "old": {
+        "P": 1,
+        "H": 0,
+        "HB": 0,
+        "conditional": 0,
+        "energy": 1e-20,
+        "batteryF": 1e-20,
+        "net": 1e-20
+      },
+      "stableNet": -4.605170185988091e-19
+    }
+  ]
+}
