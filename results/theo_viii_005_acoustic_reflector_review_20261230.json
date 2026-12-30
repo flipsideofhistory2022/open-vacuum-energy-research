@@ -1,0 +1,498 @@
+{
+  "scope": "ICARUS-III-006 / THEO independent phase-matching review",
+  "fixture": {
+    "sound_speed_m_s": 1480,
+    "theta_deg": 50.6,
+    "incident_direction_cosine": 0.6347305132022675,
+    "ideal_intercepted_W": 4.051802993387039,
+    "inherited_optimum_m_s": 0.08164515408521476,
+    "provenance": "Icarus III006 conditional ideal inferred input and synthetic optimum; not measured"
+  },
+  "rows": [
+    {
+      "label": "stall",
+      "side": 1,
+      "s": 0,
+      "v_m_s": 0,
+      "r": 1,
+      "n": [
+        0.9040825496607783,
+        -0.4273578633871925
+      ],
+      "t": [
+        0.4273578633871925,
+        0.9040825496607783
+      ],
+      "kt": 0.9040825496607783,
+      "kNi": 0.4273578633871923,
+      "kNo": -0.4273578633871925,
+      "kPlus": 0.42735786338719267,
+      "kMinus": -0.42735786338719267,
+      "group_in_normal_over_c": 0.4273578633871923,
+      "group_out_normal_over_c": -0.4273578633871925,
+      "normal_tilt_deg": 25.30000000000001,
+      "normal_tilt_change_deg": 1.0658141036401503e-14,
+      "quiescent_base_normal_mismatch_m_s": 0,
+      "ideal_accepted_W": 4.051802993387039,
+      "ideal_outgoing_W": 4.051802993387039,
+      "ideal_wave_mechanical_W": 0
+    },
+    {
+      "label": "stall",
+      "side": -1,
+      "s": 0,
+      "v_m_s": 0,
+      "r": 1,
+      "n": [
+        -0.9040825496607783,
+        -0.4273578633871925
+      ],
+      "t": [
+        0.4273578633871925,
+        -0.9040825496607783
+      ],
+      "kt": -0.9040825496607783,
+      "kNi": 0.4273578633871923,
+      "kNo": -0.4273578633871925,
+      "kPlus": 0.42735786338719267,
+      "kMinus": -0.42735786338719267,
+      "group_in_normal_over_c": 0.4273578633871923,
+      "group_out_normal_over_c": -0.4273578633871925,
+      "normal_tilt_deg": 25.30000000000001,
+      "normal_tilt_change_deg": 1.0658141036401503e-14,
+      "quiescent_base_normal_mismatch_m_s": 0,
+      "ideal_accepted_W": 4.051802993387039,
+      "ideal_outgoing_W": 4.051802993387039,
+      "ideal_wave_mechanical_W": 0
+    },
+    {
+      "label": "inherited_optimum",
+      "side": 1,
+      "s": 0.000055165644652172136,
+      "v_m_s": 0.08164515408521476,
+      "r": 0.9999798507848334,
+      "n": [
+        0.9040916578241092,
+        -0.4273385943872306
+      ],
+      "t": [
+        0.4273385943872306,
+        0.9040916578241092
+      ],
+      "kt": 0.9040734410867655,
+      "kNi": 0.42737713219302575,
+      "kNo": -0.4273299838499433,
+      "kPlus": 0.42737713219302526,
+      "kMinus": -0.42732998384994286,
+      "group_in_normal_over_c": 0.4273535577839816,
+      "group_out_normal_over_c": -0.4273621687962747,
+      "normal_tilt_deg": 25.29877884291388,
+      "normal_tilt_change_deg": -0.0012211570861211385,
+      "quiescent_base_normal_mismatch_m_s": 0.03489012538530453,
+      "ideal_accepted_W": 4.051802993387039,
+      "ideal_outgoing_W": 4.051721352736712,
+      "ideal_wave_mechanical_W": 0.00008164065032610969
+    },
+    {
+      "label": "inherited_optimum",
+      "side": -1,
+      "s": 0.000055165644652172136,
+      "v_m_s": 0.08164515408521476,
+      "r": 0.9999798507848334,
+      "n": [
+        -0.9040916578241092,
+        -0.4273385943872306
+      ],
+      "t": [
+        0.4273385943872306,
+        -0.9040916578241092
+      ],
+      "kt": -0.9040734410867655,
+      "kNi": 0.42737713219302575,
+      "kNo": -0.4273299838499433,
+      "kPlus": 0.42737713219302526,
+      "kMinus": -0.42732998384994286,
+      "group_in_normal_over_c": 0.4273535577839816,
+      "group_out_normal_over_c": -0.4273621687962747,
+      "normal_tilt_deg": 25.29877884291388,
+      "normal_tilt_change_deg": -0.0012211570861211385,
+      "quiescent_base_normal_mismatch_m_s": 0.03489012538530453,
+      "ideal_accepted_W": 4.051802993387039,
+      "ideal_outgoing_W": 4.051721352736712,
+      "ideal_wave_mechanical_W": 0.00008164065032610969
+    },
+    {
+      "label": "inherited_speed_cap",
+      "side": 1,
+      "s": 0.0006756756756756757,
+      "v_m_s": 1,
+      "r": 0.9997533629393668,
+      "n": [
+        0.9041940227654462,
+        -0.42712196056306884
+      ],
+      "t": [
+        0.42712196056306884,
+        0.9041940227654462
+      ],
+      "kt": 0.9039710150094293,
+      "kNi": 0.4275937371183331,
+      "kNo": -0.4270166164581837,
+      "kPlus": 0.4275937371183329,
+      "kMinus": -0.4270166164581834,
+      "group_in_normal_over_c": 0.4273051411990337,
+      "group_out_normal_over_c": -0.4274105564823682,
+      "normal_tilt_deg": 25.28505069818752,
+      "normal_tilt_change_deg": -0.014949301812482219,
+      "quiescent_base_normal_mismatch_m_s": 0.42712196056306884,
+      "ideal_accepted_W": 4.051802993387039,
+      "ideal_outgoing_W": 4.050803668606485,
+      "ideal_wave_mechanical_W": 0.0009993247805536799
+    },
+    {
+      "label": "inherited_speed_cap",
+      "side": -1,
+      "s": 0.0006756756756756757,
+      "v_m_s": 1,
+      "r": 0.9997533629393668,
+      "n": [
+        -0.9041940227654462,
+        -0.42712196056306884
+      ],
+      "t": [
+        0.42712196056306884,
+        -0.9041940227654462
+      ],
+      "kt": -0.9039710150094293,
+      "kNi": 0.4275937371183331,
+      "kNo": -0.4270166164581837,
+      "kPlus": 0.4275937371183329,
+      "kMinus": -0.4270166164581834,
+      "group_in_normal_over_c": 0.4273051411990337,
+      "group_out_normal_over_c": -0.4274105564823682,
+      "normal_tilt_deg": 25.28505069818752,
+      "normal_tilt_change_deg": -0.014949301812482219,
+      "quiescent_base_normal_mismatch_m_s": 0.42712196056306884,
+      "ideal_accepted_W": 4.051802993387039,
+      "ideal_outgoing_W": 4.050803668606485,
+      "ideal_wave_mechanical_W": 0.0009993247805536799
+    }
+  ],
+  "checks_total": 78,
+  "checks_passed": 78,
+  "maxEqualityResidual": 1.0658141036401503e-14,
+  "checks": [
+    {
+      "label": "stall side=1 tangent invariant",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 comoving frequency invariant",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 two propagating branches",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 incident independent root",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 outgoing independent root",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 incident/outgoing group crossing",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 incident group projection",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 outgoing group projection",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 full action energy ledger",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 lossless Doppler work",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 base-flow normal mismatch",
+      "pass": true
+    },
+    {
+      "label": "stall side=1 base flow boundary status",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 tangent invariant",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 comoving frequency invariant",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 two propagating branches",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 incident independent root",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 outgoing independent root",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 incident/outgoing group crossing",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 incident group projection",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 outgoing group projection",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 full action energy ledger",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 lossless Doppler work",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 base-flow normal mismatch",
+      "pass": true
+    },
+    {
+      "label": "stall side=-1 base flow boundary status",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 tangent invariant",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 comoving frequency invariant",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 two propagating branches",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 incident independent root",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 outgoing independent root",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 incident/outgoing group crossing",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 incident group projection",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 outgoing group projection",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 full action energy ledger",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 lossless Doppler work",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 base-flow normal mismatch",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=1 base flow boundary status",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 tangent invariant",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 comoving frequency invariant",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 two propagating branches",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 incident independent root",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 outgoing independent root",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 incident/outgoing group crossing",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 incident group projection",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 outgoing group projection",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 full action energy ledger",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 lossless Doppler work",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 base-flow normal mismatch",
+      "pass": true
+    },
+    {
+      "label": "inherited_optimum side=-1 base flow boundary status",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 tangent invariant",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 comoving frequency invariant",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 two propagating branches",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 incident independent root",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 outgoing independent root",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 incident/outgoing group crossing",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 incident group projection",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 outgoing group projection",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 full action energy ledger",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 lossless Doppler work",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 base-flow normal mismatch",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=1 base flow boundary status",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 tangent invariant",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 comoving frequency invariant",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 two propagating branches",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 incident independent root",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 outgoing independent root",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 incident/outgoing group crossing",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 incident group projection",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 outgoing group projection",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 full action energy ledger",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 lossless Doppler work",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 base-flow normal mismatch",
+      "pass": true
+    },
+    {
+      "label": "inherited_speed_cap side=-1 base flow boundary status",
+      "pass": true
+    },
+    {
+      "label": "stall tilt",
+      "pass": true
+    },
+    {
+      "label": "stall work",
+      "pass": true
+    },
+    {
+      "label": "symmetry opposite transverse normals",
+      "pass": true
+    },
+    {
+      "label": "symmetry equal axial normals",
+      "pass": true
+    },
+    {
+      "label": "inherited wave mechanical",
+      "pass": true
+    },
+    {
+      "label": "zero accepted wave power control",
+      "pass": true
+    }
+  ]
+}
