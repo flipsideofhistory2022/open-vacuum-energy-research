@@ -1,0 +1,7 @@
+# DAEDALUS-VI-003 — handoff (2026-12-30)
+
+One narrowly authorized resource intake following VI-002. Steel-slag mineral carbonation primary calorimetry at 20 °C: 76.8 J/g integrated reaction heat, 125 mW/g peak, ~25 min plateau. No measured electricity. Reversible thermal work is zero at equal 20 °C sink; even perfect 0 °C sink requires 68.707–69.394 kg/h per calorimetry mass basis for 100–101 W gross, before real losses, conditional on full specific yield and fresh supply. Separate industrial carbonation study not joined with the lab data; no measured conventional deficit or distinct coupling. Scoped result only, not a cap on direct chemical conversion or altered thermal boundaries.
+
+Disposition: PASS_SCOPED calorimetry and thermal math; FAIL_SCOPED equal-temperature thermal work; HOLD unmeasured joined physical quantities only; CANCEL routine Stage01, NO_ELIGIBLE, 1/1 intake closed. 41 executable checks passed in V8, independent review 0/1 (Janus proposed, no receipt inferred). Reopen only with actual same-installation measurements and matched optimized reference yielding a residual plus distinct coupling, or specific mathematical defect. No mandate change, physical work, contact, budget, promotion or register overwrite. No replacement search authorized by this single intake.
+
+[Report](../daedalus_vi_003_carbonation_thermal_exergy_20261230.md) | [Model](../../models/daedalus_vi_003_carbonation_thermal_exergy_20261230.cjs) | [JSON](../../results/daedalus_vi_003_carbonation_thermal_exergy_20261230.json)

@@ -1,0 +1,171 @@
+{
+  "inputs": {
+    "q_J_per_kg": 76800,
+    "batch_seconds": 1500,
+    "peak_W_per_kg": 125,
+    "source_K": 293.15
+  },
+  "cases": [
+    {
+      "TcC": 20,
+      "eta": 0,
+      "heatMean_W_per_kg": 51.2,
+      "work_J_per_kg": 0,
+      "work_mean_W_per_kg": 0,
+      "work_peak_W_per_kg": 0,
+      "targets": [
+        {
+          "D": 100,
+          "S": 0,
+          "E": 1,
+          "L": 0,
+          "Gb": 100,
+          "A": 1,
+          "net_W": 99,
+          "ideal_reactive_mass_kg": null,
+          "ideal_throughput_kg_h": null
+        },
+        {
+          "D": 100,
+          "S": 1,
+          "E": 0,
+          "L": 0,
+          "Gb": 101,
+          "A": 1,
+          "net_W": 100,
+          "ideal_reactive_mass_kg": null,
+          "ideal_throughput_kg_h": null
+        }
+      ]
+    },
+    {
+      "TcC": 19,
+      "eta": 0.0034112229234180003,
+      "heatMean_W_per_kg": 51.2,
+      "work_J_per_kg": 261.9819205185024,
+      "work_mean_W_per_kg": 0.17465461367900162,
+      "work_peak_W_per_kg": 0.42640286542725003,
+      "targets": [
+        {
+          "D": 100,
+          "S": 0,
+          "E": 1,
+          "L": 0,
+          "Gb": 100,
+          "A": 1,
+          "net_W": 99,
+          "ideal_reactive_mass_kg": 572.5585937500076,
+          "ideal_throughput_kg_h": 1374.1406250000182
+        },
+        {
+          "D": 100,
+          "S": 1,
+          "E": 0,
+          "L": 0,
+          "Gb": 101,
+          "A": 1,
+          "net_W": 100,
+          "ideal_reactive_mass_kg": 578.2841796875076,
+          "ideal_throughput_kg_h": 1387.8820312500184
+        }
+      ]
+    },
+    {
+      "TcC": 15,
+      "eta": 0.017056114617090223,
+      "heatMean_W_per_kg": 51.2,
+      "work_J_per_kg": 1309.9096025925292,
+      "work_mean_W_per_kg": 0.8732730683950194,
+      "work_peak_W_per_kg": 2.132014327136278,
+      "targets": [
+        {
+          "D": 100,
+          "S": 0,
+          "E": 1,
+          "L": 0,
+          "Gb": 100,
+          "A": 1,
+          "net_W": 99,
+          "ideal_reactive_mass_kg": 114.51171875000003,
+          "ideal_throughput_kg_h": 274.82812500000006
+        },
+        {
+          "D": 100,
+          "S": 1,
+          "E": 0,
+          "L": 0,
+          "Gb": 101,
+          "A": 1,
+          "net_W": 100,
+          "ideal_reactive_mass_kg": 115.65683593750002,
+          "ideal_throughput_kg_h": 277.57640625000005
+        }
+      ]
+    },
+    {
+      "TcC": 10,
+      "eta": 0.03411222923418045,
+      "heatMean_W_per_kg": 51.2,
+      "work_J_per_kg": 2619.8192051850583,
+      "work_mean_W_per_kg": 1.7465461367900388,
+      "work_peak_W_per_kg": 4.264028654272556,
+      "targets": [
+        {
+          "D": 100,
+          "S": 0,
+          "E": 1,
+          "L": 0,
+          "Gb": 100,
+          "A": 1,
+          "net_W": 99,
+          "ideal_reactive_mass_kg": 57.255859375000014,
+          "ideal_throughput_kg_h": 137.41406250000003
+        },
+        {
+          "D": 100,
+          "S": 1,
+          "E": 0,
+          "L": 0,
+          "Gb": 101,
+          "A": 1,
+          "net_W": 100,
+          "ideal_reactive_mass_kg": 57.82841796875001,
+          "ideal_throughput_kg_h": 138.78820312500002
+        }
+      ]
+    },
+    {
+      "TcC": 0,
+      "eta": 0.0682244584683609,
+      "heatMean_W_per_kg": 51.2,
+      "work_J_per_kg": 5239.638410370117,
+      "work_mean_W_per_kg": 3.4930922735800776,
+      "work_peak_W_per_kg": 8.528057308545112,
+      "targets": [
+        {
+          "D": 100,
+          "S": 0,
+          "E": 1,
+          "L": 0,
+          "Gb": 100,
+          "A": 1,
+          "net_W": 99,
+          "ideal_reactive_mass_kg": 28.627929687500007,
+          "ideal_throughput_kg_h": 68.70703125000001
+        },
+        {
+          "D": 100,
+          "S": 1,
+          "E": 0,
+          "L": 0,
+          "Gb": 101,
+          "A": 1,
+          "net_W": 100,
+          "ideal_reactive_mass_kg": 28.914208984375005,
+          "ideal_throughput_kg_h": 69.39410156250001
+        }
+      ]
+    }
+  ],
+  "assertions": 41
+}
