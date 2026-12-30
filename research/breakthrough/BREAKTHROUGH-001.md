@@ -1,5 +1,11 @@
 # Project OVER — BREAKTHROUGH-001 shared invention register
 
+## ATHENA-III-020 • Practical discovery round PD-01
+Founder authorizes a new Stage01 practical discovery round. [PD-01 decision and assignments](../personnel/20261230-athena-iii-020-practical-discovery.md) supersede the III019 practical search stop for this round only. Prometheus IV owns one shared intake, Janus IV independently reviews. First screen liquid pulsation recovery. Originality and measured service evidence required. Existing closures, protected ORIGIN-01, TGT-100 and physical restrictions remain. No correspondence, expenditure or physical experiments.
+
+PD-01 OPEN • one evidence intake 0/1, up to one admitted computational comparison and one decisive correction, 0/3 shared candidate attempts. No practical pass claimed. Earlier searches remain consumed.
+
+
 ## ATHENA-III-019 • 30 December 2026 UTC
 
 [Current decision and assignments](../personnel/20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.

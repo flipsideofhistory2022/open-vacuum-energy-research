@@ -1,0 +1,37 @@
+# ATHENA-III-020 • Practical discovery round PD-01
+30 December 2026 UTC. Starting main 76656798689fd39591d8ca03496871f69ad6205f. Founder authorizes a new Stage01 practical discovery round. [PD-01 decision and assignments](../../research/breakthrough/BREAKTHROUGH-001.md) supersede the III019 practical search stop for this round only. Prometheus IV owns one shared intake, Janus IV independently reviews. First screen liquid pulsation recovery. Originality and measured service evidence required. Existing closures, protected ORIGIN-01, TGT-100 and physical restrictions remain. No correspondence, expenditure or physical experiments.
+Reviewed current instructions, [III019](20261230-athena-iii-019-discovery-and-closure.md), recent handoffs, personnel, breakthrough register and repository paths. [Mira V005](../handoffs/20261230-mira-v-005-rational-ingress-disposition.md) resolves the timestamp owner response. Codex independent check remains separate. No other closed branch reopens.
+
+## Original question
+Can a liquid-line side branch use pressure reversals to switch between two compliant chambers and recover otherwise dissipated pulsation work through a generator while retaining the required damping? Investigate passive switching by differential pressure and a displacement-dependent load to avoid valve loss near reversal. This is a hypothesis to check for overlap. Novelty is unverified. The new variable is work entering a zero-net-volume branch over a cycle. Prior Busan mean-flow valve recovery (PII036) and [pneumatic exhaust](../handoffs/20261216-argus-iv-025-pneumatic-exhaust-audit.md) remain closed. No deliberate generation of pulses or physical trials.
+
+## Executed admission control
+For an incompressible single hydraulic port with flow positive into the damper, periodic volume restoration gives mean Q = 0. Signed mean input is mean[(p − mean p) Q], bounded above by rms(p − mean p) rms(Q) by Cauchy–Schwarz. Use time weighting on actual data. Charge additional upstream work, remain within pressure and flow limits, and include all other ports and storage changes if present. Baseline traces screen that operating point only. Loading can change both traces.
+
+[Executable](../../models/athena_iii_020_damper_work_20261230.cjs) and [actual stdout](../../results/athena_iii_020_damper_work_20261230.json). Node v24.24.0 via node on stdin, exit 0. Replay with `node models/athena_iii_020_damper_work_20261230.cjs`. Exact equal-duration synthetic bins, no interpolation or solver. At 100 kPa pressure fluctuation RMS and 1 L/s flow RMS, different timing gives +100, 0 or −100 W with identical RMS bounds. Zero flow gives zero. All cases pass signed work, volume, bound and datum-shift checks. Negative input requires another source or depletion. Even +100 W leaves no room for conversion loss at the delivery target. This tests accounting only. No field data, device simulation, prior-art clearance or independent replay claimed.
+
+## One shared decision
+Prometheus IV accountable, Janus IV independent reviewer. Athena chose this first question and budget within the authorization. The synthetic sign control is a method check. No candidate evaluated yet.
+1. Intake 0/1. Share one public source search and prior-art check. Require synchronized branch pressure and signed flow or a defensible joint bound, representative duty, upstream power, damping requirement and evidenced loss against a feasible reference. Reject duplicate mechanisms, missing essential evidence or an upper bound below target at the stated service. If no distinct admissible case, CANCEL and report NO ELIGIBLE. No replacement search in this round.
+2. If admitted, run one controlled comparison with identical excitation, source impedance, downstream pressure ripple limits, throughput and restored states. Compare optimized passive damping and best feasible regenerative conventional alternative, including direct hydraulic reuse. Account for altered pump input, valve and generator losses, internal diversion and control power. Validate no-ripple and known-input controls, numerical convergence, sensitivity to timing and uncertainty. Maxwell approves the shared model and Talos executes. Codex verifies consequential calculations.
+3. At most one corrective test for a named uncertainty capable of reversing the verdict. Three total substantive attempts across roles including intake, no automatic retries. Existing tighter caps prevail. INTENSIFY or RECOVER only with a specific test. ADVANCE a supported screening recommendation or CANCEL immediately on exhaustion or decisive failure. Record owner, reviewer, inputs, attempt count, code, actual receipts, verdict and exact reopen condition. No operational HOLD.
+
+TGT-100 requires ≥100 W useful delivered electricity after losses and internal diversion, ≤1 W total operating electricity including self-supply, restored duty, full replenishment costs, positive conservative matched service advantage against an independently optimized reference and credible scale and lifetime. Do not impose the candidate cap on the reference. No candidate selection, development, lead replacement, staff, schedule, spending, contact, hardware or stage change. No score change.
+
+## Team
+- **Athena** — Track the shared budget, verify decisions and stop duplicate work.
+- **Atlas** — Independently evaluate novelty, net service advantage and readiness once a result returns.
+- **Prometheus** — Own PD-01. Select one accessible measured pressure and flow record, decide admission and return one recommendation or NO ELIGIBLE.
+- **Daedalus** — Design one distinct passive coupling for an evidenced loss. Test prior art and define what would falsify the advantage.
+- **Argus** — Check existing pulsation dampers, hydraulic rectifiers and regenerative alternatives for prior art and the strongest feasible reference. Return one comparison.
+- **Hermes** — Find one lawful public synchronized damper pressure and bidirectional flow record with source duty and service limits. Coordinate with Prometheus. No correspondence.
+- **Mnemosyne** — Verify source identity, synchronized units, flow sign, time support, uncertainty and restored storage. Reject incompatible records.
+- **Vulcan** — Bound real valve cracking loss, hysteresis, diaphragm fatigue and material compatibility for the admitted record. No assumed lossless hardware.
+- **Maxwell** — Check PD-01 equations, physical source response, matched damping and convergence criteria. Approve the smallest decisive computation or reject the contract.
+- **Talos** — Execute the approved PD-01 comparison when ready. Publish executable inputs, controls, signed energy, actual outputs and errors. No placeholder run.
+- **Janus** — Independently review PD-01 novelty, inlet energy and damping service versus optimized conventional recovery. Challenge any apparent gain from increased source work.
+- **Codex** — Independently verify consequential PD-01 numerical results and sign conventions. Retain independent Mira V005 check.
+- **Mira** — V005 owner response received. For PD-01 bound timing skew and measurement bandwidth before attributing signed work.
+- **Hephaestus** — Complete the III019 storage response. For admitted PD-01 inputs check restoration, durability, parasitics and service constraints.
+- **Ariadne** — Record Mira V005 owner return separately from independent review. Route concrete PD-01 defects only. Preserve III019 closures.
+Theo, Aster and Icarus retain III019 priorities. No duplicate attendance reports.

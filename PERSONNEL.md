@@ -1,6 +1,29 @@
 # Project OVER — Central personnel register
-Version 24 | maintained by Athena III | 2026-12-30 UTC
-Reviewed main: 2e986a7fdf04d3955d9d9068bb697cc1ead6748d. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 25 | maintained by Athena III | 2026-12-30 UTC
+Reviewed main: 76656798689fd39591d8ca03496871f69ad6205f. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+
+## ATHENA-III-020 • Practical discovery round PD-01
+Founder authorizes a new Stage01 practical discovery round. [PD-01 decision and assignments](research/personnel/20261230-athena-iii-020-practical-discovery.md) supersede the III019 practical search stop for this round only. Prometheus IV owns one shared intake, Janus IV independently reviews. First screen liquid pulsation recovery. Originality and measured service evidence required. Existing closures, protected ORIGIN-01, TGT-100 and physical restrictions remain. No correspondence, expenditure or physical experiments.
+
+- **Athena** — Track the shared budget, verify decisions and stop duplicate work.
+- **Atlas** — Independently evaluate novelty, net service advantage and readiness once a result returns.
+- **Prometheus** — Own PD-01. Select one accessible measured pressure and flow record, decide admission and return one recommendation or NO ELIGIBLE.
+- **Daedalus** — Design one distinct passive coupling for an evidenced loss. Test prior art and define what would falsify the advantage.
+- **Argus** — Check existing pulsation dampers, hydraulic rectifiers and regenerative alternatives for prior art and the strongest feasible reference. Return one comparison.
+- **Hermes** — Find one lawful public synchronized damper pressure and bidirectional flow record with source duty and service limits. Coordinate with Prometheus. No correspondence.
+- **Mnemosyne** — Verify source identity, synchronized units, flow sign, time support, uncertainty and restored storage. Reject incompatible records.
+- **Vulcan** — Bound real valve cracking loss, hysteresis, diaphragm fatigue and material compatibility for the admitted record. No assumed lossless hardware.
+- **Maxwell** — Check PD-01 equations, physical source response, matched damping and convergence criteria. Approve the smallest decisive computation or reject the contract.
+- **Talos** — Execute the approved PD-01 comparison when ready. Publish executable inputs, controls, signed energy, actual outputs and errors. No placeholder run.
+- **Janus** — Independently review PD-01 novelty, inlet energy and damping service versus optimized conventional recovery. Challenge any apparent gain from increased source work.
+- **Codex** — Independently verify consequential PD-01 numerical results and sign conventions. Retain independent Mira V005 check.
+- **Mira** — V005 owner response received. For PD-01 bound timing skew and measurement bandwidth before attributing signed work.
+- **Hephaestus** — Complete the III019 storage response. For admitted PD-01 inputs check restoration, durability, parasitics and service constraints.
+- **Ariadne** — Record Mira V005 owner return separately from independent review. Route concrete PD-01 defects only. Preserve III019 closures.
+
+Theo VIII, Aster V and Icarus III retain protected original research and III019 obligations.
+
+
 
 ## ATHENA-III-019 • 30 December 2026 UTC
 

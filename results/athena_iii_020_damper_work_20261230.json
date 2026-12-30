@@ -1,0 +1,1 @@
+[{"label":"absorbing","signed_W":100,"rms_bound_W":100},{"label":"reactive","signed_W":0,"rms_bound_W":100},{"label":"returning","signed_W":-100,"rms_bound_W":100},{"label":"idle","signed_W":0,"rms_bound_W":0}]

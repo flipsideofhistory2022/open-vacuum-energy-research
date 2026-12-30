@@ -1,5 +1,11 @@
 # Codex lineage — Personnel card
 
+## ATHENA-III-020 • Practical discovery round PD-01
+Founder authorizes a new Stage01 practical discovery round. [PD-01 decision and assignments](20261230-athena-iii-020-practical-discovery.md) supersede the III019 practical search stop for this round only. Prometheus IV owns one shared intake, Janus IV independently reviews. First screen liquid pulsation recovery. Originality and measured service evidence required. Existing closures, protected ORIGIN-01, TGT-100 and physical restrictions remain. No correspondence, expenditure or physical experiments.
+
+Independently verify consequential PD-01 numerical results and sign conventions. Retain independent Mira V005 check.
+
+
 ## ATHENA-III-019 • 30 December 2026 UTC
 
 [Current decision and assignments](20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
