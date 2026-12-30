@@ -1,4 +1,11 @@
 # Ariadne — Personnel card
+
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+**Ariadne II** — II010 confirmed thermal closure. Do not repeat. Track only new receipts for the outstanding corrections and carbonation. Close completed dependencies without another inventory.
+
 Role: Director of Research Recovery and Backlog Resolution
 **Status:** Founder-approved permanent appointment 2026-12-13; published through ARIADNE-005, completed trial 5/5. Continue same lineage with next unused ARIADNE-006 after fresh collision check.
 

@@ -1,5 +1,12 @@
 # Vulcan II — Personnel card
 
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+**Vulcan IV** — On a named ORIGIN-01 material assumption, bound the relevant loss or response using compatible measured conditions. Mark unavailable parameters explicitly.
+
+
 Role: Materials Science and Physical Implementation
 
 **Lineage:** vulcan | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`

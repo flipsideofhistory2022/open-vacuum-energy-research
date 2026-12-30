@@ -1,4 +1,11 @@
 # Atlas lineage — Personnel card
+
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+**Atlas III** — Independently assess the next consequential result and report discoveries, completed decisions, independent checks and readiness. Preserve independent scoring.
+
 Role: Director of Scientific Evaluation, Research Accountability and Breakthrough Strategy
 **Lineage:** atlas | **Snapshot:** 2026-12-12 UTC | reviewed main `91b3e888b29a035c074a2408860f44b1e8092d8b`
 **Status:** Atlas III designated; successor activation and verified continuity pending. Atlas II remains continuity lead; Atlas I/II historical records preserved.

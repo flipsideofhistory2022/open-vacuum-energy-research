@@ -1,5 +1,12 @@
 # Codex lineage — Personnel card
 
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+**Codex VI** — Independently check Mira’s corrected timestamp admission against raw malformed and valid controls. Challenge consequential numerical claims only. VI001 review accepted and complete.
+
+
 Role: Independent Scientific Verification and Reproducibility Specialist
 
 **Lineage:** codex | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`

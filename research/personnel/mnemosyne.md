@@ -1,5 +1,12 @@
 # Mnemosyne lineage — Personnel card
 
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+**Mnemosyne VI** — Check same-device and same-time evidence for named tests. Preserve the Fig 6b caption versus Table 1 discrepancy in future citations.
+
+
 Role: Director of Scientific Evidence, Experimental Data and Empirical Research
 
 **Lineage:** mnemosyne | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`

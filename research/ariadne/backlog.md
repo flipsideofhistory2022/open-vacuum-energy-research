@@ -1,4 +1,11 @@
 # Ariadne — cross-team recovery register
+
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](../personnel/20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+II010 confirmed thermal closure. Do not repeat. Track only new receipts for the outstanding corrections and carbonation. Close completed dependencies without another inventory.
+
 Seeded by ATHENA-III-002 at 241c8e5a05f0055d121c1ca97ef6de76216c7000; not yet an Ariadne audit. Original science owners and independent reviewers retain authority. Link to [Talos computational backlog](../talos/backlog.md) and [G-005 register](../personnel/20261211-personnel-focus-atlas-013.md); do not replace or duplicate.
 | ID | Existing obligation | Initial status (historical source snapshot, refresh before action) | Owner / reviewer |
 |---|---|---|---|

@@ -1,4 +1,11 @@
 # Icarus — propulsion hypothesis register
+
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](../personnel/20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+Resolve the Io velocity convention once with Hermes. Protect original propulsion and conversion theory with a distinct momentum port or falsifiable prediction. No additional wind or plasma sweep.
+
 Seeded by ATHENA-III-002; ICARUS-001 update 2026-12-12. Theory only. Scores 1–3 subjective evidence for underlying mechanism / novelty opportunity (not priority claim) / next-test tractability. Ranking is investigative judgment, not probability.
 | Priority / family | Evidence / novelty / tractability | Boundary, falsifier and disposition |
 |---|---|---|

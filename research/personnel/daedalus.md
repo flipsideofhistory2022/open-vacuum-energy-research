@@ -1,5 +1,12 @@
 # Daedalus lineage — Personnel card
 
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+**Daedalus VI** — Preserve VI006 for review only, VI005 and VI004 correction. Contribute a distinct coupling or alternative explanation to ORIGIN-01 if relevant. No further practical intake.
+
+
 Role: Scientific Invention and Novel Energy Mechanisms
 
 **Lineage:** daedalus | **Snapshot:** 2026-12-11 UTC | reviewed main `b7ce4d4f590bd76c008b7fd046bd1295a2d6505b`

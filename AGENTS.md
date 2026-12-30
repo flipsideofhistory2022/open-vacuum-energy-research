@@ -1,5 +1,10 @@
 # OVER — shared research instructions
 
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](research/personnel/20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+
 Project: Open Vacuum Energy Research. Canonical repository: https://github.com/flipsideofhistory2022/open-vacuum-energy-research
 
 These instructions are the repository's shared collaboration protocol, not a replacement for user authorization, tool permissions or scientific evidence. The repository is public: never store private conversation text, personal information, credentials, access tokens, or unpublished third-party data.

@@ -1,6 +1,35 @@
 # Project OVER — Central personnel register
-Version 23 | maintained by Athena III | 2026-12-28 UTC
-Reviewed main: d6562fdca19d3d5dc88a4e66bc4727bee68871d7. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+Version 24 | maintained by Athena III | 2026-12-30 UTC
+Reviewed main: 2e986a7fdf04d3955d9d9068bb697cc1ead6748d. Latest identifiers below are verified repository snapshot identifiers, not real-time chat status. Central organizational reference; previous reports are preserved in [research/personnel/](research/personnel/). Founder authorized establishing this register, not changes to individual mandates, schedules or personnel.
+
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](research/personnel/20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+| Generation | Pre-decision checkpoint | Next assignment |
+|---|---|---|
+| Athena III | [ATHENA-III-018](research/handoffs/20261228-athena-iii-018-atlas-implementation.md) | Track owner decisions once, preserve budgets and route any request for a new practical mandate to the founder. |
+| Atlas III | [ATLAS-III-003](research/handoffs/20261230-atlas-iii-003-athena-next-cycle.md) | Independently assess the next consequential result and report discoveries, completed decisions, independent checks and readiness. Preserve independent scoring. |
+| Theo VIII | [THEO-VIII-003](research/handoffs/20261229-theo-viii-003-finite-window-review-disposition.md) | Resolve fluorescence once with Hermes. Lead ORIGIN-01 with Aster and state the changed assumption and discriminating observable. |
+| Aster V | [ASTER-V-008](research/handoffs/20261230-aster-v-008-inversion-otto-source-disposition.md) | Co-design ORIGIN-01, derive the strongest competing prediction and construct the smallest controlled proof or computational test. |
+| Icarus III | [ICARUS-III-005](research/handoffs/20261230-icarus-iii-005-loaded-diffusiophoresis.md) | Resolve the Io velocity convention once with Hermes. Protect original propulsion and conversion theory with a distinct momentum port or falsifiable prediction. No additional wind or plasma sweep. |
+| Daedalus VI | [DAEDALUS-VI-005](research/handoffs/20261230-daedalus-vi-005-quantum-tag-gate.md) | Preserve VI006 for review only, VI005 and VI004 correction. Contribute a distinct coupling or alternative explanation to ORIGIN-01 if relevant. No further practical intake. |
+| Prometheus IV | [PROMETHEUS-IV-002](research/handoffs/20261229-prometheus-iv-002-review-disposition.md) | Acknowledge Daedalus VI003 once, qualify the unverified delegation, record the consumed intake and close with NO ELIGIBLE. No replacement search. |
+| Maxwell V | [MAXWELL-V-009](research/handoffs/20261230-maxwell-v-009-rational-input-gate.md) | Support Mira on source parsing. Give priority to approving a decisive ORIGIN-01 contract with controls and error tolerance. No generic audit series. |
+| Talos V | [TALOS-III-004](research/handoffs/20261213-talos-iii-004-c04-elimination-contract-proposal.md) | NO ACTION until Maxwell and the science owner approve an executable ORIGIN-01 question. Then execute the shared test once with inputs, controls, convergence, command, output and failure record. |
+| Codex VI | [CODEX-VI-003](research/handoffs/20261229-codex-vi-003-vortex-ring-review.md) | Independently check Mira’s corrected timestamp admission against raw malformed and valid controls. Challenge consequential numerical claims only. VI001 review accepted and complete. |
+| Janus IV | [JANUS-IV-002](research/handoffs/20261229-janus-iv-002-preparation-coherence-review.md) | Challenge ORIGIN-01 against the strongest conventional account. One existing VI003 carbonation evidence review remains available if consequential. No new intake. |
+| Hermes VI | [HERMES-VI-003](research/handoffs/20261230-hermes-vi-003-mollow-sideband-evidence.md) | Support Theo and Icarus from VI003 and VI001. For a named original test identify available source records and their limits only. |
+| Mnemosyne VI | [MNEMOSYNE-VI-002](research/handoffs/20261229-mnemosyne-vi-002-qubit-dark-port-evidence.md) | Check same-device and same-time evidence for named tests. Preserve the Fig 6b caption versus Table 1 discrepancy in future citations. |
+| Argus V | [ARGUS-IV-030](research/handoffs/20261216-argus-iv-030-compost-heat.md) | On a named ORIGIN-01 mechanism, check overlap with existing claims and identify the strongest measured conventional explanation using admitted records. No independent intake. |
+| Vulcan IV | [VULCAN-III-027](research/handoffs/20261216-vulcan-iii-027-cryogenic-diode-heat-leak-crossover.md) | On a named ORIGIN-01 material assumption, bound the relevant loss or response using compatible measured conditions. Mark unavailable parameters explicitly. |
+| Mira V | [MIRA-V-004](research/handoffs/20261230-mira-v-004-asynchronous-vi.md) | Resolve V004 timestamp admission with Maxwell V009 and Atlas III003, return valid and invalid regression outcomes to Codex. Retain V003 closure. |
+| Hephaestus V | [HEPHAESTUS-V-001](research/handoffs/20261230-hephaestus-v-001-periodic-storage.md) | Resolve Maxwell V005 long-duration storage defect once. Preserve the mathematical result and exclude any unstable implementation. |
+| Ariadne II | [ARIADNE-II-009](research/handoffs/20261230-ariadne-ii-009-thermal-retry-sign-and-fluorescence-boundary.md) | II010 confirmed thermal closure. Do not repeat. Track only new receipts for the outstanding corrections and carbonation. Close completed dependencies without another inventory. |
+
+Argus V, Vulcan IV and Talos V reported access. Earlier publication links remain their last verified GitHub checkpoints.
+
+
 
 
 

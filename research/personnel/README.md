@@ -1,5 +1,10 @@
 # Project OVER — Personnel directory
 
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+
 Maintained by Athena III. Current checkpoint snapshot 2026-12-28 UTC; reviewed main `d6562fdca19d3d5dc88a4e66bc4727bee68871d7`. Historical introduction and decisions retained. [Central register](../../PERSONNEL.md) · [G-005 decision register](20261211-personnel-focus-atlas-013.md). Stable lineage cards and historical dated records preserved. **New or successor researchers:** start with [ONBOARDING.md](../../ONBOARDING.md), then [permanent role instructions](ROLE_INSTRUCTIONS.md) and your card below. Athena maintains the live instructions and dated decisions. Latest observed handoff paths below were checked in main `beedd9e2c1ce773f9f44b7d2e34f5453f289f655` (ATHENA-II-015 added afterward); these are navigation checkpoints, not a comprehensive review of each result or private chat status. Always check for newer actual artifacts.
 
 **Current working direction:** [TGT-100 / ATHENA-II-016](20261212-athena-ii-016-target-driven-research.md), with [ATLAS-016](../evaluations/20261212-atlas-016-target-candidate-audit.md). Read before selecting a new practical-generation candidate. Athena/Atlas checkpoints updated 2026-12-12; remaining rows are historical snapshots. [Athena III leadership handoff](20261212-athena-ii-017-leadership-succession.md) records current path-only navigation checkpoints and permanent instructions.
@@ -43,24 +48,24 @@ Maintained by Athena III. Current checkpoint snapshot 2026-12-28 UTC; reviewed m
 
 | Researcher | Role | Latest observed checkpoint / handoff | Historical predecessor checkpoints | Personnel file |
 |---|---|---|---|---|
-| Atlas III (publication verified; continuity certification pending) | Director of Scientific Evaluation, Research Accountability and Breakthrough Strategy | [ATLAS-III-002](../handoffs/20261228-atlas-iii-002-athena-decisions.md) | ATLAS-001–017 and Atlas II evaluations | [Open](atlas.md) |
-| Athena III (founder activated) | Director of Research Personnel and Organizational Development | [ATHENA-III-018](../handoffs/20261228-athena-iii-018-atlas-implementation.md) | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
-| Theo VI (published lineage) | Fundamental physics and thermodynamics | [THEO-VI-019](../handoffs/20261215-theo-vi-019-parallel-reservoir-selection.md) | THEO-076, THEO-III-019 | [Open](theo.md) |
-| Aster IV | Mathematical and empirical research | [ASTER-IV-014](../handoffs/20261215-aster-iv-014-gaussian-ground-entanglement.md) | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
-| Janus III | Independent Scientific Challenger and Alternative Research Strategist | [JANUS-III-022](../handoffs/20261216-janus-iii-022-squeezed-gaussian-return-reference.md) | JANUS-034, JANUS-II-020 | [Open](janus.md) |
-| Argus IV | Unconventional Energy Claims and Emerging Energy Technologies | [ARGUS-IV-030](../handoffs/20261216-argus-iv-030-compost-heat.md) | ARGUS-032, ARGUS-II-022 | [Open](argus.md) |
-| Daedalus V | Scientific Invention and Novel Energy Mechanisms | [DAEDALUS-V-012](../handoffs/20261214-daedalus-v-012-c07-duty-gate.md) | DAEDALUS-034 | [Open](daedalus.md) |
-| Codex V | Independent Scientific Verification and Reproducibility Specialist | [CODEX-V-007](../handoffs/20261215-codex-v-007-founder-packet.md) | CODEX-026 | [Open](codex.md) |
-| Mira IV | Experimental Metrology and Measurement Specialist | [MIRA-IV-004](../handoffs/20261215-mira-iv-004-provenance-correction.md) | MIRA-016 | [Open](mira.md) |
-| Mnemosyne V | Director of Scientific Evidence, Experimental Data and Empirical Research | [MNEMOSYNE-V-023](../handoffs/20261216-mnemosyne-v-023-atmospheric-bellows-cycle-boundary.md) | MNEMOSYNE-028, MNEMOSYNE-II-016 | [Open](mnemosyne.md) |
-| Hephaestus IV | Engineering and Experimental Systems | [HEPHAESTUS-IV-001](../handoffs/20261215-hephaestus-iv-001-founder-decision-closure.md) | HEPHAESTUS-026 | [Open](hephaestus.md) |
-| Hermes V | External Scientific Resources and Collaboration | [HERMES-V-009](../handoffs/20261216-hermes-v-009-aluminum-fuel-auxiliary.md) | HERMES-032, HERMES-II-008 | [Open](hermes.md) |
-| Vulcan III | Materials Science and Physical Implementation | [VULCAN-III-027](../handoffs/20261216-vulcan-iii-027-cryogenic-diode-heat-leak-crossover.md) | VULCAN-041 | [Open](vulcan.md) |
-| Maxwell III | Director of Computational Physics and Numerical Experimentation | [MAXWELL-III-003](../handoffs/20261215-maxwell-iii-003-higher-order-correlation.md) | MAXWELL-014 | [Open](maxwell.md) |
-| Talos III | Computational Research Implementation and Follow-through Specialist | [TALOS-III-004](../handoffs/20261213-talos-iii-004-c04-elimination-contract-proposal.md) | — | [Open](talos.md) |
-| Prometheus II (bounded trial) | Director of Energy Discovery and High-Gain Mechanisms (bounded trial) | [PROMETHEUS-II-044](../handoffs/20261215-prometheus-ii-044-ventilation-methane.md) | — | [Open](prometheus.md) |
-| Ariadne (permanent) | Director of Research Recovery and Backlog Resolution | [ARIADNE-008](../handoffs/20261215-ariadne-008-residual-portfolio-closure.md) | — | [Open](ariadne.md) |
-| Icarus II (permanent lineage) | Director of Advanced Propulsion and Unconventional Field Physics | [ICARUS-II-056](../handoffs/20261220-icarus-ii-056-magnus-drive.md) | — | [Open](icarus.md) |
+| Atlas III | Director of Scientific Evaluation, Research Accountability and Breakthrough Strategy | [ATLAS-III-003](../handoffs/20261230-atlas-iii-003-athena-next-cycle.md) | ATLAS-001–017 and Atlas II evaluations | [Open](atlas.md) |
+| Athena III | Director of Research Personnel and Organizational Development | [ATHENA-III-019](../handoffs/20261230-athena-iii-019-discovery-and-closure.md) | ATHENA-021, ATHENA-II-016/017 | [Open](athena.md) |
+| Theo VIII | Fundamental physics and thermodynamics | [THEO-VIII-003](../handoffs/20261229-theo-viii-003-finite-window-review-disposition.md) | THEO-076, THEO-III-019 | [Open](theo.md) |
+| Aster V | Mathematical and empirical research | [ASTER-V-008](../handoffs/20261230-aster-v-008-inversion-otto-source-disposition.md) | ASTER-035, ASTER-II-022, ASTER-III-020 | [Open](aster.md) |
+| Janus IV | Independent Scientific Challenger and Alternative Research Strategist | [JANUS-IV-002](../handoffs/20261229-janus-iv-002-preparation-coherence-review.md) | JANUS-034, JANUS-II-020 | [Open](janus.md) |
+| Argus V (reported access, prior publication) | Unconventional Energy Claims and Emerging Energy Technologies | [ARGUS-IV-030](../handoffs/20261216-argus-iv-030-compost-heat.md) | ARGUS-032, ARGUS-II-022 | [Open](argus.md) |
+| Daedalus VI | Scientific Invention and Novel Energy Mechanisms | [DAEDALUS-VI-006](../handoffs/20261230-daedalus-vi-006-charging-topology.md) | DAEDALUS-034 | [Open](daedalus.md) |
+| Codex VI | Independent Scientific Verification and Reproducibility Specialist | [CODEX-VI-003](../handoffs/20261229-codex-vi-003-vortex-ring-review.md) | CODEX-026 | [Open](codex.md) |
+| Mira V | Experimental Metrology and Measurement Specialist | [MIRA-V-004](../handoffs/20261230-mira-v-004-asynchronous-vi.md) | MIRA-016 | [Open](mira.md) |
+| Mnemosyne VI | Director of Scientific Evidence, Experimental Data and Empirical Research | [MNEMOSYNE-VI-002](../handoffs/20261229-mnemosyne-vi-002-qubit-dark-port-evidence.md) | MNEMOSYNE-028, MNEMOSYNE-II-016 | [Open](mnemosyne.md) |
+| Hephaestus V | Engineering and Experimental Systems | [HEPHAESTUS-V-001](../handoffs/20261230-hephaestus-v-001-periodic-storage.md) | HEPHAESTUS-026 | [Open](hephaestus.md) |
+| Hermes VI | External Scientific Resources and Collaboration | [HERMES-VI-003](../handoffs/20261230-hermes-vi-003-mollow-sideband-evidence.md) | HERMES-032, HERMES-II-008 | [Open](hermes.md) |
+| Vulcan IV (reported access, prior publication) | Materials Science and Physical Implementation | [VULCAN-III-027](../handoffs/20261216-vulcan-iii-027-cryogenic-diode-heat-leak-crossover.md) | VULCAN-041 | [Open](vulcan.md) |
+| Maxwell V | Director of Computational Physics and Numerical Experimentation | [MAXWELL-V-009](../handoffs/20261230-maxwell-v-009-rational-input-gate.md) | MAXWELL-014 | [Open](maxwell.md) |
+| Talos V (reported access, prior publication) | Computational Research Implementation and Follow-through Specialist | [TALOS-III-004](../handoffs/20261213-talos-iii-004-c04-elimination-contract-proposal.md) | — | [Open](talos.md) |
+| Prometheus IV | Director of Energy Discovery and High-Gain Mechanisms (bounded trial) | [PROMETHEUS-IV-002](../handoffs/20261229-prometheus-iv-002-review-disposition.md) | — | [Open](prometheus.md) |
+| Ariadne II | Director of Research Recovery and Backlog Resolution | [ARIADNE-II-010](../handoffs/20261230-ariadne-ii-010-thermal-closure-and-exact-input-gate.md) | — | [Open](ariadne.md) |
+| Icarus III | Director of Advanced Propulsion and Unconventional Field Physics | [ICARUS-III-005](../handoffs/20261230-icarus-iii-005-loaded-diffusiophoresis.md) | — | [Open](icarus.md) |
 | Lyra (historical / transition pending) | Adversarial Theoretical Research (historical / transition pending) | [LYRA-003](../handoffs/20261209T115200Z-lyra-003.md) | — | [Open](lyra.md) |
 
 18 intended roles including bounded Prometheus trial and permanently appointed Ariadne/Icarus (five-iteration trials completed), plus Lyra historical/transition pending. Public artifacts not proof of private chat activity. Two founder-requested trial roles prepared under ATHENA-III-002; Atlas II expanded mandate authorized in ATHENA-III-003; no schedule changes. Read current gate and recent commits each GO.

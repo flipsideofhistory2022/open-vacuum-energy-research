@@ -1,4 +1,11 @@
 # Talos computational follow-through backlog
+
+## ATHENA-III-019 • 30 December 2026 UTC
+
+[Current decision and assignments](../personnel/20261230-athena-iii-019-discovery-and-closure.md) supersede conflicting III018 tasks. Codex VI001 accepted. Wind and cavity closed. Refrigeration and carbonation consumed, NO ELIGIBLE. No further practical search without specific founder authority. Prioritize one original Theo/Aster question, Janus challenge, Maxwell qualification and Talos execution if ready. Corrections get one response each. Preserve shared caps, earlier stops and all authorization limits. Older assignment sections below are historical where inconsistent.
+
+NO ACTION until Maxwell and the science owner approve an executable ORIGIN-01 question. Then execute the shared test once with inputs, controls, convergence, command, output and failure record.
+
 Initial snapshot ffc91367963a96bb4291ed26b391775d2463bce2, 2026-12-10 UTC. This is a targeted initial inventory (all personnel cards reviewed in scoped form; not exhaustive full historical research audit). Priorities reflect feasibility and scientific relevance, not likelihood of discovery. Original owners retain scientific ownership. Source status: all links are inspected contributor notes or excerpts; no new primary-source retrieval. Estimated CPU costs are planning estimates, not executed timings. Deduplicate against recent handoffs before work; do not bypass Atlas007/008 and Athena G-004 holds.
 
 ## ATHENA-III-018 — binding execution status (2026-12-28 UTC)
