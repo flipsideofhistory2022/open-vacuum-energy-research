@@ -1,0 +1,66 @@
+{
+  "checks": 24,
+  "max_absolute_residual": 4.263256414560601e-14,
+  "central": {
+    "W": 792,
+    "Qh": 1692,
+    "reject": 900,
+    "eta": 0.46808510638297873
+  },
+  "rounding": {
+    "Qmin": 1656,
+    "Qmax": 1728,
+    "Rmin": 880,
+    "Rmax": 920,
+    "Wmin": 736,
+    "Wmax": 848,
+    "etaMin": 0.4444444444444444,
+    "etaMax": 0.4907407407407407
+  },
+  "matched": {
+    "Wad": 894.3999999999999,
+    "etaOtto": 0.4444444444444444,
+    "minimumShortfall": 46.399999999999864,
+    "minimumRelativeShortfall": 0.051878354203935495,
+    "centralRelativeShortfall": 0.11449016100178877
+  },
+  "signDiagnostic": {
+    "a": 0.49,
+    "b": 0.6279999999999999,
+    "b_over_a": 1.2816326530612243,
+    "gap_ratio": 1.8,
+    "workSlope": -508.0000000000002,
+    "xiIllustrative": 0.1,
+    "positive": {
+      "Q": 1835.9999999999995,
+      "W": 843.5999999999998,
+      "eta": 0.4594771241830065,
+      "delta": 0.015032679738562085,
+      "workChange": -50.800000000000026
+    },
+    "noStroke": {
+      "Q": 2012.3999999999999,
+      "W": 894.3999999999999,
+      "eta": 0.4444444444444444,
+      "delta": 0,
+      "workChange": 0
+    },
+    "equal": {
+      "Q": 1296,
+      "W": 576,
+      "eta": 0.4444444444444444,
+      "delta": 0,
+      "workChange": -64
+    },
+    "both": {
+      "Q": 1728,
+      "W": 888,
+      "eta": 0.5138888888888888,
+      "delta": 0.06944444444444446,
+      "workChange": 88
+    }
+  },
+  "scope": "owner arithmetic and analytic comparator check of inherited Hermes source receipt; not an execution of original V005 or Hermes model, fit, new data or independent review",
+  "elapsed_ms": 0,
+  "runtime": "functions.exec V8; checkOwner(receipt), receipt parsed from pinned Hermes note"
+}
