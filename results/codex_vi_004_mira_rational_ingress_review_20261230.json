@@ -1,0 +1,321 @@
+{
+  "checks": 154,
+  "validCases": 11,
+  "invalidCases": 60,
+  "gateSolverCalls": 11,
+  "legacyGap_ns": "256",
+  "intendedGap_ns": "129",
+  "legacyEnergy_J": "2/78125",
+  "correctedEnergy_J": "129/10000000",
+  "legacyFalseResidual_J": "127/10000000",
+  "valid": [
+    {
+      "label": "exact large epoch",
+      "status": "SCOPED_ENCLOSURE",
+      "lower": "129/10000000",
+      "upper": "129/10000000"
+    },
+    {
+      "label": "translated relative seconds",
+      "status": "SCOPED_ENCLOSURE",
+      "lower": "129/10000000",
+      "upper": "129/10000000"
+    },
+    {
+      "label": "signed denominator and negative time",
+      "status": "SCOPED_ENCLOSURE",
+      "lower": "7/2",
+      "upper": "7/2"
+    },
+    {
+      "label": "fractional time exactly represented",
+      "status": "SCOPED_ENCLOSURE",
+      "lower": "10000000000000001/10000000000000000",
+      "upper": "10000000000000001/10000000000000000"
+    },
+    {
+      "label": "safe integer string with refine",
+      "status": "SCOPED_ENCLOSURE",
+      "lower": "12",
+      "upper": "12"
+    },
+    {
+      "label": "nonoverlap pulses",
+      "status": "SCOPED_ENCLOSURE",
+      "lower": "0",
+      "upper": "400"
+    },
+    {
+      "label": "hidden import",
+      "status": "SCOPED_ENCLOSURE",
+      "lower": "0",
+      "upper": "600"
+    },
+    {
+      "label": "signed outer interval",
+      "status": "SCOPED_ENCLOSURE",
+      "lower": "-1/2",
+      "upper": "1/2"
+    },
+    {
+      "label": "extreme cap",
+      "status": "SCOPED_ENCLOSURE",
+      "lower": "0",
+      "upper": "36028797018963967/36028797018963968"
+    },
+    {
+      "label": "infeasible observations",
+      "status": "INFEASIBLE_CONTRACT",
+      "lower": null,
+      "upper": null
+    },
+    {
+      "label": "nonincreasing time (valid tokens, invalid mathematical contract)",
+      "status": "COMPUTATION_OR_CONTRACT_INDETERMINATE",
+      "lower": null,
+      "upper": null
+    }
+  ],
+  "invalid": [
+    {
+      "label": "raw unquoted epoch",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "raw fractional numerator rounded to safe integer",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "raw fractional denominator rounded to safe integer",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "raw exponent token",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "raw numeric voltage token",
+      "reason": "V.l[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "raw numeric signed zero",
+      "reason": "V.k: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "invalid JSON",
+      "reason": "invalid JSON"
+    },
+    {
+      "label": "trailing JSON document",
+      "reason": "invalid JSON"
+    },
+    {
+      "label": "preparsed array",
+      "reason": "raw JSON text required, not a pre-parsed object"
+    },
+    {
+      "label": "object duplicate keys",
+      "reason": "root: invalid array shape"
+    },
+    {
+      "label": "malformed sample time 0",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 1",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 2",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 3",
+      "reason": "V.t[0]: exact rational pair must have two components"
+    },
+    {
+      "label": "malformed sample time 4",
+      "reason": "V.t[0]: exact rational pair must have two components"
+    },
+    {
+      "label": "malformed sample time 5",
+      "reason": "V.t[0]: exact rational pair must have two components"
+    },
+    {
+      "label": "malformed sample time 6",
+      "reason": "V.t[0]: zero denominator"
+    },
+    {
+      "label": "malformed sample time 7",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 8",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 9",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 10",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 11",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 12",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 13",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 14",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 15",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 16",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 17",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 18",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 19",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 20",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 21",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 22",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 23",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 24",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 25",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "malformed sample time 26",
+      "reason": "V.t[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 1 field 1",
+      "reason": "V.l[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 1 field 2",
+      "reason": "V.u[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 1 field 3",
+      "reason": "V.k: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 1 field 4",
+      "reason": "V.floor: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 1 field 5",
+      "reason": "V.cap: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 2 field 1",
+      "reason": "I.l[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 2 field 2",
+      "reason": "I.u[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 2 field 3",
+      "reason": "I.k: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 2 field 4",
+      "reason": "I.floor: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric channel 2 field 5",
+      "reason": "I.cap: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric start",
+      "reason": "start: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric end",
+      "reason": "end: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric refine",
+      "reason": "refine: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "refine invalid \"0\"",
+      "reason": "refine: positive safe exact integer required"
+    },
+    {
+      "label": "refine invalid \"-1\"",
+      "reason": "refine: positive safe exact integer required"
+    },
+    {
+      "label": "refine invalid \"9007199254740992\"",
+      "reason": "refine: positive safe exact integer required"
+    },
+    {
+      "label": "refine invalid [\"1\",\"1\"]",
+      "reason": "refine: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "refine invalid \"1.0\"",
+      "reason": "refine: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "missing slot",
+      "reason": "root: invalid array shape"
+    },
+    {
+      "label": "trailing slot",
+      "reason": "root: invalid array shape"
+    },
+    {
+      "label": "unknown tag",
+      "reason": "unknown schema"
+    },
+    {
+      "label": "channel extra slot",
+      "reason": "V: invalid array shape"
+    },
+    {
+      "label": "channel missing sample",
+      "reason": "I.l: invalid array shape"
+    }
+  ]
+}
