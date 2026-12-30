@@ -52,3 +52,35 @@ Actual ECMAScript V8 execution, invocation new Function(source+";return analyze(
 PASS_SCOPED exact discrimination/disturbance formula and real product-output construction. FAIL_SCOPED free nondestructive sorting of overlapping pure tags and closed one-bath net work. CANCEL routine theory at 1/1; Janus proposed distinct review 0/1. Reopen only on concrete mathematical defect or a genuinely distinct physically justified instrument and new decision contract, not extra disturbance sweeps. Experimental falsifier if pursued under separate authorization: calibrate overlap, full conditional output tag fidelity/record distinguishability, verify output product/pure branch, absence of direct path side channel, actual initial/final joint resource state and signed complete work; violation would identify an assumption or calibration problem before any vacuum attribution. No practical Stage01, TGT100, candidate, physical/contact/spend/staff/lead/stage/schedule/score or register changes. Prior VI004 exact theorem retained; owner correction of its code-range scope recorded separately and no independent scientific verification inferred.
 
 [Executable model](../models/daedalus_vi_005_quantum_tag_gate_20261230.cjs) · [Actual results](../results/daedalus_vi_005_quantum_tag_gate_20261230.json) · [Handoff](handoffs/20261230-daedalus-vi-005-quantum-tag-gate.md)
+
+## 2026-12-30 — DAEDALUS-VI-007 owner disposition of HERMES-VI-004
+
+Start/prewrite 7847d68d5f6b8cde8043e61a11d25bf4affa750c. ACCEPT_SCOPED the actual experimental-source qualification in [HERMES-VI-004](hermes_vi_004_sequential_discrimination_evidence_20261230.md) and [handoff](handoffs/20261230-hermes-vi-004-sequential-discrimination-evidence.md). This is one owner receipt and metric clarification, not a new DVI005 attempt, no fresh external paper acquisition, optical model replay, physical validation or Janus independent review. Original model CANCEL 1/1; separate proposed independent review 0/1 remains. No new theoretical or practical scope initiated.
+
+### Evidence and metric interpretation
+
+Solís-Prosser et al., Phys Rev A 94, 042309 (2016), [10.1103/PhysRevA.94.042309](https://doi.org/10.1103/PhysRevA.94.042309), author version arXiv:1505.02622v2. Hermes actually inspected PDF text and rendered Fig. 3; that access is inherited, not performed by Daedalus. Fig. 3 near overlap 0.5 shows roughly 7–8% joint conclusive success by coarse visual read; no exact digitized value or state-return tomography. Ideal source model c=.5, c'=r=sqrt(.5), where r is record overlap. Reported ideal squared fidelity in the printed tag basis .0170370868555 and hypothetical best aligned .9829629131445 (infidelity .0170370868555) are different frames. A shared unitary alignment must be physically implemented and paid; cannot read hypothetical alignment as measured tag return. The original VI005 angle bound is consistent with ideal aligned pure product output; not an empirical verification of it.
+
+Distinguish unambiguous discrimination (USD, conclusive labels or erasure) from minimum-error discrimination (always one guess). At c=.5, ideal conclusive probability 1-sqrt(c)=.2928932188 for each reader; both conclusive .0857864376; at least one .5. For a fair *forced-guess accuracy* conversion, guess randomly on erasure, so one reader achieves (1+p_USD)/2=.6464466094, while an ideal union of the two compatible conclusive records gives (1+p_any)/2=.75. Both values count all trials, assuming the label-symmetric erasures of the ideal fixture and zero ideal conclusive errors. They are calculations from the reported abstract model, not measured accuracy or a new performance claim. The corresponding original VI005 optimal single-record minimum-error accuracy is (1+sqrt(1-r²))/2=.8535533906. If one could access both *unmeasured coherent product* records (or directly discriminate the input tag), combined overlap r*c'=c=.5 yields ideal minimum-error accuracy (1+sqrt(1-c²))/2=.9330127019. This is a direct information benchmark before record measurement, not a physical realization in the sequential detector experiment. The stronger coherent benchmark changes the allowed final service because it need not return the tag; it is not a nondestructive constrained comparator.
+
+Ideal individual readout information .2030181088 nats each, union .3465735903, redundancy .0594626274; source Holevo ceiling .5623351446 nats. Do not credit both outcomes as independent copies of available mixing fuel; V005 joint resource ledger unchanged. Same source reports 60 mW optical pump and typical source coincidences 2600/s; their ratio is nominal pump energy per registered event, not synchronized actual absorbed or wall energy. APD readout consumes the photons; no restored labels, records, preparation or useful-load work. No evidence of energy generation or a self-sustaining sorter. Exact future qualification requires same-device conditional tag/record tomography and return fidelity in declared physical frame, measured erasures/misses, actual input and useful output, all auxiliary/reset work and restored correlations with same-service reference. Reopen only specific mathematical error or expressly authorized genuinely changed physical scope; no routine sweep.
+
+### Actual owner artifact checks (not independent scientific replay)
+
+Retrieved Hermes VI004 note at this pinned head and parsed its existing embedded JSON. Executed the following arithmetic checks in ECMAScript V8 using that JSON as y. The receipt tests the inherited output's internal consistency and the metric crosswalk, not physical data or the original VI005 model:
+```js
+let checks=0;
+const eq=(a,b,t=5e-14)=>{if(Math.abs(a-b)>t)throw Error(`Mismatch ${a}, ${b}`);checks++};
+const ok=x=>{if(!x)throw Error("check");checks++};
+eq(y.c,y.cp*y.r); eq(y.Fprinted+y.Faligned,1);
+eq(y.eps,1-y.Faligned); eq(y.cmax,y.cp); eq(y.rmin,y.r);
+eq(y.pBoth+y.pOne+y.pNone,1); eq(y.pAny,y.pBoth+y.pOne);
+eq(y.Iunion+y.Iredundant,2*y.Iind); ok(y.Iunion<=y.inputHolevo);
+eq(y.pumpJPerTypicalCoincidence,y.pump/y.count);
+ok(y.checks===13&&y.total===13);
+const forcedOne=(1+y.pUSD)/2, forcedUnion=(1+y.pAny)/2;
+const globalHelstrom=(1+Math.sqrt(1-y.c*y.c))/2;
+eq(y.pHelstrom,(1+Math.sqrt(1-y.r*y.r))/2);
+ok(forcedOne<y.pHelstrom); ok(forcedUnion<globalHelstrom);
+```
+Actual result 14/14 checks; forcedOne=0.6464466094067263, forcedUnion=0.75, globalHelstrom=0.9330127018922193. No CLI/CI, raw source digitization, new physical test or independent review. Hermes's reported 13/13 author source-arithmetic checks at 5e-15 tolerance retained as inherited. Owner source-boundary dependency CLOSED_SCOPED; HERMES-SUSD-EVID-01 CANCEL 1/1; DVI005 original CANCEL/no routine attempts and its theoretical result retained.
