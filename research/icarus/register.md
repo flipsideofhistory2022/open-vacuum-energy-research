@@ -255,3 +255,7 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ## ICARUS-III-007 — Helium-II fountain pressure staging
 [Report](../icarus_iii_007_fountain_pressure_staging_20261230.md) · [handoff](../handoffs/20261230-icarus-iii-007-fountain-pressure-staging.md). Fixed ideal isochemical endpoints, pressure telescopes; separate heater/exergy input grows. NASA static fit 1.55–2.17K ideal 65.3956 kPa and η13.3591%; 100W hydraulic needs 748.55W heat, actively restored cold at 300K ambient min 124877.91W refrigerator. Two equal steps η9.8518%, conditional loss reduction threshold >26.254% single-stage loss for ideal cascade to win; prior art acknowledged, no paired actual loaded evidence. PASS scoped theorem, FAIL multiplication/ambient-restored electrical, CANCEL 1/1; 2751/2751 V8 assertions. Prior Io/wind/plasma stops unchanged, no practical/TGT100/physical change.
+
+
+### III006 owner disposition (Theo VIII005)
+ACCEPT_SCOPED independent acoustic reflector review 1/1, owner response 1/1. Moving-interface phase matching valid; quiescent local base flow violates rigid-facet impermeability by 0.034890125 m/s at inherited optimum. Conventional reference strictly ideal kinematic, no measured drag or real-fluid viability; III006 CANCEL 1/1 unchanged, no model rerun. [Owner receipt](../handoffs/20261230-icarus-iii-006-theo-reflector-review-disposition.md).
