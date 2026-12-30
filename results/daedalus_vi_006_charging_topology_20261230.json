@@ -1,0 +1,2513 @@
+{
+  "topo": [
+    {
+      "n": 2,
+      "type": "local",
+      "dualWeights": [
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "action_hbar": 3.141592653589793,
+      "supportWeightedAction_hbar": 3.141592653589793,
+      "normalizedFullChargeTime": 3.141592653589793,
+      "meanPower_In_DeltaLambda_over_hbar": 0.6366197723675814,
+      "speedup_vs_local": 1
+    },
+    {
+      "n": 2,
+      "type": "path",
+      "dualWeights": [
+        1,
+        0
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ]
+      ],
+      "action_hbar": 1.5707963267948966,
+      "supportWeightedAction_hbar": 3.141592653589793,
+      "normalizedFullChargeTime": 1.5707963267948966,
+      "meanPower_In_DeltaLambda_over_hbar": 1.2732395447351628,
+      "speedup_vs_local": 2
+    },
+    {
+      "n": 2,
+      "type": "star",
+      "dualWeights": [
+        0,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ]
+      ],
+      "action_hbar": 1.5707963267948966,
+      "supportWeightedAction_hbar": 3.141592653589793,
+      "normalizedFullChargeTime": 1.5707963267948966,
+      "meanPower_In_DeltaLambda_over_hbar": 1.2732395447351628,
+      "speedup_vs_local": 2
+    },
+    {
+      "n": 3,
+      "type": "local",
+      "dualWeights": [
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "action_hbar": 4.71238898038469,
+      "supportWeightedAction_hbar": 4.71238898038469,
+      "normalizedFullChargeTime": 4.71238898038469,
+      "meanPower_In_DeltaLambda_over_hbar": 0.6366197723675814,
+      "speedup_vs_local": 1
+    },
+    {
+      "n": 3,
+      "type": "path",
+      "dualWeights": [
+        1,
+        0,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "action_hbar": 3.141592653589793,
+      "supportWeightedAction_hbar": 4.71238898038469,
+      "normalizedFullChargeTime": 3.141592653589793,
+      "meanPower_In_DeltaLambda_over_hbar": 0.954929658551372,
+      "speedup_vs_local": 1.5
+    },
+    {
+      "n": 3,
+      "type": "star",
+      "dualWeights": [
+        0,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "action_hbar": 3.141592653589793,
+      "supportWeightedAction_hbar": 4.71238898038469,
+      "normalizedFullChargeTime": 3.141592653589793,
+      "meanPower_In_DeltaLambda_over_hbar": 0.954929658551372,
+      "speedup_vs_local": 1.5
+    },
+    {
+      "n": 4,
+      "type": "local",
+      "dualWeights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "action_hbar": 6.283185307179586,
+      "supportWeightedAction_hbar": 6.283185307179586,
+      "normalizedFullChargeTime": 6.283185307179586,
+      "meanPower_In_DeltaLambda_over_hbar": 0.6366197723675814,
+      "speedup_vs_local": 1
+    },
+    {
+      "n": 4,
+      "type": "path",
+      "dualWeights": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "action_hbar": 3.141592653589793,
+      "supportWeightedAction_hbar": 6.283185307179586,
+      "normalizedFullChargeTime": 3.141592653589793,
+      "meanPower_In_DeltaLambda_over_hbar": 1.2732395447351628,
+      "speedup_vs_local": 2
+    },
+    {
+      "n": 4,
+      "type": "star",
+      "dualWeights": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "action_hbar": 4.71238898038469,
+      "supportWeightedAction_hbar": 6.283185307179586,
+      "normalizedFullChargeTime": 4.71238898038469,
+      "meanPower_In_DeltaLambda_over_hbar": 0.8488263631567752,
+      "speedup_vs_local": 1.3333333333333333
+    },
+    {
+      "n": 5,
+      "type": "local",
+      "dualWeights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "action_hbar": 7.853981633974483,
+      "supportWeightedAction_hbar": 7.853981633974483,
+      "normalizedFullChargeTime": 7.853981633974483,
+      "meanPower_In_DeltaLambda_over_hbar": 0.6366197723675814,
+      "speedup_vs_local": 1
+    },
+    {
+      "n": 5,
+      "type": "path",
+      "dualWeights": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "action_hbar": 4.71238898038469,
+      "supportWeightedAction_hbar": 7.853981633974483,
+      "normalizedFullChargeTime": 4.71238898038469,
+      "meanPower_In_DeltaLambda_over_hbar": 1.0610329539459689,
+      "speedup_vs_local": 1.6666666666666667
+    },
+    {
+      "n": 5,
+      "type": "star",
+      "dualWeights": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "action_hbar": 6.283185307179586,
+      "supportWeightedAction_hbar": 7.853981633974483,
+      "normalizedFullChargeTime": 6.283185307179586,
+      "meanPower_In_DeltaLambda_over_hbar": 0.7957747154594768,
+      "speedup_vs_local": 1.25
+    },
+    {
+      "n": 6,
+      "type": "local",
+      "dualWeights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "action_hbar": 9.42477796076938,
+      "supportWeightedAction_hbar": 9.42477796076938,
+      "normalizedFullChargeTime": 9.42477796076938,
+      "meanPower_In_DeltaLambda_over_hbar": 0.6366197723675814,
+      "speedup_vs_local": 1
+    },
+    {
+      "n": 6,
+      "type": "path",
+      "dualWeights": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "action_hbar": 4.71238898038469,
+      "supportWeightedAction_hbar": 9.42477796076938,
+      "normalizedFullChargeTime": 4.71238898038469,
+      "meanPower_In_DeltaLambda_over_hbar": 1.2732395447351628,
+      "speedup_vs_local": 2
+    },
+    {
+      "n": 6,
+      "type": "star",
+      "dualWeights": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "action_hbar": 7.853981633974483,
+      "supportWeightedAction_hbar": 9.42477796076938,
+      "normalizedFullChargeTime": 7.853981633974483,
+      "meanPower_In_DeltaLambda_over_hbar": 0.7639437268410977,
+      "speedup_vs_local": 1.2
+    },
+    {
+      "n": 8,
+      "type": "local",
+      "dualWeights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "action_hbar": 12.566370614359172,
+      "supportWeightedAction_hbar": 12.566370614359172,
+      "normalizedFullChargeTime": 12.566370614359172,
+      "meanPower_In_DeltaLambda_over_hbar": 0.6366197723675814,
+      "speedup_vs_local": 1
+    },
+    {
+      "n": 8,
+      "type": "path",
+      "dualWeights": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "action_hbar": 6.283185307179586,
+      "supportWeightedAction_hbar": 12.566370614359172,
+      "normalizedFullChargeTime": 6.283185307179586,
+      "meanPower_In_DeltaLambda_over_hbar": 1.2732395447351628,
+      "speedup_vs_local": 2
+    },
+    {
+      "n": 8,
+      "type": "star",
+      "dualWeights": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "action_hbar": 10.995574287564276,
+      "supportWeightedAction_hbar": 12.566370614359172,
+      "normalizedFullChargeTime": 10.995574287564276,
+      "meanPower_In_DeltaLambda_over_hbar": 0.7275654541343787,
+      "speedup_vs_local": 1.1428571428571428
+    },
+    {
+      "n": 9,
+      "type": "local",
+      "dualWeights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "action_hbar": 14.137166941154069,
+      "supportWeightedAction_hbar": 14.137166941154069,
+      "normalizedFullChargeTime": 14.137166941154069,
+      "meanPower_In_DeltaLambda_over_hbar": 0.6366197723675814,
+      "speedup_vs_local": 1
+    },
+    {
+      "n": 9,
+      "type": "path",
+      "dualWeights": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "action_hbar": 7.853981633974483,
+      "supportWeightedAction_hbar": 14.137166941154069,
+      "normalizedFullChargeTime": 7.853981633974483,
+      "meanPower_In_DeltaLambda_over_hbar": 1.1459155902616465,
+      "speedup_vs_local": 1.8
+    },
+    {
+      "n": 9,
+      "type": "star",
+      "dualWeights": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "blocks": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "action_hbar": 12.566370614359172,
+      "supportWeightedAction_hbar": 14.137166941154069,
+      "normalizedFullChargeTime": 12.566370614359172,
+      "meanPower_In_DeltaLambda_over_hbar": 0.716197243913529,
+      "speedup_vs_local": 1.125
+    }
+  ],
+  "blocks": [
+    {
+      "n": 2,
+      "k": 1,
+      "target": 0.5,
+      "action_hbar": 1.5707963267948968,
+      "supportWeightedAction_hbar": 1.5707963267948968,
+      "normalizedTime": 1.5707963267948968,
+      "storedEnergyInGapUnits": 1.0000000000000002,
+      "jointAllChargedProbability": 0.2500000000000001
+    },
+    {
+      "n": 2,
+      "k": 1,
+      "target": 0.9,
+      "action_hbar": 2.498091544796509,
+      "supportWeightedAction_hbar": 2.498091544796509,
+      "normalizedTime": 2.498091544796509,
+      "storedEnergyInGapUnits": 1.8,
+      "jointAllChargedProbability": 0.8099999999999998
+    },
+    {
+      "n": 2,
+      "k": 1,
+      "target": 1,
+      "action_hbar": 3.141592653589793,
+      "supportWeightedAction_hbar": 3.141592653589793,
+      "normalizedTime": 3.141592653589793,
+      "storedEnergyInGapUnits": 2,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 2,
+      "k": 2,
+      "target": 0.5,
+      "action_hbar": 0.7853981633974484,
+      "supportWeightedAction_hbar": 1.5707963267948968,
+      "normalizedTime": 0.7853981633974484,
+      "storedEnergyInGapUnits": 1.0000000000000002,
+      "jointAllChargedProbability": 0.5000000000000001
+    },
+    {
+      "n": 2,
+      "k": 2,
+      "target": 0.9,
+      "action_hbar": 1.2490457723982544,
+      "supportWeightedAction_hbar": 2.498091544796509,
+      "normalizedTime": 1.2490457723982544,
+      "storedEnergyInGapUnits": 1.8,
+      "jointAllChargedProbability": 0.8999999999999999
+    },
+    {
+      "n": 2,
+      "k": 2,
+      "target": 1,
+      "action_hbar": 1.5707963267948966,
+      "supportWeightedAction_hbar": 3.141592653589793,
+      "normalizedTime": 1.5707963267948966,
+      "storedEnergyInGapUnits": 2,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 4,
+      "k": 1,
+      "target": 0.5,
+      "action_hbar": 3.1415926535897936,
+      "supportWeightedAction_hbar": 3.1415926535897936,
+      "normalizedTime": 3.1415926535897936,
+      "storedEnergyInGapUnits": 2.0000000000000004,
+      "jointAllChargedProbability": 0.06250000000000003
+    },
+    {
+      "n": 4,
+      "k": 1,
+      "target": 0.9,
+      "action_hbar": 4.996183089593018,
+      "supportWeightedAction_hbar": 4.996183089593018,
+      "normalizedTime": 4.996183089593018,
+      "storedEnergyInGapUnits": 3.6,
+      "jointAllChargedProbability": 0.6560999999999997
+    },
+    {
+      "n": 4,
+      "k": 1,
+      "target": 1,
+      "action_hbar": 6.283185307179586,
+      "supportWeightedAction_hbar": 6.283185307179586,
+      "normalizedTime": 6.283185307179586,
+      "storedEnergyInGapUnits": 4,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "target": 0.5,
+      "action_hbar": 1.5707963267948968,
+      "supportWeightedAction_hbar": 3.1415926535897936,
+      "normalizedTime": 1.5707963267948968,
+      "storedEnergyInGapUnits": 2.0000000000000004,
+      "jointAllChargedProbability": 0.2500000000000001
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "target": 0.9,
+      "action_hbar": 2.498091544796509,
+      "supportWeightedAction_hbar": 4.996183089593018,
+      "normalizedTime": 2.498091544796509,
+      "storedEnergyInGapUnits": 3.6,
+      "jointAllChargedProbability": 0.8099999999999998
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "target": 1,
+      "action_hbar": 3.141592653589793,
+      "supportWeightedAction_hbar": 6.283185307179586,
+      "normalizedTime": 3.141592653589793,
+      "storedEnergyInGapUnits": 4,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 4,
+      "k": 4,
+      "target": 0.5,
+      "action_hbar": 0.7853981633974484,
+      "supportWeightedAction_hbar": 3.1415926535897936,
+      "normalizedTime": 0.7853981633974484,
+      "storedEnergyInGapUnits": 2.0000000000000004,
+      "jointAllChargedProbability": 0.5000000000000001
+    },
+    {
+      "n": 4,
+      "k": 4,
+      "target": 0.9,
+      "action_hbar": 1.2490457723982544,
+      "supportWeightedAction_hbar": 4.996183089593018,
+      "normalizedTime": 1.2490457723982544,
+      "storedEnergyInGapUnits": 3.6,
+      "jointAllChargedProbability": 0.8999999999999999
+    },
+    {
+      "n": 4,
+      "k": 4,
+      "target": 1,
+      "action_hbar": 1.5707963267948966,
+      "supportWeightedAction_hbar": 6.283185307179586,
+      "normalizedTime": 1.5707963267948966,
+      "storedEnergyInGapUnits": 4,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "target": 0.5,
+      "action_hbar": 4.712388980384691,
+      "supportWeightedAction_hbar": 4.712388980384691,
+      "normalizedTime": 4.712388980384691,
+      "storedEnergyInGapUnits": 3,
+      "jointAllChargedProbability": 0.015625000000000007
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "target": 0.9,
+      "action_hbar": 7.494274634389527,
+      "supportWeightedAction_hbar": 7.494274634389527,
+      "normalizedTime": 7.494274634389527,
+      "storedEnergyInGapUnits": 5.4,
+      "jointAllChargedProbability": 0.5314409999999996
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "target": 1,
+      "action_hbar": 9.42477796076938,
+      "supportWeightedAction_hbar": 9.42477796076938,
+      "normalizedTime": 9.42477796076938,
+      "storedEnergyInGapUnits": 6,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "target": 0.5,
+      "action_hbar": 2.3561944901923453,
+      "supportWeightedAction_hbar": 4.712388980384691,
+      "normalizedTime": 2.3561944901923453,
+      "storedEnergyInGapUnits": 3,
+      "jointAllChargedProbability": 0.12500000000000006
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "target": 0.9,
+      "action_hbar": 3.7471373171947633,
+      "supportWeightedAction_hbar": 7.494274634389527,
+      "normalizedTime": 3.7471373171947633,
+      "storedEnergyInGapUnits": 5.400000000000001,
+      "jointAllChargedProbability": 0.7289999999999999
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "target": 1,
+      "action_hbar": 4.71238898038469,
+      "supportWeightedAction_hbar": 9.42477796076938,
+      "normalizedTime": 4.71238898038469,
+      "storedEnergyInGapUnits": 6,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "target": 0.5,
+      "action_hbar": 1.5707963267948968,
+      "supportWeightedAction_hbar": 4.712388980384691,
+      "normalizedTime": 1.5707963267948968,
+      "storedEnergyInGapUnits": 3.0000000000000004,
+      "jointAllChargedProbability": 0.2500000000000001
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "target": 0.9,
+      "action_hbar": 2.498091544796509,
+      "supportWeightedAction_hbar": 7.494274634389527,
+      "normalizedTime": 2.498091544796509,
+      "storedEnergyInGapUnits": 5.4,
+      "jointAllChargedProbability": 0.8099999999999998
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "target": 1,
+      "action_hbar": 3.141592653589793,
+      "supportWeightedAction_hbar": 9.42477796076938,
+      "normalizedTime": 3.141592653589793,
+      "storedEnergyInGapUnits": 6,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 8,
+      "k": 1,
+      "target": 0.5,
+      "action_hbar": 6.283185307179587,
+      "supportWeightedAction_hbar": 6.283185307179587,
+      "normalizedTime": 6.283185307179587,
+      "storedEnergyInGapUnits": 4,
+      "jointAllChargedProbability": 0.003906250000000002
+    },
+    {
+      "n": 8,
+      "k": 1,
+      "target": 0.9,
+      "action_hbar": 9.992366179186035,
+      "supportWeightedAction_hbar": 9.992366179186035,
+      "normalizedTime": 9.992366179186035,
+      "storedEnergyInGapUnits": 7.200000000000003,
+      "jointAllChargedProbability": 0.4304672099999996
+    },
+    {
+      "n": 8,
+      "k": 1,
+      "target": 1,
+      "action_hbar": 12.566370614359172,
+      "supportWeightedAction_hbar": 12.566370614359172,
+      "normalizedTime": 12.566370614359172,
+      "storedEnergyInGapUnits": 8,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 8,
+      "k": 2,
+      "target": 0.5,
+      "action_hbar": 3.1415926535897936,
+      "supportWeightedAction_hbar": 6.283185307179587,
+      "normalizedTime": 3.1415926535897936,
+      "storedEnergyInGapUnits": 4.000000000000001,
+      "jointAllChargedProbability": 0.06250000000000003
+    },
+    {
+      "n": 8,
+      "k": 2,
+      "target": 0.9,
+      "action_hbar": 4.996183089593018,
+      "supportWeightedAction_hbar": 9.992366179186035,
+      "normalizedTime": 4.996183089593018,
+      "storedEnergyInGapUnits": 7.200000000000001,
+      "jointAllChargedProbability": 0.6560999999999997
+    },
+    {
+      "n": 8,
+      "k": 2,
+      "target": 1,
+      "action_hbar": 6.283185307179586,
+      "supportWeightedAction_hbar": 12.566370614359172,
+      "normalizedTime": 6.283185307179586,
+      "storedEnergyInGapUnits": 8,
+      "jointAllChargedProbability": 1
+    },
+    {
+      "n": 8,
+      "k": 4,
+      "target": 0.5,
+      "action_hbar": 1.5707963267948968,
+      "supportWeightedAction_hbar": 6.283185307179587,
+      "normalizedTime": 1.5707963267948968,
+      "storedEnergyInGapUnits": 4.000000000000001,
+      "jointAllChargedProbability": 0.2500000000000001
+    },
+    {
+      "n": 8,
+      "k": 4,
+      "target": 0.9,
+      "action_hbar": 2.498091544796509,
+      "supportWeightedAction_hbar": 9.992366179186035,
+      "normalizedTime": 2.498091544796509,
+      "storedEnergyInGapUnits": 7.200000000000001,
+      "jointAllChargedProbability": 0.8099999999999998
+    },
+    {
+      "n": 8,
+      "k": 4,
+      "target": 1,
+      "action_hbar": 3.141592653589793,
+      "supportWeightedAction_hbar": 12.566370614359172,
+      "normalizedTime": 3.141592653589793,
+      "storedEnergyInGapUnits": 8,
+      "jointAllChargedProbability": 1
+    }
+  ],
+  "random": [
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 15.408426376132251,
+      "supportWeightedAction_hbar": 15.408426376132251,
+      "finalAngles": [
+        0.6745237111571872,
+        0.39335777987162135,
+        1.2855806817555948,
+        0.6477251255607301,
+        1.1542973366028362,
+        0.6795608211787522
+      ],
+      "dualAngleSum": 4.835045456126721
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 13.856764295864098,
+      "supportWeightedAction_hbar": 23.39470292067507,
+      "finalAngles": [
+        1.2539574241680056,
+        1.3426001386711024,
+        0.7890584397598445,
+        0.9671401002262652,
+        1.001941690093092,
+        0.3450190741493123
+      ],
+      "dualAngleSum": 3.044957554020942
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 17.230658119764353,
+      "supportWeightedAction_hbar": 22.838138444547777,
+      "finalAngles": [
+        0.6482264937657816,
+        1.179897336944045,
+        0.41300733388180005,
+        1.0322136004995257,
+        1.0106026491193525,
+        0.047454351140263584
+      ],
+      "dualAngleSum": 3.683175271584987
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 13.357929917227095,
+      "supportWeightedAction_hbar": 22.86887204637137,
+      "finalAngles": [
+        0.6991661562848543,
+        0.8743117538567071,
+        0.7490805623627582,
+        0.7837577207134557,
+        0.7559717647982245,
+        0.7369787572488505
+      ],
+      "dualAngleSum": 2.299633357632425
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 18.718905651270582,
+      "supportWeightedAction_hbar": 18.718905651270582,
+      "finalAngles": [
+        1.1869234980021766,
+        0.6386957077827508,
+        0.5942765665557829,
+        1.2793053601643491,
+        0.7619164702934867,
+        0
+      ],
+      "dualAngleSum": 4.461117602798547
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 13.468727301480023,
+      "supportWeightedAction_hbar": 18.349873562437107,
+      "finalAngles": [
+        0.5088142642680529,
+        0.7024055600017451,
+        0.3413903483779258,
+        0.7488316443054747,
+        0.705229765315177,
+        0.05205126016677195
+      ],
+      "dualAngleSum": 1.5554343779611557
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 17.07384767849434,
+      "supportWeightedAction_hbar": 24.800585506927856,
+      "finalAngles": [
+        0.6282729146604557,
+        1.1374149907884359,
+        0.8897317183526667,
+        1.0792581511368924,
+        0.3925416585471323,
+        0.5961251214169628
+      ],
+      "dualAngleSum": 4.09507164024209
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 16.979974070087465,
+      "supportWeightedAction_hbar": 27.379791396245842,
+      "finalAngles": [
+        0.9975597261765332,
+        0.7761217433590619,
+        0.8120158640427184,
+        0.9249476880353876,
+        1.0832186722962835,
+        0.734499567678286
+      ],
+      "dualAngleSum": 2.6641816307941353
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 17.1402443009116,
+      "supportWeightedAction_hbar": 17.1402443009116,
+      "finalAngles": [
+        1.146695081066191,
+        0,
+        1.3481082674648268,
+        0.38187838576187655,
+        1.1082401331184872,
+        0.9765377494503378
+      ],
+      "dualAngleSum": 4.961459616861719
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 19.933270071405886,
+      "supportWeightedAction_hbar": 28.860421509656028,
+      "finalAngles": [
+        0.8270892103511837,
+        1.3143031086267078,
+        1.5050067460848715,
+        0.9639813657900663,
+        0.8348009829669651,
+        1.2932312576213598
+      ],
+      "dualAngleSum": 3.16689693940302
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 15.913891050604832,
+      "supportWeightedAction_hbar": 23.289633804284627,
+      "finalAngles": [
+        0.7941241198285144,
+        1.1703185059033188,
+        0,
+        0.8326653936882394,
+        0.6740356930876585,
+        0.5351540212330421
+      ],
+      "dualAngleSum": 3.2121736139122588
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 14.615788429385908,
+      "supportWeightedAction_hbar": 24.95844198216939,
+      "finalAngles": [
+        0.7766723928781726,
+        0.7156634262851467,
+        0,
+        0.7855307002014285,
+        0.7857668858477552,
+        0.5624017102650473
+      ],
+      "dualAngleSum": 1.813017557738775
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 18.933451155906305,
+      "supportWeightedAction_hbar": 18.933451155906305,
+      "finalAngles": [
+        0.9191077891954903,
+        0.4635386642993218,
+        0.19559253007006025,
+        0,
+        0.6329396231145623,
+        0
+      ],
+      "dualAngleSum": 2.211178606679435
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 12.813872310312542,
+      "supportWeightedAction_hbar": 17.980524659675634,
+      "finalAngles": [
+        0.019929796007428606,
+        0.7795307831912217,
+        0.7794847071573092,
+        0.9310499208734203,
+        1.0889826883346736,
+        0.4809480552747008
+      ],
+      "dualAngleSum": 1.8883971914994113
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 15.05585698574482,
+      "supportWeightedAction_hbar": 21.0243465817963,
+      "finalAngles": [
+        0.9422426217297067,
+        0.9320726442886579,
+        0.7572353584586832,
+        1.053106678645951,
+        0.680277983792734,
+        0.3513736722211881
+      ],
+      "dualAngleSum": 3.774066337407214
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 14.461687735182021,
+      "supportWeightedAction_hbar": 26.108570299961762,
+      "finalAngles": [
+        0.5998321974694897,
+        0.9180242953678601,
+        0.6296309423131531,
+        0.4703312119336309,
+        0.7255009870749831,
+        0.534747299225787
+      ],
+      "dualAngleSum": 1.9390334666924518
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 14.206129891269185,
+      "supportWeightedAction_hbar": 14.206129891269185,
+      "finalAngles": [
+        0.2452416289073187,
+        0.510359928985293,
+        0.6799489465114447,
+        1.0624683654206393,
+        0.4811597882082648,
+        0.3460867830732953
+      ],
+      "dualAngleSum": 3.325265441106256
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 18.35503280271161,
+      "supportWeightedAction_hbar": 23.115021189711214,
+      "finalAngles": [
+        0.7022143342270852,
+        0.6827734327482177,
+        0.738051101373697,
+        1.0369280933095888,
+        0.3937327265054026,
+        0.39424146385074005
+      ],
+      "dualAngleSum": 1.8339981621061847
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 16.192755103257674,
+      "supportWeightedAction_hbar": 20.36670475070576,
+      "finalAngles": [
+        1.1291164379379741,
+        1.0551170706116149,
+        1.2780847173128733,
+        0.6212301051160086,
+        1.4476708302151784,
+        0.8204488462898863
+      ],
+      "dualAngleSum": 5.222551569545561
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 15.70053318821632,
+      "supportWeightedAction_hbar": 26.069924217511595,
+      "finalAngles": [
+        0.4870909248299793,
+        0.8050918780809769,
+        0.029593587068830144,
+        0.5683732776572737,
+        0.8668318440038894,
+        1.204614503754208
+      ],
+      "dualAngleSum": 1.9807980076975789
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 16.384144825899266,
+      "supportWeightedAction_hbar": 16.384144825899266,
+      "finalAngles": [
+        0.5697373788179515,
+        0.40331685919463284,
+        0.80265157930576,
+        0.790348190595395,
+        0.9066344474322012,
+        1.3959438620615359
+      ],
+      "dualAngleSum": 4.868632317407476
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 13.691811172835843,
+      "supportWeightedAction_hbar": 17.57438022487256,
+      "finalAngles": [
+        0.17485323314471912,
+        0.840498465719979,
+        1.0565706848085976,
+        0.31656795880471955,
+        0.7597052748528346,
+        0.7944712798494117
+      ],
+      "dualAngleSum": 1.9911291928061514
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 16.550888053755425,
+      "supportWeightedAction_hbar": 25.621421643647718,
+      "finalAngles": [
+        1.186617455675147,
+        1.0125693359608858,
+        1.0659653317577866,
+        0.9809484537598504,
+        0,
+        0.4174937444845241
+      ],
+      "dualAngleSum": 3.476976865963047
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 16.795443549730603,
+      "supportWeightedAction_hbar": 31.07271969906415,
+      "finalAngles": [
+        0.8334068743440605,
+        0.7819087905145706,
+        0.9070280585155943,
+        0.8333058375136594,
+        0.9074042728375045,
+        1.1081829718639398
+      ],
+      "dualAngleSum": 2.6856184027946646
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 8.552133692090019,
+      "supportWeightedAction_hbar": 8.552133692090019,
+      "finalAngles": [
+        0.5000810488972504,
+        0.3803609754096657,
+        0,
+        0.8090423720380473,
+        0.8858190697141336,
+        0.7913717789217196
+      ],
+      "dualAngleSum": 3.366675244980817
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 12.620465827824804,
+      "supportWeightedAction_hbar": 21.592199343440278,
+      "finalAngles": [
+        0.7818595711861164,
+        0.7797777293016845,
+        0.9537576761960497,
+        0.7123239132581309,
+        0.7966390007222128,
+        0.7813316954028933
+      ],
+      "dualAngleSum": 2.532256248104379
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 15.501457297643551,
+      "supportWeightedAction_hbar": 26.67295628222903,
+      "finalAngles": [
+        0.743789094700521,
+        0.9857826170728978,
+        0.42040030349786645,
+        0.7949936457069773,
+        0.5111684532822937,
+        0.1735813905163726
+      ],
+      "dualAngleSum": 2.8859264100764075
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 13.514148202174281,
+      "supportWeightedAction_hbar": 24.69947615428891,
+      "finalAngles": [
+        0.863160095955275,
+        0.867942097269863,
+        0.874558794497459,
+        0.6305143025618359,
+        0.69659088498101,
+        0.5403241090450945
+      ],
+      "dualAngleSum": 2.2365451421552685
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 15.934281183044265,
+      "supportWeightedAction_hbar": 15.934281183044265,
+      "finalAngles": [
+        0.6015832271090098,
+        0,
+        0,
+        0.3999271149950918,
+        0.24407861871411418,
+        1.532005248682218
+      ],
+      "dualAngleSum": 2.7775942095004336
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 15.055808596072051,
+      "supportWeightedAction_hbar": 18.890084816129892,
+      "finalAngles": [
+        1.488850255949265,
+        0.017553559884798967,
+        0.1996715315536208,
+        0.5530917936731439,
+        0.7928105444163143,
+        0.5136416336953136
+      ],
+      "dualAngleSum": 2.4813323319191998
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 13.593482498309013,
+      "supportWeightedAction_hbar": 22.439116422444638,
+      "finalAngles": [
+        0.7347126662749062,
+        0.7352201878629383,
+        0.3198404187743941,
+        0.8151273297212597,
+        0.2401884419327002,
+        1.0087467504031709
+      ],
+      "dualAngleSum": 3.119123128694463
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 19.522776671542385,
+      "supportWeightedAction_hbar": 32.65543937362291,
+      "finalAngles": [
+        0.7486660826993473,
+        1.1060332195231062,
+        0.8321838234528831,
+        0.9216281365786175,
+        0.7347932745139436,
+        1.1569941294063417
+      ],
+      "dualAngleSum": 2.7501493330871196
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 15.237699955160108,
+      "supportWeightedAction_hbar": 15.237699955160108,
+      "finalAngles": [
+        0.8424480585437417,
+        1.2514947014805553,
+        1.361697090367273,
+        0.7906426303534048,
+        0.6042369003029305,
+        0.8180271248103751
+      ],
+      "dualAngleSum": 5.668546505858281
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 17.24785778367368,
+      "supportWeightedAction_hbar": 23.457937364472034,
+      "finalAngles": [
+        0.6175534634171689,
+        0.4499897190973848,
+        0.5624671251014552,
+        0.5417280785234743,
+        0.6956040056274805,
+        0.6608974404368886
+      ],
+      "dualAngleSum": 1.8756245941461045
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 15.224813368004888,
+      "supportWeightedAction_hbar": 25.186284167933827,
+      "finalAngles": [
+        0.88005968397227,
+        0.715192124977005,
+        0.9481692290943887,
+        0.5167719365245883,
+        1.054772074827815,
+        0.7666828259734796
+      ],
+      "dualAngleSum": 4.001588191397277
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 14.640452519418547,
+      "supportWeightedAction_hbar": 27.740934542804634,
+      "finalAngles": [
+        0.7590997604335528,
+        0.8022566832099599,
+        0.7319270278108221,
+        0.751742369812054,
+        1.244367884665743,
+        0.8295092052859568
+      ],
+      "dualAngleSum": 2.5594514656090444
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 15.484484774441258,
+      "supportWeightedAction_hbar": 15.484484774441258,
+      "finalAngles": [
+        1.1010644987273697,
+        0.7363513602640857,
+        0.7839384074156095,
+        0.9486131962022706,
+        0.9460695055332031,
+        1.1463699817683046
+      ],
+      "dualAngleSum": 5.662406949910843
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 18.56275348363745,
+      "supportWeightedAction_hbar": 27.448166161129247,
+      "finalAngles": [
+        0.5930733983431659,
+        0.8099249442733594,
+        0.9277238299641909,
+        0.772918757735422,
+        1.5574226720370667,
+        0.850784416715792
+      ],
+      "dualAngleSum": 3.0782199003444237
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 12.549409907877667,
+      "supportWeightedAction_hbar": 15.099604231353196,
+      "finalAngles": [
+        1.3892513391872277,
+        0.43081134712553043,
+        0.6621105739642759,
+        0,
+        1.0347259775645439,
+        1.2610809940847774
+      ],
+      "dualAngleSum": 3.3887288927391275
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 16.119430990271198,
+      "supportWeightedAction_hbar": 32.050790559138505,
+      "finalAngles": [
+        0.6847520333668169,
+        0.431072154182405,
+        0.7998291778352653,
+        0.6793751281213748,
+        0.4924234222219464,
+        0.7375727251436257
+      ],
+      "dualAngleSum": 1.912512320435717
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 16.565123978030247,
+      "supportWeightedAction_hbar": 16.565123978030247,
+      "finalAngles": [
+        0.5162258190239601,
+        0.5642854974071846,
+        0,
+        0.6617411971244836,
+        0.9709862937965842,
+        0.600058272641347
+      ],
+      "dualAngleSum": 3.3132970799935597
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 17.536778116605248,
+      "supportWeightedAction_hbar": 30.081298628957107,
+      "finalAngles": [
+        0.4379502267054236,
+        0.9240582364706519,
+        0.49168957484186626,
+        0.18889438962667507,
+        0.794371355266125,
+        0.8169936634620586
+      ],
+      "dualAngleSum": 1.7240111568134149
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 11.912192389576017,
+      "supportWeightedAction_hbar": 17.090765849901228,
+      "finalAngles": [
+        0.8210031852923039,
+        1.0803327550432869,
+        1.4043616663975236,
+        0.04925540062228532,
+        0.7979691033057863,
+        0.2330030074533697
+      ],
+      "dualAngleSum": 3.5649219328222514
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 15.444319123140664,
+      "supportWeightedAction_hbar": 25.750308062615833,
+      "finalAngles": [
+        0.8413996734152155,
+        0.8208172567298371,
+        0.7472208218961627,
+        0.9614841465231054,
+        0.011858373720292416,
+        0.4734498249283488
+      ],
+      "dualAngleSum": 1.928115048606481
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 13.521614625912228,
+      "supportWeightedAction_hbar": 13.521614625912228,
+      "finalAngles": [
+        0.5918535704711402,
+        1.0074060613221296,
+        0.8640818418371512,
+        0.7181177832657935,
+        1.4043574531934553,
+        0.39577103259470536
+      ],
+      "dualAngleSum": 4.9815877426843755
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 12.792005207002775,
+      "supportWeightedAction_hbar": 19.075471828208787,
+      "finalAngles": [
+        0.5798961617993639,
+        0.7409903151086951,
+        1.1102477600005156,
+        0.31459358067055093,
+        0.44151967391396457,
+        0.8201173580793152
+      ],
+      "dualAngleSum": 2.131663595713844
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 14.934697990460633,
+      "supportWeightedAction_hbar": 19.453314035424775,
+      "finalAngles": [
+        1.0627820419348557,
+        0.5098018090204007,
+        0.841017035864052,
+        1.105535116397969,
+        0.25940241091163135,
+        0.22483324781294522
+      ],
+      "dualAngleSum": 2.9405896200069983
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 13.576140774082306,
+      "supportWeightedAction_hbar": 21.96273577799865,
+      "finalAngles": [
+        0.7994799958217784,
+        0.6525027392378132,
+        0.9941735733698875,
+        0.6754463744721341,
+        0.742774310806906,
+        0.7936661886746376
+      ],
+      "dualAngleSum": 2.3290215911915784
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 15.040332574427914,
+      "supportWeightedAction_hbar": 15.040332574427914,
+      "finalAngles": [
+        0.12493475831987468,
+        1.3899680241931225,
+        0,
+        1.415178427966591,
+        0.77814360107664,
+        1.4036033361658529
+      ],
+      "dualAngleSum": 5.111828147722081
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 17.33892208758746,
+      "supportWeightedAction_hbar": 28.11458769287815,
+      "finalAngles": [
+        0.772084497872092,
+        0.6345027449424047,
+        0.831140863949656,
+        0.5438663905649196,
+        1.0575780599938773,
+        0.8706323643639258
+      ],
+      "dualAngleSum": 2.6608034218156256
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 16.811227552203377,
+      "supportWeightedAction_hbar": 23.246135873564075,
+      "finalAngles": [
+        0.8128521800834981,
+        0.822396845021047,
+        0.773624614689474,
+        0.7877772758803684,
+        1.0184969116325384,
+        0.974142692059736
+      ],
+      "dualAngleSum": 4.3764383392831645
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 14.025494673373016,
+      "supportWeightedAction_hbar": 25.848543885000712,
+      "finalAngles": [
+        1.11411121180575,
+        0.945615196130725,
+        0.40232302790407054,
+        1.0467784564325173,
+        0.7429829176108943,
+        0.7569289454721012
+      ],
+      "dualAngleSum": 2.504369877678029
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 15.598589578747227,
+      "supportWeightedAction_hbar": 15.598589578747227,
+      "finalAngles": [
+        0.31268348413362473,
+        1.3070189028561943,
+        0.5701443233367153,
+        0.31071878661608704,
+        1.4251134483345276,
+        0.2711293573105928
+      ],
+      "dualAngleSum": 4.196808302587741
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 15.276595232538819,
+      "supportWeightedAction_hbar": 22.87610293737272,
+      "finalAngles": [
+        0,
+        0.5094749129571589,
+        0.3021940301543342,
+        1.148136799874983,
+        0.3265053998624073,
+        0.8300524444965444
+      ],
+      "dualAngleSum": 0.6286994300167414
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 18.08170123998346,
+      "supportWeightedAction_hbar": 27.76982745867627,
+      "finalAngles": [
+        0.7057789034180736,
+        1.08287963405714,
+        1.060164661973421,
+        0.8970886257859063,
+        0.8839931833876081,
+        0
+      ],
+      "dualAngleSum": 3.9241261052040755
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 17.346261679253768,
+      "supportWeightedAction_hbar": 31.3711184172085,
+      "finalAngles": [
+        0.7908216539260464,
+        0.8760717117708531,
+        0.4243706663644951,
+        0.8013490609674503,
+        0.6925833632573277,
+        0.8073443134483382
+      ],
+      "dualAngleSum": 2.1962703848672556
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 19.05226587909644,
+      "supportWeightedAction_hbar": 19.05226587909644,
+      "finalAngles": [
+        0,
+        0.7097514141326041,
+        0.6264563718450586,
+        1.1939481680978867,
+        0.7851305313123549,
+        0
+      ],
+      "dualAngleSum": 3.3152864853879045
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 20.550982202327003,
+      "supportWeightedAction_hbar": 27.108927515186544,
+      "finalAngles": [
+        0.5664358564864006,
+        0.7871755761513869,
+        0.32958734088710895,
+        0.7587608225507484,
+        1.1734467458764823,
+        0.8960433866062022
+      ],
+      "dualAngleSum": 2.0694699432499917
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 15.153556051051613,
+      "supportWeightedAction_hbar": 22.027629070687624,
+      "finalAngles": [
+        0.821911655546069,
+        0.9385299551952057,
+        0.6320138504496746,
+        0,
+        0.7928759755256183,
+        0.5512868140971919
+      ],
+      "dualAngleSum": 2.9147065952676905
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 14.342765739866433,
+      "supportWeightedAction_hbar": 25.628535504860018,
+      "finalAngles": [
+        0.9248762992368195,
+        0.8282444935366435,
+        0.6338884539853162,
+        1.0191300833369858,
+        1.109240326551987,
+        0.7606936722826513
+      ],
+      "dualAngleSum": 2.638036664465202
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 13.420512173126395,
+      "supportWeightedAction_hbar": 13.420512173126395,
+      "finalAngles": [
+        0.39535951041151196,
+        0.6130938360591728,
+        1.1788360225569354,
+        0,
+        1.2171939909404383,
+        1.2615395980622461
+      ],
+      "dualAngleSum": 4.666022958030305
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 15.736555016532915,
+      "supportWeightedAction_hbar": 25.075927230278694,
+      "finalAngles": [
+        0.9176679044602246,
+        0.7107057772455823,
+        1.0917327502509537,
+        0.6778139204245562,
+        0.902446580463746,
+        0.6595810978431579
+      ],
+      "dualAngleSum": 2.9118472351749247
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 18.87971263990427,
+      "supportWeightedAction_hbar": 27.757858676334155,
+      "finalAngles": [
+        0.7917560141465478,
+        0.5828622607830098,
+        0.966779215712621,
+        0.9910785761726418,
+        0.5630862347945137,
+        0.9140704038441697
+      ],
+      "dualAngleSum": 4.017876691306956
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 16.302659809046958,
+      "supportWeightedAction_hbar": 25.77593889353425,
+      "finalAngles": [
+        0.7871292122800377,
+        0.9706815537071406,
+        0.9628566339006588,
+        0.7928613978168891,
+        0.5355283746549363,
+        0.765983789052316
+      ],
+      "dualAngleSum": 2.4075204807059896
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 11.12114076975227,
+      "supportWeightedAction_hbar": 11.12114076975227,
+      "finalAngles": [
+        0.6733434482611819,
+        0.3591184694000038,
+        1.544102743677157,
+        0.19842051863389953,
+        0.3218824466594835,
+        0.10453688046067235
+      ],
+      "dualAngleSum": 3.201404507092398
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 15.490304299864997,
+      "supportWeightedAction_hbar": 22.219605203309836,
+      "finalAngles": [
+        1.0717241191493951,
+        1.1909836310615953,
+        0.4480489578510752,
+        1.0022246736880576,
+        0.33682073177988664,
+        0.6527550103005616
+      ],
+      "dualAngleSum": 1.8565938087803568
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 17.283888855438157,
+      "supportWeightedAction_hbar": 25.056163388429635,
+      "finalAngles": [
+        0.83572467848053,
+        1.0262005483751306,
+        1.1229583573458897,
+        0.813993702137434,
+        0.9027699102761106,
+        1.2452524170973829
+      ],
+      "dualAngleSum": 5.111174935231948
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 11.45895860039803,
+      "supportWeightedAction_hbar": 20.71508098631718,
+      "finalAngles": [
+        0.3043172673888366,
+        0.7399862270433962,
+        0.6797841174336196,
+        0.8143774430660535,
+        0.7511192076713658,
+        0.9226139810792888
+      ],
+      "dualAngleSum": 2.10609912184128
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 14.475847392417155,
+      "supportWeightedAction_hbar": 14.475847392417155,
+      "finalAngles": [
+        1.4388024805841535,
+        0.7215663384657249,
+        0,
+        0.23030251992722472,
+        1.1969184365695213,
+        1.4883080824169896
+      ],
+      "dualAngleSum": 5.075897857963614
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 17.99504313194828,
+      "supportWeightedAction_hbar": 26.18652983784944,
+      "finalAngles": [
+        1.1354743233057343,
+        0.9444703282610848,
+        0.997323449028611,
+        1.0072919413868193,
+        1.2461963281015416,
+        0.8510883318418858
+      ],
+      "dualAngleSum": 3.3789941004358868
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 16.15525565014636,
+      "supportWeightedAction_hbar": 26.619507513976153,
+      "finalAngles": [
+        1.0156727769819718,
+        0,
+        0.31402742454842325,
+        0.9886141831901586,
+        0.2762283305390904,
+        0.9086485266183633
+      ],
+      "dualAngleSum": 2.4875184648960356
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 17.63775204764906,
+      "supportWeightedAction_hbar": 25.743220141866914,
+      "finalAngles": [
+        0.30861161724623615,
+        1.2348128872363788,
+        0.7319223839638609,
+        0.7546151327683124,
+        0.9338731025845344,
+        0.4879780751969179
+      ],
+      "dualAngleSum": 2.22590659949812
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 19.01683266172071,
+      "supportWeightedAction_hbar": 19.01683266172071,
+      "finalAngles": [
+        1.4832728529766153,
+        0.5497742012949866,
+        0.08811762702428969,
+        1.1858601619803149,
+        0.3309089763020507,
+        1.092947689031192
+      ],
+      "dualAngleSum": 4.730881508609449
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 15.292754826793642,
+      "supportWeightedAction_hbar": 20.65406536646313,
+      "finalAngles": [
+        0.21844831120564165,
+        0.5143528401435722,
+        0.43427850762549813,
+        0.2633547854638958,
+        1.1850653799364463,
+        0.3931138868898979
+      ],
+      "dualAngleSum": 1.8377921987675863
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 15.684711966913234,
+      "supportWeightedAction_hbar": 21.351826253450533,
+      "finalAngles": [
+        0.7845253249215965,
+        0.6922706859156222,
+        1.0268785953295754,
+        0.5005963808086074,
+        0.6588281544210024,
+        1.2482856379752805
+      ],
+      "dualAngleSum": 4.126859454450088
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 18.978579814576076,
+      "supportWeightedAction_hbar": 30.883036174852567,
+      "finalAngles": [
+        0.5381985637217083,
+        0.908347741019395,
+        0.7521965410374594,
+        0.812678257433406,
+        0.7831433347531727,
+        0.7901347513646844
+      ],
+      "dualAngleSum": 2.2923495946649126
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 17.490310772322413,
+      "supportWeightedAction_hbar": 17.490310772322413,
+      "finalAngles": [
+        1.4939556608384426,
+        0.4255107818060596,
+        0.03946910041217169,
+        1.4336435723548713,
+        0.3799583113813402,
+        1.1885070329456202
+      ],
+      "dualAngleSum": 4.961044459738505
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 16.05233321974544,
+      "supportWeightedAction_hbar": 24.59484842954135,
+      "finalAngles": [
+        0.7023709437321576,
+        0.5391752572913516,
+        0.7637430116801988,
+        0.7329695535921659,
+        0.7204082834654081,
+        0.8626737761225441
+      ],
+      "dualAngleSum": 2.1865222388777643
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 17.130021961144404,
+      "supportWeightedAction_hbar": 27.94502472992298,
+      "finalAngles": [
+        0.8129722763948347,
+        0.5252732191420856,
+        1.3135100428816415,
+        0.8696218404496451,
+        0.6453350489727576,
+        1.108861912800964
+      ],
+      "dualAngleSum": 4.462602064247093
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 12.430848213924364,
+      "supportWeightedAction_hbar": 19.779394600754888,
+      "finalAngles": [
+        0.6967913184285229,
+        0.8084791308516494,
+        0.8824931991958804,
+        0.8345360455985306,
+        0.9849014471225592,
+        0.5121949047717159
+      ],
+      "dualAngleSum": 2.3596980229844293
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 15.259828729895254,
+      "supportWeightedAction_hbar": 15.259828729895254,
+      "finalAngles": [
+        0,
+        1.1670585061190164,
+        0.8290074940363,
+        0.6630534327797665,
+        0.48232491874601546,
+        1.1039546931963673
+      ],
+      "dualAngleSum": 4.245399044877466
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 16.757232625429378,
+      "supportWeightedAction_hbar": 24.44952879212087,
+      "finalAngles": [
+        0.8515969639418439,
+        0.3719343364900189,
+        0.30541781493694925,
+        1.1567754158584749,
+        0.5818884999011626,
+        1.4972779541887828
+      ],
+      "dualAngleSum": 1.7389032787799559
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 16.830629542728442,
+      "supportWeightedAction_hbar": 24.380325900034066,
+      "finalAngles": [
+        1.0954847707775417,
+        0.8742829475883421,
+        1.314184315111716,
+        0.6156899538248324,
+        0.48202087433339064,
+        1.4452361724590532
+      ],
+      "dualAngleSum": 4.731414263317334
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 17.71507723573066,
+      "supportWeightedAction_hbar": 31.384706215377697,
+      "finalAngles": [
+        0.7755691542022596,
+        0.7291868070650915,
+        0.9628227229747366,
+        0.6961287068629977,
+        0.7202544278271772,
+        1.1544251618844494
+      ],
+      "dualAngleSum": 2.519193490408356
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 14.26457145409771,
+      "supportWeightedAction_hbar": 14.26457145409771,
+      "finalAngles": [
+        1.1793773832647803,
+        0,
+        1.1296147220898907,
+        0.7986698485314571,
+        0.2749652274854093,
+        0.057545678379916025
+      ],
+      "dualAngleSum": 3.4401728597514527
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 16.295202676301734,
+      "supportWeightedAction_hbar": 25.377856028265043,
+      "finalAngles": [
+        0.3632540186981895,
+        0.9945317379731898,
+        0.8621914118081822,
+        0.7028195101978241,
+        0.41886556450909485,
+        1.1118522940743054
+      ],
+      "dualAngleSum": 1.6443109950154664
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 13.227527523066811,
+      "supportWeightedAction_hbar": 18.673265391130556,
+      "finalAngles": [
+        0.776032738978783,
+        0.8972787630262152,
+        0.9434210303764613,
+        0.30887714592334314,
+        0.6196368228921557,
+        1.0184029081303958
+      ],
+      "dualAngleSum": 3.787616670348571
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 14.478798796726418,
+      "supportWeightedAction_hbar": 27.22004083927392,
+      "finalAngles": [
+        0.6541901398938706,
+        1.005868461384592,
+        0.8520510860971678,
+        0.7938835948755059,
+        0.7804539945741846,
+        0.6323089847926863
+      ],
+      "dualAngleSum": 2.359378130809004
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 15.138973080915234,
+      "supportWeightedAction_hbar": 15.138973080915234,
+      "finalAngles": [
+        0,
+        0.7881464598178828,
+        0.4409587029145489,
+        1.214149498307675,
+        0.6508766965726532,
+        1.5703627734670886
+      ],
+      "dualAngleSum": 4.664494131079849
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 14.848456728497336,
+      "supportWeightedAction_hbar": 23.388259498726395,
+      "finalAngles": [
+        1.0750946423957557,
+        0.22509016145300167,
+        1.365220319223342,
+        0.11332443693958534,
+        1.355463091786155,
+        1.125969551848513
+      ],
+      "dualAngleSum": 3.795778053405253
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 13.220700792443223,
+      "supportWeightedAction_hbar": 19.761567455439874,
+      "finalAngles": [
+        0.7311260378274032,
+        0.8010237191020578,
+        0.10204353610348792,
+        0.8436361765728317,
+        0.3556278905405264,
+        0.9901602227076857
+      ],
+      "dualAngleSum": 3.0924915450265895
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 14.468655671047378,
+      "supportWeightedAction_hbar": 24.046518695144112,
+      "finalAngles": [
+        0.7740513049301496,
+        0.5039175624450029,
+        0.7263293203144655,
+        1.0578190195711095,
+        0.5029950539482937,
+        0.7477276106597338
+      ],
+      "dualAngleSum": 2.1564199359343776
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 13.777022021866877,
+      "supportWeightedAction_hbar": 13.777022021866877,
+      "finalAngles": [
+        0.9858587439399862,
+        0.7745894863847974,
+        0.4124473046161604,
+        1.1771980377400248,
+        0,
+        0.14852777141785603
+      ],
+      "dualAngleSum": 3.4986213440988245
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 15.21073940777938,
+      "supportWeightedAction_hbar": 22.911886290292998,
+      "finalAngles": [
+        0,
+        0.033995151348792725,
+        0.5573973068650372,
+        0.7035130975706646,
+        0.9337360742850211,
+        1.5017312913303775
+      ],
+      "dualAngleSum": 1.4911333811500582
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 17.69540955660717,
+      "supportWeightedAction_hbar": 24.955401515407463,
+      "finalAngles": [
+        0.8253444435142037,
+        0.8477583978499486,
+        1.2360104706716186,
+        1.2237977174814274,
+        0.7781327572896838,
+        0.6802656078994508
+      ],
+      "dualAngleSum": 4.76596495119213
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 16.93822178392001,
+      "supportWeightedAction_hbar": 26.918219962217194,
+      "finalAngles": [
+        0.8180171158940347,
+        0.43061668359002286,
+        1.2116181045925498,
+        0.7227107412119802,
+        0.9539801195282096,
+        0.9720791513364659
+      ],
+      "dualAngleSum": 2.554510958076632
+    },
+    {
+      "type": "local",
+      "n": 6,
+      "action_hbar": 11.16531558681643,
+      "supportWeightedAction_hbar": 11.16531558681643,
+      "finalAngles": [
+        0.9430016539905791,
+        0.7878243604069459,
+        0.589242932700849,
+        0,
+        0.4778903100272883,
+        0.7704288179507134
+      ],
+      "dualAngleSum": 3.5683880750763755
+    },
+    {
+      "type": "path",
+      "n": 6,
+      "action_hbar": 20.71978053530654,
+      "supportWeightedAction_hbar": 29.91921419831284,
+      "finalAngles": [
+        1.0687679372741796,
+        0.9479506006090118,
+        1.4080412769480728,
+        0.45750465958935765,
+        0.8524946702482699,
+        1.0884502394968771
+      ],
+      "dualAngleSum": 3.3293038844705225
+    },
+    {
+      "type": "star",
+      "n": 6,
+      "action_hbar": 19.371391224976602,
+      "supportWeightedAction_hbar": 27.461256733192688,
+      "finalAngles": [
+        0.8694834418645879,
+        0.8605012797844314,
+        1.510301200758647,
+        1.2676490284988322,
+        0.5632577905869146,
+        0.7841660083156896
+      ],
+      "dualAngleSum": 4.985875307944514
+    },
+    {
+      "type": "complete",
+      "n": 6,
+      "action_hbar": 17.08307738884597,
+      "supportWeightedAction_hbar": 31.01159133942833,
+      "finalAngles": [
+        0.7123456332121683,
+        0.7849193914797715,
+        0.7574670088654755,
+        0.8655920678873827,
+        0.6295078207656898,
+        0.8552609206766767
+      ],
+      "dualAngleSum": 2.3025464214435822
+    }
+  ],
+  "checks": 32095,
+  "pulses": 2000,
+  "maxEqResidual": 1.3322676295501878e-15,
+  "maxBoundExcess": 4.440892098500626e-16,
+  "seed": "0x507e0219",
+  "units": "hbar=1, gap=1, amplitude budget Lambda=1; actual joules and seconds require physical couplings"
+}
