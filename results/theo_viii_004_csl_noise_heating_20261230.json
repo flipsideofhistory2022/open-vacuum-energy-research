@@ -1,0 +1,342 @@
+{
+  "iteration": "THEO-VIII-004",
+  "scope": "ORIGIN-01 / CSL01",
+  "model": "white, mass-proportional non-dissipative CSL; fixed rC",
+  "constants": {
+    "hbar_J_s": 1.054571817e-34,
+    "reference_mass_kg": 1.6605390666e-27,
+    "rc_m": 1e-7,
+    "lambda_review_upper_s_inverse": 3.3e-11,
+    "lambda_GRW_s_inverse": 1e-17,
+    "target_W": 100
+  },
+  "coefficient_J_per_kg": 0.30249304248483233,
+  "upper_W_per_kg": 9.982270401999468e-12,
+  "GRW_W_per_kg": 3.0249304248483236e-18,
+  "ideal_mass_for_100W_at_review_bound_kg": 10017761087695.021,
+  "ideal_mass_for_100W_at_GRW_kg": 33058611589393568000,
+  "cases": [
+    {
+      "d_over_rc": 0,
+      "kernel": 1,
+      "quadrature_2048": 1.0000000000000013,
+      "quadrature_4096": 0.9999999999999954,
+      "equal_pair_com_fraction": 1
+    },
+    {
+      "d_over_rc": 0.1,
+      "kernel": 0.9958406171934643,
+      "quadrature_2048": 0.9958406171934642,
+      "quadrature_4096": 0.9958406171934607,
+      "equal_pair_com_fraction": 0.9979203085967321
+    },
+    {
+      "d_over_rc": 1,
+      "kernel": 0.6490006525595041,
+      "quadrature_2048": 0.6490006525595049,
+      "quadrature_4096": 0.6490006525595056,
+      "equal_pair_com_fraction": 0.8245003262797521
+    },
+    {
+      "d_over_rc": 2.449489742783178,
+      "kernel": 2.4772424128508538e-17,
+      "quadrature_2048": 4.964471024577157e-17,
+      "quadrature_4096": -6.479503710468176e-17,
+      "equal_pair_com_fraction": 0.5
+    },
+    {
+      "d_over_rc": 3.1622776601683795,
+      "kernel": -0.05472333241593253,
+      "quadrature_2048": -0.05472333241593258,
+      "quadrature_4096": -0.05472333241593266,
+      "equal_pair_com_fraction": 0.47263833379203374
+    },
+    {
+      "d_over_rc": 10,
+      "kernel": -2.1757778721776968e-10,
+      "quadrature_2048": -2.1757778946566846e-10,
+      "quadrature_4096": -2.175777836824335e-10,
+      "equal_pair_com_fraction": 0.49999999989121113
+    }
+  ],
+  "geometries": [
+    {
+      "name": "one particle",
+      "weights": [
+        1
+      ],
+      "positions_over_rc": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "com_fraction": 1,
+      "quadrature_fraction": 0.9999999999999954,
+      "other_kinetic_fraction": 0
+    },
+    {
+      "name": "coincident unequal masses (formal limit)",
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "positions_over_rc": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "com_fraction": 1,
+      "quadrature_fraction": 0.9999999999999954,
+      "other_kinetic_fraction": 0
+    },
+    {
+      "name": "near pair",
+      "weights": [
+        1,
+        1
+      ],
+      "positions_over_rc": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.1,
+          0,
+          0
+        ]
+      ],
+      "com_fraction": 0.9979203085967321,
+      "quadrature_fraction": 0.9979203085967281,
+      "other_kinetic_fraction": 0.0020796914032679137
+    },
+    {
+      "name": "negative cross-term pair",
+      "weights": [
+        1,
+        1
+      ],
+      "positions_over_rc": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3.1622776601683795,
+          0,
+          0
+        ]
+      ],
+      "com_fraction": 0.47263833379203374,
+      "quadrature_fraction": 0.4726383337920314,
+      "other_kinetic_fraction": 0.5273616662079663
+    },
+    {
+      "name": "distant equal triple",
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "positions_over_rc": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ]
+      ],
+      "com_fraction": 0.3333333332366321,
+      "quadrature_fraction": 0.3333333332366306,
+      "other_kinetic_fraction": 0.6666666667633678
+    },
+    {
+      "name": "asymmetric 3D cluster",
+      "weights": [
+        1,
+        3,
+        7,
+        2
+      ],
+      "positions_over_rc": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.9,
+          1.1,
+          0
+        ],
+        [
+          2.4,
+          -1.2,
+          1.4
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "com_fraction": 0.3647882088798226,
+      "quadrature_fraction": 0.36478820887982083,
+      "other_kinetic_fraction": 0.6352117911201773
+    }
+  ],
+  "checks_passed": 31,
+  "checks_total": 31,
+  "checks": [
+    {
+      "name": "kernel integral 0",
+      "pass": true
+    },
+    {
+      "name": "quadrature refinement 0",
+      "pass": true
+    },
+    {
+      "name": "kernel integral 0.1",
+      "pass": true
+    },
+    {
+      "name": "quadrature refinement 0.1",
+      "pass": true
+    },
+    {
+      "name": "kernel integral 1",
+      "pass": true
+    },
+    {
+      "name": "quadrature refinement 1",
+      "pass": true
+    },
+    {
+      "name": "kernel integral 2.449489742783178",
+      "pass": true
+    },
+    {
+      "name": "quadrature refinement 2.449489742783178",
+      "pass": true
+    },
+    {
+      "name": "kernel integral 3.1622776601683795",
+      "pass": true
+    },
+    {
+      "name": "quadrature refinement 3.1622776601683795",
+      "pass": true
+    },
+    {
+      "name": "kernel integral 10",
+      "pass": true
+    },
+    {
+      "name": "quadrature refinement 10",
+      "pass": true
+    },
+    {
+      "name": "one particle analytic vs quadrature",
+      "pass": true
+    },
+    {
+      "name": "one particle COM fraction in [0,1]",
+      "pass": true
+    },
+    {
+      "name": "coincident unequal masses (formal limit) analytic vs quadrature",
+      "pass": true
+    },
+    {
+      "name": "coincident unequal masses (formal limit) COM fraction in [0,1]",
+      "pass": true
+    },
+    {
+      "name": "near pair analytic vs quadrature",
+      "pass": true
+    },
+    {
+      "name": "near pair COM fraction in [0,1]",
+      "pass": true
+    },
+    {
+      "name": "negative cross-term pair analytic vs quadrature",
+      "pass": true
+    },
+    {
+      "name": "negative cross-term pair COM fraction in [0,1]",
+      "pass": true
+    },
+    {
+      "name": "distant equal triple analytic vs quadrature",
+      "pass": true
+    },
+    {
+      "name": "distant equal triple COM fraction in [0,1]",
+      "pass": true
+    },
+    {
+      "name": "asymmetric 3D cluster analytic vs quadrature",
+      "pass": true
+    },
+    {
+      "name": "asymmetric 3D cluster COM fraction in [0,1]",
+      "pass": true
+    },
+    {
+      "name": "zero collapse rate",
+      "pass": true
+    },
+    {
+      "name": "zero mass",
+      "pass": true
+    },
+    {
+      "name": "linear mass doubling",
+      "pass": true
+    },
+    {
+      "name": "coincident limit",
+      "pass": true
+    },
+    {
+      "name": "distant triple limit",
+      "pass": true
+    },
+    {
+      "name": "cross-term sign above sqrt(6)",
+      "pass": true
+    },
+    {
+      "name": "target mass identity",
+      "pass": true
+    }
+  ]
+}
