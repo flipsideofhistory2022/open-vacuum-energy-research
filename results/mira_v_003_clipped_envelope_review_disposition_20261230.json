@@ -1,0 +1,32 @@
+{
+  "scope": "MIRA-INTERSAMPLE-01 owner disposition of MAXWELL-V-007",
+  "checks": 17,
+  "allPassed": true,
+  "receiptKind": "exact integer/rational arithmetic and pinned output comparison; no owner or reviewer solver replay",
+  "exactUpper": {
+    "numerator": "99999999999990000",
+    "denominator": "1000000000"
+  },
+  "exactCorrectedResidual": {
+    "numerator": "-9999999990000",
+    "denominator": "1000000000"
+  },
+  "oldResidual_J": 14832,
+  "correctedResidual_J": -9999.99999,
+  "actualInput_J": 99990000,
+  "actualOutput_J": 99990000,
+  "actualNet_J": 0,
+  "bufferCapacity_J": 9998.0001,
+  "smallExactUpper": {
+    "numerator": "36028797018963967",
+    "denominator": "36028797018963968"
+  },
+  "asymmetricExactUpper": {
+    "numerator": "140",
+    "denominator": "8"
+  },
+  "originalHiddenUpper_J": 1000,
+  "originalHiddenLower_J": 0.025252525252525252,
+  "reviewAssertions": 85,
+  "reviewReportedMaxControlResidual_J": 1.4901161193847656e-8
+}
