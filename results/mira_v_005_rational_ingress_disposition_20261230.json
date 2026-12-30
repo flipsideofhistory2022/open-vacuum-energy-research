@@ -1,0 +1,196 @@
+{
+  "scope": "MIRA-ASYNC-VI-01 technical owner disposition and fail-closed raw ingress",
+  "runtime": "Node v24.24.0",
+  "checks": 74,
+  "solverCallsThroughGate": 9,
+  "invalidSourceCases": 29,
+  "rejected": [
+    {
+      "label": "numeric epoch pair",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "already rounded numeric epoch reserialized",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "raw fractional token rounded safe",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "raw fractional denominator rounded safe",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "unsafe numerator",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "unsafe denominator",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "safe numeric numerator still unverifiable",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "safe numeric denominator still unverifiable",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "fractional numerator string",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "fractional denominator string",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "zero denominator",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0]: zero denominator"
+    },
+    {
+      "label": "one-item pair",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0]: exact rational pair must have two components"
+    },
+    {
+      "label": "three-item pair",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0]: exact rational pair must have two components"
+    },
+    {
+      "label": "null denominator",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].denominator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "boolean numerator",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "blank integer",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.t[0].numerator: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric scalar",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.k: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric voltage",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.l[0]: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric end",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "end: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "numeric refine",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "refine: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "object with duplicate keys",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "root: invalid array shape"
+    },
+    {
+      "label": "preparsed object",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "raw JSON text required, not a pre-parsed object"
+    },
+    {
+      "label": "invalid JSON",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "invalid JSON"
+    },
+    {
+      "label": "extra field",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "root: invalid array shape"
+    },
+    {
+      "label": "range count mismatch",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.u: invalid array shape"
+    },
+    {
+      "label": "noncanonical integer",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.k: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "trailing newline integer",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.k: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "negative zero integer",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "V.k: expected quoted canonical decimal integer"
+    },
+    {
+      "label": "refine overflow",
+      "status": "INPUT_INDETERMINATE",
+      "reason": "refine: positive safe exact integer required"
+    }
+  ],
+  "legacyGap_ns": "256",
+  "intendedGap_ns": "129",
+  "legacyOutput_J": "2/78125",
+  "correctedOutput_J": "129/10000000",
+  "legacyFalseResidual_J": "127/10000000",
+  "correctedResidual_J": "0",
+  "atlasParsedNumerator": 1,
+  "atlasExactPairOutput_J": "10000000000000001/10000000000000000",
+  "validControls": {
+    "falsePositive": {
+      "status": "SCOPED_ENCLOSURE",
+      "lower_J": "0",
+      "upper_J": "400",
+      "signFixed": true,
+      "subintervals": 16
+    },
+    "hiddenImport": {
+      "status": "SCOPED_ENCLOSURE",
+      "lower_J": "0",
+      "upper_J": "600",
+      "signFixed": true,
+      "subintervals": 8
+    },
+    "signedOuterNotSharp": {
+      "status": "SCOPED_ENCLOSURE",
+      "lower_J": "-1/2",
+      "upper_J": "1/2",
+      "signFixed": false,
+      "subintervals": 2
+    },
+    "extremeCap": {
+      "status": "SCOPED_ENCLOSURE",
+      "lower_J": "0",
+      "upper_J": "36028797018963967/36028797018963968",
+      "signFixed": true,
+      "subintervals": 4
+    }
+  },
+  "infeasible": {
+    "status": "INFEASIBLE_CONTRACT"
+  },
+  "allPassed": true
+}
