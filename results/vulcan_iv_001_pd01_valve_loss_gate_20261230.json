@@ -1,0 +1,151 @@
+{
+  "units": "kPa*L/s=W",
+  "model": "synthetic fixtures only; floors are hypothetical and not catalog cracking pressure",
+  "checks_passed": 26,
+  "rows": [
+    {
+      "label": "Athena absorbing, ideal-only control",
+      "signed_W": 100,
+      "pressure_rms_kPa": 100,
+      "flow_rms_L_s": 1,
+      "flow_peak_L_s": 1,
+      "positive_mean_L_s": 0.5,
+      "negative_mean_L_s": 0.5,
+      "validated_floor_assumed_kPa": [
+        0,
+        0
+      ],
+      "valve_loss_floor_W": 0,
+      "valve_loss_rms_floor_W": 0,
+      "signed_electric_ceiling_W": 100,
+      "rms_electric_ceiling_W": 100,
+      "target_not_excluded": true
+    },
+    {
+      "label": "Athena absorbing, hypothetical asymmetric floor",
+      "signed_W": 100,
+      "pressure_rms_kPa": 100,
+      "flow_rms_L_s": 1,
+      "flow_peak_L_s": 1,
+      "positive_mean_L_s": 0.5,
+      "negative_mean_L_s": 0.5,
+      "validated_floor_assumed_kPa": [
+        8,
+        4
+      ],
+      "valve_loss_floor_W": 6,
+      "valve_loss_rms_floor_W": 6,
+      "signed_electric_ceiling_W": 94,
+      "rms_electric_ceiling_W": 94,
+      "target_not_excluded": false
+    },
+    {
+      "label": "synthetic pressure-datum shift",
+      "signed_W": 100,
+      "pressure_rms_kPa": 100,
+      "flow_rms_L_s": 1,
+      "flow_peak_L_s": 1,
+      "positive_mean_L_s": 0.5,
+      "negative_mean_L_s": 0.5,
+      "validated_floor_assumed_kPa": [
+        8,
+        4
+      ],
+      "valve_loss_floor_W": 6,
+      "valve_loss_rms_floor_W": 6,
+      "signed_electric_ceiling_W": 94,
+      "rms_electric_ceiling_W": 94,
+      "target_not_excluded": false
+    },
+    {
+      "label": "Athena reactive, hypothetical floor",
+      "signed_W": 0,
+      "pressure_rms_kPa": 100,
+      "flow_rms_L_s": 1,
+      "flow_peak_L_s": 1,
+      "positive_mean_L_s": 0.5,
+      "negative_mean_L_s": 0.5,
+      "validated_floor_assumed_kPa": [
+        8,
+        4
+      ],
+      "valve_loss_floor_W": 6,
+      "valve_loss_rms_floor_W": 6,
+      "signed_electric_ceiling_W": -6,
+      "rms_electric_ceiling_W": 94,
+      "target_not_excluded": false
+    },
+    {
+      "label": "pulsed trace; sharp RMS floor",
+      "signed_W": 100,
+      "pressure_rms_kPa": 70.71067811865476,
+      "flow_rms_L_s": 1.4142135623730951,
+      "flow_peak_L_s": 2,
+      "positive_mean_L_s": 0.5,
+      "negative_mean_L_s": 0.5,
+      "validated_floor_assumed_kPa": [
+        8,
+        4
+      ],
+      "valve_loss_floor_W": 6,
+      "valve_loss_rms_floor_W": 6.000000000000002,
+      "signed_electric_ceiling_W": 94,
+      "rms_electric_ceiling_W": 94.00000000000001,
+      "target_not_excluded": false
+    },
+    {
+      "label": "higher signed input; non-exclusion only",
+      "signed_W": 160,
+      "pressure_rms_kPa": 160,
+      "flow_rms_L_s": 1,
+      "flow_peak_L_s": 1,
+      "positive_mean_L_s": 0.5,
+      "negative_mean_L_s": 0.5,
+      "validated_floor_assumed_kPa": [
+        8,
+        4
+      ],
+      "valve_loss_floor_W": 6,
+      "valve_loss_rms_floor_W": 6,
+      "signed_electric_ceiling_W": 154,
+      "rms_electric_ceiling_W": 154,
+      "target_not_excluded": true
+    },
+    {
+      "label": "idle",
+      "signed_W": 0,
+      "pressure_rms_kPa": 100,
+      "flow_rms_L_s": 0,
+      "flow_peak_L_s": 0,
+      "positive_mean_L_s": 0,
+      "negative_mean_L_s": 0,
+      "validated_floor_assumed_kPa": [
+        8,
+        4
+      ],
+      "valve_loss_floor_W": 0,
+      "valve_loss_rms_floor_W": 0,
+      "signed_electric_ceiling_W": 0,
+      "rms_electric_ceiling_W": 0,
+      "target_not_excluded": false
+    },
+    {
+      "label": "unequal duration, restored",
+      "signed_W": 100,
+      "pressure_rms_kPa": 82.915619758885,
+      "flow_rms_L_s": 1.224744871391589,
+      "flow_peak_L_s": 2,
+      "positive_mean_L_s": 0.5,
+      "negative_mean_L_s": 0.5,
+      "validated_floor_assumed_kPa": [
+        8,
+        4
+      ],
+      "valve_loss_floor_W": 6,
+      "valve_loss_rms_floor_W": 4.499999999999999,
+      "signed_electric_ceiling_W": 94,
+      "rms_electric_ceiling_W": 97.0504800579495,
+      "target_not_excluded": false
+    }
+  ]
+}
