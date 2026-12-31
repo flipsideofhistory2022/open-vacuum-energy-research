@@ -1,0 +1,169 @@
+{
+  "checks": 141,
+  "maxResidual": 5.684341886080802e-14,
+  "maxRelativeSpectralQuadratureError": 2.6132941964253687e-15,
+  "rows": [
+    {
+      "z": 0.2,
+      "g": 0.1,
+      "analytic": 0.9811320754716982,
+      "q1": 0.9811320754716962,
+      "q2": 0.9811320754716977
+    },
+    {
+      "z": 0.2,
+      "g": 0.5,
+      "analytic": 0.9122807017543859,
+      "q1": 0.9122807017543837,
+      "q2": 0.912280701754385
+    },
+    {
+      "z": 0.2,
+      "g": 2,
+      "analytic": 0.7222222222222222,
+      "q1": 0.7222222222222244,
+      "q2": 0.7222222222222208
+    },
+    {
+      "z": 1,
+      "g": 0.1,
+      "analytic": 0.9523809523809523,
+      "q1": 0.9523809523809517,
+      "q2": 0.952380952380952
+    },
+    {
+      "z": 1,
+      "g": 0.5,
+      "analytic": 0.8,
+      "q1": 0.8000000000000027,
+      "q2": 0.7999999999999993
+    },
+    {
+      "z": 1,
+      "g": 2,
+      "analytic": 0.5,
+      "q1": 0.49999999999999944,
+      "q2": 0.5000000000000006
+    },
+    {
+      "z": 5,
+      "g": 0.1,
+      "analytic": 0.9811320754716982,
+      "q1": 0.9811320754716988,
+      "q2": 0.9811320754716977
+    },
+    {
+      "z": 5,
+      "g": 0.5,
+      "analytic": 0.9122807017543859,
+      "q1": 0.912280701754386,
+      "q2": 0.9122807017543854
+    },
+    {
+      "z": 5,
+      "g": 2,
+      "analytic": 0.7222222222222222,
+      "q1": 0.7222222222222219,
+      "q2": 0.7222222222222203
+    }
+  ],
+  "phonons": [
+    {
+      "kappa": 1e-7,
+      "effectiveRatio": 6.666666666666509e-15,
+      "coarse": 6.666666666666504e-15,
+      "analyticUpper": 6.666666666666666e-15
+    },
+    {
+      "kappa": 5.549152183668329e-7,
+      "effectiveRatio": 2.0528726638327942e-13,
+      "coarse": 2.052872663832798e-13,
+      "analyticUpper": 2.0528726638340657e-13
+    },
+    {
+      "kappa": 0.001,
+      "effectiveRatio": 6.666653355725908e-7,
+      "coarse": 6.666653357102009e-7,
+      "analyticUpper": 6.666666666666666e-7
+    },
+    {
+      "kappa": 0.1,
+      "effectiveRatio": 0.00655451904835087,
+      "coarse": 0.006554519048350907,
+      "analyticUpper": 0.006666666666666668
+    },
+    {
+      "kappa": 1,
+      "effectiveRatio": 0.343829541521748,
+      "coarse": 0.343829541521749,
+      "analyticUpper": 0.6666666666666666
+    },
+    {
+      "kappa": 10,
+      "effectiveRatio": 0.9758376595966296,
+      "coarse": 0.9758376595966344,
+      "analyticUpper": 1
+    },
+    {
+      "kappa": "white",
+      "effectiveRatio": 0.9999999999999966,
+      "coarse": 0.9999999999999956,
+      "analyticUpper": 1
+    }
+  ],
+  "loadRows": [
+    {
+      "cutoffRatio": 0.001,
+      "illustrativeIntrinsicQ": 2830000,
+      "normalizedOptimalLoadDamping": 0.018797798912136374,
+      "maxFraction": 0.9999624051464844,
+      "powerW": 5.929237195564265e-28
+    },
+    {
+      "cutoffRatio": 0.1,
+      "illustrativeIntrinsicQ": 2830000,
+      "normalizedOptimalLoadDamping": 0.0018891544983141713,
+      "maxFraction": 0.9996259799719953,
+      "powerW": 5.927242375911207e-28
+    },
+    {
+      "cutoffRatio": 1,
+      "illustrativeIntrinsicQ": 2830000,
+      "normalizedOptimalLoadDamping": 0.0008406627776818836,
+      "maxFraction": 0.9991596905792086,
+      "powerW": 5.9244775315556805e-28
+    },
+    {
+      "cutoffRatio": 10,
+      "illustrativeIntrinsicQ": 2830000,
+      "normalizedOptimalLoadDamping": 0.0018891544983141713,
+      "maxFraction": 0.9996259799719953,
+      "powerW": 5.927242375911207e-28
+    },
+    {
+      "cutoffRatio": 1000,
+      "illustrativeIntrinsicQ": 2830000,
+      "normalizedOptimalLoadDamping": 0.018797798912136374,
+      "maxFraction": 0.9999624051464844,
+      "powerW": 5.929237195564265e-28
+    }
+  ],
+  "sensor": {
+    "f0": 3532.7,
+    "k": 0.43,
+    "dk": 0.01,
+    "S": 2.07e-36,
+    "m": 8.727607407078254e-10,
+    "bound": 5.92946011274863e-28,
+    "boundAtLowerK": 6.070637734480741e-28,
+    "independentIdenticalSensorsFor100W": 1.6864941849426575e+29,
+    "cutoffExample": 22196.608734673322,
+    "kappa": 5.549152183668329e-7,
+    "rC": 1e-7,
+    "vs": 4000,
+    "QillustrativeMax": 2830000
+  },
+  "notes": "same-coordinate one-sided PSD bound; Lorentzian OU spectral assumption, linear stable passive mode, not measured load or universal colored CSL bound; Q max illustrative only",
+  "elapsed_ms": 39,
+  "execution": "actual V8 run() normal return; no CLI/CI/independent/physical"
+}
