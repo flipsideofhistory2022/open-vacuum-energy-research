@@ -1,0 +1,600 @@
+{
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "source_sha256": "6553e9da3bde15e917e8d13f4b73ec742fa2724edec406caf90a14303eafc456"
+  },
+  "assertions": 253,
+  "residuals": {
+    "input symmetry": 8.326672684688674e-17,
+    "Lyapunov": 2.4424906541753444e-15,
+    "OU variance": 0.0,
+    "cross moment": 2.220446049250313e-16,
+    "OU stationary kinematics": 4.163336342344337e-16,
+    "energy balance": 7.771561172376096e-16,
+    "quadrature refinement": 3.3306690738754696e-16,
+    "spectral vs Lyapunov": 1.9443855658062005e-15,
+    "modal commutation": 1.4409554438880177e-16,
+    "diagonal load": 9.418649974824342e-17,
+    "exact modal formula": 3.3306690738754696e-16,
+    "single reaches bound": 5.551115123125783e-17,
+    "spectator mode adds no power": 5.551115123125783e-17,
+    "basis invariance": 4.163336342344337e-16,
+    "zero source control": 0.0,
+    "zero load control": 0.0,
+    "single cutoff optimum": 8.326672684688674e-17,
+    "headroom identity": 0.0
+  },
+  "fixtures": [
+    {
+      "case": "single optimized",
+      "n": 1,
+      "omega_min": 1.0,
+      "OU_rate": 1.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          1.0
+        ]
+      ],
+      "L": [
+        [
+          0.45825756949558405
+        ]
+      ],
+      "R": [
+        [
+          1.0
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.39089105488200376,
+      "intrinsic_loss": 0.07001983962979581,
+      "useful_power": 0.320871215252208,
+      "optimized_single": 0.32087121525220796,
+      "universal_cap": 0.47619047619047616,
+      "optimal_single_load": 0.45825756949558405,
+      "useful_over_single": 1.0000000000000002,
+      "quadrature_error_estimates": [
+        1.3256090125967726e-11,
+        7.08468257099711e-14
+      ]
+    },
+    {
+      "case": "two modes aligned",
+      "n": 2,
+      "omega_min": 1.0,
+      "OU_rate": 1.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.0
+        ]
+      ],
+      "L": [
+        [
+          0.45825756949558405,
+          0.0
+        ],
+        [
+          0.0,
+          0.714142842854285
+        ]
+      ],
+      "R": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.39089105488200376,
+      "intrinsic_loss": 0.07001983962979581,
+      "useful_power": 0.320871215252208,
+      "optimized_single": 0.32087121525220796,
+      "universal_cap": 0.47619047619047616,
+      "optimal_single_load": 0.45825756949558405,
+      "useful_over_single": 1.0000000000000002,
+      "quadrature_error_estimates": [
+        7.653047616291573e-12,
+        1.5122394706135952e-12
+      ]
+    },
+    {
+      "case": "coupled rotated modes",
+      "n": 2,
+      "omega_min": 1.0,
+      "OU_rate": 1.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          2.0128055733418355,
+          -1.4186759991743085
+        ],
+        [
+          -1.4186759991743085,
+          2.987194426658164
+        ]
+      ],
+      "L": [
+        [
+          0.5446449131601812,
+          -0.12100609861871534
+        ],
+        [
+          -0.12100609861871532,
+          0.6277554991896878
+        ]
+      ],
+      "R": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.31699113696451775,
+      "intrinsic_loss": 0.053513129708877054,
+      "useful_power": 0.2634780072556402,
+      "optimized_single": 0.32087121525220796,
+      "universal_cap": 0.47619047619047616,
+      "optimal_single_load": 0.45825756949558405,
+      "useful_over_single": 0.8211331984034276,
+      "quadrature_error_estimates": [
+        1.3503133717345165e-11,
+        6.739476256779165e-13
+      ]
+    },
+    {
+      "case": "same K noncommuting load",
+      "n": 2,
+      "omega_min": 1.0,
+      "OU_rate": 1.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          2.0128055733418355,
+          -1.4186759991743085
+        ],
+        [
+          -1.4186759991743085,
+          2.987194426658164
+        ]
+      ],
+      "L": [
+        [
+          0.65,
+          0.25
+        ],
+        [
+          0.25,
+          0.25
+        ]
+      ],
+      "R": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "commuting": false,
+      "source_power": 0.2900315531949513,
+      "intrinsic_loss": 0.05066937530572479,
+      "useful_power": 0.2393621778892265,
+      "optimized_single": 0.32087121525220796,
+      "universal_cap": 0.47619047619047616,
+      "optimal_single_load": 0.45825756949558405,
+      "useful_over_single": 0.7459758510936715,
+      "quadrature_error_estimates": [
+        5.003848748146477e-11,
+        5.4456119810734706e-14
+      ]
+    },
+    {
+      "case": "noncommuting transformed basis",
+      "n": 2,
+      "omega_min": 1.0,
+      "OU_rate": 1.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          0.9999999999999997,
+          -6.672685246497145e-17
+        ],
+        [
+          1.1872661756557808e-17,
+          4.0
+        ]
+      ],
+      "L": [
+        [
+          0.75140525675014,
+          -0.10795772878021377
+        ],
+        [
+          -0.10795772878021376,
+          0.14859474324986
+        ]
+      ],
+      "R": [
+        [
+          0.6623981422193881,
+          -0.4728919997247695
+        ],
+        [
+          -0.4728919997247695,
+          0.3376018577806119
+        ]
+      ],
+      "commuting": false,
+      "source_power": 0.2900315531949515,
+      "intrinsic_loss": 0.05066937530572474,
+      "useful_power": 0.23936217788922692,
+      "optimized_single": 0.32087121525220796,
+      "universal_cap": 0.47619047619047616,
+      "optimal_single_load": 0.45825756949558405,
+      "useful_over_single": 0.7459758510936728,
+      "quadrature_error_estimates": [
+        4.997536632842172e-11,
+        5.399553585358838e-14
+      ]
+    },
+    {
+      "case": "zero force",
+      "n": 2,
+      "omega_min": 1.0,
+      "OU_rate": 1.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 0.0,
+      "K": [
+        [
+          2.0128055733418355,
+          -1.4186759991743085
+        ],
+        [
+          -1.4186759991743085,
+          2.987194426658164
+        ]
+      ],
+      "L": [
+        [
+          0.5446449131601812,
+          -0.12100609861871534
+        ],
+        [
+          -0.12100609861871532,
+          0.6277554991896878
+        ]
+      ],
+      "R": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.0,
+      "intrinsic_loss": 0.0,
+      "useful_power": 0.0,
+      "optimized_single": 0.0,
+      "universal_cap": 0.0,
+      "optimal_single_load": 0.45825756949558405,
+      "useful_over_single": null,
+      "quadrature_error_estimates": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "zero load",
+      "n": 2,
+      "omega_min": 1.0,
+      "OU_rate": 1.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          2.0128055733418355,
+          -1.4186759991743085
+        ],
+        [
+          -1.4186759991743085,
+          2.987194426658164
+        ]
+      ],
+      "L": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "R": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.38162412947321794,
+      "intrinsic_loss": 0.3816241294732187,
+      "useful_power": 0.0,
+      "optimized_single": 0.32087121525220796,
+      "universal_cap": 0.47619047619047616,
+      "optimal_single_load": 0.45825756949558405,
+      "useful_over_single": 0.0,
+      "quadrature_error_estimates": [
+        2.4047176890388167e-09,
+        5.556047468477822e-13
+      ]
+    },
+    {
+      "case": "same fixed trace rank-two independent force",
+      "n": 2,
+      "omega_min": 1.0,
+      "OU_rate": 1.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          2.0128055733418355,
+          -1.4186759991743085
+        ],
+        [
+          -1.4186759991743085,
+          2.987194426658164
+        ]
+      ],
+      "L": [
+        [
+          0.5446449131601812,
+          -0.12100609861871534
+        ],
+        [
+          -0.12100609861871532,
+          0.6277554991896878
+        ]
+      ],
+      "R": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.5
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.2814427266007218,
+      "intrinsic_loss": 0.045572832688789144,
+      "useful_power": 0.2358698939119323,
+      "optimized_single": 0.32087121525220796,
+      "universal_cap": 0.47619047619047616,
+      "optimal_single_load": 0.45825756949558405,
+      "useful_over_single": 0.7350920952087778,
+      "quadrature_error_estimates": [
+        2.9551165186000877e-10,
+        5.011103984771963e-13
+      ]
+    },
+    {
+      "case": "single cutoff 0.35",
+      "n": 1,
+      "omega_min": 1,
+      "OU_rate": 0.35,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          1.0
+        ]
+      ],
+      "L": [
+        [
+          0.5750776345105814
+        ]
+      ],
+      "R": [
+        [
+          1.0
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.25758454527504165,
+      "intrinsic_loss": 0.0381562848637084,
+      "useful_power": 0.2194282604113333,
+      "optimized_single": 0.21942826041133337,
+      "universal_cap": 0.3023758099352052,
+      "optimal_single_load": 0.5750776345105814,
+      "useful_over_single": 0.9999999999999997,
+      "quadrature_error_estimates": [
+        3.1311179338182606e-13,
+        3.1311179338182606e-13
+      ]
+    },
+    {
+      "case": "coupled cutoff 0.35",
+      "n": 2,
+      "omega_min": 1,
+      "OU_rate": 0.35,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          2.0128055733418355,
+          -1.4186759991743085
+        ],
+        [
+          -1.4186759991743085,
+          2.987194426658164
+        ]
+      ],
+      "L": [
+        [
+          0.7488787701470756,
+          -0.2434499831425327
+        ],
+        [
+          -0.2434499831425326,
+          0.9160874563109317
+        ]
+      ],
+      "R": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.19665605681795975,
+      "intrinsic_loss": 0.027462464809626826,
+      "useful_power": 0.16919359200833306,
+      "optimized_single": 0.21942826041133337,
+      "universal_cap": 0.3023758099352052,
+      "optimal_single_load": 0.5750776345105814,
+      "useful_over_single": 0.7710656398185358,
+      "quadrature_error_estimates": [
+        1.1817618768123326e-11,
+        9.214633203579672e-15
+      ]
+    },
+    {
+      "case": "single cutoff 3.0",
+      "n": 1,
+      "omega_min": 1,
+      "OU_rate": 3.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          1.0
+        ]
+      ],
+      "L": [
+        [
+          0.5859465277082315
+        ]
+      ],
+      "R": [
+        [
+          1.0
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.24880078884102833,
+      "intrinsic_loss": 0.036271163828509985,
+      "useful_power": 0.2125296250125183,
+      "optimized_single": 0.21252962501251835,
+      "universal_cap": 0.2912621359223301,
+      "optimal_single_load": 0.5859465277082315,
+      "useful_over_single": 0.9999999999999998,
+      "quadrature_error_estimates": [
+        2.047902265955021e-09,
+        5.80109037281145e-13
+      ]
+    },
+    {
+      "case": "coupled cutoff 3.0",
+      "n": 2,
+      "omega_min": 1,
+      "OU_rate": 3.0,
+      "gamma_i": 0.1,
+      "force_covariance_trace": 1.0,
+      "K": [
+        [
+          2.0128055733418355,
+          -1.4186759991743085
+        ],
+        [
+          -1.4186759991743085,
+          2.987194426658164
+        ]
+      ],
+      "L": [
+        [
+          0.6129162856449867,
+          -0.03777758465740758
+        ],
+        [
+          -0.037777584657407576,
+          0.638863053911184
+        ]
+      ],
+      "R": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "commuting": true,
+      "source_power": 0.23101244796391324,
+      "intrinsic_loss": 0.03267108486401895,
+      "useful_power": 0.19834136309989442,
+      "optimized_single": 0.21252962501251835,
+      "universal_cap": 0.2912621359223301,
+      "optimal_single_load": 0.5859465277082315,
+      "useful_over_single": 0.9332410156382283,
+      "quadrature_error_estimates": [
+        6.323343759017174e-10,
+        4.714005708097457e-13
+      ]
+    }
+  ],
+  "illustration": {
+    "f_Hz": 3532.7,
+    "mode_mass_kg": 8.727607407078254e-10,
+    "assumed_Q": 2830000.0,
+    "gamma_i_per_s": 0.007843324641227322,
+    "conditional_PSD_N2_per_Hz": 2.07e-36,
+    "OU_rate_per_s": 22196.608734673322,
+    "fixed_mass_normalized_force_variance": 2.6322781226106663e-23,
+    "single_opt_W": 5.924477531555681e-28,
+    "all_passive_upper_W": 5.929459065141023e-28,
+    "max_possible_relative_gain": 0.0008408393075689524,
+    "optimal_load_per_s": 18.659862754008433,
+    "absolute_headroom_W": 4.981533585341343e-31
+  }
+}
