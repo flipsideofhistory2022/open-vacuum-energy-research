@@ -259,3 +259,7 @@ Primary literature inspected in HTML excerpts or indexed abstracts, not raw data
 
 ### III006 owner disposition (Theo VIII005)
 ACCEPT_SCOPED independent acoustic reflector review 1/1, owner response 1/1. Moving-interface phase matching valid; quiescent local base flow violates rigid-facet impermeability by 0.034890125 m/s at inherited optimum. Conventional reference strictly ideal kinematic, no measured drag or real-fluid viability; III006 CANCEL 1/1 unchanged, no model rerun. [Owner receipt](../handoffs/20261230-icarus-iii-006-theo-reflector-review-disposition.md).
+
+
+## ICARUS-III-008 — Finite stochastic catalyst ensemble energy
+[Report](../icarus_iii_008_finite_catalyst_yield_ledger_20261231.md) · [handoff](../handoffs/20261231-icarus-iii-008-finite-catalyst-yield-ledger.md). Abstract renewal distribution E[N]=q/[1-q(1-p)]<=1/p; muon source anchor, p=.0047, x=.0018, 5GeV estimated source cost, 17.6MeV/event. Model gross .541538 and useful .216615 at synthetic 40%, loss-only gross .748936. Individual winners do not establish aggregate gain; mean interval alone insufficient for lifetime bound. 102/102 V8 checks, no physical/nuclear design or measured energy. PASS scoped proof, FAIL direct gain, CANCEL 1/1. III007 owner accepts Theo VIII006 review: full restored ambient lower bound net input 22.03982 kW/100W under same fixed engine even with ideal integration; original 124.87791 kW direct cold-only figure scoped. Review/response 1/1, no rerun, no TGT100/physical release.

@@ -1,0 +1,190 @@
+{
+  "scope": "ICARUS-III-008",
+  "runtime": "JavaScript V8 tool isolate",
+  "elapsed_ms": 38,
+  "source_anchor": {
+    "reported_mean_fusions": 150,
+    "stat_uncertainty": 4,
+    "systematic_uncertainty": 20,
+    "reported_source": "Jones et al PRL 56,588 (1986) abstract; no raw data",
+    "p_model": 0.0047,
+    "mean_wait_over_lifetime_model": 0.0018,
+    "beam_energy_MeV_per_delivered_muon_assumed_published_estimate": 5000,
+    "event_energy_MeV": 17.6,
+    "conversion_assumed": 0.4,
+    "accelerator_wall_loss_assumed": 0,
+    "model_source": "2021 IOP DOI10.1088/2515-7655/abfb4b indexed text for p,x,5–6 GeV estimate and 17.6 MeV; eta=0.4 hypothetical; separate source estimates not synchronized"
+  },
+  "abstract_distribution_counterexample": {
+    "rare_probability": 0.001,
+    "tlo_over_lifetime": 0.0000018,
+    "thi_over_lifetime": 1.7982018,
+    "mean_wait_over_lifetime": 0.0018,
+    "q_deterministic": 0.9982016190284373,
+    "q_exponential": 0.9982032341784787,
+    "q_heterogeneous": 0.99916379819771
+  },
+  "rows": [
+    {
+      "name": "reference exponential clock",
+      "q": 0.9982032341784787,
+      "p": 0.0047,
+      "r": 0.9935116789778398,
+      "mean": 153.84615384615086,
+      "variance": 23599.999999999087,
+      "grossEnergy_MeV": 2707.6923076922553,
+      "usefulEnergy_MeV": 1083.0769230769022,
+      "gainGross": 0.5415384615384511,
+      "gainUseful": 0.21661538461538044,
+      "netUseful_MeV": -3916.923076923098,
+      "gross_threshold": 285,
+      "useful_threshold": 711,
+      "prob_single_gross": 0.15716084672454902,
+      "prob_single_useful": 0.009818212803929884,
+      "batch100_useful_tail_chernoff": {
+        "log10_upper": -90.80960606631717,
+        "t": 0.005101017033873435
+      },
+      "required_source_cost_recovery_fraction_at_eta": 0.7833846153846196
+    },
+    {
+      "name": "same-mean deterministic clock",
+      "q": 0.9982016190284373,
+      "p": 0.0047,
+      "r": 0.9935100714190036,
+      "mean": 153.80779720000922,
+      "variance": 23588.27199501169,
+      "grossEnergy_MeV": 2707.0172307201624,
+      "usefulEnergy_MeV": 1082.806892288065,
+      "gainGross": 0.5414034461440325,
+      "gainUseful": 0.216561378457613,
+      "netUseful_MeV": -3917.193107711935,
+      "gross_threshold": 285,
+      "useful_threshold": 711,
+      "prob_single_gross": 0.15708838922569066,
+      "prob_single_useful": 0.00980692403710948,
+      "batch100_useful_tail_chernoff": {
+        "log10_upper": -90.84874491691356,
+        "t": 0.005102635448654731
+      },
+      "required_source_cost_recovery_fraction_at_eta": 0.783438621542387
+    },
+    {
+      "name": "same-mean synthetic heterogeneous clock",
+      "q": 0.99916379819771,
+      "p": 0.0047,
+      "r": 0.9944677283461807,
+      "mean": 180.60642367551097,
+      "variance": 32492.671101968815,
+      "grossEnergy_MeV": 3178.6730566889933,
+      "usefulEnergy_MeV": 1271.4692226755974,
+      "gainGross": 0.6357346113377986,
+      "gainUseful": 0.25429384453511944,
+      "netUseful_MeV": -3728.5307773244026,
+      "gross_threshold": 285,
+      "useful_threshold": 711,
+      "prob_single_gross": 0.20672541717535423,
+      "prob_single_useful": 0.01945492931192043,
+      "batch100_useful_tail_chernoff": {
+        "log10_upper": -68.07270672645006,
+        "t": 0.00413893813611761
+      },
+      "required_source_cost_recovery_fraction_at_eta": 0.7457061554648805
+    },
+    {
+      "name": "zero loss exponential clock",
+      "q": 0.9982032341784787,
+      "p": 0,
+      "r": 0.9982032341784787,
+      "mean": 555.5555555555347,
+      "variance": 309197.53086417436,
+      "grossEnergy_MeV": 9777.777777777412,
+      "usefulEnergy_MeV": 3911.111111110965,
+      "gainGross": 1.9555555555554824,
+      "gainUseful": 0.7822222222221931,
+      "netUseful_MeV": -1088.8888888890351,
+      "gross_threshold": 285,
+      "useful_threshold": 711,
+      "prob_single_gross": 0.5989729423276896,
+      "prob_single_useful": 0.278413026696742,
+      "batch100_useful_tail_chernoff": {
+        "log10_upper": -1.421802243084705,
+        "t": 0.00039137224392442
+      },
+      "required_source_cost_recovery_fraction_at_eta": 0.21777777777780694
+    },
+    {
+      "name": "zero loss deterministic clock",
+      "q": 0.9982016190284373,
+      "p": 0,
+      "r": 0.9982016190284373,
+      "mean": 555.0557055555629,
+      "variance": 308641.8919753393,
+      "grossEnergy_MeV": 9768.980417777908,
+      "usefulEnergy_MeV": 3907.5921671111632,
+      "gainGross": 1.9537960835555817,
+      "gainUseful": 0.7815184334222327,
+      "netUseful_MeV": -1092.4078328888368,
+      "gross_threshold": 285,
+      "useful_threshold": 711,
+      "prob_single_gross": 0.5986967916057377,
+      "prob_single_useful": 0.2780929134744114,
+      "batch100_useful_tail_chernoff": {
+        "log10_upper": -1.4326888079559206,
+        "t": 0.00039299030254484244
+      },
+      "required_source_cost_recovery_fraction_at_eta": 0.2184815665777673
+    },
+    {
+      "name": "zero loss abstract heterogeneous clock",
+      "q": 0.99916379819771,
+      "p": 0,
+      "r": 0.99916379819771,
+      "mean": 1194.8835741101832,
+      "variance": 1428941.6392524356,
+      "grossEnergy_MeV": 21029.950904339225,
+      "usefulEnergy_MeV": 8411.98036173569,
+      "gainGross": 4.205990180867845,
+      "gainUseful": 1.682396072347138,
+      "netUseful_MeV": 3411.98036173569,
+      "gross_threshold": 285,
+      "useful_threshold": 711,
+      "prob_single_gross": 0.7878739136374118,
+      "prob_single_useful": 0.5516794005253951,
+      "batch100_useful_tail_chernoff": {
+        "log10_upper": 0,
+        "t": 0
+      },
+      "required_source_cost_recovery_fraction_at_eta": 0
+    },
+    {
+      "name": "instant-cycle loss-only optimistic cap",
+      "q": 1,
+      "p": 0.0047,
+      "r": 0.9953,
+      "mean": 212.76595744680682,
+      "variance": 45056.586690809585,
+      "grossEnergy_MeV": 3744.6808510638,
+      "usefulEnergy_MeV": 1497.8723404255202,
+      "gainGross": 0.74893617021276,
+      "gainUseful": 0.299574468085104,
+      "netUseful_MeV": -3502.12765957448,
+      "gross_threshold": 285,
+      "useful_threshold": 711,
+      "prob_single_gross": 0.26238388350866354,
+      "prob_single_useful": 0.0352649188883838,
+      "batch100_useful_tail_chernoff": {
+        "log10_upper": -49.35923157474274,
+        "t": 0.003302087566699202
+      },
+      "required_source_cost_recovery_fraction_at_eta": 0.700425531914896
+    }
+  ],
+  "measured_central_ideal_fusion_energy_MeV": 2640,
+  "measured_central_useful_energy_MeV": 1056,
+  "illustrative_sum_of_error_magnitudes_upper_not_CI": 0.61248,
+  "checks_passed": 102,
+  "checks_total": 102,
+  "failed": [],
+  "maxMomentResidual": 1.1102230246251565e-16
+}
