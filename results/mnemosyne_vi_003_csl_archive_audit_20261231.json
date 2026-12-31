@@ -1,0 +1,333 @@
+{
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "openpyxl": "3.1.5"
+  },
+  "source_DOI": "10.5281/zenodo.3956096",
+  "files": {
+    "Final data.xlsx": {
+      "bytes": 12910,
+      "md5": "5ace3ff7c9ae018c468ffac06d59dc87",
+      "sha256": "7e98ea0be825c30a5cd44b6533d01d7000da364168b0945e1160d163de7a598d"
+    },
+    "PSD.zip": {
+      "bytes": 290283,
+      "md5": "0d3d79a4bd87f7f02b2219be83141b08",
+      "sha256": "43ee3538d61a636a2b94796d45827e763a028f4c1b47d1d22c86ee377d5e47fb"
+    }
+  },
+  "checks_passed": 73,
+  "checks": [
+    "workbook md5",
+    "spectra md5",
+    "14 distinct ordered temperature rows",
+    "temperature names exactly match workbook",
+    "30 mK 3 finite positive columns",
+    "30 mK strictly increasing frequency",
+    "30 mK T/Q formula",
+    "30 mK fitted frequency inside archive band",
+    "50 mK 3 finite positive columns",
+    "50 mK strictly increasing frequency",
+    "50 mK T/Q formula",
+    "50 mK fitted frequency inside archive band",
+    "70 mK 3 finite positive columns",
+    "70 mK strictly increasing frequency",
+    "70 mK T/Q formula",
+    "70 mK fitted frequency inside archive band",
+    "85 mK 3 finite positive columns",
+    "85 mK strictly increasing frequency",
+    "85 mK T/Q formula",
+    "85 mK fitted frequency inside archive band",
+    "100 mK 3 finite positive columns",
+    "100 mK strictly increasing frequency",
+    "100 mK T/Q formula",
+    "100 mK fitted frequency inside archive band",
+    "125 mK 3 finite positive columns",
+    "125 mK strictly increasing frequency",
+    "125 mK T/Q formula",
+    "125 mK fitted frequency inside archive band",
+    "150 mK 3 finite positive columns",
+    "150 mK strictly increasing frequency",
+    "150 mK T/Q formula",
+    "150 mK fitted frequency inside archive band",
+    "200 mK 3 finite positive columns",
+    "200 mK strictly increasing frequency",
+    "200 mK T/Q formula",
+    "200 mK fitted frequency inside archive band",
+    "250 mK 3 finite positive columns",
+    "250 mK strictly increasing frequency",
+    "250 mK T/Q formula",
+    "250 mK fitted frequency inside archive band",
+    "300 mK 3 finite positive columns",
+    "300 mK strictly increasing frequency",
+    "300 mK T/Q formula",
+    "300 mK fitted frequency inside archive band",
+    "370 mK 3 finite positive columns",
+    "370 mK strictly increasing frequency",
+    "370 mK T/Q formula",
+    "370 mK fitted frequency inside archive band",
+    "450 mK 3 finite positive columns",
+    "450 mK strictly increasing frequency",
+    "450 mK T/Q formula",
+    "450 mK fitted frequency inside archive band",
+    "580 mK 3 finite positive columns",
+    "580 mK strictly increasing frequency",
+    "580 mK T/Q formula",
+    "580 mK fitted frequency inside archive band",
+    "1000 mK 3 finite positive columns",
+    "1000 mK strictly increasing frequency",
+    "1000 mK T/Q formula",
+    "1000 mK fitted frequency inside archive band",
+    "workbook frequency mean squared then square root",
+    "central force residual",
+    "K23 matches absolute partial derivative",
+    "L23 matches absolute partial derivative",
+    "M23 matches absolute partial derivative",
+    "N23 actual formula references M20",
+    "N23 mismatch identity",
+    "slope derivative finite difference",
+    "workbook sum cached",
+    "published workbook fixed-factor arithmetic",
+    "corrected slope term strictly increases workbook linear sum",
+    "ten high-temperature rows",
+    "diagnostic ODR convergence"
+  ],
+  "spectra": [
+    {
+      "T_mK": 30,
+      "Q": 2830000,
+      "fit_frequency_Hz": 3532.7468066647516,
+      "bin_count": 1268,
+      "frequency_range_Hz": [
+        3515.0184,
+        3549.9809
+      ],
+      "median_bin_step_Hz": 0.027599999999893043,
+      "nominal_intrinsic_linewidth_Hz": 0.0012483204263833046,
+      "bin_step_to_linewidth": 22.109707905571266
+    },
+    {
+      "T_mK": 50,
+      "Q": 2316000,
+      "fit_frequency_Hz": 3532.7468066647516,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.0015253656332749358,
+      "bin_step_to_linewidth": 15.602816453451853
+    },
+    {
+      "T_mK": 70,
+      "Q": 1864000,
+      "fit_frequency_Hz": 3532.7468066647516,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.0018952504327600598,
+      "bin_step_to_linewidth": 12.557707197424117
+    },
+    {
+      "T_mK": 85,
+      "Q": 1682000,
+      "fit_frequency_Hz": 3532.7468066647516,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.0021003250931419452,
+      "bin_step_to_linewidth": 11.33157913415631
+    },
+    {
+      "T_mK": 100,
+      "Q": 1494000,
+      "fit_frequency_Hz": 3532.7468066647516,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.0023646230298960853,
+      "bin_step_to_linewidth": 10.065029266604952
+    },
+    {
+      "T_mK": 125,
+      "Q": 1345000,
+      "fit_frequency_Hz": 3532.760959929217,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.0026265880742968157,
+      "bin_step_to_linewidth": 9.061184825018234
+    },
+    {
+      "T_mK": 150,
+      "Q": 1157000,
+      "fit_frequency_Hz": 3532.7468066647516,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.0030533680265036746,
+      "bin_step_to_linewidth": 7.794671259345334
+    },
+    {
+      "T_mK": 200,
+      "Q": 996300,
+      "fit_frequency_Hz": 3532.7468066647516,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.003545866512761971,
+      "bin_step_to_linewidth": 6.712040601284145
+    },
+    {
+      "T_mK": 250,
+      "Q": 888000,
+      "fit_frequency_Hz": 3532.7468066647516,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.003978318475973819,
+      "bin_step_to_linewidth": 5.982427033965996
+    },
+    {
+      "T_mK": 300,
+      "Q": 843000,
+      "fit_frequency_Hz": 3532.760959929217,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.004190701020082108,
+      "bin_step_to_linewidth": 5.679240749063474
+    },
+    {
+      "T_mK": 370,
+      "Q": 774000,
+      "fit_frequency_Hz": 3532.760959929217,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.004564290645903381,
+      "bin_step_to_linewidth": 5.214391862129453
+    },
+    {
+      "T_mK": 450,
+      "Q": 742000,
+      "fit_frequency_Hz": 3532.760959929217,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.004761133369176842,
+      "bin_step_to_linewidth": 4.998809769638314
+    },
+    {
+      "T_mK": 580,
+      "Q": 712000,
+      "fit_frequency_Hz": 3532.760959929217,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.0049617429212489,
+      "bin_step_to_linewidth": 4.796701557927869
+    },
+    {
+      "T_mK": 1000,
+      "Q": 690300,
+      "fit_frequency_Hz": 3532.760959929217,
+      "bin_count": 1468,
+      "frequency_range_Hz": [
+        3515.0051,
+        3549.9811
+      ],
+      "median_bin_step_Hz": 0.023800000000392174,
+      "nominal_intrinsic_linewidth_Hz": 0.005117718325263244,
+      "bin_step_to_linewidth": 4.650509951457314
+    }
+  ],
+  "total_bins": 20352,
+  "excluded_middle_bin_count_per_author_instruction": 6,
+  "high_T_rows": 10,
+  "high_T_spectral_resolution_to_intrinsic_width_range": [
+    4.650509951457314,
+    10.065029266604952
+  ],
+  "source_workbook": {
+    "B0": -4.64152e-21,
+    "B1": 3.29027e-12,
+    "eB0": 5.30886e-21,
+    "eB1": 2.69917e-14,
+    "k": 0.43,
+    "ek": 0.013,
+    "f": 3532.7528723564656,
+    "ef": 0.0005916407242965568,
+    "central_force_PSD_N2_per_Hz": -1.5092006270014048e-36,
+    "actual_N23_formula": "=4*K20*ABS(D20)*M20*E23/2/PI()/N20/D23^2",
+    "cached_uncertainty_terms": {
+      "K23": 4.562699570004247e-38,
+      "L23": 2.5275035767569303e-43,
+      "M23": 1.7261877231300686e-36,
+      "N23": 3.743006439705059e-40
+    },
+    "corrected_uncertainty_terms": {
+      "K23": 4.562699570004247e-38,
+      "L23": 2.5275035767569307e-43,
+      "M23": 1.7261877231300686e-36,
+      "N23": 1.2380713608255195e-38
+    },
+    "numeric_slope_term": 1.23807136095075e-38,
+    "old_linear_uncertainty": 1.7721892722244393e-36,
+    "corrected_linear_uncertainty": 1.784195685188724e-36,
+    "factor_held_fixed": 1.17,
+    "old_upper": 2.0734614485025937e-36,
+    "fixed_factor_sensitivity_upper": 2.0875089516708068e-36,
+    "relative_change": 0.00677490443738793,
+    "mode_mass_kg": 8.727346168472842e-10,
+    "old_conditional_power_W": 5.939553125533404e-28,
+    "fixed_factor_sensitivity_power_W": 5.979793030359682e-28
+  },
+  "diagnostic_ODR": {
+    "assumption": "relative x uncertainty 1.19%; reported B errors; no exact fit reproduction claimed",
+    "intercept": -4.9624032667396175e-21,
+    "slope": 3.292786000398852e-12,
+    "sd_intercept": 5.604810615089593e-21,
+    "sd_slope": 2.9342227154302e-14,
+    "residual_variance": 1.023344586110468,
+    "stopreason": [
+      "Sum of squares convergence"
+    ]
+  }
+}
