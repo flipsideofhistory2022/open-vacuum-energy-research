@@ -1,0 +1,232 @@
+{
+  "scope": "ICARUS-III-008 / THEO independent probability-accounting review",
+  "source_anchor": {
+    "p_model": 0.0047,
+    "x_model": 0.0018,
+    "abstraction": "Icarus III008 pinned mathematical marginal; not measured joint distribution",
+    "batch_size": 100,
+    "per_instance_cost_MeV": 5000,
+    "event_energy_MeV": 17.6,
+    "assumed_conversion": 0.4
+  },
+  "marginal": {
+    "q": 0.9982032341784787,
+    "r": 0.9935116789778398,
+    "mean": 153.84615384615086,
+    "expected_terminal_loss_count": 0.7230769230769091,
+    "model_event_weighted_loss": 0.0047
+  },
+  "aggregate": {
+    "integer_total_threshold": 71023,
+    "threshold_per_instance": 710.23,
+    "expected_count": 15384.615384615085,
+    "expected_gross_MeV": 270769.2307692255,
+    "expected_useful_MeV": 108307.69230769022,
+    "total_input_MeV": 500000,
+    "expected_useful_to_input_ratio": 0.21661538461538044,
+    "Markov_upper": 0.21661455281549757,
+    "stop_loss_bounds": [
+      {
+        "integer_cutoff": 0,
+        "expected_positive_part": 153.84615384615086,
+        "upper_probability": 0.21661455281549757
+      },
+      {
+        "integer_cutoff": 556,
+        "expected_positive_part": 4.123459158732539,
+        "upper_probability": 0.026735778763745954
+      },
+      {
+        "integer_cutoff": 557,
+        "expected_positive_part": 4.096704831988916,
+        "upper_probability": 0.026735657717084874
+      }
+    ],
+    "best_robust_upper": {
+      "integer_cutoff": 557,
+      "expected_positive_part": 4.096704831988916,
+      "upper_probability": 0.026735657717084874
+    },
+    "fully_correlated_example_probability": 0.009818212803929886,
+    "original_IID_Chernoff_log10_upper_inherited": -90.80960606631717
+  },
+  "abstract_heterogeneity": {
+    "types": [
+      {
+        "weight": 0.5,
+        "loss": 0.5
+      },
+      {
+        "weight": 0.5,
+        "loss": 0.125
+      }
+    ],
+    "instance_weighted_mean_loss": 0.3125,
+    "reciprocal_instance_mean": 3.2,
+    "expected_events": 5,
+    "expected_terminal_losses": 1,
+    "event_weighted_effective_loss": 0.2
+  },
+  "finite_couplings": [
+    {
+      "joint_high_probability": 0,
+      "mean_total": 2,
+      "probability_total_at_least_four": 0
+    },
+    {
+      "joint_high_probability": 0.25,
+      "mean_total": 2,
+      "probability_total_at_least_four": 0.25
+    },
+    {
+      "joint_high_probability": 0.5,
+      "mean_total": 2,
+      "probability_total_at_least_four": 0.5
+    }
+  ],
+  "checks_total": 35,
+  "checks_passed": 35,
+  "max_scaled_equality_residual": 1.1084466677857778e-14,
+  "checks": [
+    {
+      "name": "stop-loss tail identity 0",
+      "pass": true
+    },
+    {
+      "name": "stop-loss tail identity 556",
+      "pass": true
+    },
+    {
+      "name": "stop-loss tail identity 557",
+      "pass": true
+    },
+    {
+      "name": "zero cutoff Markov",
+      "pass": true
+    },
+    {
+      "name": "stop-loss improves Markov",
+      "pass": true
+    },
+    {
+      "name": "comonotonic tail <= robust bound",
+      "pass": true
+    },
+    {
+      "name": "inherited one-instance tail",
+      "pass": true
+    },
+    {
+      "name": "inherited expected direct gain",
+      "pass": true
+    },
+    {
+      "name": "inherited expected useful gain",
+      "pass": true
+    },
+    {
+      "name": "batch expectation linearity ratio",
+      "pass": true
+    },
+    {
+      "name": "fixed marginal aggregate mean adverse",
+      "pass": true
+    },
+    {
+      "name": "terminal loss expectation in [0,1]",
+      "pass": true
+    },
+    {
+      "name": "model event-weighted loss",
+      "pass": true
+    },
+    {
+      "name": "counting bound",
+      "pass": true
+    },
+    {
+      "name": "uniform conditional loss bound holds",
+      "pass": true
+    },
+    {
+      "name": "weights sum",
+      "pass": true
+    },
+    {
+      "name": "heterogeneous unweighted mean loss",
+      "pass": true
+    },
+    {
+      "name": "heterogeneous unconditional expected events",
+      "pass": true
+    },
+    {
+      "name": "terminal loss count once",
+      "pass": true
+    },
+    {
+      "name": "event-weighted identity",
+      "pass": true
+    },
+    {
+      "name": "event-weighted cap",
+      "pass": true
+    },
+    {
+      "name": "unweighted reciprocal not a cap",
+      "pass": true
+    },
+    {
+      "name": "true uniform lower bound sufficient",
+      "pass": true
+    },
+    {
+      "name": "finite coupling mass 0",
+      "pass": true
+    },
+    {
+      "name": "finite coupling fixed aggregate expectation 0",
+      "pass": true
+    },
+    {
+      "name": "finite coupling event probability 0",
+      "pass": true
+    },
+    {
+      "name": "finite coupling stoploss bound 0",
+      "pass": true
+    },
+    {
+      "name": "finite coupling mass 0.25",
+      "pass": true
+    },
+    {
+      "name": "finite coupling fixed aggregate expectation 0.25",
+      "pass": true
+    },
+    {
+      "name": "finite coupling event probability 0.25",
+      "pass": true
+    },
+    {
+      "name": "finite coupling stoploss bound 0.25",
+      "pass": true
+    },
+    {
+      "name": "finite coupling mass 0.5",
+      "pass": true
+    },
+    {
+      "name": "finite coupling fixed aggregate expectation 0.5",
+      "pass": true
+    },
+    {
+      "name": "finite coupling event probability 0.5",
+      "pass": true
+    },
+    {
+      "name": "finite coupling stoploss bound 0.5",
+      "pass": true
+    }
+  ]
+}
