@@ -1,0 +1,131 @@
+{
+  "scope": "conditional ideal spin exchange calculation; no measured shaft power",
+  "constants": {
+    "e_C": 1.602176634e-19,
+    "h_Js": 6.62607015e-34,
+    "hbar_Js": 1.0545718176461565e-34,
+    "kB_J_K": 1.380649e-23
+  },
+  "checks": 6383,
+  "normalized_max_power": [
+    {
+      "b": 0.0001,
+      "x": 0.5000000004166667,
+      "J_over_Gamma": 0.00004999999991666667,
+      "P_over_GammaDeltaMu": 0.00002499999997916667,
+      "Q_over_GammaDeltaMu": 0.0000249999999375,
+      "chemical_over_GammaDeltaMu": 0.00004999999991666667,
+      "efficiency_at_max_power": 0.5000000004166667
+    },
+    {
+      "b": 0.01,
+      "x": 0.5000041665833355,
+      "J_over_Gamma": 0.00499991666895826,
+      "P_over_GammaDeltaMu": 0.0024999791670486018,
+      "Q_over_GammaDeltaMu": 0.0024999375019096586,
+      "chemical_over_GammaDeltaMu": 0.00499991666895826,
+      "efficiency_at_max_power": 0.5000041665833355
+    },
+    {
+      "b": 0.1,
+      "x": 0.5004158354601433,
+      "J_over_Gamma": 0.04991689511156279,
+      "P_over_GammaDeltaMu": 0.024979204770829037,
+      "Q_over_GammaDeltaMu": 0.024937690340733752,
+      "chemical_over_GammaDeltaMu": 0.04991689511156279,
+      "efficiency_at_max_power": 0.5004158354601433
+    },
+    {
+      "b": 1,
+      "x": 0.5349954826437174,
+      "J_over_Gamma": 0.4341542368733769,
+      "P_over_GammaDeltaMu": 0.2322705554978871,
+      "Q_over_GammaDeltaMu": 0.2018836813754898,
+      "chemical_over_GammaDeltaMu": 0.4341542368733769,
+      "efficiency_at_max_power": 0.5349954826437174
+    },
+    {
+      "b": 10,
+      "x": 0.8251214262102691,
+      "J_over_Gamma": 0.9412371826995892,
+      "P_over_GammaDeltaMu": 0.7766349665912207,
+      "Q_over_GammaDeltaMu": 0.16460221610836856,
+      "chemical_over_GammaDeltaMu": 0.9412371826995892,
+      "efficiency_at_max_power": 0.8251214262102691
+    },
+    {
+      "b": 100,
+      "x": 0.9701939405091892,
+      "J_over_Gamma": 0.9948596709839206,
+      "P_over_GammaDeltaMu": 0.9652068244455654,
+      "Q_over_GammaDeltaMu": 0.02965284653835523,
+      "chemical_over_GammaDeltaMu": 0.9948596709839206,
+      "efficiency_at_max_power": 0.9701939405091892
+    }
+  ],
+  "scenarios": [
+    {
+      "T_K": 300,
+      "spin_split_eV": 0.00001,
+      "traffic_per_s": 6241509074460.763,
+      "b": 0.00019340863535916803,
+      "stall_rad_s": 15192674478.78626,
+      "omega_cap_rad_s": 10000,
+      "operating_rad_s": 10000,
+      "J_per_s": 1207160943.0529907,
+      "Tau_Nm": 1.2730379099068408e-25,
+      "P_W": 1.2730379099068408e-21,
+      "spin_free_energy_W": 1.934085056436906e-15,
+      "Q_W": 1.9340837833989963e-15,
+      "efficiency": 6.582119569509067e-7
+    },
+    {
+      "T_K": 0.11,
+      "spin_split_eV": 0.00001,
+      "traffic_per_s": 6241509074460.763,
+      "b": 0.5274780964340946,
+      "stall_rad_s": 15192674478.78626,
+      "omega_cap_rad_s": 10000,
+      "operating_rad_s": 10000,
+      "J_per_s": 3017461992504.089,
+      "Tau_Nm": 3.18213037811323e-22,
+      "P_W": 3.1821303781132297e-18,
+      "spin_free_energy_W": 4.8345070983731346e-12,
+      "Q_W": 4.834503916242756e-12,
+      "efficiency": 6.582119569509066e-7
+    },
+    {
+      "T_K": 0.11,
+      "spin_split_eV": 0.00001,
+      "traffic_per_s": 6241509074460.763,
+      "b": 0.5274780964340946,
+      "stall_rad_s": 15192674478.78626,
+      "omega_cap_rad_s": 100000000000,
+      "operating_rad_s": 7763312065.313207,
+      "J_per_s": 1575166099823.5747,
+      "Tau_Nm": 1.6611257769855542e-22,
+      "P_W": 1.289583778647473e-12,
+      "spin_free_energy_W": 2.523694319806243e-12,
+      "Q_W": 1.23411054115877e-12,
+      "efficiency": 0.510990482693039
+    }
+  ],
+  "anchor": {
+    "paper_current_A": 0.000001,
+    "paper_polarization": 0.85,
+    "reported_typical_torque_Nm": 2.3e-22,
+    "eq1_full_relaxation_Nm": 2.7974008170413534e-22,
+    "reported_over_eq1": 0.8221917953225504,
+    "stipulated_shaft_speed_rad_s": 10000,
+    "conditional_shaft_power_W": 2.2999999999999997e-18,
+    "stipulated_voltage_V": 0.001,
+    "conditional_electrical_to_shaft_ratio": 2.2999999999999995e-9,
+    "full_reversal_ceiling_Nm_per_A": 6.582119569509067e-16,
+    "relaxation_ceiling_Nm_per_A": 3.2910597847545335e-16,
+    "full_reversal_hyp_current_for_100W_at_speed_A": 15192674478786.26,
+    "paper_torque_linear_extrapolation_A_for_100W": 43478260869565.22,
+    "paper_f_Hz": 6710000,
+    "stipulated_oscillation_angle_peak_rad": 0.001,
+    "conditional_sinusoidal_matched_phase_average_W": 4.848419942285127e-18
+  }
+}
