@@ -1,0 +1,572 @@
+{
+  "scope": "ICARUS-III-007 / THEO independent ambient-restoration review",
+  "fixture": {
+    "Tc_K": 1.55,
+    "Th_K": 2.17,
+    "ambient_K": 300,
+    "n": 6.7,
+    "A_Pa_K_pow_minus_n": 406.8332072368421,
+    "rho_kg_m3": 145,
+    "hydraulic_W": 100,
+    "assumed_mass_flow_kg_s": 0.22172740338169467,
+    "provenance": "Pinned Icarus III007 ideal head/heat fixture and six inherited chain lengths; no measured loaded data"
+  },
+  "rows": [
+    {
+      "N": 1,
+      "heaters": [
+        {
+          "T": 2.17,
+          "Q": 748.5533921312419
+        }
+      ],
+      "hydraulic_W": 100,
+      "Qh_W": 748.5533921312419,
+      "Qc_W": 648.5533921312419,
+      "heat_exergy_relative_cold_W": 213.8723977517834,
+      "entropy_generation_W_per_K": 73.46606306566673,
+      "cold_to_ambient_lift_W": 124877.90960101235,
+      "ambient_to_hot_reversible_engine_work_W": 102738.09068131234,
+      "net_restoration_work_before_hydraulic_credit_W": 22139.818919700003,
+      "minimum_external_net_work_W": 22039.818919700003,
+      "heat_dumped_to_ambient_W": 125526.4629931436,
+      "heat_drawn_from_ambient_W": 103486.64407344359,
+      "ambient_net_heat_W": 22039.818919700017,
+      "second_law_margin_W": 22039.818919700017
+    },
+    {
+      "N": 2,
+      "heaters": [
+        {
+          "T": 1.8599999999999999,
+          "Q": 266.4890031150019
+        },
+        {
+          "T": 2.17,
+          "Q": 748.5533921312419
+        }
+      ],
+      "hydraulic_W": 100,
+      "Qh_W": 1015.0423952462438,
+      "Qc_W": 915.0423952462438,
+      "heat_exergy_relative_cold_W": 258.2872316042837,
+      "entropy_generation_W_per_K": 102.12079458340878,
+      "cold_to_ambient_lift_W": 176189.9373298332,
+      "ambient_to_hot_reversible_engine_work_W": 145453.69895481056,
+      "net_restoration_work_before_hydraulic_credit_W": 30736.23837502263,
+      "minimum_external_net_work_W": 30636.23837502263,
+      "heat_dumped_to_ambient_W": 177104.97972507947,
+      "heat_drawn_from_ambient_W": 146468.7413500568,
+      "ambient_net_heat_W": 30636.238375022658,
+      "second_law_margin_W": 30636.238375022633
+    },
+    {
+      "N": 3,
+      "heaters": [
+        {
+          "T": 1.7566666666666666,
+          "Q": 181.7026583841895
+        },
+        {
+          "T": 1.9633333333333334,
+          "Q": 382.82706552073915
+        },
+        {
+          "T": 2.17,
+          "Q": 748.5533921312419
+        }
+      ],
+      "hydraulic_W": 100,
+      "Qh_W": 1313.0831160361706,
+      "Qc_W": 1213.0831160361706,
+      "heat_exergy_relative_cold_W": 315.84435277967646,
+      "entropy_generation_W_per_K": 139.25442114817827,
+      "cold_to_ambient_lift_W": 233577.1974070936,
+      "ambient_to_hot_reversible_engine_work_W": 191700.8710626401,
+      "net_restoration_work_before_hydraulic_credit_W": 41876.3263444535,
+      "minimum_external_net_work_W": 41776.3263444535,
+      "heat_dumped_to_ambient_W": 234790.2805231298,
+      "heat_drawn_from_ambient_W": 193013.9541786763,
+      "ambient_net_heat_W": 41776.3263444535,
+      "second_law_margin_W": 41776.32634445348
+    },
+    {
+      "N": 4,
+      "heaters": [
+        {
+          "T": 1.705,
+          "Q": 148.76334472148756
+        },
+        {
+          "T": 1.8599999999999999,
+          "Q": 266.4890031150019
+        },
+        {
+          "T": 2.015,
+          "Q": 455.6017715973788
+        },
+        {
+          "T": 2.17,
+          "Q": 748.5533921312419
+        }
+      ],
+      "hydraulic_W": 100,
+      "Qh_W": 1619.40751156511,
+      "Qc_W": 1519.40751156511,
+      "heat_exergy_relative_cold_W": 376.95004240213575,
+      "entropy_generation_W_per_K": 178.67744671105515,
+      "cold_to_ambient_lift_W": 292559.46569458523,
+      "ambient_to_hot_reversible_engine_work_W": 238856.23168126863,
+      "net_restoration_work_before_hydraulic_credit_W": 53703.2340133166,
+      "minimum_external_net_work_W": 53603.2340133166,
+      "heat_dumped_to_ambient_W": 294078.87320615037,
+      "heat_drawn_from_ambient_W": 240475.6391928338,
+      "ambient_net_heat_W": 53603.23401331657,
+      "second_law_margin_W": 53603.23401331655
+    },
+    {
+      "N": 8,
+      "heaters": [
+        {
+          "T": 1.6275,
+          "Q": 108.92642431891836
+        },
+        {
+          "T": 1.705,
+          "Q": 148.76334472148756
+        },
+        {
+          "T": 1.7825,
+          "Q": 200.37358758365468
+        },
+        {
+          "T": 1.8599999999999999,
+          "Q": 266.4890031150019
+        },
+        {
+          "T": 1.9375,
+          "Q": 350.3176596734316
+        },
+        {
+          "T": 2.015,
+          "Q": 455.6017715973788
+        },
+        {
+          "T": 2.0925,
+          "Q": 586.6798774806458
+        },
+        {
+          "T": 2.17,
+          "Q": 748.5533921312419
+        }
+      ],
+      "hydraulic_W": 100,
+      "Qh_W": 2865.705060621761,
+      "Qc_W": 2765.705060621761,
+      "heat_exergy_relative_cold_W": 630.4384227183808,
+      "entropy_generation_W_per_K": 342.2183372376653,
+      "cold_to_ambient_lift_W": 532532.0486081061,
+      "ambient_to_hot_reversible_engine_work_W": 429766.5474368066,
+      "net_restoration_work_before_hydraulic_credit_W": 102765.50117129949,
+      "minimum_external_net_work_W": 102665.50117129949,
+      "heat_dumped_to_ambient_W": 535297.7536687279,
+      "heat_drawn_from_ambient_W": 432632.2524974284,
+      "ambient_net_heat_W": 102665.50117129955,
+      "second_law_margin_W": 102665.50117129959
+    },
+    {
+      "N": 16,
+      "heaters": [
+        {
+          "T": 1.58875,
+          "Q": 92.68614979242184
+        },
+        {
+          "T": 1.6275,
+          "Q": 108.92642431891836
+        },
+        {
+          "T": 1.66625,
+          "Q": 127.5268563822747
+        },
+        {
+          "T": 1.705,
+          "Q": 148.76334472148756
+        },
+        {
+          "T": 1.74375,
+          "Q": 172.93657123764328
+        },
+        {
+          "T": 1.7825,
+          "Q": 200.37358758365468
+        },
+        {
+          "T": 1.82125,
+          "Q": 231.42946424680173
+        },
+        {
+          "T": 1.8599999999999999,
+          "Q": 266.4890031150019
+        },
+        {
+          "T": 1.89875,
+          "Q": 305.96851451114617
+        },
+        {
+          "T": 1.9375,
+          "Q": 350.3176596734316
+        },
+        {
+          "T": 1.9762499999999998,
+          "Q": 400.02135965340636
+        },
+        {
+          "T": 2.015,
+          "Q": 455.6017715973788
+        },
+        {
+          "T": 2.05375,
+          "Q": 517.6203333709425
+        },
+        {
+          "T": 2.0925,
+          "Q": 586.6798774806458
+        },
+        {
+          "T": 2.13125,
+          "Q": 663.426815241207
+        },
+        {
+          "T": 2.17,
+          "Q": 748.5533921312419
+        }
+      ],
+      "hydraulic_W": 100,
+      "Qh_W": 5377.321125057604,
+      "Qc_W": 5277.321125057604,
+      "heat_exergy_relative_cold_W": 1145.6551550609558,
+      "entropy_generation_W_per_K": 674.6162290715843,
+      "cold_to_ambient_lift_W": 1016139.6708215753,
+      "ambient_to_hot_reversible_engine_work_W": 813654.8021001003,
+      "net_restoration_work_before_hydraulic_credit_W": 202484.868721475,
+      "minimum_external_net_work_W": 202384.868721475,
+      "heat_dumped_to_ambient_W": 1021416.9919466331,
+      "heat_drawn_from_ambient_W": 819032.1232251577,
+      "ambient_net_heat_W": 202384.86872147536,
+      "second_law_margin_W": 202384.86872147527
+    }
+  ],
+  "single_alternative_reversible_recovery": {
+    "cold_to_hot_heat_W": 907.9747489837387,
+    "cold_to_hot_pump_work_W": 259.42135685249673,
+    "excess_hot_heat_W": 159.42135685249673,
+    "excess_lift_to_ambient_work_W": 21880.39756284751,
+    "net_restoration_work_W": 22039.818919700007
+  },
+  "controls": {
+    "reversible": {
+      "Qh_W": 350,
+      "Qc_W": 250,
+      "heat_exergy_relative_cold_W": 100,
+      "entropy_generation_W_per_K": 0,
+      "cold_to_ambient_lift_W": 48137.096774193546,
+      "ambient_to_hot_reversible_engine_work_W": 48037.096774193546,
+      "net_restoration_work_before_hydraulic_credit_W": 100,
+      "minimum_external_net_work_W": 0,
+      "heat_dumped_to_ambient_W": 48387.096774193546,
+      "heat_drawn_from_ambient_W": 48387.09677419355,
+      "ambient_net_heat_W": -7.275957614183426e-12,
+      "second_law_margin_W": 0
+    },
+    "zero": {
+      "Qh_W": 0,
+      "Qc_W": 0,
+      "heat_exergy_relative_cold_W": 0,
+      "entropy_generation_W_per_K": 0,
+      "cold_to_ambient_lift_W": 0,
+      "ambient_to_hot_reversible_engine_work_W": 0,
+      "net_restoration_work_before_hydraulic_credit_W": 0,
+      "minimum_external_net_work_W": 0,
+      "heat_dumped_to_ambient_W": 0,
+      "heat_drawn_from_ambient_W": 0,
+      "ambient_net_heat_W": 0,
+      "second_law_margin_W": 0
+    },
+    "invalid_super_Carnot": {
+      "Qh_W": 100,
+      "Qc_W": 0,
+      "heat_exergy_relative_cold_W": 28.57142857142857,
+      "entropy_generation_W_per_K": -46.082949308755765,
+      "cold_to_ambient_lift_W": 0,
+      "ambient_to_hot_reversible_engine_work_W": 13724.884792626728,
+      "net_restoration_work_before_hydraulic_credit_W": -13724.884792626728,
+      "minimum_external_net_work_W": -13824.884792626728,
+      "heat_dumped_to_ambient_W": 0,
+      "heat_drawn_from_ambient_W": 13824.884792626728,
+      "ambient_net_heat_W": -13824.884792626728,
+      "second_law_margin_W": -13824.88479262673
+    }
+  },
+  "checks_passed": 64,
+  "checks_total": 64,
+  "max_scaled_equality_residual": 1.7256525534102117e-15,
+  "checks": [
+    {
+      "name": "N=1 inherited total heater",
+      "pass": true
+    },
+    {
+      "name": "N=1 inherited cold-only restoration",
+      "pass": true
+    },
+    {
+      "name": "N=1 exergy identity",
+      "pass": true
+    },
+    {
+      "name": "N=1 entropy cost",
+      "pass": true
+    },
+    {
+      "name": "N=1 ambient energy balance",
+      "pass": true
+    },
+    {
+      "name": "N=1 positive entropy",
+      "pass": true
+    },
+    {
+      "name": "N=1 integrated restoration no positive net",
+      "pass": true
+    },
+    {
+      "name": "N=1 direct restoration exceeds integrated lower bound",
+      "pass": true
+    },
+    {
+      "name": "N=2 inherited total heater",
+      "pass": true
+    },
+    {
+      "name": "N=2 inherited cold-only restoration",
+      "pass": true
+    },
+    {
+      "name": "N=2 exergy identity",
+      "pass": true
+    },
+    {
+      "name": "N=2 entropy cost",
+      "pass": true
+    },
+    {
+      "name": "N=2 ambient energy balance",
+      "pass": true
+    },
+    {
+      "name": "N=2 positive entropy",
+      "pass": true
+    },
+    {
+      "name": "N=2 integrated restoration no positive net",
+      "pass": true
+    },
+    {
+      "name": "N=2 direct restoration exceeds integrated lower bound",
+      "pass": true
+    },
+    {
+      "name": "N=3 inherited total heater",
+      "pass": true
+    },
+    {
+      "name": "N=3 inherited cold-only restoration",
+      "pass": true
+    },
+    {
+      "name": "N=3 exergy identity",
+      "pass": true
+    },
+    {
+      "name": "N=3 entropy cost",
+      "pass": true
+    },
+    {
+      "name": "N=3 ambient energy balance",
+      "pass": true
+    },
+    {
+      "name": "N=3 positive entropy",
+      "pass": true
+    },
+    {
+      "name": "N=3 integrated restoration no positive net",
+      "pass": true
+    },
+    {
+      "name": "N=3 direct restoration exceeds integrated lower bound",
+      "pass": true
+    },
+    {
+      "name": "N=4 inherited total heater",
+      "pass": true
+    },
+    {
+      "name": "N=4 inherited cold-only restoration",
+      "pass": true
+    },
+    {
+      "name": "N=4 exergy identity",
+      "pass": true
+    },
+    {
+      "name": "N=4 entropy cost",
+      "pass": true
+    },
+    {
+      "name": "N=4 ambient energy balance",
+      "pass": true
+    },
+    {
+      "name": "N=4 positive entropy",
+      "pass": true
+    },
+    {
+      "name": "N=4 integrated restoration no positive net",
+      "pass": true
+    },
+    {
+      "name": "N=4 direct restoration exceeds integrated lower bound",
+      "pass": true
+    },
+    {
+      "name": "N=8 inherited total heater",
+      "pass": true
+    },
+    {
+      "name": "N=8 inherited cold-only restoration",
+      "pass": true
+    },
+    {
+      "name": "N=8 exergy identity",
+      "pass": true
+    },
+    {
+      "name": "N=8 entropy cost",
+      "pass": true
+    },
+    {
+      "name": "N=8 ambient energy balance",
+      "pass": true
+    },
+    {
+      "name": "N=8 positive entropy",
+      "pass": true
+    },
+    {
+      "name": "N=8 integrated restoration no positive net",
+      "pass": true
+    },
+    {
+      "name": "N=8 direct restoration exceeds integrated lower bound",
+      "pass": true
+    },
+    {
+      "name": "N=16 inherited total heater",
+      "pass": true
+    },
+    {
+      "name": "N=16 inherited cold-only restoration",
+      "pass": true
+    },
+    {
+      "name": "N=16 exergy identity",
+      "pass": true
+    },
+    {
+      "name": "N=16 entropy cost",
+      "pass": true
+    },
+    {
+      "name": "N=16 ambient energy balance",
+      "pass": true
+    },
+    {
+      "name": "N=16 positive entropy",
+      "pass": true
+    },
+    {
+      "name": "N=16 integrated restoration no positive net",
+      "pass": true
+    },
+    {
+      "name": "N=16 direct restoration exceeds integrated lower bound",
+      "pass": true
+    },
+    {
+      "name": "more equal-step stages 2 increase net cost",
+      "pass": true
+    },
+    {
+      "name": "more equal-step stages 3 increase net cost",
+      "pass": true
+    },
+    {
+      "name": "more equal-step stages 4 increase net cost",
+      "pass": true
+    },
+    {
+      "name": "more equal-step stages 8 increase net cost",
+      "pass": true
+    },
+    {
+      "name": "more equal-step stages 16 increase net cost",
+      "pass": true
+    },
+    {
+      "name": "cold-to-hot entropy conservation",
+      "pass": true
+    },
+    {
+      "name": "hot reservoir restoration",
+      "pass": true
+    },
+    {
+      "name": "hot excess entropy generation",
+      "pass": true
+    },
+    {
+      "name": "alternative recuperation gross cost",
+      "pass": true
+    },
+    {
+      "name": "alternative recuperation net cost",
+      "pass": true
+    },
+    {
+      "name": "ideal Carnot positive-work control entropy null",
+      "pass": true
+    },
+    {
+      "name": "ideal Carnot positive-work control fully restored net null",
+      "pass": true
+    },
+    {
+      "name": "ideal Carnot positive-work control gross restoration equals recovered work",
+      "pass": true
+    },
+    {
+      "name": "zero-resource entropy null",
+      "pass": true
+    },
+    {
+      "name": "zero-resource net work null",
+      "pass": true
+    },
+    {
+      "name": "unphysical super-Carnot control rejected",
+      "pass": true
+    }
+  ]
+}
