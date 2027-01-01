@@ -1,0 +1,392 @@
+{
+  "scope": "semiclassical cosine band and phenomenological viscous load; measured source scales only; no loaded device",
+  "checks": 257,
+  "max_scaled_phase_quadrature_error": 7.35581195308235e-14,
+  "scale": {
+    "J_over_h_Hz": 1549,
+    "site_tilt_over_h_Hz": 23,
+    "lattice_period_m": 5.32e-7,
+    "J_J": 1.0263782662349999e-30,
+    "F_N": 2.8646543881578944e-26,
+    "unloaded_Bloch_period_s": 0.043478260869565216,
+    "unloaded_half_peak_to_peak_m": 0.00007165808695652175,
+    "velocity_ceiling_m_s": 0.010355543899433734,
+    "ideal_power_ceiling_W_per_particle": 2.966505427327456e-28,
+    "approximate_100k_power_ceiling_W": 2.966505427327456e-23,
+    "bandwidth_J_per_particle": 4.1055130649399996e-30,
+    "approximate_100k_initial_band_storage_J": 4.1055130649399994e-25
+  },
+  "running": [
+    {
+      "r": 0,
+      "slip_fraction": 1,
+      "period_ratio": 1,
+      "mean_velocity_ratio": 0,
+      "mean_power_ratio": 0,
+      "mean_v2_ratio": 0.5,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": null,
+      "conditional_W_per_particle": 0,
+      "conditional_W_100k": 0,
+      "phase_integral": {
+        "period_ratio": 1,
+        "mean_velocity_ratio": -6.642856478854272e-17,
+        "mean_v2_ratio": 0.4999999999999998,
+        "negative_curvature_time_fraction": 0.5,
+        "negative_curvature_load_fraction": 0.5000000000000009,
+        "mean_power_ratio": 0
+      },
+      "time_ODE": {
+        "steps": 1257,
+        "final_phase": 6.283185307179691,
+        "input_norm": 9.558938757453072e-14,
+        "load_norm": 0
+      }
+    },
+    {
+      "r": 0.01,
+      "slip_fraction": 0.9999499987499375,
+      "period_ratio": 1.0000500037503126,
+      "mean_velocity_ratio": 0.005000125006250391,
+      "mean_power_ratio": 0.005000125006250391,
+      "mean_v2_ratio": 0.5000125006250391,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": 0.5,
+      "conditional_W_per_particle": 1.4832897968357515e-30,
+      "conditional_W_100k": 1.4832897968357516e-25,
+      "phase_integral": {
+        "period_ratio": 1.0000500037503082,
+        "mean_velocity_ratio": 0.005000125006242975,
+        "mean_v2_ratio": 0.5000125006250506,
+        "negative_curvature_time_fraction": 0.49999999999999367,
+        "negative_curvature_load_fraction": 0.5000000000000003,
+        "mean_power_ratio": 0.0050001250062505056
+      },
+      "time_ODE": {
+        "steps": 1257,
+        "final_phase": 6.283185307179587,
+        "input_norm": 0.03141828292679583,
+        "load_norm": 0.031418282926754824
+      }
+    },
+    {
+      "r": 0.1,
+      "slip_fraction": 0.99498743710662,
+      "period_ratio": 1.005037815259212,
+      "mean_velocity_ratio": 0.05012562893380046,
+      "mean_power_ratio": 0.05012562893380046,
+      "mean_v2_ratio": 0.5012562893380046,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": 0.5,
+      "conditional_W_per_particle": 1.4869795028032122e-29,
+      "conditional_W_100k": 1.4869795028032122e-24,
+      "phase_integral": {
+        "period_ratio": 1.0050378152592152,
+        "mean_velocity_ratio": 0.05012562893380009,
+        "mean_v2_ratio": 0.5012562893380011,
+        "negative_curvature_time_fraction": 0.500000000000002,
+        "negative_curvature_load_fraction": 0.49999999999999833,
+        "mean_power_ratio": 0.05012562893380012
+      },
+      "time_ODE": {
+        "steps": 1263,
+        "final_phase": 6.283185307179554,
+        "input_norm": 0.3165352681700946,
+        "load_norm": 0.3165352681696834
+      }
+    },
+    {
+      "r": 0.25,
+      "slip_fraction": 0.9682458365518543,
+      "period_ratio": 1.0327955589886444,
+      "mean_velocity_ratio": 0.12701665379258312,
+      "mean_power_ratio": 0.12701665379258312,
+      "mean_v2_ratio": 0.5080666151703325,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": 0.5,
+      "conditional_W_per_particle": 3.767955928366703e-29,
+      "conditional_W_100k": 3.767955928366704e-24,
+      "phase_integral": {
+        "period_ratio": 1.0327955589886373,
+        "mean_velocity_ratio": 0.1270166537925797,
+        "mean_v2_ratio": 0.5080666151703386,
+        "negative_curvature_time_fraction": 0.5000000000000077,
+        "negative_curvature_load_fraction": 0.4999999999999978,
+        "mean_power_ratio": 0.12701665379258464
+      },
+      "time_ODE": {
+        "steps": 1298,
+        "final_phase": 6.283185307179281,
+        "input_norm": 0.8242422975139786,
+        "load_norm": 0.824242297513076
+      }
+    },
+    {
+      "r": 0.5,
+      "slip_fraction": 0.8660254037844386,
+      "period_ratio": 1.1547005383792517,
+      "mean_velocity_ratio": 0.2679491924311227,
+      "mean_power_ratio": 0.2679491924311227,
+      "mean_v2_ratio": 0.5358983848622454,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": 0.5,
+      "conditional_W_per_particle": 7.948727335949344e-29,
+      "conditional_W_100k": 7.948727335949344e-24,
+      "phase_integral": {
+        "period_ratio": 1.1547005383792626,
+        "mean_velocity_ratio": 0.2679491924311238,
+        "mean_v2_ratio": 0.5358983848622308,
+        "negative_curvature_time_fraction": 0.49999999999999395,
+        "negative_curvature_load_fraction": 0.5000000000000049,
+        "mean_power_ratio": 0.2679491924311154
+      },
+      "time_ODE": {
+        "steps": 1452,
+        "final_phase": 6.283185307177775,
+        "input_norm": 1.9440242995182053,
+        "load_norm": 1.9440242995170576
+      }
+    },
+    {
+      "r": 0.75,
+      "slip_fraction": 0.6614378277661477,
+      "period_ratio": 1.5118578920369088,
+      "mean_velocity_ratio": 0.45141622964513645,
+      "mean_power_ratio": 0.45141622964513645,
+      "mean_v2_ratio": 0.6018883061935153,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": 0.5,
+      "conditional_W_per_particle": 1.3391286952259945e-28,
+      "conditional_W_100k": 1.3391286952259947e-23,
+      "phase_integral": {
+        "period_ratio": 1.511857892036946,
+        "mean_velocity_ratio": 0.45141622964511946,
+        "mean_v2_ratio": 0.6018883061935029,
+        "negative_curvature_time_fraction": 0.49999999999998634,
+        "negative_curvature_load_fraction": 0.49999999999999833,
+        "mean_power_ratio": 0.4514162296451272
+      },
+      "time_ODE": {
+        "steps": 1900,
+        "final_phase": 6.283185307172946,
+        "input_norm": 4.288130648822489,
+        "load_norm": 4.288130648822448
+      }
+    },
+    {
+      "r": 0.9,
+      "slip_fraction": 0.4358898943540673,
+      "period_ratio": 2.294157338705618,
+      "mean_velocity_ratio": 0.6267890062732586,
+      "mean_power_ratio": 0.6267890062732586,
+      "mean_v2_ratio": 0.6964322291925095,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": 0.5,
+      "conditional_W_per_particle": 1.8593729888988046e-28,
+      "conditional_W_100k": 1.8593729888988047e-23,
+      "phase_integral": {
+        "period_ratio": 2.2941573387057868,
+        "mean_velocity_ratio": 0.6267890062732079,
+        "mean_v2_ratio": 0.6964322291924686,
+        "negative_curvature_time_fraction": 0.49999999999996614,
+        "negative_curvature_load_fraction": 0.49999999999999123,
+        "mean_power_ratio": 0.6267890062732218
+      },
+      "time_ODE": {
+        "steps": 2883,
+        "final_phase": 6.283185307166518,
+        "input_norm": 9.034922639718708,
+        "load_norm": 9.034922639720255
+      }
+    },
+    {
+      "r": 0.99,
+      "slip_fraction": 0.1410673597966589,
+      "period_ratio": 7.088812050083356,
+      "mean_velocity_ratio": 0.8676087274781222,
+      "mean_power_ratio": 0.8676087274781222,
+      "mean_v2_ratio": 0.8763724519981033,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": 0.5,
+      "conditional_W_per_particle": 2.5737659988605175e-28,
+      "conditional_W_100k": 2.5737659988605175e-23,
+      "phase_integral": {
+        "period_ratio": 7.0888120500832805,
+        "mean_velocity_ratio": 0.8676087274781402,
+        "mean_v2_ratio": 0.8763724519981166,
+        "negative_curvature_time_fraction": 0.5000000000000143,
+        "negative_curvature_load_fraction": 0.499999999999995,
+        "mean_power_ratio": 0.8676087274781354
+      },
+      "time_ODE": {
+        "steps": 8909,
+        "final_phase": 6.2831853071596875,
+        "input_norm": 38.64357011240597,
+        "load_norm": 38.64357011240857
+      }
+    },
+    {
+      "r": 0.999,
+      "slip_fraction": 0.04471017781221634,
+      "period_ratio": 22.36627204212921,
+      "mean_velocity_ratio": 0.9562460682560397,
+      "mean_power_ratio": 0.9562460682560397,
+      "mean_v2_ratio": 0.9572032715275673,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": 0.5,
+      "conditional_W_per_particle": 2.8367091513420827e-28,
+      "conditional_W_100k": 2.836709151342083e-23,
+      "phase_integral": {
+        "period_ratio": 22.36627204213011,
+        "mean_velocity_ratio": 0.9562460682560384,
+        "mean_v2_ratio": 0.9572032715275441,
+        "negative_curvature_time_fraction": 0.49999999999997763,
+        "negative_curvature_load_fraction": 0.49999999999999123,
+        "mean_power_ratio": 0.9562460682560167
+      },
+      "time_ODE": {
+        "steps": 28107,
+        "final_phase": 6.283185307163738,
+        "input_norm": 134.3826291935169,
+        "load_norm": 134.38262919352132
+      }
+    },
+    {
+      "r": 0.9999,
+      "slip_fraction": 0.014141782065920051,
+      "period_ratio": 70.71244595190564,
+      "mean_velocity_ratio": 0.9859568136154415,
+      "mean_power_ratio": 0.9859568136154415,
+      "mean_v2_ratio": 0.9860554191573573,
+      "negative_curvature_time_fraction": 0.5,
+      "negative_curvature_load_fraction": 0.5,
+      "conditional_W_per_particle": 2.9248462387006924e-28,
+      "conditional_W_100k": 2.9248462387006925e-23,
+      "phase_integral": {
+        "period_ratio": 70.71244595190275,
+        "mean_velocity_ratio": 0.985956813615445,
+        "mean_v2_ratio": 0.986055419157418,
+        "negative_curvature_time_fraction": 0.5000000000000262,
+        "negative_curvature_load_fraction": 0.499999999999995,
+        "mean_power_ratio": 0.9859568136155022
+      },
+      "time_ODE": {
+        "steps": 88860,
+        "final_phase": 6.283185307078213,
+        "input_norm": 438.0600221348809,
+        "load_norm": 438.0600221348785
+      }
+    }
+  ],
+  "locked": [
+    {
+      "r": 1.01,
+      "stable_phase": 1.4299604532284793,
+      "unstable_phase": 1.7116322003613138,
+      "stable_derivative": -0.1417744687875783,
+      "unstable_derivative": 0.14177446878757818,
+      "mean_velocity_ratio": 0.9900990099009901,
+      "mean_power_ratio": 0.9900990099009901
+    },
+    {
+      "r": 1.1,
+      "stable_phase": 1.141096660643472,
+      "unstable_phase": 2.000495992946321,
+      "stable_derivative": -0.4582575694955841,
+      "unstable_derivative": 0.458257569495584,
+      "mean_velocity_ratio": 0.9090909090909091,
+      "mean_power_ratio": 0.9090909090909091
+    },
+    {
+      "r": 1.5,
+      "stable_phase": 0.7297276562269663,
+      "unstable_phase": 2.4118649973628266,
+      "stable_derivative": -1.118033988749895,
+      "unstable_derivative": 1.1180339887498945,
+      "mean_velocity_ratio": 0.6666666666666666,
+      "mean_power_ratio": 0.6666666666666666
+    },
+    {
+      "r": 2,
+      "stable_phase": 0.5235987755982989,
+      "unstable_phase": 2.617993877991494,
+      "stable_derivative": -1.7320508075688772,
+      "unstable_derivative": 1.732050807568877,
+      "mean_velocity_ratio": 0.5,
+      "mean_power_ratio": 0.5
+    },
+    {
+      "r": 10,
+      "stable_phase": 0.1001674211615598,
+      "unstable_phase": 3.0414252324282334,
+      "stable_derivative": -9.9498743710662,
+      "unstable_derivative": 9.9498743710662,
+      "mean_velocity_ratio": 0.1,
+      "mean_power_ratio": 0.1
+    }
+  ],
+  "zeroBias": [
+    {
+      "initial_phase": 0,
+      "normalized_load_energy_in_units_2J": 0,
+      "expected": 0
+    },
+    {
+      "initial_phase": 0.1,
+      "normalized_load_energy_in_units_2J": 0.004995834723005483,
+      "expected": 0.0049958347219742905
+    },
+    {
+      "initial_phase": 1.5707963267948966,
+      "normalized_load_energy_in_units_2J": 1.00000000001141,
+      "expected": 0.9999999999999999
+    },
+    {
+      "initial_phase": 3.1315926535897933,
+      "normalized_load_energy_in_units_2J": 1.999950000438875,
+      "expected": 1.9999500004166653
+    },
+    {
+      "initial_phase": 3.151592653589793,
+      "normalized_load_energy_in_units_2J": 1.9999500004388786,
+      "expected": 1.9999500004166653
+    },
+    {
+      "initial_phase": 6.183185307179587,
+      "normalized_load_energy_in_units_2J": 0.004995834723005367,
+      "expected": 0.0049958347219741794
+    }
+  ],
+  "finiteSlip": [
+    {
+      "minimum_slip_fraction": 1,
+      "load_ratio_at_bound": 0,
+      "max_power_ratio": 0
+    },
+    {
+      "minimum_slip_fraction": 0.75,
+      "load_ratio_at_bound": 0.6614378277661477,
+      "max_power_ratio": 0.37796447300922725
+    },
+    {
+      "minimum_slip_fraction": 0.5,
+      "load_ratio_at_bound": 0.8660254037844386,
+      "max_power_ratio": 0.5773502691896257
+    },
+    {
+      "minimum_slip_fraction": 0.25,
+      "load_ratio_at_bound": 0.9682458365518543,
+      "max_power_ratio": 0.7745966692414834
+    },
+    {
+      "minimum_slip_fraction": 0.1,
+      "load_ratio_at_bound": 0.99498743710662,
+      "max_power_ratio": 0.9045340337332908
+    },
+    {
+      "minimum_slip_fraction": 0.01,
+      "load_ratio_at_bound": 0.9999499987499375,
+      "max_power_ratio": 0.9900495037128094
+    }
+  ]
+}
