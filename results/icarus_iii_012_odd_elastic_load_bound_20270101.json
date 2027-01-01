@@ -1,0 +1,284 @@
+{
+  "scope": "ideal fixed odd elastic coefficient, anisotropic viscous damping, RMS deformation and paid active work; not measured device",
+  "checks": 102057,
+  "normalized_results": [
+    {
+      "dx": 1,
+      "dy": 1,
+      "kappa": 1,
+      "R": 1,
+      "m": 1,
+      "a": 1,
+      "b": 1,
+      "omega": 0.5,
+      "matched_isotropic_load": 1,
+      "resonant_spring": 0.25,
+      "P_max": 0.25,
+      "P_active": 0.5,
+      "P_intrinsic": 0.25,
+      "P_circular": 0.25,
+      "P_direct_one_axis": 0.25,
+      "equal_paid_direct": {
+        "omega": 0.5,
+        "load": 1,
+        "P_output": 0.25,
+        "P_output_over_odd": 1,
+        "active_input": 0.5
+      },
+      "elliptic_over_circular": 1,
+      "elliptic_over_direct": 1,
+      "dynamic_other_max_real": -2,
+      "grid_best": 0.25
+    },
+    {
+      "dx": 1,
+      "dy": 2,
+      "kappa": 1,
+      "R": 1,
+      "m": 1,
+      "a": 1.082392200292394,
+      "b": 0.9101797211244548,
+      "omega": 0.3483106997490065,
+      "matched_isotropic_load": 1.4142135623730951,
+      "resonant_spring": 0.12132034355964258,
+      "P_max": 0.1715728752538099,
+      "P_active": 0.34314575050761986,
+      "P_intrinsic": 0.17157287525380996,
+      "P_circular": 0.16666666666666666,
+      "P_direct_one_axis": 0.25,
+      "equal_paid_direct": {
+        "omega": 0.34314575050761986,
+        "load": 1.9142135623730945,
+        "P_output": 0.22539674441618215,
+        "P_output_over_odd": 1.3137084989847605,
+        "active_input": 0.34314575050761986
+      },
+      "elliptic_over_circular": 1.0294372515228596,
+      "elliptic_over_direct": 0.6862915010152396,
+      "dynamic_other_max_real": -2.5554940947659435,
+      "grid_best": 0.17157287512374486
+    },
+    {
+      "dx": 1,
+      "dy": 10,
+      "kappa": 1,
+      "R": 1,
+      "m": 1,
+      "a": 1.2326775139086117,
+      "b": 0.6931855067037136,
+      "omega": 0.1351042316498415,
+      "matched_isotropic_load": 3.1622776601683795,
+      "resonant_spring": 0.018253153409694037,
+      "P_max": 0.05772153925510173,
+      "P_active": 0.11544307851020345,
+      "P_intrinsic": 0.05772153925510171,
+      "P_circular": 0.045454545454545456,
+      "P_direct_one_axis": 0.25,
+      "equal_paid_direct": {
+        "omega": 0.11544307851020345,
+        "load": 7.662277660168382,
+        "P_output": 0.10211597413429045,
+        "P_output_over_odd": 1.769113842979593,
+        "active_input": 0.11544307851020345
+      },
+      "elliptic_over_circular": 1.269873863612238,
+      "elliptic_over_direct": 0.2308861570204069,
+      "dynamic_other_max_real": -4.16430624556487,
+      "grid_best": 0.057721538558826335
+    },
+    {
+      "dx": 1,
+      "dy": 100,
+      "kappa": 1,
+      "R": 1,
+      "m": 1,
+      "a": 1.348399724926484,
+      "b": 0.4264014327112209,
+      "omega": 0.02874797872880345,
+      "matched_isotropic_load": 10,
+      "resonant_spring": 0.0008264462809917355,
+      "P_max": 0.008264462809917356,
+      "P_active": 0.01652892561983471,
+      "P_intrinsic": 0.008264462809917356,
+      "P_circular": 0.0049504950495049506,
+      "P_direct_one_axis": 0.25,
+      "equal_paid_direct": {
+        "omega": 0.01652892561983471,
+        "load": 59.5,
+        "P_output": 0.016255720237688683,
+        "P_output_over_odd": 1.9669421487603305,
+        "active_input": 0.01652892561983471
+      },
+      "elliptic_over_circular": 1.6694214876033058,
+      "elliptic_over_direct": 0.03305785123966942,
+      "dynamic_other_max_real": -11.000008347942936,
+      "grid_best": 0.00826446280165215
+    },
+    {
+      "dx": 1,
+      "dy": 10000,
+      "kappa": 1,
+      "R": 1,
+      "m": 1,
+      "a": 1.4071950894605838,
+      "b": 0.14071950894605836,
+      "omega": 0.0009900990099009901,
+      "matched_isotropic_load": 100,
+      "resonant_spring": 9.80296049406921e-7,
+      "P_max": 0.00009802960494069208,
+      "P_active": 0.0001960592098813842,
+      "P_intrinsic": 0.00009802960494069208,
+      "P_circular": 0.00004999500049995001,
+      "P_direct_one_axis": 0.25,
+      "equal_paid_direct": {
+        "omega": 0.0001960592098813842,
+        "load": 5099.5,
+        "P_output": 0.00019602077066760488,
+        "P_output_over_odd": 1.9996078815802376,
+        "active_input": 0.0001960592098813842
+      },
+      "elliptic_over_circular": 1.960788158023723,
+      "elliptic_over_direct": 0.00039211841976276833,
+      "dynamic_other_max_real": -101.00000000009804,
+      "grid_best": 0.00009802960493088818
+    }
+  ],
+  "synthetic_SI": {
+    "dx": 0.1,
+    "dy": 10,
+    "kappa": 10,
+    "R": 0.01,
+    "m": 0.02,
+    "a": 0.01348399724926484,
+    "b": 0.004264014327112209,
+    "omega": 2.8747978728803445,
+    "matched_isotropic_load": 1,
+    "resonant_spring": 0.16528925619834706,
+    "P_max": 0.0008264462809917354,
+    "P_active": 0.001652892561983471,
+    "P_intrinsic": 0.0008264462809917353,
+    "P_circular": 0.0004950495049504951,
+    "P_direct_one_axis": 0.024999999999999998,
+    "equal_paid_direct": {
+      "omega": 1.652892561983471,
+      "load": 5.950000000000001,
+      "P_output": 0.0016255720237688682,
+      "P_output_over_odd": 1.966942148760331,
+      "active_input": 0.001652892561983471
+    },
+    "elliptic_over_circular": 1.6694214876033056,
+    "elliptic_over_direct": 0.03305785123966942,
+    "dynamic_other_max_real": -55.01669644763896,
+    "grid_best": 0.0008264462801652149
+  },
+  "fixed_period_controls": [
+    {
+      "ratio": 1,
+      "fundamental": 0.125,
+      "cutoff": 1,
+      "best_harmonic": 4,
+      "max_power": 0.25
+    },
+    {
+      "ratio": 1,
+      "fundamental": 0.35,
+      "cutoff": 1,
+      "best_harmonic": 1,
+      "max_power": 0.22749999999999998
+    },
+    {
+      "ratio": 1,
+      "fundamental": 0.5,
+      "cutoff": 1,
+      "best_harmonic": 1,
+      "max_power": 0.25
+    },
+    {
+      "ratio": 1,
+      "fundamental": 0.65,
+      "cutoff": 1,
+      "best_harmonic": 1,
+      "max_power": 0.22749999999999998
+    },
+    {
+      "ratio": 1,
+      "fundamental": 1.01,
+      "cutoff": 1,
+      "best_harmonic": 0,
+      "max_power": 0
+    },
+    {
+      "ratio": 10,
+      "fundamental": 0.033776057912460376,
+      "cutoff": 0.31622776601683794,
+      "best_harmonic": 4,
+      "max_power": 0.057721539255101734
+    },
+    {
+      "ratio": 10,
+      "fundamental": 0.09457296215488904,
+      "cutoff": 0.31622776601683794,
+      "best_harmonic": 1,
+      "max_power": 0.05358889300755504
+    },
+    {
+      "ratio": 10,
+      "fundamental": 0.1351042316498415,
+      "cutoff": 0.31622776601683794,
+      "best_harmonic": 1,
+      "max_power": 0.057721539255101734
+    },
+    {
+      "ratio": 10,
+      "fundamental": 0.17563550114479395,
+      "cutoff": 0.31622776601683794,
+      "best_harmonic": 1,
+      "max_power": 0.05420631572318957
+    },
+    {
+      "ratio": 10,
+      "fundamental": 0.3193900436770063,
+      "cutoff": 0.31622776601683794,
+      "best_harmonic": 0,
+      "max_power": 0
+    },
+    {
+      "ratio": 100,
+      "fundamental": 0.007186994682200862,
+      "cutoff": 0.1,
+      "best_harmonic": 4,
+      "max_power": 0.008264462809917356
+    },
+    {
+      "ratio": 100,
+      "fundamental": 0.020123585110162413,
+      "cutoff": 0.1,
+      "best_harmonic": 1,
+      "max_power": 0.007953440839641803
+    },
+    {
+      "ratio": 100,
+      "fundamental": 0.02874797872880345,
+      "cutoff": 0.1,
+      "best_harmonic": 1,
+      "max_power": 0.008264462809917356
+    },
+    {
+      "ratio": 100,
+      "fundamental": 0.037372372347444484,
+      "cutoff": 0.1,
+      "best_harmonic": 1,
+      "max_power": 0.008057851239669414
+    },
+    {
+      "ratio": 100,
+      "fundamental": 0.101,
+      "cutoff": 0.1,
+      "best_harmonic": 0,
+      "max_power": 0
+    }
+  ],
+  "mixed_periodic_paths": 600,
+  "max_absolute_time_quadrature_error": 2.4868995751603507e-14,
+  "largest_random_path_ratio": 0.365914373728918
+}
