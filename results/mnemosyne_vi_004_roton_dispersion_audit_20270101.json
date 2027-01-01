@@ -1,0 +1,104 @@
+{
+  "source": "https://arxiv.org/src/2012.09067v1/anc/DispersionP0allRange.txt",
+  "n": 101,
+  "checks": {
+    "count": true,
+    "uniformGrid": true,
+    "valid": true,
+    "pairs": true,
+    "sparseErrorCount": true,
+    "noPairErrors": true
+  },
+  "constants": {
+    "k0": 1.918,
+    "gap": 0.7418,
+    "mu": 0.141,
+    "coefficient": 3.703405899470357
+  },
+  "availableErrors": [
+    {
+      "k": 1.9,
+      "e": 0.7427,
+      "err": 0.0013
+    },
+    {
+      "k": 2,
+      "e": 0.7681,
+      "err": 0.0013
+    }
+  ],
+  "missingErrors": 99,
+  "rmseMeV": 0.0013228105824852504,
+  "maeMeV": 0.0009710294220734301,
+  "largestAbsResidual": {
+    "k": 1.82,
+    "residual": -0.003567510258513207
+  },
+  "tableAtK0": {
+    "k": 1.918,
+    "e": 0.7417,
+    "err": null
+  },
+  "tableMinimum": {
+    "k": 1.92,
+    "e": 0.7413,
+    "err": null
+  },
+  "symmetric": [
+    {
+      "q": 0.01,
+      "minus": {
+        "k": 1.908,
+        "e": 0.742,
+        "err": null
+      },
+      "plus": {
+        "k": 1.928,
+        "e": 0.7422,
+        "err": null
+      },
+      "modelEnergy": 0.742170340589947,
+      "plusMinusEnergy": 0.00019999999999997797,
+      "fractionalGapReferencedEnergyMinusPct": 0.026954177897571156,
+      "fractionalGapReferencedEnergyPlusPct": 0.05389382915655564,
+      "plusMinusGapReferencedEnergyPercentagePoints": 0.026939651258984485
+    },
+    {
+      "q": 0.05,
+      "minus": {
+        "k": 1.868,
+        "e": 0.7524,
+        "err": null
+      },
+      "plus": {
+        "k": 1.968,
+        "e": 0.7501,
+        "err": null
+      },
+      "modelEnergy": 0.7510585147486759,
+      "plusMinusEnergy": -0.0022999999999999687,
+      "fractionalGapReferencedEnergyMinusPct": 1.4088250930356119,
+      "fractionalGapReferencedEnergyPlusPct": 1.1065191307825588,
+      "plusMinusGapReferencedEnergyPercentagePoints": -0.30230596225305306
+    },
+    {
+      "q": 0.1,
+      "minus": {
+        "k": 1.818,
+        "e": 0.776,
+        "err": null
+      },
+      "plus": {
+        "k": 2.018,
+        "e": 0.7805,
+        "err": null
+      },
+      "modelEnergy": 0.7788340589947035,
+      "plusMinusEnergy": 0.0044999999999999485,
+      "fractionalGapReferencedEnergyMinusPct": 4.407216494845362,
+      "fractionalGapReferencedEnergyPlusPct": 4.958360025624594,
+      "plusMinusGapReferencedEnergyPercentagePoints": 0.5511435307792318
+    }
+  ],
+  "limitation": "Gap-referenced energy is an input-energy diagnostic, not delivered work or a branch-efficiency measurement. Equal offsets are not equal energies in the tabulated data; no paired uncertainty or covariance is given. No significance test."
+}
