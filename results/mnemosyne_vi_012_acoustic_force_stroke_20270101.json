@@ -1,0 +1,171 @@
+{
+  "classification": "plotted force, no raw trajectory or loaded work",
+  "source_DOI": "10.1103/PhysRevLett.112.174302",
+  "source_manuscript": "https://discovery.dundee.ac.uk/ws/files/4258101/Demore_TractorBeam_R2_Accepted.pdf",
+  "figure": "Fig.3(c), Target A, red filled circles, delta x1",
+  "numpy": "2.3.5",
+  "exported_pdf_sha256": "aa2ecda9ce8a436e3562ad55870c2a66f64976b9229897791c57b35fc59ff8f0",
+  "native_rgb_sha256": "1c555c2472ae7ccb1e66978ccc271ecd68a2bf632f21ebadd4066fab595474f6",
+  "native_px": [
+    1430,
+    908
+  ],
+  "source_pdf_page_1based": 5,
+  "image_xref": 69,
+  "mask_checks": [
+    {
+      "r_min": 170,
+      "g_b_max": 100,
+      "centers": 16,
+      "max_center_delta_px": 0.0,
+      "work_uJ": 4.064361798688483
+    },
+    {
+      "r_min": 180,
+      "g_b_max": 85,
+      "centers": 16,
+      "max_center_delta_px": 0.5,
+      "work_uJ": 4.061514580420732
+    },
+    {
+      "r_min": 195,
+      "g_b_max": 75,
+      "centers": 16,
+      "max_center_delta_px": 1.0,
+      "work_uJ": 4.167254843612164
+    }
+  ],
+  "calibration": {
+    "x_px_per_mm": 11.899999999999997,
+    "x_origin_px": 101.00000000000007,
+    "y_px_per_mN": 110.67857142857157,
+    "y_zero_px": 698.482142857143,
+    "max_x_tick_residual_px": 7.105427357601002e-14,
+    "max_y_tick_residual_px": 0.1964285714285552
+  },
+  "digitized_points": [
+    {
+      "x_px": 149.0,
+      "y_px": 827.0,
+      "z_mm": 4.033613445378147,
+      "F_net_mN": -1.1611810261374609
+    },
+    {
+      "x_px": 154.0,
+      "y_px": 835.0,
+      "z_mm": 4.453781512605037,
+      "F_net_mN": -1.2334624072281353
+    },
+    {
+      "x_px": 160.0,
+      "y_px": 802.0,
+      "z_mm": 4.957983193277307,
+      "F_net_mN": -0.9353017102291036
+    },
+    {
+      "x_px": 166.0,
+      "y_px": 795.0,
+      "z_mm": 5.4621848739495755,
+      "F_net_mN": -0.8720555017747635
+    },
+    {
+      "x_px": 172.0,
+      "y_px": 785.0,
+      "z_mm": 5.966386554621844,
+      "F_net_mN": -0.7817037754114207
+    },
+    {
+      "x_px": 178.0,
+      "y_px": 782.0,
+      "z_mm": 6.470588235294113,
+      "F_net_mN": -0.7545982575024178
+    },
+    {
+      "x_px": 184.0,
+      "y_px": 775.0,
+      "z_mm": 6.974789915966382,
+      "F_net_mN": -0.6913520490480778
+    },
+    {
+      "x_px": 190.0,
+      "y_px": 767.0,
+      "z_mm": 7.478991596638651,
+      "F_net_mN": -0.6190706679574035
+    },
+    {
+      "x_px": 196.0,
+      "y_px": 756.0,
+      "z_mm": 7.983193277310921,
+      "F_net_mN": -0.5196837689577263
+    },
+    {
+      "x_px": 202.0,
+      "y_px": 748.0,
+      "z_mm": 8.48739495798319,
+      "F_net_mN": -0.447402387867052
+    },
+    {
+      "x_px": 208.0,
+      "y_px": 735.5,
+      "z_mm": 8.991596638655459,
+      "F_net_mN": -0.33446272991287335
+    },
+    {
+      "x_px": 214.0,
+      "y_px": 727.0,
+      "z_mm": 9.495798319327728,
+      "F_net_mN": -0.2576637625040319
+    },
+    {
+      "x_px": 220.0,
+      "y_px": 717.0,
+      "z_mm": 9.999999999999996,
+      "F_net_mN": -0.167312036140689
+    },
+    {
+      "x_px": 226.0,
+      "y_px": 706.0,
+      "z_mm": 10.504201680672265,
+      "F_net_mN": -0.06792513714101182
+    },
+    {
+      "x_px": 232.0,
+      "y_px": 698.0,
+      "z_mm": 11.008403361344536,
+      "F_net_mN": 0.004356243949662496
+    },
+    {
+      "x_px": 244.0,
+      "y_px": 678.0,
+      "z_mm": 12.016806722689074,
+      "F_net_mN": 0.18505969667634828
+    }
+  ],
+  "range_start_mm": 4.033613445378147,
+  "zero_crossing_mm": 10.978016206482582,
+  "attractive_measured_span_mm": 6.944402761104436,
+  "peak_pull_mN": 1.2334624072281353,
+  "mean_quasistatic_pull_mN": 0.5852716120460283,
+  "conditional_quasistatic_work_uJ": 4.064361798688483,
+  "peak_times_span_uJ": 8.565659746473587,
+  "mean_to_peak_force_ratio": 0.4744948922774744,
+  "pixel_sensitivity_uJ": [
+    2.5673053808435906,
+    5.679705625851987
+  ],
+  "signed_stroke_work_uJ": 4.064361798688484,
+  "signed_return_work_uJ": -4.064361798688483,
+  "numerical_quadrature_uJ": 4.0643617985577665,
+  "quadrature_error_uJ": 1.3071677074094623e-10,
+  "checks": {
+    "positive_pull_sign": true,
+    "single_zero_crossing": true,
+    "analytic_vs_fine_quadrature": true,
+    "coordinate_uncertainty_bounds_contain_center": true,
+    "peak_times_distance_envelope": true,
+    "return_path_same_field_signed_work_cancels": true,
+    "zero_force_control": true,
+    "crossing_triangle_control": true
+  },
+  "elapsed_s": 0.6214876629999253
+}
