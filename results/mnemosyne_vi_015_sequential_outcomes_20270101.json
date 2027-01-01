@@ -1,0 +1,615 @@
+{
+  "source": {
+    "arxiv": "1505.02622v2",
+    "doi": "10.1103/PhysRevA.94.042309",
+    "pdf_sha256": "00bc2602f3fbd0e40f952843feb75dd0ea7bc233a587c378771d4653772c41d9",
+    "pages": [
+      2,
+      3,
+      4
+    ]
+  },
+  "counts": {
+    "fig2_minus_markers": 63,
+    "fig3_averaged_markers": 7
+  },
+  "mapping": {
+    "rows": [
+      "Bob inconclusive",
+      "Bob minus",
+      "Bob plus"
+    ],
+    "columns": [
+      "Charlie plus",
+      "Charlie minus",
+      "Charlie inconclusive"
+    ]
+  },
+  "scope": "Figure 2 probabilities conditioned on prepared minus state and registered detections; Figure 3 label average. Aggregate not raw per-trigger counts.",
+  "data": [
+    {
+      "s": 0.0,
+      "fig2_raw_probability_sum": 0.9972398787465022,
+      "fig2_minus_raw": [
+        [
+          0.00958382575561556,
+          0.006164733263238187,
+          0.003419429413019426
+        ],
+        [
+          0.04315094516641871,
+          0.8787664760731708,
+          0.02191265251497221
+        ],
+        [
+          0.014383609359466476,
+          0.015066262444809908,
+          0.004791944755790922
+        ]
+      ],
+      "fig2_minus_bar_lower": [
+        [
+          0.0006826004026341259,
+          -0.0020545396110476233,
+          0.0013646306321541957
+        ],
+        [
+          0.023285112197219515,
+          0.8205495229461075,
+          0.008901498364394023
+        ],
+        [
+          -0.0013727702590937696,
+          -0.005481750925860673,
+          -2.6645352591003757e-15
+        ]
+      ],
+      "fig2_minus_bar_upper": [
+        [
+          0.0184936036992549,
+          0.014384006137523997,
+          0.0061646555124137414
+        ],
+        [
+          0.06369912042948833,
+          0.9376735465886115,
+          0.03561392405392727
+        ],
+        [
+          0.03013190288225509,
+          0.03561427581548049,
+          0.008901547429925216
+        ]
+      ],
+      "normalized_correct_both": 0.8811986913096089,
+      "normalized_correct_bob_only": 0.06524367814409279,
+      "normalized_correct_charlie_only": 0.021289758021645462,
+      "normalized_neither_correct": 0.03226787252465284,
+      "normalized_bob_correct": 0.9464423694537017,
+      "normalized_charlie_correct": 0.9024884493312544,
+      "normalized_at_least_one_correct": 0.9677321274753471,
+      "normalized_any_wrong_label": 0.08721731785478563,
+      "independent_correct_product": 0.8541533063896695,
+      "correct_indicator_covariance": 0.027045384919939464,
+      "unnormalized_determinant_bar_box": [
+        -0.004631580349997092,
+        0.062394061284633894
+      ],
+      "normalized_any_wrong_bar_box": [
+        0.022159185083045867,
+        0.16211461604645513
+      ],
+      "fig3_both_labels_average": 0.8617832323154848,
+      "fig3_visible_bar": [
+        0.8019166427050859,
+        0.9216494799969702
+      ],
+      "eq3_ideal": 1.0,
+      "fig3_minus_ideal": -0.13821676768451518,
+      "ideal_within_fig3_bar_widened_0007": false,
+      "conditional_implied_plus_joint_if_equal_weight_and_aligned": 0.8447999885577988
+    },
+    {
+      "s": 0.1,
+      "fig2_raw_probability_sum": 0.9986116661423821,
+      "fig2_minus_raw": [
+        [
+          0.03218669009595976,
+          0.18287773942096086,
+          0.07876495407551998
+        ],
+        [
+          0.05067988018062364,
+          0.3856132242954109,
+          0.19588878919490815
+        ],
+        [
+          0.0273944484598454,
+          0.016438410696533623,
+          0.028767529722619756
+        ]
+      ],
+      "fig2_minus_bar_lower": [
+        [
+          0.0013646306321541957,
+          0.129452893367636,
+          0.06300874955976488
+        ],
+        [
+          0.007529038682146272,
+          0.3417800405030631,
+          0.16574910184700942
+        ],
+        [
+          0.011638379844968405,
+          -2.6645352591003757e-15,
+          0.008219205348265923
+        ]
+      ],
+      "fig2_minus_bar_upper": [
+        [
+          0.06300874955976488,
+          0.23630274097593418,
+          0.09452131409292353
+        ],
+        [
+          0.09314837938523013,
+          0.4294541831822647,
+          0.22671081883667732
+        ],
+        [
+          0.042460710904657084,
+          0.03218701522300549,
+          0.048625425919541776
+        ]
+      ],
+      "normalized_correct_both": 0.3861493284822392,
+      "normalized_correct_bob_only": 0.2469114649221172,
+      "normalized_correct_charlie_only": 0.19959325218725812,
+      "normalized_neither_correct": 0.16734595440838546,
+      "normalized_bob_correct": 0.6330607934043564,
+      "normalized_charlie_correct": 0.5857425806694974,
+      "normalized_at_least_one_correct": 0.8326540455916145,
+      "normalized_any_wrong_label": 0.15568309927336227,
+      "independent_correct_product": 0.3708106628493472,
+      "correct_indicator_covariance": 0.01533866563289199,
+      "unnormalized_determinant_bar_box": [
+        -0.058930089713005784,
+        0.08601792245514601
+      ],
+      "normalized_any_wrong_bar_box": [
+        0.025549103655023234,
+        0.2886687070904701
+      ],
+      "fig3_both_labels_average": 0.409079061750101,
+      "fig3_visible_bar": [
+        0.3633608067185212,
+        0.4547992999693784
+      ],
+      "eq3_ideal": 0.46754446796632404,
+      "fig3_minus_ideal": -0.05846540621622304,
+      "ideal_within_fig3_bar_widened_0007": false,
+      "conditional_implied_plus_joint_if_equal_weight_and_aligned": 0.4325448992047911
+    },
+    {
+      "s": 0.3,
+      "fig2_raw_probability_sum": 0.9972390422292263,
+      "fig2_minus_raw": [
+        [
+          0.02602229375336318,
+          0.23972167796666355,
+          0.33904268001920546
+        ],
+        [
+          0.015065904292747678,
+          0.1424639378158412,
+          0.18904204097268362
+        ],
+        [
+          0.01301115010405951,
+          0.009583889511584509,
+          0.023285467793077608
+        ]
+      ],
+      "fig2_minus_bar_lower": [
+        [
+          0.008901795526095935,
+          0.18287766167013686,
+          0.2780807468227624
+        ],
+        [
+          0.008219156070523148,
+          0.12191591805466162,
+          0.1589023536247849
+        ],
+        [
+          0.006164715014882027,
+          0.006164715014882027,
+          0.008901547429925216
+        ]
+      ],
+      "fig2_minus_bar_upper": [
+        [
+          0.043151189069639884,
+          0.2958919056210316,
+          0.399314185897119
+        ],
+        [
+          0.022602769903349085,
+          0.1630119575770208,
+          0.21917395322607636
+        ],
+        [
+          0.019857585193236105,
+          0.013693492185718803,
+          0.03835110823052368
+        ]
+      ],
+      "normalized_correct_both": 0.14285836372528857,
+      "normalized_correct_bob_only": 0.20467303888260208,
+      "normalized_correct_charlie_only": 0.2499957953119754,
+      "normalized_neither_correct": 0.402472802080134,
+      "normalized_bob_correct": 0.3475314026078906,
+      "normalized_charlie_correct": 0.39285415903726395,
+      "normalized_at_least_one_correct": 0.597527197919866,
+      "normalized_any_wrong_label": 0.08720948716610893,
+      "independent_correct_product": 0.13652915691056366,
+      "correct_indicator_covariance": 0.0063292068147249025,
+      "unnormalized_determinant_bar_box": [
+        -0.03935069137992196,
+        0.05132834737842165
+      ],
+      "normalized_any_wrong_bar_box": [
+        0.031256103975429314,
+        0.16038050236541368
+      ],
+      "fig3_both_labels_average": 0.15150172035935938,
+      "fig3_visible_bar": [
+        0.12890042434072146,
+        0.17410096480451664
+      ],
+      "eq3_ideal": 0.2045548849896678,
+      "fig3_minus_ideal": -0.05305316463030843,
+      "ideal_within_fig3_bar_widened_0007": false,
+      "conditional_implied_plus_joint_if_equal_weight_and_aligned": 0.16053950290287755
+    },
+    {
+      "s": 0.5,
+      "fig2_raw_probability_sum": 0.997920975961496,
+      "fig2_minus_raw": [
+        [
+          0.029449783334750013,
+          0.22328328771974038,
+          0.4184896384069001
+        ],
+        [
+          0.016438363974994985,
+          0.06780856887983422,
+          0.21506434927384044
+        ],
+        [
+          0.005474286837451103,
+          0.008901547429925216,
+          0.01301115010405951
+        ]
+      ],
+      "fig2_minus_bar_lower": [
+        [
+          0.021230588211288204,
+          0.1856148016838186,
+          0.3732838319753884
+        ],
+        [
+          0.01027395804664133,
+          0.055479912525016495,
+          0.1849324370204477
+        ],
+        [
+          0.003419174496699817,
+          0.003419174496699817,
+          0.008901547429925216
+        ]
+      ],
+      "fig2_minus_bar_upper": [
+        [
+          0.03835100868773145,
+          0.26026974352614207,
+          0.46369684435324676
+        ],
+        [
+          0.023285112197219515,
+          0.080137536238432,
+          0.2458863789156096
+        ],
+        [
+          0.006846435089174818,
+          0.014383920363150615,
+          0.017120752778193804
+        ]
+      ],
+      "normalized_correct_both": 0.06794983822692044,
+      "normalized_correct_bob_only": 0.23198501567299232,
+      "normalized_correct_charlie_only": 0.2326685586761574,
+      "normalized_neither_correct": 0.46739658742392987,
+      "normalized_bob_correct": 0.29993485389991276,
+      "normalized_charlie_correct": 0.30061839690307784,
+      "normalized_at_least_one_correct": 0.5326034125760701,
+      "normalized_any_wrong_label": 0.07342778982131355,
+      "independent_correct_product": 0.09016593495475064,
+      "correct_indicator_covariance": -0.022216096727830204,
+      "unnormalized_determinant_bar_box": [
+        -0.052559241723686395,
+        0.006383440517206067
+      ],
+      "normalized_any_wrong_bar_box": [
+        0.03989334115817278,
+        0.11498603852632812
+      ],
+      "fig3_both_labels_average": 0.07455526863107464,
+      "fig3_visible_bar": [
+        0.06454953960970689,
+        0.08456099765244218
+      ],
+      "eq3_ideal": 0.08578643762690492,
+      "fig3_minus_ideal": -0.011231168995830279,
+      "ideal_within_fig3_bar_widened_0007": false,
+      "conditional_implied_plus_joint_if_equal_weight_and_aligned": 0.08130196838231507
+    },
+    {
+      "s": 0.7,
+      "fig2_raw_probability_sum": 0.997240592556452,
+      "fig2_minus_raw": [
+        [
+          0.014383928386699996,
+          0.13492686239170304,
+          0.714382762123773
+        ],
+        [
+          0.008901498364394023,
+          0.019857850538854027,
+          0.08835674414290384
+        ],
+        [
+          0.0027368324150405243,
+          0.0034197965040672074,
+          0.010274317689016321
+        ]
+      ],
+      "fig2_minus_bar_lower": [
+        [
+          0.0068469967452302605,
+          0.09177608799352921,
+          0.6390422135140184
+        ],
+        [
+          0.006164354094405411,
+          0.014383561998877248,
+          0.053425110548898314
+        ],
+        [
+          0.0013646841633168094,
+          0.0013646841633168094,
+          0.006164715014882027
+        ]
+      ],
+      "fig2_minus_bar_upper": [
+        [
+          0.021230588211288204,
+          0.1773956065603568,
+          0.7897265762681422
+        ],
+        [
+          0.012328760022759067,
+          0.024657571879466822,
+          0.12328837773690893
+        ],
+        [
+          0.004791944755790922,
+          0.004791944755790922,
+          0.015065640437442518
+        ]
+      ],
+      "normalized_correct_both": 0.01991279806204831,
+      "normalized_correct_bob_only": 0.09752736023106906,
+      "normalized_correct_charlie_only": 0.138729470028005,
+      "normalized_neither_correct": 0.7438303716788777,
+      "normalized_bob_correct": 0.11744015829311737,
+      "normalized_charlie_correct": 0.15864226809005333,
+      "normalized_at_least_one_correct": 0.2561696283211224,
+      "normalized_any_wrong_label": 0.039826270265838376,
+      "independent_correct_product": 0.018630973076475026,
+      "correct_indicator_covariance": 0.0012818249855732836,
+      "unnormalized_determinant_bar_box": [
+        -0.016251860729784122,
+        0.015800099516838147
+      ],
+      "normalized_any_wrong_bar_box": [
+        0.016198065960297894,
+        0.07196069764546309
+      ],
+      "fig3_both_labels_average": 0.019692500932317003,
+      "fig3_visible_bar": [
+        0.015034403345018266,
+        0.02452265714884061
+      ],
+      "eq3_ideal": 0.0266799469318489,
+      "fig3_minus_ideal": -0.006987445999531897,
+      "ideal_within_fig3_bar_widened_0007": false,
+      "conditional_implied_plus_joint_if_equal_weight_and_aligned": 0.01952715132577998
+    },
+    {
+      "s": 0.9,
+      "fig2_raw_probability_sum": 0.9979279711860931,
+      "fig2_minus_raw": [
+        [
+          0.016438727167565226,
+          0.0582169662668659,
+          0.8486321556672363
+        ],
+        [
+          0.006164354094405411,
+          0.005474236706028535,
+          0.03835106832391588
+        ],
+        [
+          0.00410991367781488,
+          0.0034197965040672074,
+          0.017120752778193804
+        ]
+      ],
+      "fig2_minus_bar_lower": [
+        [
+          0.010956594306961165,
+          0.022603201260985806,
+          0.761643289585326
+        ],
+        [
+          0.0034194347299103534,
+          0.0034194347299103534,
+          0.02876717583170274
+        ],
+        [
+          0.0013646841633168094,
+          0.0013646841633168094,
+          0.010956659770675614
+        ]
+      ],
+      "fig2_minus_bar_upper": [
+        [
+          0.021912618440808274,
+          0.09314854554157792,
+          0.9356176007128836
+        ],
+        [
+          0.008901498364394023,
+          0.008219156070523148,
+          0.048625078204505456
+        ],
+        [
+          0.006164715014882027,
+          0.005474286837451103,
+          0.022603125711418315
+        ]
+      ],
+      "normalized_correct_both": 0.005485603033575759,
+      "normalized_correct_bob_only": 0.044607851171274644,
+      "normalized_correct_charlie_only": 0.061764741094163716,
+      "normalized_neither_correct": 0.8881418047009859,
+      "normalized_bob_correct": 0.0500934542048504,
+      "normalized_charlie_correct": 0.06725034412773948,
+      "normalized_at_least_one_correct": 0.11185819529901411,
+      "normalized_any_wrong_label": 0.04735165822226935,
+      "independent_correct_product": 0.0033688020338233475,
+      "correct_indicator_covariance": 0.0021168009997524113,
+      "unnormalized_determinant_bar_box": [
+        -0.00376707546087014,
+        0.008127131265364192
+      ],
+      "normalized_any_wrong_bar_box": [
+        0.02206888176471012,
+        0.07771148529183534
+      ],
+      "fig3_both_labels_average": 0.0062356833879657625,
+      "fig3_visible_bar": [
+        0.003819682071637631,
+        0.008823469790387728
+      ],
+      "eq3_ideal": 0.002633403898972404,
+      "fig3_minus_ideal": 0.0036022794889933583,
+      "ideal_within_fig3_bar_widened_0007": false,
+      "conditional_implied_plus_joint_if_equal_weight_and_aligned": 0.00699713006990299
+    },
+    {
+      "s": 1.0,
+      "fig2_raw_probability_sum": 0.9972563587363872,
+      "fig2_minus_raw": [
+        [
+          0.004109934482372513,
+          0.004792120213541029,
+          0.9671234786751646
+        ],
+        [
+          0.002737092436039923,
+          0.0020547501421694925,
+          0.006164354094405411
+        ],
+        [
+          0.0020551123407477334,
+          0.0020551123407477334,
+          0.006164404011198776
+        ]
+      ],
+      "fig2_minus_bar_lower": [
+        [
+          -0.0006901681487114786,
+          -0.004799765710442383,
+          0.8849313719388994
+        ],
+        [
+          0.0013646327537926162,
+          0.0006822904599221857,
+          0.002737092436039923
+        ],
+        [
+          0.0006823420816566284,
+          -2.6645352591003757e-15,
+          0.0020544903333812314
+        ]
+      ],
+      "fig2_minus_bar_upper": [
+        [
+          0.008901795526095935,
+          0.01506619186869207,
+          1.0493155854114298
+        ],
+        [
+          0.00410955211828723,
+          0.0034194347299103534,
+          0.008901498364394023
+        ],
+        [
+          0.003419174496699817,
+          0.004109602674131629,
+          0.010956659770675614
+        ]
+      ],
+      "normalized_correct_both": 0.002060403149269506,
+      "normalized_correct_bob_only": 0.008925936097037537,
+      "normalized_correct_charlie_only": 0.0068660705888752786,
+      "normalized_neither_correct": 0.9821475901648177,
+      "normalized_bob_correct": 0.010986339246307042,
+      "normalized_charlie_correct": 0.008926473738144786,
+      "normalized_at_least_one_correct": 0.017852409835182322,
+      "normalized_any_wrong_label": 0.017168760530944467,
+      "independent_correct_product": 9.806926876050918e-05,
+      "correct_indicator_covariance": 0.001962333880508997,
+      "unnormalized_determinant_bar_box": [
+        -0.0002965188138779097,
+        0.004223976219444386
+      ],
+      "normalized_any_wrong_bar_box": [
+        0.0019574511458273222,
+        0.037987739823428665
+      ],
+      "fig3_both_labels_average": 0.0024408195354457263,
+      "fig3_visible_bar": [
+        0.0010600421973390173,
+        0.003819682071637631
+      ],
+      "eq3_ideal": 0.0,
+      "fig3_minus_ideal": 0.0024408195354457263,
+      "ideal_within_fig3_bar_widened_0007": false,
+      "conditional_implied_plus_joint_if_equal_weight_and_aligned": 0.00282688892872196
+    }
+  ],
+  "findings": {
+    "raw_probability_sum_range": [
+      0.9972390422292263,
+      0.9986116661423821
+    ],
+    "fig2_wrong_box_positive_count": 7,
+    "fig2_covariance_sign_uncertain_count": 7,
+    "fig3_ideal_inside_widened_visible_bar_count": 0
+  },
+  "limitation": "FIG.2 bars run SD per source; FIG.3 exact coverage not independently specified. Rectangular bar sensitivity is not CI or hypothesis test. Imperfect protocol, no measured tag-return fidelity, absolute photon throughput, useful energy or full resource restoration."
+}
