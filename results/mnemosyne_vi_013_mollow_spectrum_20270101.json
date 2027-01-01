@@ -1,0 +1,105 @@
+{
+  "source": {
+    "arxiv": "1002.4944v1",
+    "doi": "10.1126/science.1181918",
+    "page": 3,
+    "figure": "3A",
+    "pdf_sha256": "133c900152d95a76c4b8876d22981cbda59688667a32ace573e96c951be752ec"
+  },
+  "markers": 100,
+  "red_vertices": 199,
+  "data_range_MHz": [
+    -99.48707527871238,
+    98.36787698524915
+  ],
+  "red_range_MHz": [
+    -99.99954912036537,
+    99.97384153035887
+  ],
+  "marker_spacing_MHz": [
+    1.7967769157553448,
+    2.1204962603468402
+  ],
+  "tick_calibration": {
+    "MHz_per_pt": 2.074843126371179,
+    "MHz_intercept": -787.2581554767223,
+    "PSD_units_per_pt": -0.05406469941807789,
+    "PSD_intercept": 6.759157330260139,
+    "max_x_residual_MHz": 0.051478499198196914,
+    "max_y_residual_PSD_units": 0.003024010962880297
+  },
+  "incident_local_calibrated_fW": 6.309573444801943,
+  "same_marker_span": {
+    "markers_fW": 0.11094444387468815,
+    "red_vector_fW": 0.11076034008842665,
+    "printed_Eq3_fW": 0.10891489604776672,
+    "marker_percent_incident": 1.75835093838377,
+    "marker_vs_red_percent": 0.16621814822390668,
+    "marker_vs_Eq3_percent": 1.8634253904363351
+  },
+  "full_red_span_fW": 0.11087982304656036,
+  "Eq3_full_200MHz_fW": 0.10904610862164887,
+  "peaks_1e-24_W_per_Hz": {
+    "marker": 2.492264931102958,
+    "red": 3.4126072137475694,
+    "printed_Eq3_at_zero": 2.642358964752426,
+    "marker_detuning_MHz": 0.3730449914246492,
+    "red_detuning_MHz": -0.46311653522616325
+  },
+  "red_peak_vs_Eq3_percent": 29.15002311456616,
+  "red_vs_Eq3_rms_PSD_units": 0.12697859667265216,
+  "bands": {
+    "left": {
+      "bounds_MHz": [
+        -90,
+        -30
+      ],
+      "markers_fW": 0.028498932912134095,
+      "published_red_fW": 0.02696325647273012,
+      "printed_Eq3_fW": 0.026927718364286243
+    },
+    "center": {
+      "bounds_MHz": [
+        -30,
+        30
+      ],
+      "markers_fW": 0.048533057558502624,
+      "published_red_fW": 0.05559310138383759,
+      "printed_Eq3_fW": 0.05370391136226956
+    },
+    "right": {
+      "bounds_MHz": [
+        30,
+        90
+      ],
+      "markers_fW": 0.028601436662926517,
+      "published_red_fW": 0.026968005178067394,
+      "printed_Eq3_fW": 0.026927718364286243
+    }
+  },
+  "conditional_offset_sensitivity_fW": {
+    "0.0": 0.11094444387468815,
+    "0.05": 0.10105169626149003,
+    "0.1": 0.09115894864829198,
+    "0.2": 0.07137345342189581
+  },
+  "axis_only_sensitivity_fW": [
+    0.11028932379919416,
+    0.11160017995790786
+  ],
+  "red_shape_diagnostic": {
+    "gc_s-1": 34727629.16235729,
+    "gs_s-1": 51887422.78939515,
+    "gain": 1.0059711606605146,
+    "rms_PSD_units": 0.007644263892027891,
+    "fit_success": true
+  },
+  "red_linked_width_diagnostic": {
+    "gc_s-1": 34727576.09592212,
+    "gs_s-1": 51863788.047961056,
+    "gain": 1.0059252954978772,
+    "rms_PSD_units": 0.007645287898828841,
+    "fit_success": true
+  },
+  "boundary": "One directional, modulated/differentiated, calibrated published PSD after elastic-carrier cancellation; not a raw measurement, two-port balance, useful load or whole-system efficiency."
+}
