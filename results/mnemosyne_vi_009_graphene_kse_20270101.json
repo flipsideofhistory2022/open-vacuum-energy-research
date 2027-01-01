@@ -1,0 +1,644 @@
+{
+  "archive_doi": "10.5281/zenodo.7104630",
+  "archive": {
+    "AuS2": {
+      "filename": "Data_Au_S2_IV_G.txt",
+      "bytes": 374799,
+      "md5": "3bf3c44a8fb49fd9065d0a18c272dd8d",
+      "sha256": "de4f38a68c0a3278d4ede84005cd6578dd09dc4dec31b7509fc5de709ce6db40",
+      "nonblank_data_rows": 142,
+      "columns": 204,
+      "gate_groups": 51
+    },
+    "GrS3": {
+      "filename": "Data_Graphite_S3_IV_G.txt",
+      "bytes": 150483,
+      "md5": "66ed0e90c9840720a22953a1c98b0f0a",
+      "sha256": "3acaa6f69b9e8f4563320c2f36d5159db5d7679e0b4aba6bcb49d6b2ea9f6334",
+      "nonblank_data_rows": 115,
+      "columns": 96,
+      "gate_groups": 24
+    }
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "GrS3": {
+    "gate_V": 3,
+    "normalized_bias_window": [
+      1.1,
+      1.7
+    ],
+    "zero_padding_rows_excluded": 23,
+    "published_Vs_V": 4.2,
+    "channel": {
+      "N": 19,
+      "channel_voltage_V": [
+        3.3185712119999997,
+        5.092656338
+      ],
+      "current_A": [
+        0.006405154,
+        0.006617571
+      ],
+      "channel_absorbed_power_W": [
+        0.021255959672826646,
+        0.033701014895315
+      ],
+      "negative_channel_power_points": 0,
+      "delta_current_A": 0.00021241700000000033,
+      "integral_reported_g_dV_A": 0.0002124621259746833,
+      "conductance_integral_minus_delta_I_A": 4.512597468297303e-08
+    },
+    "fixed_parameter_models": {
+      "full": {
+        "RMSE_S": 6.129955038577974e-06,
+        "mean_residual_S": -3.464036071026345e-06,
+        "integrated_model_delta_I_A": 0.00020697403820106006
+      },
+      "first_term": {
+        "RMSE_S": 1.132675908846186e-05,
+        "mean_residual_S": -8.601271331902221e-06,
+        "integrated_model_delta_I_A": 0.00019800461483620728
+      }
+    },
+    "same_parameter_count_reoptimized": {
+      "full": {
+        "Vs_V": 4.17157020553374,
+        "train_RMSE_S": 4.422985576953059e-06,
+        "heldout_RMSE_S": 6.223021197303342e-06,
+        "success": true
+      },
+      "first_term": {
+        "Vs_V": 4.086610536588239,
+        "train_RMSE_S": 6.226275013025324e-06,
+        "heldout_RMSE_S": 7.89651164275891e-06,
+        "success": true
+      }
+    }
+  },
+  "AuS2": [
+    {
+      "gate_V": 1.4,
+      "normalized_bias_window": [
+        0.5,
+        1.7
+      ],
+      "zero_padding_rows_excluded": 54,
+      "channel": {
+        "N": 36,
+        "channel_voltage_V": [
+          0.7004610800000001,
+          2.36386325
+        ],
+        "current_A": [
+          0.002935752,
+          0.00395455
+        ],
+        "channel_absorbed_power_W": [
+          0.00205638001653216,
+          0.009348015415287502
+        ],
+        "negative_channel_power_points": 0,
+        "delta_current_A": 0.0010187980000000004,
+        "integral_reported_g_dV_A": 0.0010217580172734082,
+        "conductance_integral_minus_delta_I_A": 2.9600172734077328e-06
+      },
+      "splits": [
+        {
+          "heldout_index_mod3": 0,
+          "train_N": 24,
+          "heldout_N": 12,
+          "full": {
+            "Vs_V": 0.6511469975025365,
+            "G0_exponential_S": 0.011911105690108805,
+            "Vsat_V": 0.2751144317276862,
+            "train_RMSE_S": 4.494086800333926e-05,
+            "heldout_RMSE_S": 3.230462506742648e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.2430175017288151,
+            "G0_exponential_S": 0.09950793470216962,
+            "Vsat_V": 0.14133349653923233,
+            "train_RMSE_S": 8.875672455537871e-05,
+            "heldout_RMSE_S": 6.476165669970725e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "heldout_index_mod3": 1,
+          "train_N": 24,
+          "heldout_N": 12,
+          "full": {
+            "Vs_V": 0.6632418599511697,
+            "G0_exponential_S": 0.011000448540414945,
+            "Vsat_V": 0.28404985501375174,
+            "train_RMSE_S": 4.2602135076554796e-05,
+            "heldout_RMSE_S": 3.6613448485464156e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.26526901024169136,
+            "G0_exponential_S": 0.05088119828498043,
+            "Vsat_V": 0.1616299040691211,
+            "train_RMSE_S": 8.212909184916998e-05,
+            "heldout_RMSE_S": 7.796133533067247e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "heldout_index_mod3": 2,
+          "train_N": 24,
+          "heldout_N": 12,
+          "full": {
+            "Vs_V": 0.6738282986043514,
+            "G0_exponential_S": 0.010254758244998484,
+            "Vsat_V": 0.2920743367554687,
+            "train_RMSE_S": 3.2566380948992064e-05,
+            "heldout_RMSE_S": 5.436794841774353e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.2786649968790886,
+            "G0_exponential_S": 0.046078082765774554,
+            "Vsat_V": 0.16596290987894555,
+            "train_RMSE_S": 6.961849459583714e-05,
+            "heldout_RMSE_S": 9.96964769722592e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "gate_V": 1.4,
+      "normalized_bias_window": [
+        0.6,
+        1.6
+      ],
+      "zero_padding_rows_excluded": 54,
+      "channel": {
+        "N": 29,
+        "channel_voltage_V": [
+          0.8870294650000001,
+          2.22320254
+        ],
+        "current_A": [
+          0.003093771,
+          0.003844676
+        ],
+        "channel_absorbed_power_W": [
+          0.0027442660349625155,
+          0.00854749344867704
+        ],
+        "negative_channel_power_points": 0,
+        "delta_current_A": 0.0007509050000000001,
+        "integral_reported_g_dV_A": 0.0007515656819777056,
+        "conductance_integral_minus_delta_I_A": 6.606819777055196e-07
+      },
+      "splits": [
+        {
+          "heldout_index_mod3": 0,
+          "train_N": 19,
+          "heldout_N": 10,
+          "full": {
+            "Vs_V": 0.6999611401247818,
+            "G0_exponential_S": 0.009235657653815689,
+            "Vsat_V": 0.3089326182106012,
+            "train_RMSE_S": 1.8870088197121343e-05,
+            "heldout_RMSE_S": 1.8452856524202494e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.3158765445161463,
+            "G0_exponential_S": 0.09999999999999999,
+            "Vsat_V": 0.15177097005424375,
+            "train_RMSE_S": 4.528224221103681e-05,
+            "heldout_RMSE_S": 4.504962334736988e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "heldout_index_mod3": 1,
+          "train_N": 19,
+          "heldout_N": 10,
+          "full": {
+            "Vs_V": 0.7081722545519338,
+            "G0_exponential_S": 0.00810425450509087,
+            "Vsat_V": 0.32269246743541946,
+            "train_RMSE_S": 1.632199662680807e-05,
+            "heldout_RMSE_S": 2.304472255323716e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.3200841077076944,
+            "G0_exponential_S": 0.09999999999999999,
+            "Vsat_V": 0.15131554393831972,
+            "train_RMSE_S": 4.049077095292419e-05,
+            "heldout_RMSE_S": 5.3033681706245624e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "heldout_index_mod3": 2,
+          "train_N": 20,
+          "heldout_N": 9,
+          "full": {
+            "Vs_V": 0.6913813598039992,
+            "G0_exponential_S": 0.008933196624144893,
+            "Vsat_V": 0.30928611486912455,
+            "train_RMSE_S": 1.9527678794419773e-05,
+            "heldout_RMSE_S": 1.784920716928788e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.3001269695595247,
+            "G0_exponential_S": 0.09999999999999999,
+            "Vsat_V": 0.14901935330225885,
+            "train_RMSE_S": 4.865224917696992e-05,
+            "heldout_RMSE_S": 3.6686940838675414e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              1,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "gate_V": 2.2,
+      "normalized_bias_window": [
+        0.5,
+        1.7
+      ],
+      "zero_padding_rows_excluded": 42,
+      "channel": {
+        "N": 55,
+        "channel_voltage_V": [
+          1.134190285,
+          3.725535975
+        ],
+        "current_A": [
+          0.004891879,
+          0.006170165
+        ],
+        "channel_absorbed_power_W": [
+          0.005548321637195515,
+          0.022987171679185875
+        ],
+        "negative_channel_power_points": 0,
+        "delta_current_A": 0.001278286,
+        "integral_reported_g_dV_A": 0.001279912686413677,
+        "conductance_integral_minus_delta_I_A": 1.6266864136769976e-06
+      },
+      "splits": [
+        {
+          "heldout_index_mod3": 0,
+          "train_N": 36,
+          "heldout_N": 19,
+          "full": {
+            "Vs_V": 1.18011759338632,
+            "G0_exponential_S": 0.012616927368693909,
+            "Vsat_V": 0.3814398266739431,
+            "train_RMSE_S": 6.623537808498805e-05,
+            "heldout_RMSE_S": 8.760150911990024e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.7669033530410275,
+            "G0_exponential_S": 0.05862859925757606,
+            "Vsat_V": 0.24155064010699562,
+            "train_RMSE_S": 9.773987095602545e-05,
+            "heldout_RMSE_S": 0.00012288315474207317,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "heldout_index_mod3": 1,
+          "train_N": 37,
+          "heldout_N": 18,
+          "full": {
+            "Vs_V": 1.1578606932288376,
+            "G0_exponential_S": 0.013539080852554237,
+            "Vsat_V": 0.36932666402404135,
+            "train_RMSE_S": 8.030589906830482e-05,
+            "heldout_RMSE_S": 5.975487254990578e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.7443504457134746,
+            "G0_exponential_S": 0.05798950713164392,
+            "Vsat_V": 0.23832233532008595,
+            "train_RMSE_S": 0.0001145703816136758,
+            "heldout_RMSE_S": 8.936850350713189e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "heldout_index_mod3": 2,
+          "train_N": 37,
+          "heldout_N": 18,
+          "full": {
+            "Vs_V": 1.1647666286755147,
+            "G0_exponential_S": 0.01260484974625095,
+            "Vsat_V": 0.3775080261684832,
+            "train_RMSE_S": 7.470773784183937e-05,
+            "heldout_RMSE_S": 7.300165064663618e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.750548084445104,
+            "G0_exponential_S": 0.05342197642807684,
+            "Vsat_V": 0.2424540622024135,
+            "train_RMSE_S": 0.00010746636101020212,
+            "heldout_RMSE_S": 0.00010592940088443715,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "gate_V": 2.2,
+      "normalized_bias_window": [
+        0.6,
+        1.6
+      ],
+      "zero_padding_rows_excluded": 42,
+      "channel": {
+        "N": 46,
+        "channel_voltage_V": [
+          1.3242217400000003,
+          3.491495915
+        ],
+        "current_A": [
+          0.005009156,
+          0.005982401
+        ],
+        "channel_absorbed_power_W": [
+          0.006633233274251441,
+          0.020887528653391912
+        ],
+        "negative_channel_power_points": 0,
+        "delta_current_A": 0.0009732450000000002,
+        "integral_reported_g_dV_A": 0.0009741686353655136,
+        "conductance_integral_minus_delta_I_A": 9.236353655134614e-07
+      },
+      "splits": [
+        {
+          "heldout_index_mod3": 0,
+          "train_N": 30,
+          "heldout_N": 16,
+          "full": {
+            "Vs_V": 1.2882429006010057,
+            "G0_exponential_S": 0.008098286989258944,
+            "Vsat_V": 0.45327452677894425,
+            "train_RMSE_S": 2.6275332826539527e-05,
+            "heldout_RMSE_S": 3.5320679126104806e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.8840353427493216,
+            "G0_exponential_S": 0.05199024114280808,
+            "Vsat_V": 0.2626524200111814,
+            "train_RMSE_S": 4.390617066762842e-05,
+            "heldout_RMSE_S": 5.691189173809385e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "heldout_index_mod3": 1,
+          "train_N": 31,
+          "heldout_N": 15,
+          "full": {
+            "Vs_V": 1.2632280426292186,
+            "G0_exponential_S": 0.009103475138607492,
+            "Vsat_V": 0.4337078170824402,
+            "train_RMSE_S": 3.155955015484535e-05,
+            "heldout_RMSE_S": 2.5275670073830116e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.8562316453567298,
+            "G0_exponential_S": 0.05814210893902388,
+            "Vsat_V": 0.25374611449284706,
+            "train_RMSE_S": 5.189673593450552e-05,
+            "heldout_RMSE_S": 4.16130183406882e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "heldout_index_mod3": 2,
+          "train_N": 31,
+          "heldout_N": 15,
+          "full": {
+            "Vs_V": 1.2721613707240866,
+            "G0_exponential_S": 0.008697797583361236,
+            "Vsat_V": 0.4418388305732332,
+            "train_RMSE_S": 3.004134917752156e-05,
+            "heldout_RMSE_S": 2.8463611378365853e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          },
+          "first_term": {
+            "Vs_V": 0.8692298992431198,
+            "G0_exponential_S": 0.04616627970393797,
+            "Vsat_V": 0.2665565870533121,
+            "train_RMSE_S": 4.958259603667444e-05,
+            "heldout_RMSE_S": 4.68512506447527e-05,
+            "success": true,
+            "starts": 12,
+            "bound_active": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "full_heldout_win_count": 12,
+  "total_splits": 12,
+  "published_affine_intercept_S": 0.00018595420151672757,
+  "full_first_contrast": [
+    {
+      "V_over_Vs": 0.7,
+      "full_G_S": 3.864138539735704e-05,
+      "first_G_S": 3.8246256732380194e-05,
+      "full_over_first_G": 1.0103311722174975,
+      "full_over_first_I": 1.0056641080219566
+    },
+    {
+      "V_over_Vs": 1.0,
+      "full_G_S": 0.00011533356286334126,
+      "first_G_S": 0.00011093683424942179,
+      "full_over_first_G": 1.0396327211215908,
+      "full_over_first_I": 1.0222503384742028
+    },
+    {
+      "V_over_Vs": 1.5,
+      "full_G_S": 0.0002637748790405948,
+      "first_G_S": 0.0002361980293212552,
+      "full_over_first_G": 1.1167530897636408,
+      "full_over_first_I": 1.0671453609706882
+    },
+    {
+      "V_over_Vs": 2.0,
+      "full_G_S": 0.0003999705643357688,
+      "first_G_S": 0.00033125636698960883,
+      "full_over_first_G": 1.2074350991970986,
+      "full_over_first_I": 1.1210425418164311
+    },
+    {
+      "V_over_Vs": 3.0,
+      "full_G_S": 0.0006188293331494234,
+      "first_G_S": 0.0004452996729191154,
+      "full_over_first_G": 1.3896918654638852,
+      "full_over_first_I": 1.2316175872684374
+    },
+    {
+      "V_over_Vs": 4.0,
+      "full_G_S": 0.0007852700739925644,
+      "first_G_S": 0.0005045750081820591,
+      "full_over_first_G": 1.5562999777215,
+      "full_over_first_I": 1.3350326849211054
+    }
+  ],
+  "controls": "Digest/header/padding/ratio/voltage-order tests; six analytic derivative checks per model; signed Vch*Ids positive in selected windows. Same data-derived g and I are not independent sensors. Interleaved holdouts correlated, not independent replication. No matched magnetic-field equal-energy or source work measurements."
+}
