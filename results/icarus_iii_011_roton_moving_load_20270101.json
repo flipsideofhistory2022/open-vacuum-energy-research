@@ -1,0 +1,108 @@
+{
+  "scope": "ideal narrow-band normal-incidence roton reflection; source and fluid reaction paid; no measured moving load",
+  "reference": {
+    "gap_meV": 0.7418,
+    "k0_Ainv": 1.918,
+    "mass_ratio": 0.141,
+    "fit_halfwidth_Ainv": 0.1
+  },
+  "derived": {
+    "p0_Ns": 2.022668746245328e-24,
+    "mu_kg": 9.3715325559e-28,
+    "gap_J": 1.1884946271012e-22,
+    "characteristic_p0_over_mu_m_s": 2158.3116039776482
+  },
+  "checks": 76032,
+  "rows": [
+    {
+      "offset_Ainv": 0.01,
+      "group_m_s": 11.25292807079066,
+      "incident_meV": 0.7421703405903451,
+      "pure_static_pull_N_per_W": 0.033843131291486896,
+      "pure_static_push_N_per_W": 0.03419788109538089,
+      "static_same_branch_probability_threshold": 0.005213764337851924,
+      "cutoff_pull_m_s": 0.014705890341329249,
+      "cutoff_push_m_s": 0.014629391667694567,
+      "reflect_pull_efficiency_supremum": 0.0004989959010780647,
+      "reflect_push_efficiency_supremum": 0.0004989967532931956,
+      "ratio_pull_push_efficiency": 0.9999982921429342,
+      "at_90pct_cutoff": {
+        "U_m_s": 0.013235301307196324,
+        "outgoing_group_m_s": 3.571720871454962,
+        "relative_escape_m_s": 3.5584855701477656,
+        "work_fraction": 0.000448725274878435,
+        "impulse_Ns": 4.0314445244714515e-24
+      }
+    },
+    {
+      "offset_Ainv": 0.025,
+      "group_m_s": 28.132320176976652,
+      "incident_meV": 0.7441146286896573,
+      "pure_static_pull_N_per_W": 0.0334893358218798,
+      "pure_static_push_N_per_W": 0.03437389302795164,
+      "static_same_branch_probability_threshold": 0.013034410844629809,
+      "cutoff_pull_m_s": 0.09227441235360898,
+      "cutoff_push_m_s": 0.09107847765143959,
+      "reflect_pull_efficiency_supremum": 0.0031105473518437364,
+      "reflect_push_efficiency_supremum": 0.003110580817008114,
+      "ratio_pull_push_efficiency": 0.9999892415062183,
+      "at_90pct_cutoff": {
+        "U_m_s": 0.08304697111824808,
+        "outgoing_group_m_s": 8.979224663978654,
+        "relative_escape_m_s": 8.896177692860405,
+        "work_fraction": 0.002793691161650841,
+        "impulse_Ns": 4.01055828742298e-24
+      }
+    },
+    {
+      "offset_Ainv": 0.05,
+      "group_m_s": 56.264640353953304,
+      "incident_meV": 0.7510585147586287,
+      "pure_static_pull_N_per_W": 0.032741521770229494,
+      "pure_static_push_N_per_W": 0.03449427989497411,
+      "static_same_branch_probability_threshold": 0.026068821689259617,
+      "cutoff_pull_m_s": 0.3715471070308151,
+      "cutoff_push_m_s": 0.3619701515308371,
+      "reflect_pull_efficiency_supremum": 0.012326750632897787,
+      "reflect_push_efficiency_supremum": 0.012327288189528223,
+      "ratio_pull_push_efficiency": 0.9999563929534078,
+      "at_90pct_cutoff": {
+        "U_m_s": 0.3343923963277336,
+        "outgoing_group_m_s": 18.126484773651576,
+        "relative_escape_m_s": 17.792092377323844,
+        "work_fraction": 0.011047837254970064,
+        "impulse_Ns": 3.9756216073903184e-24
+      }
+    },
+    {
+      "offset_Ainv": 0.1,
+      "group_m_s": 112.52928070790661,
+      "incident_meV": 0.7788340590345147,
+      "pure_static_pull_N_per_W": 0.030728736727825064,
+      "pure_static_push_N_per_W": 0.03410923581779481,
+      "static_same_branch_probability_threshold": 0.052137643378519234,
+      "cutoff_pull_m_s": 1.5062827000756152,
+      "cutoff_push_m_s": 1.429487813870765,
+      "reflect_pull_efficiency_supremum": 0.04754212140449558,
+      "reflect_push_efficiency_supremum": 0.04755064137850373,
+      "ratio_pull_push_efficiency": 0.999820823152724,
+      "at_90pct_cutoff": {
+        "U_m_s": 1.3556544300680538,
+        "outgoing_group_m_s": 36.93766816991074,
+        "relative_escape_m_s": 35.58201373984268,
+        "work_fraction": 0.04242717082506315,
+        "impulse_Ns": 3.905264054746705e-24
+      }
+    }
+  ],
+  "corner_sensitivity_at_offset_0_05": {
+    "cutoff_m_s": {
+      "min": 0.36596396056981934,
+      "max": 0.37729176117005403
+    },
+    "eta": {
+      "min": 0.012140276283132344,
+      "max": 0.012518562563706367
+    }
+  }
+}
