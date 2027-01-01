@@ -1,0 +1,179 @@
+{
+  "classification": "ideal source-parameter simulation, not raw NMR reproduction",
+  "source": "https://arxiv.org/html/2601.00198v2",
+  "theta": 0.2,
+  "illustrative_PPS_polarization": 1e-05,
+  "numpy_version": "2.3.5",
+  "gradient_cases": [
+    {
+      "c_real": 0.0,
+      "c_imag": 0.0,
+      "system_temperature_gap_over_kB": 1.0,
+      "bath_temperature_gap_over_kB": 0.9,
+      "source_min_eigenvalue": 0.019452395344246542,
+      "first_collision_delta_E_S1_S2_S3_R_over_gap": [
+        -0.0008398170955066231,
+        -0.0008066699321372939,
+        -0.0007748310708319273,
+        0.0024213180984757887
+      ],
+      "first_collision_system_heat_over_gap": -0.0024213180984758442,
+      "physical_scaled_first_collision_system_heat_over_gap": -2.421318090473079e-08,
+      "source_effective_coherence_relative_entropy_nats": 0.0,
+      "source_PPS_mixture_coherence_relative_entropy_nats": 0.0,
+      "PPS_to_effective_coherence_ratio": null,
+      "after_100_ideal_collisions_system_heat_over_gap": -0.05311664053977941,
+      "after_100_ideal_collisions_entropy_production_nats": 0.003170804627786447,
+      "maximum_100_collision_energy_closure_error": 1.6653345369377348e-16
+    },
+    {
+      "c_real": 0.5,
+      "c_imag": 0.0,
+      "system_temperature_gap_over_kB": 1.0,
+      "bath_temperature_gap_over_kB": 0.9,
+      "source_min_eigenvalue": 0.019452395344246542,
+      "first_collision_delta_E_S1_S2_S3_R_over_gap": [
+        -0.0008398170955066231,
+        -0.004644950018277583,
+        -0.008210611740002038,
+        0.013695378853786189
+      ],
+      "first_collision_system_heat_over_gap": -0.013695378853786244,
+      "physical_scaled_first_collision_system_heat_over_gap": -1.3695378847655704e-07,
+      "source_effective_coherence_relative_entropy_nats": 0.1362810071907733,
+      "source_PPS_mixture_coherence_relative_entropy_nats": 1.4073380943455293e-11,
+      "PPS_to_effective_coherence_ratio": 1.0326736816491704e-10,
+      "after_100_ideal_collisions_system_heat_over_gap": -0.13469218977660333,
+      "after_100_ideal_collisions_entropy_production_nats": 0.11186063871080165,
+      "maximum_100_collision_energy_closure_error": 1.6653345369377348e-16
+    },
+    {
+      "c_real": -0.5,
+      "c_imag": 0.0,
+      "system_temperature_gap_over_kB": 1.0,
+      "bath_temperature_gap_over_kB": 0.9,
+      "source_min_eigenvalue": 1.3877787807814457e-17,
+      "first_collision_delta_E_S1_S2_S3_R_over_gap": [
+        -0.0008398170955065676,
+        0.003031610154003106,
+        0.006660949598338184,
+        -0.008852742656834667
+      ],
+      "first_collision_system_heat_over_gap": 0.008852742656834722,
+      "physical_scaled_first_collision_system_heat_over_gap": 8.85274266115843e-08,
+      "source_effective_coherence_relative_entropy_nats": 0.23915783630133636,
+      "source_PPS_mixture_coherence_relative_entropy_nats": 1.4073430821189588e-11,
+      "PPS_to_effective_coherence_ratio": 5.884578585774297e-11,
+      "after_100_ideal_collisions_system_heat_over_gap": 0.028458908697043817,
+      "after_100_ideal_collisions_entropy_production_nats": 0.20743201593176816,
+      "maximum_100_collision_energy_closure_error": 1.6653345369377348e-16
+    },
+    {
+      "c_real": 0.0,
+      "c_imag": 0.5,
+      "system_temperature_gap_over_kB": 1.0,
+      "bath_temperature_gap_over_kB": 0.9,
+      "source_min_eigenvalue": 0.007084187154824898,
+      "first_collision_delta_E_S1_S2_S3_R_over_gap": [
+        -0.0008398170955066231,
+        -0.0008066699321372939,
+        -0.0007748310708319273,
+        0.0024213180984757887
+      ],
+      "first_collision_system_heat_over_gap": -0.0024213180984758442,
+      "physical_scaled_first_collision_system_heat_over_gap": -2.421318090473079e-08,
+      "source_effective_coherence_relative_entropy_nats": 0.17591727441390237,
+      "source_PPS_mixture_coherence_relative_entropy_nats": 1.4073405882251025e-11,
+      "PPS_to_effective_coherence_ratio": 8.000013602495216e-11,
+      "after_100_ideal_collisions_system_heat_over_gap": -0.05311664053977941,
+      "after_100_ideal_collisions_entropy_production_nats": 0.1772476258082562,
+      "maximum_100_collision_energy_closure_error": 1.6653345369377348e-16
+    },
+    {
+      "c_real": -0.0,
+      "c_imag": -0.5,
+      "system_temperature_gap_over_kB": 1.0,
+      "bath_temperature_gap_over_kB": 0.9,
+      "source_min_eigenvalue": 0.007084187154824898,
+      "first_collision_delta_E_S1_S2_S3_R_over_gap": [
+        -0.0008398170955066231,
+        -0.0008066699321372939,
+        -0.0007748310708319273,
+        0.0024213180984757887
+      ],
+      "first_collision_system_heat_over_gap": -0.0024213180984758442,
+      "physical_scaled_first_collision_system_heat_over_gap": -2.421318090473079e-08,
+      "source_effective_coherence_relative_entropy_nats": 0.17591727441390237,
+      "source_PPS_mixture_coherence_relative_entropy_nats": 1.4073405882251025e-11,
+      "PPS_to_effective_coherence_ratio": 8.000013602495216e-11,
+      "after_100_ideal_collisions_system_heat_over_gap": -0.05311664053977941,
+      "after_100_ideal_collisions_entropy_production_nats": 0.1772476258082562,
+      "maximum_100_collision_energy_closure_error": 1.6653345369377348e-16
+    }
+  ],
+  "equal_temperature_model_controls": [
+    {
+      "c_real": 0.0,
+      "c_imag": 0.0,
+      "system_temperature_gap_over_kB": 1.0,
+      "bath_temperature_gap_over_kB": 1.0,
+      "source_min_eigenvalue": 0.019452395344246542,
+      "first_collision_delta_E_S1_S2_S3_R_over_gap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_collision_system_heat_over_gap": 0.0,
+      "physical_scaled_first_collision_system_heat_over_gap": 1.6653345369377348e-16,
+      "source_effective_coherence_relative_entropy_nats": 0.0,
+      "source_PPS_mixture_coherence_relative_entropy_nats": 0.0,
+      "PPS_to_effective_coherence_ratio": null,
+      "after_100_ideal_collisions_system_heat_over_gap": 2.220446049250313e-16,
+      "after_100_ideal_collisions_entropy_production_nats": 0.0,
+      "maximum_100_collision_energy_closure_error": 1.6653345369377348e-16
+    },
+    {
+      "c_real": 0.5,
+      "c_imag": 0.0,
+      "system_temperature_gap_over_kB": 1.0,
+      "bath_temperature_gap_over_kB": 1.0,
+      "source_min_eigenvalue": 0.019452395344246542,
+      "first_collision_delta_E_S1_S2_S3_R_over_gap": [
+        0.0,
+        -0.003514626696807077,
+        -0.006820474286987843,
+        0.010335100983794865
+      ],
+      "first_collision_system_heat_over_gap": -0.01033510098379492,
+      "physical_scaled_first_collision_system_heat_over_gap": -1.033510096948298e-07,
+      "source_effective_coherence_relative_entropy_nats": 0.1362810071907733,
+      "source_PPS_mixture_coherence_relative_entropy_nats": 1.4073380943455293e-11,
+      "PPS_to_effective_coherence_ratio": 1.0326736816491704e-10,
+      "after_100_ideal_collisions_system_heat_over_gap": -0.08223289804141135,
+      "after_100_ideal_collisions_entropy_production_nats": 0.09973141666934862,
+      "maximum_100_collision_energy_closure_error": 1.3877787807814457e-16
+    },
+    {
+      "c_real": -0.5,
+      "c_imag": 0.0,
+      "system_temperature_gap_over_kB": 1.0,
+      "bath_temperature_gap_over_kB": 1.0,
+      "source_min_eigenvalue": 1.3877787807814457e-17,
+      "first_collision_delta_E_S1_S2_S3_R_over_gap": [
+        0.0,
+        0.0035146266968071327,
+        0.006820474286987843,
+        -0.010335100983794865
+      ],
+      "first_collision_system_heat_over_gap": 0.010335100983794976,
+      "physical_scaled_first_collision_system_heat_over_gap": 1.033510099168744e-07,
+      "source_effective_coherence_relative_entropy_nats": 0.23915783630133636,
+      "source_PPS_mixture_coherence_relative_entropy_nats": 1.4073430821189588e-11,
+      "PPS_to_effective_coherence_ratio": 5.884578585774297e-11,
+      "after_100_ideal_collisions_system_heat_over_gap": 0.08223289804141176,
+      "after_100_ideal_collisions_entropy_production_nats": 0.20924959165240442,
+      "maximum_100_collision_energy_closure_error": 2.220446049250313e-16
+    }
+  ]
+}
