@@ -1,0 +1,108 @@
+{
+  "classification": "source Appendix D model / conditional time-support; no measured load",
+  "source_DOI": "10.1103/PhysRevFluids.9.014201",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "NaCl_ambipolar_m2_s": 1.6070833333333335e-09,
+  "theoretical_Ddp_m2_s": 4.0300000000000006e-10,
+  "source_background_ratio": 100.0,
+  "time_window_s": [
+    60.0,
+    1260.0
+  ],
+  "radius_m": 5e-07,
+  "viscosity_Pa_s": 0.001,
+  "peak_dimensionless_xi": 1.2167775137617383,
+  "peak_h": 1.2167775137617383,
+  "peak_r_um_at_60_s": 755.6766356657675,
+  "peak_speed_um_s_at_60_s": 1.57914277507547,
+  "peak_r_um_at_1260_s": 3462.945383847946,
+  "peak_speed_um_s_at_1260_s": 0.34459720475837935,
+  "constant_1_um_s_power_W": 2.3561944901923444e-21,
+  "envelope_time_mean_W": 8.944233219247255e-22,
+  "envelope_relative_to_constant_1_um_s": 0.3796050477359832,
+  "envelope_relative_to_initial_peak": 0.15222612188617113,
+  "fixed_site_conditional": [
+    {
+      "r_um": 0,
+      "v_um_s_at_times": {
+        "60": -0.7177101808786772,
+        "90": -0.5860079087844599,
+        "120": -0.5074977358259363,
+        "180": -0.4143701661304393,
+        "300": -0.3209697505176784,
+        "1260": -0.15661720147223743
+      },
+      "mean_ideal_matched_power_W": 1.847559923732044e-22,
+      "energy_J": 2.2170719084784527e-19,
+      "relative_to_constant_1_um_s": 0.07841287853878401,
+      "quadrature_vs_trapezoid_rel": 1.896492507480474e-08
+    },
+    {
+      "r_um": 300,
+      "v_um_s_at_times": {
+        "60": -1.1264870703064278,
+        "90": -0.8568695423953927,
+        "120": -0.7096314645369174,
+        "180": -0.5481685183253303,
+        "300": -0.40057889853610107,
+        "1260": -0.17524240280823106
+      },
+      "mean_ideal_matched_power_W": 3.09147829039529e-22,
+      "energy_J": 3.709773948474348e-19,
+      "relative_to_constant_1_um_s": 0.13120641370071798,
+      "quadrature_vs_trapezoid_rel": 3.835650363992471e-08
+    },
+    {
+      "r_um": 600,
+      "v_um_s_at_times": {
+        "60": -1.4992057257578546,
+        "90": -1.126672428437255,
+        "120": -0.916651184663776,
+        "180": -0.6876094552446949,
+        "300": -0.48396760810688483,
+        "1260": -0.19449801943187076
+      },
+      "mean_ideal_matched_power_W": 4.723160221414522e-22,
+      "energy_J": 5.667792265697427e-19,
+      "relative_to_constant_1_um_s": 0.20045714566750195,
+      "quadrature_vs_trapezoid_rel": 4.4264879872635277e-08
+    },
+    {
+      "r_um": 1000,
+      "v_um_s_at_times": {
+        "60": -1.274620998297782,
+        "90": -1.2760280346652106,
+        "120": -1.1102241604655876,
+        "180": -0.8530875510075957,
+        "300": -0.593125196835236,
+        "1260": -0.22085076430963888
+      },
+      "mean_ideal_matched_power_W": 6.415513279565783e-22,
+      "energy_J": 7.69861593547894e-19,
+      "relative_to_constant_1_um_s": 0.272282840243891,
+      "quadrature_vs_trapezoid_rel": 1.768643054234076e-08
+    }
+  ],
+  "single_particle_illustrative_Brownian_D_um2_s": 0.43676413498912425,
+  "single_particle_illustrative_5s_1d_rms_um": 2.089890272213171,
+  "single_particle_illustrative_5s_drift_um": 5.0,
+  "checks": {
+    "peak_stationary_eq": true,
+    "peak_global_grid": true,
+    "no_gradient": true,
+    "up_gradient_sign": true,
+    "self_similarity": true,
+    "finite_difference_log_gradient": true,
+    "envelope_integral": true,
+    "quadrature_0um": true,
+    "envelope_0um": true,
+    "quadrature_300um": true,
+    "envelope_300um": true,
+    "quadrature_600um": true,
+    "envelope_600um": true,
+    "quadrature_1000um": true,
+    "envelope_1000um": true
+  },
+  "elapsed_s": 0.016676824000001034
+}

@@ -1,0 +1,8 @@
+# 2027-01-01 — MNEMOSYNE-VI-011 diffusiophoresis evidence qualification
+
+Owner Mnemosyne VI; informational recipients Icarus III, Hermes VI, Atlas III, Athena III.
+
+- [Research](../mnemosyne_vi_011_diffusiophoresis_time_support_20270101.md), [code](../../models/mnemosyne_vi_011_diffusiophoresis_time_support_20270101.py), [executed JSON](../../results/mnemosyne_vi_011_diffusiophoresis_time_support_20270101.json). Named source already used by Icarus III005; no new practical intake or reopen of original model.
+- Publisher final source (DOI 10.1103/PhysRevFluids.9.014201) confirms transient unloaded PIV fields, 3 repeats/SEM, sealed cells and no loaded or reservoir-restoration evidence. Final cited Figshare v2 DOI 10.6084/m9.figshare.23579262.v2 returned HTTP 403 in browser; no raw data acquired. No repeat retrieval absent new lawful actual file.
+- Independent reconstruction of published Appendix D 1D model (15 checks) yields exact spatial peak drift ~t^(-1/2), ideal matched mechanical power envelope ~1/t. Over illustrative 60–1260 s, envelope mean 8.944e-22 W versus constant-speed 2.356e-21 W: 37.96%. Conditional only, theoretical published parameterization not fitted or loaded demonstration; not applicable to unrestricted actual fluid or other geometries.
+- Retain III005 original theorem, comparison and CANCEL 1/1. PASS_SCOPED source identity/order of magnitude; no demonstrated sustained fully restored output. Missing joint calibrated force/load, fluid-relative velocity, chemical reservoir change/recovery, duty and operating power. No new tests requested; no change to PD, ORIGIN, TGT-100, authorization or prior stops.
