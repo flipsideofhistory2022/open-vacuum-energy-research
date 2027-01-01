@@ -1,0 +1,668 @@
+{
+  "source": "https://arxiv.org/pdf/0711.4767",
+  "axes": {
+    "x": [
+      388,
+      853,
+      0,
+      3
+    ],
+    "y": [
+      630,
+      234,
+      0,
+      1.2
+    ]
+  },
+  "pxSensitivity": 2,
+  "constants": {
+    "g": 9.81,
+    "rho": 1000,
+    "sigma": 0.0728,
+    "k0": 367.0868388443629,
+    "c0": 0.23118789703559145
+  },
+  "checks": {
+    "count": true,
+    "gateResidual": true,
+    "critical": true,
+    "bounds": true,
+    "partition": true,
+    "matchedExamples": true
+  },
+  "counts": {
+    "above": 9,
+    "below": 8,
+    "ambiguous": 0
+  },
+  "caseA": {
+    "px": [
+      698,
+      512
+    ],
+    "T_s": 2,
+    "Umax_mps": 0.35757575757575755,
+    "observedNegative": false,
+    "TreadBounds_s": [
+      1.9741935483870967,
+      2.0258064516129033
+    ],
+    "UreadBounds_mps": [
+      0.3454545454545454,
+      0.3696969696969697
+    ],
+    "nominalGate": {
+      "U": 0.239450584189011,
+      "q": 1.0715642056551418,
+      "frequencyHz": 0.5,
+      "rootResidual": 4.85722573273506e-17
+    },
+    "gateReadBounds_mps": [
+      0.2393488018844173,
+      0.23955494030036792
+    ],
+    "margin_mps": 0.11812517338674655,
+    "marginReadBounds_mps": [
+      0.10589960515417748,
+      0.1303481678125524
+    ],
+    "class": "ABOVE"
+  },
+  "caseB": {
+    "px": [
+      775,
+      321
+    ],
+    "T_s": 2.496774193548387,
+    "Umax_mps": 0.9363636363636364,
+    "observedNegative": true,
+    "TreadBounds_s": [
+      2.470967741935484,
+      2.52258064516129
+    ],
+    "UreadBounds_mps": [
+      0.9242424242424242,
+      0.9484848484848484
+    ],
+    "nominalGate": {
+      "U": 0.2378511581157979,
+      "q": 1.0576883913178245,
+      "frequencyHz": 0.4005167958656331,
+      "rootResidual": 2.42861286636753e-17
+    },
+    "gateReadBounds_mps": [
+      0.23778483340517798,
+      0.23791883102023156
+    ],
+    "margin_mps": 0.6985124782478385,
+    "marginReadBounds_mps": [
+      0.6863235932221926,
+      0.7107000150796704
+    ],
+    "class": "ABOVE"
+  },
+  "rows": [
+    {
+      "px": [
+        481,
+        532
+      ],
+      "T_s": 0.6,
+      "Umax_mps": 0.29696969696969694,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.5741935483870968,
+        0.6258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.28484848484848485,
+        0.3090909090909091
+      ],
+      "nominalGate": {
+        "U": 0.2568517470736871,
+        "q": 1.2241800399023264,
+        "frequencyHz": 1.6666666666666667,
+        "rootResidual": -6.938893903907228e-17
+      },
+      "gateReadBounds_mps": [
+        0.25588741928542535,
+        0.25789512543437826
+      ],
+      "margin_mps": 0.040117949896009863,
+      "marginReadBounds_mps": [
+        0.026953359414106592,
+        0.05320348980548373
+      ],
+      "class": "ABOVE"
+    },
+    {
+      "px": [
+        481,
+        561
+      ],
+      "T_s": 0.6,
+      "Umax_mps": 0.20909090909090908,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.5741935483870968,
+        0.6258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.19696969696969696,
+        0.2212121212121212
+      ],
+      "nominalGate": {
+        "U": 0.2568517470736871,
+        "q": 1.2241800399023264,
+        "frequencyHz": 1.6666666666666667,
+        "rootResidual": -6.938893903907228e-17
+      },
+      "gateReadBounds_mps": [
+        0.25588741928542535,
+        0.25789512543437826
+      ],
+      "margin_mps": -0.047760837982778,
+      "marginReadBounds_mps": [
+        -0.0609254284646813,
+        -0.03467529807330416
+      ],
+      "class": "BELOW"
+    },
+    {
+      "px": [
+        481,
+        581
+      ],
+      "T_s": 0.6,
+      "Umax_mps": 0.14848484848484847,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.5741935483870968,
+        0.6258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.13636363636363635,
+        0.16060606060606059
+      ],
+      "nominalGate": {
+        "U": 0.2568517470736871,
+        "q": 1.2241800399023264,
+        "frequencyHz": 1.6666666666666667,
+        "rootResidual": -6.938893903907228e-17
+      },
+      "gateReadBounds_mps": [
+        0.25588741928542535,
+        0.25789512543437826
+      ],
+      "margin_mps": -0.1083668985888386,
+      "marginReadBounds_mps": [
+        -0.1215314890707419,
+        -0.09528135867936477
+      ],
+      "class": "BELOW"
+    },
+    {
+      "px": [
+        481,
+        607
+      ],
+      "T_s": 0.6,
+      "Umax_mps": 0.06969696969696969,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.5741935483870968,
+        0.6258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.05757575757575758,
+        0.08181818181818182
+      ],
+      "nominalGate": {
+        "U": 0.2568517470736871,
+        "q": 1.2241800399023264,
+        "frequencyHz": 1.6666666666666667,
+        "rootResidual": -6.938893903907228e-17
+      },
+      "gateReadBounds_mps": [
+        0.25588741928542535,
+        0.25789512543437826
+      ],
+      "margin_mps": -0.18715477737671737,
+      "marginReadBounds_mps": [
+        -0.20031936785862067,
+        -0.17406923746724354
+      ],
+      "class": "BELOW"
+    },
+    {
+      "px": [
+        512,
+        532
+      ],
+      "T_s": 0.8,
+      "Umax_mps": 0.29696969696969694,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.7741935483870968,
+        0.8258064516129032
+      ],
+      "UreadBounds_mps": [
+        0.28484848484848485,
+        0.3090909090909091
+      ],
+      "nominalGate": {
+        "U": 0.2508977302693461,
+        "q": 1.1715373446427506,
+        "frequencyHz": 1.25,
+        "rootResidual": 0
+      },
+      "gateReadBounds_mps": [
+        0.25032579292957713,
+        0.251505101115526
+      ],
+      "margin_mps": 0.04607196670035085,
+      "marginReadBounds_mps": [
+        0.033343383732958864,
+        0.058765116161331954
+      ],
+      "class": "ABOVE"
+    },
+    {
+      "px": [
+        512,
+        561
+      ],
+      "T_s": 0.8,
+      "Umax_mps": 0.20909090909090908,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.7741935483870968,
+        0.8258064516129032
+      ],
+      "UreadBounds_mps": [
+        0.19696969696969696,
+        0.2212121212121212
+      ],
+      "nominalGate": {
+        "U": 0.2508977302693461,
+        "q": 1.1715373446427506,
+        "frequencyHz": 1.25,
+        "rootResidual": 0
+      },
+      "gateReadBounds_mps": [
+        0.25032579292957713,
+        0.251505101115526
+      ],
+      "margin_mps": -0.04180682117843701,
+      "marginReadBounds_mps": [
+        -0.054535404145829025,
+        -0.029113671717455936
+      ],
+      "class": "BELOW"
+    },
+    {
+      "px": [
+        512,
+        581
+      ],
+      "T_s": 0.8,
+      "Umax_mps": 0.14848484848484847,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.7741935483870968,
+        0.8258064516129032
+      ],
+      "UreadBounds_mps": [
+        0.13636363636363635,
+        0.16060606060606059
+      ],
+      "nominalGate": {
+        "U": 0.2508977302693461,
+        "q": 1.1715373446427506,
+        "frequencyHz": 1.25,
+        "rootResidual": 0
+      },
+      "gateReadBounds_mps": [
+        0.25032579292957713,
+        0.251505101115526
+      ],
+      "margin_mps": -0.10241288178449762,
+      "marginReadBounds_mps": [
+        -0.11514146475188963,
+        -0.08971973232351654
+      ],
+      "class": "BELOW"
+    },
+    {
+      "px": [
+        512,
+        607
+      ],
+      "T_s": 0.8,
+      "Umax_mps": 0.06969696969696969,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.7741935483870968,
+        0.8258064516129032
+      ],
+      "UreadBounds_mps": [
+        0.05757575757575758,
+        0.08181818181818182
+      ],
+      "nominalGate": {
+        "U": 0.2508977302693461,
+        "q": 1.1715373446427506,
+        "frequencyHz": 1.25,
+        "rootResidual": 0
+      },
+      "gateReadBounds_mps": [
+        0.25032579292957713,
+        0.251505101115526
+      ],
+      "margin_mps": -0.18120076057237638,
+      "marginReadBounds_mps": [
+        -0.1939293435397684,
+        -0.1685076111113953
+      ],
+      "class": "BELOW"
+    },
+    {
+      "px": [
+        543,
+        532
+      ],
+      "T_s": 1,
+      "Umax_mps": 0.29696969696969694,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.9741935483870968,
+        1.0258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.28484848484848485,
+        0.3090909090909091
+      ],
+      "nominalGate": {
+        "U": 0.24719376474791976,
+        "q": 1.1390346257436819,
+        "frequencyHz": 1,
+        "rootResidual": -9.71445146547012e-17
+      },
+      "gateReadBounds_mps": [
+        0.2468151748136057,
+        0.2475912256009293
+      ],
+      "margin_mps": 0.049775932221777175,
+      "marginReadBounds_mps": [
+        0.037257259247555546,
+        0.062275734277303374
+      ],
+      "class": "ABOVE"
+    },
+    {
+      "px": [
+        543,
+        607
+      ],
+      "T_s": 1,
+      "Umax_mps": 0.06969696969696969,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        0.9741935483870968,
+        1.0258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.05757575757575758,
+        0.08181818181818182
+      ],
+      "nominalGate": {
+        "U": 0.24719376474791976,
+        "q": 1.1390346257436819,
+        "frequencyHz": 1,
+        "rootResidual": -9.71445146547012e-17
+      },
+      "gateReadBounds_mps": [
+        0.2468151748136057,
+        0.2475912256009293
+      ],
+      "margin_mps": -0.17749679505095006,
+      "marginReadBounds_mps": [
+        -0.19001546802517172,
+        -0.1649969929954239
+      ],
+      "class": "BELOW"
+    },
+    {
+      "px": [
+        667,
+        491
+      ],
+      "T_s": 1.8,
+      "Umax_mps": 0.42121212121212115,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        1.7741935483870968,
+        1.8258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.4090909090909091,
+        0.4333333333333333
+      ],
+      "nominalGate": {
+        "U": 0.24033481840681636,
+        "q": 1.079242664328799,
+        "frequencyHz": 0.5555555555555556,
+        "rootResidual": 6.938893903907228e-18
+      },
+      "gateReadBounds_mps": [
+        0.2402102204778479,
+        0.24046291067210412
+      ],
+      "margin_mps": 0.18087730280530478,
+      "marginReadBounds_mps": [
+        0.168627998418805,
+        0.1931231128554854
+      ],
+      "class": "ABOVE"
+    },
+    {
+      "px": [
+        698,
+        491
+      ],
+      "T_s": 2,
+      "Umax_mps": 0.42121212121212115,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        1.9741935483870967,
+        2.0258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.4090909090909091,
+        0.4333333333333333
+      ],
+      "nominalGate": {
+        "U": 0.239450584189011,
+        "q": 1.0715642056551418,
+        "frequencyHz": 0.5,
+        "rootResidual": 4.85722573273506e-17
+      },
+      "gateReadBounds_mps": [
+        0.2393488018844173,
+        0.23955494030036792
+      ],
+      "margin_mps": 0.18176153702311015,
+      "marginReadBounds_mps": [
+        0.1695359687905412,
+        0.193984531448916
+      ],
+      "class": "ABOVE"
+    },
+    {
+      "px": [
+        698,
+        512
+      ],
+      "T_s": 2,
+      "Umax_mps": 0.35757575757575755,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        1.9741935483870967,
+        2.0258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.3454545454545454,
+        0.3696969696969697
+      ],
+      "nominalGate": {
+        "U": 0.239450584189011,
+        "q": 1.0715642056551418,
+        "frequencyHz": 0.5,
+        "rootResidual": 4.85722573273506e-17
+      },
+      "gateReadBounds_mps": [
+        0.2393488018844173,
+        0.23955494030036792
+      ],
+      "margin_mps": 0.11812517338674655,
+      "marginReadBounds_mps": [
+        0.10589960515417748,
+        0.1303481678125524
+      ],
+      "class": "ABOVE"
+    },
+    {
+      "px": [
+        698,
+        532
+      ],
+      "T_s": 2,
+      "Umax_mps": 0.29696969696969694,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        1.9741935483870967,
+        2.0258064516129033
+      ],
+      "UreadBounds_mps": [
+        0.28484848484848485,
+        0.3090909090909091
+      ],
+      "nominalGate": {
+        "U": 0.239450584189011,
+        "q": 1.0715642056551418,
+        "frequencyHz": 0.5,
+        "rootResidual": 4.85722573273506e-17
+      },
+      "gateReadBounds_mps": [
+        0.2393488018844173,
+        0.23955494030036792
+      ],
+      "margin_mps": 0.057519112780685944,
+      "marginReadBounds_mps": [
+        0.04529354454811693,
+        0.0697421072064918
+      ],
+      "class": "ABOVE"
+    },
+    {
+      "px": [
+        775,
+        491
+      ],
+      "T_s": 2.496774193548387,
+      "Umax_mps": 0.42121212121212115,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        2.470967741935484,
+        2.52258064516129
+      ],
+      "UreadBounds_mps": [
+        0.4090909090909091,
+        0.4333333333333333
+      ],
+      "nominalGate": {
+        "U": 0.2378511581157979,
+        "q": 1.0576883913178245,
+        "frequencyHz": 0.4005167958656331,
+        "rootResidual": 2.42861286636753e-17
+      },
+      "gateReadBounds_mps": [
+        0.23778483340517798,
+        0.23791883102023156
+      ],
+      "margin_mps": 0.18336096309632324,
+      "marginReadBounds_mps": [
+        0.17117207807067755,
+        0.19554849992815532
+      ],
+      "class": "ABOVE"
+    },
+    {
+      "px": [
+        775,
+        532
+      ],
+      "T_s": 2.496774193548387,
+      "Umax_mps": 0.29696969696969694,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        2.470967741935484,
+        2.52258064516129
+      ],
+      "UreadBounds_mps": [
+        0.28484848484848485,
+        0.3090909090909091
+      ],
+      "nominalGate": {
+        "U": 0.2378511581157979,
+        "q": 1.0576883913178245,
+        "frequencyHz": 0.4005167958656331,
+        "rootResidual": 2.42861286636753e-17
+      },
+      "gateReadBounds_mps": [
+        0.23778483340517798,
+        0.23791883102023156
+      ],
+      "margin_mps": 0.05911853885389903,
+      "marginReadBounds_mps": [
+        0.04692965382825329,
+        0.07130607568573111
+      ],
+      "class": "ABOVE"
+    },
+    {
+      "px": [
+        775,
+        581
+      ],
+      "T_s": 2.496774193548387,
+      "Umax_mps": 0.14848484848484847,
+      "observedNegative": false,
+      "TreadBounds_s": [
+        2.470967741935484,
+        2.52258064516129
+      ],
+      "UreadBounds_mps": [
+        0.13636363636363635,
+        0.16060606060606059
+      ],
+      "nominalGate": {
+        "U": 0.2378511581157979,
+        "q": 1.0576883913178245,
+        "frequencyHz": 0.4005167958656331,
+        "rootResidual": 2.42861286636753e-17
+      },
+      "gateReadBounds_mps": [
+        0.23778483340517798,
+        0.23791883102023156
+      ],
+      "margin_mps": -0.08936630963094944,
+      "marginReadBounds_mps": [
+        -0.10155519465659521,
+        -0.07717877279911739
+      ],
+      "class": "BELOW"
+    }
+  ],
+  "limitations": "No local contemporaneous surface flow at reflected wave, calibrated sigma, raw spectra, uncertainty, intrinsic E or output/load measurement. Umax is a no-wave reference maximum, not actual local uniform flow. Above-gate does not predict scattering or observed modes; below-gate classification is conditional, not proof of absence. Read-only +/-2 px sensitivity is not statistical uncertainty."
+}
