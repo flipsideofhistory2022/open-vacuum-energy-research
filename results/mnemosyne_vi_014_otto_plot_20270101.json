@@ -1,0 +1,213 @@
+{
+  "source": {
+    "arxiv": "1811.02917v3",
+    "doi": "10.1103/PhysRevLett.122.240602",
+    "pdf_sha256": "1251e9823526ebe8d93a022236a3b7c4668f6fa7c6110cb1e202a59c807ab67a",
+    "page": 4,
+    "panel": "Figure 3(a)",
+    "image_xref": 146,
+    "image_sha256": "1c4aa0475c85c48901b5c655e098f9256c6d50de9e326c428d6fee1635638bea",
+    "size_px": [
+      1970,
+      1661
+    ]
+  },
+  "scope": "Only black 100 microsecond points with plotted hot excited-state population >=0.85; no cross-series pairing.",
+  "base": {
+    "threshold": 85,
+    "axis_pixels": {
+      "left": 377.5,
+      "right": 1865.5,
+      "top": 189.5,
+      "bottom": 1298.0
+    },
+    "otto_exact": 0.4444444444444444,
+    "points": [
+      {
+        "population": 0.8635752688172043,
+        "plotted_eta": 0.5874605322507893,
+        "bar_lower": 0.5838520523229589,
+        "bar_upper": 0.5910690121786197,
+        "dashed_theory_center": 0.5676390476626758,
+        "dashed_local_upper_envelope": 0.5797925124041498,
+        "center_minus_theory_pp": 1.9821484588113503,
+        "lower_bar_minus_benchmark_pp": 13.940760787851447,
+        "lower_bar_minus_theory_upper_pp": 0.4059539918809141,
+        "two_px_widened_bar_minus_theory_upper_pp": 0.225529995489394,
+        "native_bbox": [
+          1447,
+          1472,
+          431,
+          447
+        ]
+      },
+      {
+        "population": 0.8864247311827957,
+        "plotted_eta": 0.6027965719440685,
+        "bar_lower": 0.5969327920613441,
+        "bar_upper": 0.6086603518267929,
+        "dashed_theory_center": 0.5829232139150946,
+        "dashed_local_upper_envelope": 0.5883626522327469,
+        "center_minus_theory_pp": 1.9873358028973942,
+        "lower_bar_minus_benchmark_pp": 15.248834761689967,
+        "lower_bar_minus_theory_upper_pp": 0.8570139828597223,
+        "two_px_widened_bar_minus_theory_upper_pp": 0.6765899864682022,
+        "native_bbox": [
+          1515,
+          1540,
+          392,
+          418
+        ]
+      },
+      {
+        "population": 0.9018817204301075,
+        "plotted_eta": 0.6104645917907081,
+        "bar_lower": 0.6050518718989625,
+        "bar_upper": 0.6158773116824537,
+        "dashed_theory_center": 0.5924467774246214,
+        "dashed_local_upper_envelope": 0.6046008119079838,
+        "center_minus_theory_pp": 1.8017814366086737,
+        "lower_bar_minus_benchmark_pp": 16.060742745451805,
+        "lower_bar_minus_theory_upper_pp": 0.04510599909787194,
+        "two_px_widened_bar_minus_theory_upper_pp": -0.13531799729364813,
+        "native_bbox": [
+          1561,
+          1586,
+          376,
+          400
+        ]
+      },
+      {
+        "population": 0.9119623655913979,
+        "plotted_eta": 0.6158773116824537,
+        "bar_lower": 0.6104645917907081,
+        "bar_upper": 0.6212900315741994,
+        "dashed_theory_center": 0.5982547327311396,
+        "dashed_local_upper_envelope": 0.6046008119079838,
+        "center_minus_theory_pp": 1.7622578951314138,
+        "lower_bar_minus_benchmark_pp": 16.60201473462637,
+        "lower_bar_minus_theory_upper_pp": 0.5863779882724351,
+        "two_px_widened_bar_minus_theory_upper_pp": 0.40595399188091513,
+        "native_bbox": [
+          1591,
+          1616,
+          364,
+          388
+        ]
+      },
+      {
+        "population": 0.9243951612903225,
+        "plotted_eta": 0.6224176815516463,
+        "bar_lower": 0.6172304916553901,
+        "bar_upper": 0.6276048714479026,
+        "dashed_theory_center": 0.6051256303948196,
+        "dashed_local_upper_envelope": 0.6118177717636445,
+        "center_minus_theory_pp": 1.7292051156826749,
+        "lower_bar_minus_benchmark_pp": 17.27860472109457,
+        "lower_bar_minus_theory_upper_pp": 0.5412719891745632,
+        "two_px_widened_bar_minus_theory_upper_pp": 0.36084799278304314,
+        "native_bbox": [
+          1628,
+          1653,
+          350,
+          373
+        ]
+      },
+      {
+        "population": 0.9338037634408602,
+        "plotted_eta": 0.6307622913847541,
+        "bar_lower": 0.6258006314839873,
+        "bar_upper": 0.635723951285521,
+        "dashed_theory_center": 0.6100971208004786,
+        "dashed_local_upper_envelope": 0.6190347316193053,
+        "center_minus_theory_pp": 2.0665170584275527,
+        "lower_bar_minus_benchmark_pp": 18.135618703954293,
+        "lower_bar_minus_theory_upper_pp": 0.6765899864682012,
+        "two_px_widened_bar_minus_theory_upper_pp": 0.4961659900766812,
+        "native_bbox": [
+          1656,
+          1681,
+          332,
+          354
+        ]
+      },
+      {
+        "population": 0.9422043010752688,
+        "plotted_eta": 0.6343707713125846,
+        "bar_lower": 0.6294091114118178,
+        "bar_upper": 0.6393324312133514,
+        "dashed_theory_center": 0.6144160878076073,
+        "dashed_local_upper_envelope": 0.6190347316193053,
+        "center_minus_theory_pp": 1.995468350497731,
+        "lower_bar_minus_benchmark_pp": 18.496466696737336,
+        "lower_bar_minus_theory_upper_pp": 1.0374379792512434,
+        "two_px_widened_bar_minus_theory_upper_pp": 0.8570139828597233,
+        "native_bbox": [
+          1681,
+          1706,
+          324,
+          346
+        ]
+      },
+      {
+        "population": 0.9506048387096775,
+        "plotted_eta": 0.6397834912043301,
+        "bar_lower": 0.6348218313035633,
+        "bar_upper": 0.6447451511050969,
+        "dashed_theory_center": 0.6185218629415681,
+        "dashed_local_upper_envelope": 0.6253495714930085,
+        "center_minus_theory_pp": 2.126162826276201,
+        "lower_bar_minus_benchmark_pp": 19.037738685911886,
+        "lower_bar_minus_theory_upper_pp": 0.9472259810554773,
+        "two_px_widened_bar_minus_theory_upper_pp": 0.7668019846639572,
+        "native_bbox": [
+          1706,
+          1731,
+          312,
+          334
+        ]
+      }
+    ],
+    "n_bars_above_otto": 8,
+    "n_bars_above_monotone_theory_envelope": 8,
+    "n_above_widened_theory_envelope": 7,
+    "min_bar_margin_otto_pp": 13.940760787851447,
+    "mean_center_minus_theory_pp": 1.931359618041624,
+    "max_center_eta": 0.6397834912043301
+  },
+  "threshold_sensitivity": [
+    {
+      "threshold": 55,
+      "axis_pixels": {
+        "left": 377.5,
+        "right": 1865.5,
+        "top": 189.5,
+        "bottom": 1298.0
+      },
+      "otto_exact": 0.4444444444444444,
+      "n_bars_above_otto": 8,
+      "n_bars_above_monotone_theory_envelope": 8,
+      "n_above_widened_theory_envelope": 7,
+      "min_bar_margin_otto_pp": 13.940760787851447,
+      "mean_center_minus_theory_pp": 1.931359618041624,
+      "max_center_eta": 0.6397834912043301
+    },
+    {
+      "threshold": 115,
+      "axis_pixels": {
+        "left": 377.5,
+        "right": 1865.5,
+        "top": 189.5,
+        "bottom": 1298.0
+      },
+      "otto_exact": 0.4444444444444444,
+      "n_bars_above_otto": 8,
+      "n_bars_above_monotone_theory_envelope": 8,
+      "n_above_widened_theory_envelope": 7,
+      "min_bar_margin_otto_pp": 13.940760787851447,
+      "mean_center_minus_theory_pp": 1.931359618041624,
+      "max_center_eta": 0.6397834912043301
+    }
+  ],
+  "limitation": "Error-bar geometry not confidence intervals; raw covariance, preparation cost, synchronized delivered load and full cycle duty unavailable."
+}
