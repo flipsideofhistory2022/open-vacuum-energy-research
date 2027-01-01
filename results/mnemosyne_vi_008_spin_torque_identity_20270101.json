@@ -1,0 +1,118 @@
+{
+  "source": {
+    "doi": "10.1038/nnano.2008.311",
+    "f_Hz": 6710000,
+    "typical_current_A": 0.000001,
+    "typical_torque_Nm": 2.3e-22,
+    "P": 0.85,
+    "dP": 0.04,
+    "small_current_A": 7.5e-7,
+    "preamplifier_torque_ASD_Nm_per_sqrtHz": 5e-23,
+    "reported_count_equivalent": 76000,
+    "reported_count_ASD_per_sqrtHz": 23500
+  },
+  "axial_saturation_torque_Nm": 2.7974008170413534e-22,
+  "effective_P_parallel": 0.6988630260241679,
+  "typical_to_nominal_axial_ratio": 0.8221917953225505,
+  "saturation_only_angle_deg_for_P_low_nominal_high": [
+    30.36826043307376,
+    34.69519342428421,
+    38.257178898470755
+  ],
+  "projected": [
+    {
+      "angle_deg": 0,
+      "saturated_nominal_torque_Nm": 2.7974008170413534e-22,
+      "required_saturation_nominal": 0.8221917953225505,
+      "required_saturation_interval": [
+        0.7852393550833348,
+        0.8627938592890962
+      ],
+      "compatible_at_any_P_in_reported_interval": true
+    },
+    {
+      "angle_deg": 24,
+      "saturated_nominal_torque_Nm": 2.5555528096138285e-22,
+      "required_saturation_nominal": 0.900000967050082,
+      "required_saturation_interval": [
+        0.8595514853849098,
+        0.9444454592500862
+      ],
+      "compatible_at_any_P_in_reported_interval": true
+    },
+    {
+      "angle_deg": 25,
+      "saturated_nominal_torque_Nm": 2.5353061439472653e-22,
+      "required_saturation_nominal": 0.9071882721110308,
+      "required_saturation_interval": [
+        0.8664157654992991,
+        0.95198769295602
+      ],
+      "compatible_at_any_P_in_reported_interval": true
+    },
+    {
+      "angle_deg": 26,
+      "saturated_nominal_torque_Nm": 2.5142871994691934e-22,
+      "required_saturation_nominal": 0.914772186918649,
+      "required_saturation_interval": [
+        0.8736588302032041,
+        0.9599461220751255
+      ],
+      "compatible_at_any_P_in_reported_interval": true
+    },
+    {
+      "angle_deg": 35,
+      "saturated_nominal_torque_Nm": 2.2914965979751205e-22,
+      "required_saturation_nominal": 1.0037108508179298,
+      "required_saturation_interval": [
+        0.958600250781169,
+        1.053276818759556
+      ],
+      "compatible_at_any_P_in_reported_interval": true
+    },
+    {
+      "angle_deg": 45,
+      "saturated_nominal_torque_Nm": 1.9780610874267294e-22,
+      "required_saturation_nominal": 1.1627547878170348,
+      "required_saturation_interval": [
+        1.1104961456679545,
+        1.2201747773388636
+      ],
+      "compatible_at_any_P_in_reported_interval": false
+    },
+    {
+      "angle_deg": 90,
+      "saturated_nominal_torque_Nm": 1.7129139782609422e-38,
+      "required_saturation_nominal": null,
+      "required_saturation_interval": null,
+      "compatible_at_any_P_in_reported_interval": false
+    }
+  ],
+  "conditional_peak_sinusoid": {
+    "small_current_torque_amplitude_Nm": 1.725e-22,
+    "half_cycle_equivalent_count": 77596.21638994671,
+    "half_cycle_midpoint_quadrature_count": 77596.21639313817,
+    "relative_difference_vs_reported": 0.021002847236140987,
+    "half_cycle_equivalent_noise_ASD": 22491.656924622235,
+    "noise_relative_difference_vs_reported": -0.0429082159735219,
+    "thermal_equivalent_noise_ASD": 1349.499415477334,
+    "total_absolute_net_equivalent_count_1s": 1041341223953.0848,
+    "net_signed_count_integer_cycles": 0,
+    "reported_count_inferred_torque_Nm": 1.689515366847e-22,
+    "reported_noise_count_inferred_torque_ASD": 5.22415935801375e-23,
+    "effective_P_parallel_inferred_from_reported_count_if_peak": 0.68448685321103,
+    "if_both_torque_values_RMS_instead_of_peak": {
+      "half_cycle_count": 109737.6216075001,
+      "half_cycle_noise_ASD": 31808.006263043506
+    }
+  },
+  "checks": {
+    "typical_reconstructed": true,
+    "at_25_possible": true,
+    "at_45_impossible": true,
+    "numerical_integral_agrees": true,
+    "projected_torques_nonnegative": true,
+    "count_scalings_within_5_percent": true
+  },
+  "limitations": "Conditional equivalent net angular momentum in a half cycle, not directly counted microscopic events; source calibration definition and matched B, tilt, drive amplitude convention not established; not loaded shaft output or free energy."
+}
