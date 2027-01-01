@@ -1,0 +1,99 @@
+{
+  "scope": "dimensionless prescribed constant external fields; not apparatus or empirical data",
+  "threshold_Q": 0.6859767615785001,
+  "series_coefficient": 2.289868133696453,
+  "checks": 59558,
+  "rows": [
+    {
+      "Q": 0.1,
+      "y_candidate": 0,
+      "rate_ratio_lower": 1,
+      "rate_ratio_upper": 1,
+      "analytic": true
+    },
+    {
+      "Q": 0.5,
+      "y_candidate": 0,
+      "rate_ratio_lower": 1,
+      "rate_ratio_upper": 1,
+      "analytic": true
+    },
+    {
+      "Q": 0.6859767615785001,
+      "y_candidate": 0,
+      "rate_ratio_lower": 1,
+      "rate_ratio_upper": 1,
+      "analytic": true
+    },
+    {
+      "Q": 0.7,
+      "y_candidate": 0.059831440448760986,
+      "rate_ratio_lower": 1.0000816540487283,
+      "rate_ratio_upper": 1.0000818540379877,
+      "relative_rate_advantage": 0.00008165404872828574,
+      "electric_energy_fraction": 0.9964329679994982,
+      "magnetic_energy_fraction": 0.003567032000501791,
+      "fixed_rest_energy_budget_time_ratio": 0.999918352618111,
+      "restored_magnetic_budget_time_ratio": 0.9963516118564332,
+      "scalar_rate_ratio_same_split": 0.9826709990618634,
+      "intervals_visited": 26637,
+      "tolerance": 2e-7
+    },
+    {
+      "Q": 0.8,
+      "y_candidate": 0.16753077507019043,
+      "rate_ratio_lower": 1.004398270073368,
+      "rate_ratio_upper": 1.0043984700692539,
+      "relative_rate_advantage": 0.004398270073368016,
+      "electric_energy_fraction": 0.9726996658860705,
+      "magnetic_energy_fraction": 0.027300334113929514,
+      "fixed_rest_energy_budget_time_ratio": 0.9956209899952867,
+      "restored_magnetic_budget_time_ratio": 0.968440204317574,
+      "scalar_rate_ratio_same_split": 0.8797162840087893,
+      "intervals_visited": 27471,
+      "tolerance": 2e-7
+    },
+    {
+      "Q": 1,
+      "y_candidate": 0.2688495069742203,
+      "rate_ratio_lower": 1.0236670743106784,
+      "rate_ratio_upper": 1.0236672743085076,
+      "relative_rate_advantage": 0.023667074310678382,
+      "electric_energy_fraction": 0.9325921834492356,
+      "magnetic_energy_fraction": 0.06740781655076444,
+      "fixed_rest_energy_budget_time_ratio": 0.9768801059400924,
+      "restored_magnetic_budget_time_ratio": 0.9110307509667914,
+      "scalar_rate_ratio_same_split": 0.7426472437053231,
+      "intervals_visited": 25377,
+      "tolerance": 2e-7
+    },
+    {
+      "Q": 2,
+      "y_candidate": 0.48234470188617706,
+      "rate_ratio_lower": 1.138741151113382,
+      "rate_ratio_upper": 1.1387413510919833,
+      "relative_rate_advantage": 0.13874115111338203,
+      "electric_energy_fraction": 0.8112560732424094,
+      "magnetic_energy_fraction": 0.18874392675759055,
+      "fixed_rest_energy_budget_time_ratio": 0.8781626966078019,
+      "restored_magnetic_budget_time_ratio": 0.7124148209180107,
+      "scalar_rate_ratio_same_split": 0.4773934655474805,
+      "intervals_visited": 29695,
+      "tolerance": 2e-7
+    },
+    {
+      "Q": 5,
+      "y_candidate": 0.6862842291593552,
+      "rate_ratio_lower": 1.3170765218541924,
+      "rate_ratio_upper": 1.3170767217912895,
+      "relative_rate_advantage": 0.31707652185419244,
+      "electric_energy_fraction": 0.6798161033733868,
+      "magnetic_energy_fraction": 0.3201838966266132,
+      "fixed_rest_energy_budget_time_ratio": 0.7592573274271041,
+      "restored_magnetic_budget_time_ratio": 0.5161553577891856,
+      "scalar_rate_ratio_same_split": 0.3009591469101356,
+      "intervals_visited": 32443,
+      "tolerance": 2e-7
+    }
+  ]
+}
