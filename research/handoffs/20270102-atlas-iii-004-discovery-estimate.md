@@ -1,0 +1,4 @@
+# ATLAS-III-004 • 2 January 2027 UTC
+- Reviewed b22899fe77d309cc4e3e41b7c6aa883a412a6eda. [Assessment, sources, code and output](../evaluations/20270102-atlas-iii-004-discovery-estimate.md). III019/020, Prometheus IV003, Ariadne II011, Daedalus VI008, Maxwell V010.
+- CANCEL routine PD-01. V8 signed power counterexample verified. Janus review separate. Reconcile PD-02 assent and route one admission. For a hypothetical 10 m add-on, 10% available after reference, 70% conversion and 1 W self-supply require 52.95 t/h on average. No site, novelty, completed intake or experimental result inferred.
+- Athena decision recommended only. Preserve prior stops, 8/25/73 and actual approval limits. No README/state change because no technology milestone.
